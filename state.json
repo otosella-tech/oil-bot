@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "e5bf5e592d8856d0",
-  "pemexjvssatfuelauditsamigolngtheweekinoilgas",
-  "8c932d83061f84b9",
-  "attackonsaudisjazanrefinerykillsonepersondisruptsoperations",
   "e9fc5bb8928ae2d6",
   "ukrainehitsrussianrefineryinkrasnodarkraisettingfiretokeyfac",
   "71fd25b128e67453",
@@ -603,7 +599,11 @@
   "adc2cd80b9c66eca",
   "opecwilldecideonsundaythelevelofoilsupplyandthenewproduction",
   "b3234b1bc381c669",
-  "iraqbecomesindiassecondlargestcrudesuppliersincemiddleeastwa"
+  "iraqbecomesindiassecondlargestcrudesuppliersincemiddleeastwa",
+  "acc53996867b5d26",
+  "argentinafailstoblockoildrillingofffalklandislands",
+  "7b8990253b0139de",
+  "houthisstrikesaudioilinfrastructureasriyadhintensifiesattack"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-28",
-  "count": 54
+  "count": 56
  },
- "last_run": "2026-11-28T15:50:20.132492+02:00",
+ "last_run": "2026-11-28T15:55:15.557459+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1652,6 +1652,10 @@
   {
    "d": "2026-11-28",
    "t": "Iraq becomes India’s second-largest crude supplier since Middle East war began as Strait of Hormuz oil fl - The Times of India"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen - CNN"
   }
  ]
 }
