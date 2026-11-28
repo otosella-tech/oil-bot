@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "28782604378deb06",
-  "kazakhstaneyesnewtechnologiesinoilproductionandfertilizerout",
   "c4d57d10c384c138",
   "oilinventoriescontinuetoriseintheus",
   "5d9f574d253e0de7",
@@ -603,7 +601,9 @@
   "94c3f29132bb2fb8",
   "iranwarnsiraqagainstsidingwithtrumpasustightenseconomicchoke",
   "87e1712c0eb1cfb3",
-  "whobenefitsmostfromsingaporessaudioildeal"
+  "whobenefitsmostfromsingaporessaudioildeal",
+  "ce5c29cf45246bd7",
+  "brentcrudebrieflydipsbelow90forfirsttimesinceaugustoniranhop"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -615,7 +615,7 @@
   "date": "2026-11-28",
   "count": 60
  },
- "last_run": "2026-11-28T22:15:20.119381+02:00",
+ "last_run": "2026-11-28T22:20:20.521400+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1680,6 +1680,10 @@
   {
    "d": "2026-11-28",
    "t": "Iran warns Iraq against siding with Trump as US tightens economic chokehold - New York Post"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Brent crude briefly dips below $90 for first time since August on Iran hopes - CNBC"
   }
  ]
 }
