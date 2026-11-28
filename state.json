@@ -4,12 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "63d11a378e6e6e74",
-  "oilpricesfallamidforecastsofglobaloversupply",
-  "7acf69340eb33dbd",
-  "eniandrepsolwillinvest2billioninvenezuela",
-  "57213a98a2b861f4",
-  "favorablecrudeoiloutlookwhatliesaheadforcopeogfang",
   "912c4424ba2095d5",
   "shaheenpetrochemicalcomplexdebutstc2ctechnology",
   "9d2f5d38d9449108",
@@ -603,7 +597,13 @@
   "5c5192eaf3d51fef",
   "shafaqnewssaladinoilpipelinedamagedetected",
   "15669c775ab0ce87",
-  "currentpriceofoilasofnovember252026"
+  "currentpriceofoilasofnovember252026",
+  "7322f8a70b1943b0",
+  "energyfuelsshelvesrareearthstorunamillion",
+  "cacfda0ea8368df6",
+  "ukrainesaysithitnovoshakhtinskrefineryinsouthernrussia",
+  "f3cf2427de9caf3d",
+  "whysomeautomakersdontwantyoureusingtheoildrainplug"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-28",
-  "count": 58
+  "count": 60
  },
- "last_run": "2026-11-28T19:55:15.943894+02:00",
+ "last_run": "2026-11-28T20:00:30.026781+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1660,6 +1660,10 @@
   {
    "d": "2026-11-28",
    "t": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia - Bloomberg.com"
   }
  ]
 }
