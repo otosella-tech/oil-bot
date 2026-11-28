@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "912c4424ba2095d5",
-  "shaheenpetrochemicalcomplexdebutstc2ctechnology",
   "9d2f5d38d9449108",
   "currentpriceofoilasofnov102026",
   "39c0e50d015d8d5a",
@@ -603,7 +601,9 @@
   "cacfda0ea8368df6",
   "ukrainesaysithitnovoshakhtinskrefineryinsouthernrussia",
   "f3cf2427de9caf3d",
-  "whysomeautomakersdontwantyoureusingtheoildrainplug"
+  "whysomeautomakersdontwantyoureusingtheoildrainplug",
+  "bff48dcfc5e91378",
+  "opinionoilrevenueandnewmexicosclimatepush"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -615,7 +615,7 @@
   "date": "2026-11-28",
   "count": 60
  },
- "last_run": "2026-11-28T20:00:30.026781+02:00",
+ "last_run": "2026-11-28T20:05:16.552410+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
