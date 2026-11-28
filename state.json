@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "e9fc5bb8928ae2d6",
-  "ukrainehitsrussianrefineryinkrasnodarkraisettingfiretokeyfac",
-  "71fd25b128e67453",
-  "chinaimportssyrianoilasiraniansuppliesaredisruptedenabbaladi",
   "eac6b3a1db38abfa",
   "thenextbigcleanenergybetborrowsitsdrillingtechfrombigoil",
   "6c6829d56cdb2ee5",
@@ -603,7 +599,11 @@
   "acc53996867b5d26",
   "argentinafailstoblockoildrillingofffalklandislands",
   "7b8990253b0139de",
-  "houthisstrikesaudioilinfrastructureasriyadhintensifiesattack"
+  "houthisstrikesaudioilinfrastructureasriyadhintensifiesattack",
+  "2002aba860f53fea",
+  "theiranwarcouldshatterrisingexpectationsofsurplusoilsupplyin",
+  "c8b90aef54a6829e",
+  "saudieconomyministersaysvision2030pivotstocostefficiencyasq3"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-28",
-  "count": 56
+  "count": 58
  },
- "last_run": "2026-11-28T15:55:15.557459+02:00",
+ "last_run": "2026-11-28T16:00:30.202245+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1656,6 +1656,10 @@
   {
    "d": "2026-11-28",
    "t": "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen - CNN"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC"
   }
  ]
 }
