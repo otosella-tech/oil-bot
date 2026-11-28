@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "1f93941116d03fdb",
-  "oilcrosses96aftersaudirefineryattacktrumpcallsgdpdatafakejob",
   "8afbf33e5d6a7cae",
   "uscrudeoilstockpilesriseforthirdstraightweek",
   "b5f61cf66cd50fb5",
@@ -603,7 +601,9 @@
   "79ed712d75aab102",
   "usbuildsjust10ofpowerlinesneededtomeetdemand",
   "f2b79779b87c1a83",
-  "oilthemarkethasalreadywrittenofftheenergycrisis"
+  "oilthemarkethasalreadywrittenofftheenergycrisis",
+  "d022a618649de3f4",
+  "brentsettleshigherasminestrikesrefineryattackstokemiddleeast"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -612,307 +612,11 @@
   "Brent": 90.84
  },
  "llm": {
-  "date": "2026-11-28",
-  "count": 60
+  "date": "2026-11-29",
+  "count": 2
  },
- "last_run": "2026-11-29T01:05:16.172302+02:00",
+ "last_run": "2026-11-29T01:10:19.434882+02:00",
  "sent_stories": [
-  {
-   "d": "2026-11-25",
-   "t": "Four More Ships Attacked as Iran Widens Hormuz Crackdown to Tugboats - gCaptain"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Persian Gulf oil exports near prewar levels despite Hormuz attacks - Iran International"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Bank of Canada Warns of Persistent Inflation; Bonds Decline - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Power Outages In Oil-Rich Iran Are Result Of Regime’s Plundering Wealth And Destroying Infrastructure - OpEd - Eurasia Review"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Whitmer halts Straits of Mackinac oil pipeline tunnel permitting process - Detroit Free Press"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Edges Lower as Expanding Supply Vies With Hormuz Attacks - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Senate Investigates Vance’s Alleged Role in Venezuela Oil Deal"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Brent closed US$2.03 higher on Tuesday after reports of attacks on shipping around the Strait of Hormuz - Nation Thailand"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "N. Dakota ups estimate of oil output cuts as quality snags drag on - Quantum Commodity Intelligence"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Alberta Premier Takes Swipe at TC Energy Over Gas Pipeline Shortage - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil rises $1 on Hormuz ship attacks, surplus supply outlook curbs gains - Euronext Markets: Real-time Stock Market Data | live"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "3 Oil And Gas Stocks Screening For Price Upside As Hormuz Risks Rise - Yahoo Finance"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil slumps to 3-month low on increased Middle East flows, Libyan pipeline restart - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Venezuela expects to increase oil production to 2.9 million b/d over the next decade - S&P Global"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Crude oil futures fall despite attacks on vessels in Strait of Hormuz - BusinessLine"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "China Goes on Oil Buying Spree as Crude Prices Slide"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Drones attack several oil refineries in Russia, sparking fire – photos, video - Українська правда"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Holds Decline on Signs of Continuing US-Iran Diplomacy - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Most Large Fuel Tankers Now Ship ‘Dirty’ Crude, Upending Trading - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Two Rosneft oil refineries in Russia’s Samara region on fire following drone attack – media - Ukrinform"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraqi PM moves to seize Kurdish-controlled oilfields, further straining ties - The Japan Times"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Ukrainian Drones Strike Two Russian Oil Refineries With Combined Annual Capacity of Nearly 16 Million Tons - UNITED24 Media"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Russia Oil Loses Price Edge in India as Middle East Exports Rise - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraqi Prime Minister Takes on Powerful Iran-Backed Groups and Kurds - https://globalpost.com/"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraq Pushes for Higher Oil Production Capacity Ahead of 2027 OPEC+ Quotas - Egypt Oil & Gas"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraq Rebuffs OPEC Assessment of Output Capacity - Rigzone"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil falls on supply glut concerns; eyes on 29 Nov OPEC+ meeting - ICIS"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iran Reports Fresh Tanker Explosions as Hormuz Attacks Intensify"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Equinor tanker trapped in Hormuz for 120 days - EnergyWatch"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation - CNBC"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraq crackdown targets oil smuggling routes to Iran - Arab News"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Prices Extend Declines as Rising Supply Pressures Brent and WTI Despite Hormuz Tensions - Yahoo Finance"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Dangote Refinery Set to Become Africa’s Most Valuable Listed Company"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraqi intelligence: Crude smuggled from Kurdistan region to Iran and blended before export to Afghanistan - www.thenationalnews.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "WTI Oil returns above $81.00 as attacks in the Strait of Hormuz increase - FXStreet"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil News: Supply Glut Fears Weigh on Crude Despite Saudi Refinery Attack - FXEmpire"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Falls as Supply Glut Concerns Overshadow Hormuz Shipping Risks - Marine News Magazine"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Kazakhstan also seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate, sources say - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraq foils oil-smuggling attempts, detects pipeline tampering in 2 provinces - Anadolu Ajansı"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Russia’s Elevated Crude Shipments Stoke Global Supply Surplus - Bloomberg"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraqi oil from Kurdistan smuggled into Iran and Afghanistan, government report reveals - The National"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "OPEC+ Will See One of Most Complicated Meetings in Years - Rigzone"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "COMMENTARY: Middle East crude oil exports trend lower amid fake Iran stalemate - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Aramco Output Falls 13.7% as Pipeline Attacks Mount - houseofsaud.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Prices Hold Near Three-Month Lows Despite Hormuz Mine Claims - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iran War Is Pushing Record Numbers of Fuel Tankers Into Crude Trade"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Libya's Tripoli government asks court to annul Arkenu oil deal scrutinised by UN - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Russia says OPEC+ to complete production capacity review by year-end - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "NASA Data Point to Fire at Russia’s Syzran Refinery After Drones - Bloomberg"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Ukraine defends attack on Russian ships in oil-rich North African nation as two Libyan military personnel die and forces vow retaliation - Business Insider Africa"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Ukrainian forces strike two Russian oil refineries - Ukrinform"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil rises after alleged Houthi attack on Saudi refinery - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Opec+’s largest members head for clash over oil production estimates - Financial Times"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "West Asia conflict triggered 64% crude oil price surge, compared with 29% during Ukraine war: RBI study - TradingView"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Houthis Claim Ras Tanura Strike and Iraq Disputes OPEC+ Capacity; Brent Recovers After a Dip to $90.96 - Energy News Beat"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "UK Energy Bills Set to Soar 26% as Iran War Drives Up Gas Prices"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Adnoc Places Restrictions on Oil Tankers After Gulf Attacks - Bloomberg"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil prices rise over 1% after Houthis say they attacked Saudi refinery - Euronext Markets: Real-time Stock Market Data | live"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Prices Rise Over 1% After Houthis Say They Attacked Saudi Refinery - GV Wire"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil Jumps Over 2% as Saudi Arabia Downs Drones Over Ras Tanura"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil futures: Crude rebounds as Saudi Ras Taura refinery targeted - Quantum Commodity Intelligence"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "U.S. Diplomatic Push Revives Hopes for Trans-Caspian Gas Pipeline"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "U.S. Diplomatic Push Revives Hopes for Trans-Caspian Gas Pipeline - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil slicks in the Strait of Hormuz are harming the environment - NPR"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Russian Refinery Runs Plunge to Lowest in Decades, Rystad Says - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Kazakhstan Joins Iraq in Pushing OPEC+ for a Higher Capacity Rating"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Libya touts large untapped oil and gas potential ahead of licensing rounds - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil gains on Iran war worries and short-covering ahead of Thanksgiving holiday - Reuters"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Eni and Repsol Commit $2 Billion to Venezuela Oil and Gas Expansion - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil prices rise after Houthis say they attacked Saudi refinery - CNBC"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Iraqi oil smuggled through Kurdistan to Iran and Afghanistan, government report reveals - The National"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "The Pentagon Wants Detroit to Build America's Next Drone Army"
-  },
-  {
-   "d": "2026-11-25",
-   "t": "Oil prices rise after Houthis claim attack on Saudi refinery - Yahoo Finance"
-  },
   {
    "d": "2026-11-26",
    "t": "Mideast War Fogs Opec’s Future - Energy Intelligence"
@@ -1692,6 +1396,10 @@
   {
    "d": "2026-11-28",
    "t": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters"
   }
  ]
 }
