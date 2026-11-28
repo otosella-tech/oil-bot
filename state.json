@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "6968cec81801a55c",
-  "1953shipwreckoffsanfranciscocoastlinkedtodozensofoilcoveredb",
-  "22b91410e6c449c0",
-  "crudeoilpriceforecastrisingsuppliesthreatenasustainedrally",
   "01c93250ed12654f",
   "oiljumpsover2assaudiarabiadownsdronesoverrastanura",
   "ce5c29cf45246bd7",
@@ -603,7 +599,11 @@
   "02cd42b7ac199317",
   "russiaandukrainestrikeenergyinfrastructureasattackskill10",
   "b5752b404122d650",
-  "localcontentherethereandnowhereourlatestissue"
+  "localcontentherethereandnowhereourlatestissue",
+  "fa0fdfab0b58146b",
+  "usdeep",
+  "56ee92c77cd24424",
+  "ukrainestrikesoilrefineryinrostovoblastkeypipelinehubover130"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -615,7 +615,7 @@
   "date": "2026-11-28",
   "count": 60
  },
- "last_run": "2026-11-28T21:55:15.483860+02:00",
+ "last_run": "2026-11-28T22:00:31.627541+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1672,6 +1672,10 @@
   {
    "d": "2026-11-28",
    "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says - The Kyiv Independent"
   }
  ]
 }
