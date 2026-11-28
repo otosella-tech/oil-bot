@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "7b8990253b0139de",
-  "houthisstrikesaudioilinfrastructureasriyadhintensifiesattack",
   "e5bf5e592d8856d0",
   "pemexjvssatfuelauditsamigolngtheweekinoilgas",
   "8c932d83061f84b9",
@@ -603,7 +601,9 @@
   "72c0608e26054252",
   "pennsylvaniaweeklyoilgascompliancesnapshotnovember21to27",
   "adc2cd80b9c66eca",
-  "opecwilldecideonsundaythelevelofoilsupplyandthenewproduction"
+  "opecwilldecideonsundaythelevelofoilsupplyandthenewproduction",
+  "b3234b1bc381c669",
+  "iraqbecomesindiassecondlargestcrudesuppliersincemiddleeastwa"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-28",
-  "count": 52
+  "count": 54
  },
- "last_run": "2026-11-28T15:45:19.457212+02:00",
+ "last_run": "2026-11-28T15:50:20.132492+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1648,6 +1648,10 @@
   {
    "d": "2026-11-28",
    "t": "OPEC+ will decide on Sunday the level of oil supply and the new production quotas for 2027 - Informat.ro"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Iraq becomes India’s second-largest crude supplier since Middle East war began as Strait of Hormuz oil fl - The Times of India"
   }
  ]
 }
