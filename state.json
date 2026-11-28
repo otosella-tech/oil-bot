@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "1435f5ad3ea3ec3c",
-  "oilpricetodaynovember27brentcrudeabove96ashouthistargetsaudi",
   "38c29326498f39ff",
   "opecslargestmembersheadforclashoveroilproductionestimates",
   "6968cec81801a55c",
@@ -603,7 +601,9 @@
   "378fd268d0f4d23f",
   "argentinasbidtostopfalklandislandsoildrillingrejected",
   "21ee016b6f2fe7d8",
-  "oilbordersandgunsalzaidisdriveforstatecontroltestskurdishaut"
+  "oilbordersandgunsalzaidisdriveforstatecontroltestskurdishaut",
+  "02cd42b7ac199317",
+  "russiaandukrainestrikeenergyinfrastructureasattackskill10"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -615,7 +615,7 @@
   "date": "2026-11-28",
   "count": 60
  },
- "last_run": "2026-11-28T20:55:15.689153+02:00",
+ "last_run": "2026-11-28T21:00:30.088780+02:00",
  "sent_stories": [
   {
    "d": "2026-11-25",
@@ -1668,6 +1668,10 @@
   {
    "d": "2026-11-28",
    "t": "SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal - Ukrinform"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera"
   }
  ]
 }
