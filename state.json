@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "204a34b4e2051f14",
-  "crudeoilfuturesrisetrackingglobaltrends",
   "aa7d8a4fbfd83577",
   "australiapasseslandmarklawtoreservegasfordomesticconsumers",
   "290edd701583705b",
@@ -603,19 +601,21 @@
   "cc06c205aad61f6b",
   "trumparguesusdoesnotneedtheoilfrommiddleeastsayswashingtonpr",
   "ef7ac2bee0560010",
-  "venezuelasoilcomeback734kbarrelsadayreclaimsecondspotinusmar"
+  "venezuelasoilcomeback734kbarrelsadayreclaimsecondspotinusmar",
+  "c9883335396fb575",
+  "opecsets2027quotasasiranwarcloudsbaselines"
  ],
  "releases_done": {},
- "last_digest": "2026-11-28",
+ "last_digest": "2026-11-29",
  "digest_prices": {
   "WTI": 83.08,
   "Brent": 90.84
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 12
+  "count": 20
  },
- "last_run": "2026-11-29T07:55:18.746767+02:00",
+ "last_run": "2026-11-29T08:00:31.256050+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1424,6 +1424,10 @@
   {
    "d": "2026-11-29",
    "t": "COMMENTARY: Middle East crude oil exports trend lower amid fake Iran stalemate - Reuters"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ Sets 2027 Quotas as Iran War Clouds Baselines - https://houseofsaud.com/"
   }
  ]
 }
