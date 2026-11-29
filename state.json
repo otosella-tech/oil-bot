@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "2639554fdc8ee99a",
-  "iranaccusedofdeadlydroneattackinkuwaitthatsparkseucalltostep",
-  "a5b4e6b7cd3d951f",
-  "indianrupeecorrectsasoilpricesrisestrongfiisinflowtolimitdow",
   "d627779f2fd62ced",
   "baghdadmovestoseizecontrolofkurdishoilandborders",
   "b83d3229b501ae8d",
@@ -603,7 +599,11 @@
   "d809e4099ec84a80",
   "opecsettoholdoutputsteadyascapacityauditrowdelays2027quotas",
   "f087bc910c6726ff",
-  "fromthepovalleytothevaldagritheoilwecouldstillextract"
+  "fromthepovalleytothevaldagritheoilwecouldstillextract",
+  "14a3efa1b02495db",
+  "wticrudeoilcanreturningvolumebreaktherange",
+  "f35a7497e2ca5889",
+  "ukrainianforcesstrikesamaraandnurlinooilpumpingstationsandno"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T19:15:19.382597+02:00",
+ "last_run": "2026-11-29T19:20:21.436837+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1544,6 +1544,10 @@
   {
    "d": "2026-11-29",
    "t": "Opec+ set to hold output steady as capacity audit row delays 2027 quotas - www.thenationalnews.com"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Ukrainian forces strike Samara and Nurlino oil pumping stations and Novoshakhtinsk oil refinery – General Staff - Українська правда"
   }
  ]
 }
