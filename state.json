@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "de2f03974b99d01e",
-  "laborshortagescouldderailcanadasoilandgasgrowthmomentum",
   "72e8edfb1ff806ad",
   "iraqboostsoilexportsto36millionbarrelsperday",
   "1c12a5edd2b2790d",
@@ -603,7 +601,9 @@
   "05dfbe427ef05f06",
   "lowpricecyclesincrudeoiloftenpersistafterpricesurgesmikemcgl",
   "ec64e5c71afd6d58",
-  "hormuzoilflowsremainnearhalfprewarlevelsninemonthsintoiranwa"
+  "hormuzoilflowsremainnearhalfprewarlevelsninemonthsintoiranwa",
+  "dfa808895bde14b1",
+  "crudeoilfuturessetforvolatileweekasopecdecisionsupplyriskslo"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 58
+  "count": 60
  },
- "last_run": "2026-11-29T16:45:18.777314+02:00",
+ "last_run": "2026-11-29T16:50:21.303981+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1504,6 +1504,10 @@
   {
    "d": "2026-11-29",
    "t": "Hormuz oil flows remain near half pre-war levels nine months into Iran war - سانا"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Crude oil futures set for volatile week as OPEC+ decision supply risks loom Analysts - The Week"
   }
  ]
 }
