@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "72e8edfb1ff806ad",
-  "iraqboostsoilexportsto36millionbarrelsperday",
   "1c12a5edd2b2790d",
   "brentheadsfor1stweeklygainin5weeks",
   "38bbc49aef9e5390",
@@ -603,7 +601,9 @@
   "ec64e5c71afd6d58",
   "hormuzoilflowsremainnearhalfprewarlevelsninemonthsintoiranwa",
   "dfa808895bde14b1",
-  "crudeoilfuturessetforvolatileweekasopecdecisionsupplyriskslo"
+  "crudeoilfuturessetforvolatileweekasopecdecisionsupplyriskslo",
+  "d1cfdd8de1cadc27",
+  "iraqopens600mmscfdnaturalgaspipelineinbaghdad"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T16:50:21.303981+02:00",
+ "last_run": "2026-11-29T16:55:16.742106+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1508,6 +1508,10 @@
   {
    "d": "2026-11-29",
    "t": "Crude oil futures set for volatile week as OPEC+ decision supply risks loom Analysts - The Week"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas"
   }
  ]
 }
