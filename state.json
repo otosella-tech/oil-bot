@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "0100b7df7b101d57",
-  "2027oilpriceforecastwherebofathinksbrentisheadednext",
   "94c9009abd7ec287",
   "oilpostsweeklygainsasmiddleeasttensionsoutweighsignsofsupply",
   "bc87c731d44f8e7a",
@@ -603,7 +601,9 @@
   "e417a3ebd1c33e49",
   "oilpricesdropbelow100asmidtermsfuelhopeforanendtotheiranwar",
   "1ad76cea79b92173",
-  "opecdelaysreviewofmembersoiloutputcapacitydefers2027quotadec"
+  "opecdelaysreviewofmembersoiloutputcapacitydefers2027quotadec",
+  "e0220e284cb5be68",
+  "saudiarabiarampsupoilexportsafternearlythreemonthlowwhatsate"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T20:25:15.319796+02:00",
+ "last_run": "2026-11-29T20:30:25.391860+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
