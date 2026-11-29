@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "2bbb5ffc1957582c",
-  "wticrudeoilmacrowhatdorenewedgulfsupplyconcernsmeanforrefine",
   "0e351f3be02a696b",
   "watchstockpilinginoilmarketsin2027energyaspects",
   "871c77f9e6be2ef6",
@@ -603,7 +601,9 @@
   "95a94ed82cf710c6",
   "indiasrussianoilimportsslide",
   "7f14c309903f52f1",
-  "masirahoilreachesplannedwelldepthinyumna"
+  "masirahoilreachesplannedwelldepthinyumna",
+  "aaf3739f7c0f1ac6",
+  "opecsettokeepoiloutputunchangedasiranwarcapacityriftspersist"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-11-29T10:35:16.829469+02:00",
+ "last_run": "2026-11-29T10:40:18.947547+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1432,6 +1432,10 @@
   {
    "d": "2026-11-29",
    "t": "Venezuelan oil magnate defends contentious deal with Trump - Financial Times"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters"
   }
  ]
 }
