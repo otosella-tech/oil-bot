@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "b20b085c63d0cf4c",
-  "stockpilingwillsupportoilpricesin2027energyaspectssays",
   "5ecc8ca0ea568ae2",
   "oilsettleslowerasrecoveringmiddleeastexportsbolstersurplusou",
   "46492e08b5e83f4e",
@@ -603,7 +601,9 @@
   "1f4b5277c780cdc2",
   "whythe2026hormuzoilshockhasnottriggeredaglobalinflationsurge",
   "d627779f2fd62ced",
-  "baghdadmovestoseizecontrolofkurdishoilandborders"
+  "baghdadmovestoseizecontrolofkurdishoilandborders",
+  "a48bfc7879436d6b",
+  "opecfailstomakeprogressonkey2027decisionsasriftsemerge"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T19:35:16.174461+02:00",
+ "last_run": "2026-11-29T19:40:19.721309+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1556,6 +1556,10 @@
   {
    "d": "2026-11-29",
    "t": "Baghdad Moves to Seize Control of Kurdish Oil and Borders"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters"
   }
  ]
 }
