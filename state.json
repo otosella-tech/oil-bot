@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "b5c42506331c7c64",
-  "intermodalbrazilstrengthensitspositioninglobalcrudeoiltrade",
-  "3045494f3591652b",
-  "exclusiveuspushedvenezuelairaqtoconsiderleavingopecsourcessa",
   "9b3f3bd72f302567",
   "crudeoilfuturesriseonpositiveglobaltrends",
   "41e86f13d27e5532",
@@ -603,7 +599,11 @@
   "9fc4398c2d4ec815",
   "brentcrudefalls20fromhighinamonthhaveoilpricespeaked2027tren",
   "b059dc644dfb1584",
-  "wehavenomoneyiranspresidentadmitsuseconomicwarfareisfarmored"
+  "wehavenomoneyiranspresidentadmitsuseconomicwarfareisfarmored",
+  "9db4cb39fed0e799",
+  "nineinjuredthreecriticallyafterbangkokoilrefineryexplosion",
+  "527b0e765c616004",
+  "wticrudeoilroseabove85followingtheattackontherastanurarefine"
  ],
  "releases_done": {},
  "last_digest": "2026-11-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-11-29T02:45:19.332784+02:00",
+ "last_run": "2026-11-29T02:50:28.104131+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1404,6 +1404,14 @@
   {
    "d": "2026-11-29",
    "t": "'We have no money.' Iran’s president admits U.S. economic warfare is far more difficult than destruction caused by missiles - Fortune"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Nine injured, three critically, after Bangkok oil refinery explosion - BBC"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "WTI crude oil rose above $85 following the attack on the Ras Tanura refinery and the mines in the Strait of Hormuz - UkrMedia News"
   }
  ]
 }
