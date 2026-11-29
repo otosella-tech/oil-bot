@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "dfff4f03b7693cff",
-  "crudeoilpriceforecastwtiandbrentriseassupplyrisksmount",
   "f4ab370c9e230c42",
   "trumpseekstopullvenezuelaandiraqoutofopec",
   "aadcf35ecaade32f",
@@ -603,7 +601,9 @@
   "d479c82d6eba9a46",
   "aramcoq3netprofitrises345to363billionasoutputfalls17",
   "cbddde1db8a76179",
-  "governmenturgeslocalbusinessestoprepareforoilandgasopportuni"
+  "governmenturgeslocalbusinessestoprepareforoilandgasopportuni",
+  "4b6f6dc3d1b88c61",
+  "eiauscrudeoilinventoriesup47millionbbl"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T22:30:27.715219+02:00",
+ "last_run": "2026-11-29T22:35:20.428642+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
