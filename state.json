@@ -4,12 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "a8fcda2c54aa05d3",
-  "wticrudeoilforecast2711bullseye90",
-  "64f9483dc3b45747",
-  "oilextendsgainsonmiddleeastsupplyfearsaheadofopecmeeting",
-  "4188793ed20f40e0",
-  "theusisraeliwaronirananditsimpactsonenergysecurityandimportd",
   "fd79a453b55276af",
   "oilralliesashormuzminestrikesrattleglobalmarkets",
   "0100b7df7b101d57",
@@ -603,7 +597,13 @@
   "c5a4aa77da73704f",
   "thenexthormuz",
   "a69418242061515e",
-  "afterfloppingincarshydrogengetsasecondshotongermanfarms"
+  "afterfloppingincarshydrogengetsasecondshotongermanfarms",
+  "5ecc8ca0ea568ae2",
+  "oilsettleslowerasrecoveringmiddleeastexportsbolstersurplusou",
+  "ea543199e98d438b",
+  "currentpriceofoilasofnovember122026",
+  "e417a3ebd1c33e49",
+  "oilpricesdropbelow100asmidtermsfuelhopeforanendtotheiranwar"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T20:00:37.358558+02:00",
+ "last_run": "2026-11-29T20:05:17.037545+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1564,6 +1564,10 @@
   {
    "d": "2026-11-29",
    "t": "The Next Hormuz - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Oil prices drop below $100 as midterms fuel hope for an end to the Iran war - NBC News"
   }
  ]
 }
