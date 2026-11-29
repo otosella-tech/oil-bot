@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "d15dd37fdd9f5afa",
-  "libyapublicprosecutiondetainsnocmarketingdirector",
   "7a90aaa2b3032dc3",
   "oilsetforfirstweeklygaininnovemberaswtijumps25brentsteadies",
   "c37fc0fee88c26c2",
@@ -603,7 +601,9 @@
   "9882a47f7869e320",
   "houthiattackonsaudirefinerysparksfreshrallyinglobalcrudeoilp",
   "bbc444705c2c0aa9",
-  "iransrevolutionaryguardstwooiltankershitinstraitofhormuz"
+  "iransrevolutionaryguardstwooiltankershitinstraitofhormuz",
+  "f23b48b996a86e04",
+  "2oiltankershitnavalminesinstraitofhormuziranianmediasays"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 34
+  "count": 36
  },
- "last_run": "2026-11-29T12:35:16.976360+02:00",
+ "last_run": "2026-11-29T12:40:18.503540+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1456,6 +1456,10 @@
   {
    "d": "2026-11-29",
    "t": "Iran's Revolutionary Guards: Two oil tankers hit in Strait of Hormuz - Ynetnews"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "2 oil tankers hit naval mines in Strait of Hormuz, Iranian media says - The Times of Israel"
   }
  ]
 }
