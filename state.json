@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "a0d2ccba360434a3",
-  "tagoilprovidesfinancialresultsandoperationsupdate",
-  "3c9e16b1c7fb0ad0",
-  "oilontracktosnapthreeweeklosingstreakoversupplyfears",
   "3452bfd7d5618d59",
   "brentclimbsamidintensifyingmiddleeasttensions",
   "2ad67d22a5993c7b",
@@ -603,7 +599,11 @@
   "b661e94e40352952",
   "nigerannouncessanctionsoncnpcasoildisputeescalates",
   "abe3be54dde6c302",
-  "foreigninvestorscrudeoilrbipolicylikelytodrivemarketthisweek"
+  "foreigninvestorscrudeoilrbipolicylikelytodrivemarketthisweek",
+  "c1ed86b9113d9a28",
+  "currentpriceofoilasofnovember52026",
+  "c5b6f87df620a0f0",
+  "wticrudeoilfutureshitcyclelowasmideastriskpremiumsease"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 54
  },
- "last_run": "2026-11-29T15:25:17.157324+02:00",
+ "last_run": "2026-11-29T15:30:25.787723+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
