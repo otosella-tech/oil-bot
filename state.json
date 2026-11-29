@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "94c9009abd7ec287",
-  "oilpostsweeklygainsasmiddleeasttensionsoutweighsignsofsupply",
   "bc87c731d44f8e7a",
   "shafaqnewsirancommandosretooktwotankersfromus",
   "d8a8845f63508c91",
@@ -603,7 +601,9 @@
   "1ad76cea79b92173",
   "opecdelaysreviewofmembersoiloutputcapacitydefers2027quotadec",
   "e0220e284cb5be68",
-  "saudiarabiarampsupoilexportsafternearlythreemonthlowwhatsate"
+  "saudiarabiarampsupoilexportsafternearlythreemonthlowwhatsate",
+  "5e61de34d99b895d",
+  "opecalliesextendoiloutputreviewto2027amiddisputeswaruncertai"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T20:30:25.391860+02:00",
+ "last_run": "2026-11-29T20:35:16.137883+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1572,6 +1572,10 @@
   {
    "d": "2026-11-29",
    "t": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June - The Times of India"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ"
   }
  ]
 }
