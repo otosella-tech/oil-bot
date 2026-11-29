@@ -4,12 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "eeea590aa5806939",
-  "usencouragediraqandvenezuelatoleaveopecsourcessay",
-  "fad9f2784d1456fb",
-  "middleeastattackspushoilpriceshigheragain",
-  "c8bdf6106948f508",
-  "trumpurgesputintoendaggressionaseuropebracesforusmilitarycut",
   "94406485705b91fd",
   "oilpricesremainhighboonforbpsenergyoperations",
   "1392533f3f492949",
@@ -603,7 +597,13 @@
   "b25587706726cf0d",
   "timeforacrudeawakeningonoilbriefletters",
   "1e710f97bfe95894",
-  "6400oilspillsreportedonthegreatlakesinlastdecade"
+  "6400oilspillsreportedonthegreatlakesinlastdecade",
+  "959318f5d9942f19",
+  "southkoreasfirstoilpricecaplosscompensationsettlesnear1trill",
+  "5889299d999457cb",
+  "dailydispatchopecsettokeepoiloutputunchanged",
+  "785fb9d1bc7695ab",
+  "expertsdifferoncbnnnpclpacttoboostoilproduction"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T23:35:15.489858+02:00",
+ "last_run": "2026-11-29T23:40:19.387951+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1604,6 +1604,10 @@
   {
    "d": "2026-11-29",
    "t": "Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Daily Dispatch: OPEC+ set to keep oil output unchanged - The Post NZ"
   }
  ]
 }
