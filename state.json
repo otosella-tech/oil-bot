@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "a807982b3c48c869",
-  "oilpricesareagainrisinghereswhy",
   "d53d109e31cf9771",
   "russiaexpectsoilproductionof494mmtin2026",
   "87f07a2266b3911c",
@@ -603,7 +601,9 @@
   "89a9e56c968d7eea",
   "qatarslngrecoveryfallsshortaswintergasdemandrises",
   "491a1f810735aad5",
-  "brentcrudeprice9544opecsettoholdq12027output"
+  "brentcrudeprice9544opecsettoholdq12027output",
+  "3e31be91349cebad",
+  "another2oiltankershitminescatchfireinhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 6
+  "count": 8
  },
- "last_run": "2026-11-30T00:20:19.686518+02:00",
+ "last_run": "2026-11-30T00:25:20.604244+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1304,6 +1304,10 @@
   {
    "d": "2026-11-30",
    "t": "Brent Crude Price $95.44: OPEC+ Set to Hold Q1 2027 Output - FinanceFeeds"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Another 2 oil tankers hit mines, catch fire in Hormuz - TABNAK"
   }
  ]
 }
