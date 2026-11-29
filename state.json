@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "b83d3229b501ae8d",
-  "thenexthormuz",
   "b20b085c63d0cf4c",
   "stockpilingwillsupportoilpricesin2027energyaspectssays",
   "5ecc8ca0ea568ae2",
@@ -603,7 +601,9 @@
   "f35a7497e2ca5889",
   "ukrainianforcesstrikesamaraandnurlinooilpumpingstationsandno",
   "1f4b5277c780cdc2",
-  "whythe2026hormuzoilshockhasnottriggeredaglobalinflationsurge"
+  "whythe2026hormuzoilshockhasnottriggeredaglobalinflationsurge",
+  "d627779f2fd62ced",
+  "baghdadmovestoseizecontrolofkurdishoilandborders"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T19:30:33.648172+02:00",
+ "last_run": "2026-11-29T19:35:16.174461+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1552,6 +1552,10 @@
   {
    "d": "2026-11-29",
    "t": "Why the 2026 Hormuz oil shock has not triggered a global inflation surge - Business Standard"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Baghdad Moves to Seize Control of Kurdish Oil and Borders"
   }
  ]
 }
