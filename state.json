@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "8c9b581aeb43e43d",
-  "berkshirecutchevronbyaboutathirdthisyearandkeptoccidentalwha",
   "e15889d4863cb4f4",
   "publicprosecutionordersdetentionofdirectorofcrudeoilnaturalg",
   "bfae8794bf7a5fa5",
@@ -603,7 +601,9 @@
   "578681b2bdbfad33",
   "watchwatchstockpilinginoilmarketsin2027energyaspects",
   "2a8a741e7cac377d",
-  "uswesttexasintermediatecrudeoilmaynear75easingindianstocks"
+  "uswesttexasintermediatecrudeoilmaynear75easingindianstocks",
+  "617f941c3abc3c3c",
+  "twotankersexplodeafterstrikingnavalminesinsouthernstraitofho"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 26
+  "count": 28
  },
- "last_run": "2026-11-29T12:00:33.131277+02:00",
+ "last_run": "2026-11-29T12:05:18.238512+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1440,6 +1440,10 @@
   {
    "d": "2026-11-29",
    "t": "Iraq Delays Up to 30 Million Barrels of Crude Oil Shipments - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Two Tankers Explode After Striking Naval Mines in Southern Strait of Hormuz - WANA News Agency"
   }
  ]
 }
