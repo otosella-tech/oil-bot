@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "a3722212f1bf433e",
-  "usreportedlyurgedvenezuelairaqtoconsiderquittingopecearliert",
   "ba69f5269028edce",
   "chinahasmorethanenoughenergytoweatherthewinter",
   "0906e6e0880ae059",
@@ -603,7 +601,9 @@
   "cac3df372fbf8d60",
   "usresumesiraqicrudeoilimportsat43000bpdaftereightweekpause",
   "bedce8c9e1bf54f0",
-  "opecagreesinprincipletokeepoilquotasunchangedinq12027bloombe"
+  "opecagreesinprincipletokeepoilquotasunchangedinq12027bloombe",
+  "1d3e21d0c3503802",
+  "opectosetoilproductiontargetsfor2027amidinternaldivisions"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 52
+  "count": 54
  },
- "last_run": "2026-11-29T15:05:23.260360+02:00",
+ "last_run": "2026-11-29T15:10:20.947879+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1492,6 +1492,10 @@
   {
    "d": "2026-11-29",
    "t": "OPEC+ agrees in principle to keep oil quotas unchanged in Q1 2027 - Bloomberg - Investing.com"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ to set oil production targets for 2027 amid internal divisions - The Washington Post"
   }
  ]
 }
