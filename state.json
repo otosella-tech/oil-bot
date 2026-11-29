@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "8c37e1c0053ba2fc",
-  "wticrudeoilpriceshaverisenabove85followingattacksinsaudiarab",
   "9068ab670c108e68",
   "norwayhitsthebrakesonitsdatacenterboom",
   "70bf76862ab20a48",
@@ -603,7 +601,9 @@
   "3a160342892c74b0",
   "dangoterefinerycongosignpreliminaryfuelsupplydeal",
   "4b4def80e87b71c3",
-  "railroadcommissionerelectjonrosenthallookstodoublethecommiss"
+  "railroadcommissionerelectjonrosenthallookstodoublethecommiss",
+  "440cb394c3d5c668",
+  "opectokeepoilproductionquotasunchangedinfirstquarterofnextye"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-11-29T14:05:15.540862+02:00",
+ "last_run": "2026-11-29T14:10:21.245594+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1484,6 +1484,10 @@
   {
    "d": "2026-11-29",
    "t": "Dangote Refinery, Congo Sign Preliminary Fuel Supply Deal - Bloomberg.com"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ to keep oil production quotas unchanged in first quarter of next year: sources - 联合早报"
   }
  ]
 }
