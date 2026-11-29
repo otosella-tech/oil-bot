@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "bc87c731d44f8e7a",
-  "shafaqnewsirancommandosretooktwotankersfromus",
-  "d8a8845f63508c91",
-  "gulfneedsusd40billioninoilpipelinestobypasshormuzriskssaysie",
   "4aee6befea8e927c",
   "oldpvcpipesbecameengineoilingredientinthreehoursresearchersr",
   "602dd034330c2eac",
@@ -603,7 +599,11 @@
   "e0220e284cb5be68",
   "saudiarabiarampsupoilexportsafternearlythreemonthlowwhatsate",
   "5e61de34d99b895d",
-  "opecalliesextendoiloutputreviewto2027amiddisputeswaruncertai"
+  "opecalliesextendoiloutputreviewto2027amiddisputeswaruncertai",
+  "5038b89b96ddd420",
+  "argentinalosesbidtostopfalklandsoilproject",
+  "f417842c5f4fb173",
+  "riftsemergeinopecasblocfailstoreachdealon2027oiloutputtarget"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-29",
   "count": 60
  },
- "last_run": "2026-11-29T20:40:22.440340+02:00",
+ "last_run": "2026-11-29T20:45:20.659547+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1576,6 +1576,10 @@
   {
    "d": "2026-11-29",
    "t": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Rifts emerge in OPEC+ as bloc fails to reach deal on 2027 oil output target - India Today"
   }
  ]
 }
