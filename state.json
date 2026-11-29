@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "ab8e4f46d35b56e0",
-  "oilsettopostweeklygainasmiddleeastattacksstokesupplyconcerns",
   "06629abae519bfa9",
   "willbrentcrudeoilpriceextendgainsamidongoingbuyersupport",
   "657ed980ffe10c8f",
@@ -603,7 +601,9 @@
   "849f3e4656118b4a",
   "iransays2violatingoiltankershitseaminescatchfireinstraitofho",
   "8c80cd3b30d4ceca",
-  "stockmarketoutlookrbipolicygdpdatacrudeoilpricestodrivedalal"
+  "stockmarketoutlookrbipolicygdpdatacrudeoilpricestodrivedalal",
+  "6ed09f13c38afffa",
+  "opecbracesfordifficult2027oiloutputtalks"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 38
+  "count": 40
  },
- "last_run": "2026-11-29T13:00:37.518452+02:00",
+ "last_run": "2026-11-29T13:05:15.446470+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1464,6 +1464,10 @@
   {
    "d": "2026-11-29",
    "t": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "OPEC+ braces for difficult 2027 oil output talks - The New Region"
   }
  ]
 }
