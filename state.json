@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "1bf4380ee1fb7af5",
-  "offlongbeacha700footoilplatformcalledeurekahostsrockfishinnu",
   "43bf892e1ce420f7",
   "theoilgluteveryoneexpectedislookingincreasinglyelusive",
   "0e3e25de86b655c4",
@@ -603,7 +601,9 @@
   "ec3696a5950cff95",
   "oilsetforfirstmonthlydropsincejuneasglobalsupplyrises",
   "972ab170ba3ceb8f",
-  "oilnewsopecholdsoutputsteadyasiraqdisputeclouds2027outlook"
+  "oilnewsopecholdsoutputsteadyasiraqdisputeclouds2027outlook",
+  "25b3fdbd03d9031e",
+  "wtiandbrentcrudeoilpricesextendlossesasopecdelays2027product"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-11-30T01:40:21.087113+02:00",
+ "last_run": "2026-11-30T01:45:20.456669+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1324,6 +1324,10 @@
   {
    "d": "2026-11-30",
    "t": "Oil News: OPEC+ Holds Output Steady as Iraq Dispute Clouds 2027 Outlook - FXEmpire"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "WTI and Brent Crude Oil Prices Extend Losses as OPEC+ Delays 2027 Production Targets - FXLeaders"
   }
  ]
 }
