@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "7a90aaa2b3032dc3",
-  "oilsetforfirstweeklygaininnovemberaswtijumps25brentsteadies",
   "c37fc0fee88c26c2",
   "oilfuturescrudeextendsgainsonrisingmiddleeasttensions",
   "ab8e4f46d35b56e0",
@@ -603,7 +601,9 @@
   "bbc444705c2c0aa9",
   "iransrevolutionaryguardstwooiltankershitinstraitofhormuz",
   "f23b48b996a86e04",
-  "2oiltankershitnavalminesinstraitofhormuziranianmediasays"
+  "2oiltankershitnavalminesinstraitofhormuziranianmediasays",
+  "849f3e4656118b4a",
+  "iransays2violatingoiltankershitseaminescatchfireinstraitofho"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-29",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-11-29T12:45:20.757068+02:00",
+ "last_run": "2026-11-29T12:50:19.590066+02:00",
  "sent_stories": [
   {
    "d": "2026-11-26",
@@ -1460,6 +1460,10 @@
   {
    "d": "2026-11-29",
    "t": "2 oil tankers hit naval mines in Strait of Hormuz, Iranian media says - The Times of Israel"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
