@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "3d531e944411d23c",
-  "stockssettlesharplyhigheraschipmakersandaistocksrebound",
   "e3c657806186e26e",
   "semiconductorchipsarethenewoilhereswhy",
   "4700002afab7a755",
@@ -603,7 +601,9 @@
   "35affa3296f88d85",
   "letfallingcrudepricesreachthepumps",
   "a31f06221774e7e0",
-  "indiaafricacancooperateinfoodsecurityoilrefiningfertilisersu"
+  "indiaafricacancooperateinfoodsecurityoilrefiningfertilisersu",
+  "fae381c3271b0993",
+  "crudeoildropsastrumpoffersmoretimefordiplomacytoresolveiranc"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 44
+  "count": 46
  },
- "last_run": "2026-11-30T05:45:20.133773+02:00",
+ "last_run": "2026-11-30T05:50:20.807098+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1392,6 +1392,10 @@
   {
    "d": "2026-11-30",
    "t": "WTI and Brent Crude Oil Prices Extend as OPEC+ Delays 2027 Production Targets - FXLeaders"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Crude Oil Drops As Trump Offers More Time For Diplomacy To Resolve Iran Crisis By Kedia Advisory - Investing.com India"
   }
  ]
 }
