@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "e3c657806186e26e",
-  "semiconductorchipsarethenewoilhereswhy",
   "4700002afab7a755",
   "thousandsprotestinirbilasbaghdadmovestoseizekurdishoilandbor",
   "367b12018c3e1206",
@@ -603,7 +601,9 @@
   "a31f06221774e7e0",
   "indiaafricacancooperateinfoodsecurityoilrefiningfertilisersu",
   "fae381c3271b0993",
-  "crudeoildropsastrumpoffersmoretimefordiplomacytoresolveiranc"
+  "crudeoildropsastrumpoffersmoretimefordiplomacytoresolveiranc",
+  "ed730a67d5f79ed5",
+  "malaysiacutsrelianceonhormuzoilto11amidcrisis"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 46
+  "count": 48
  },
- "last_run": "2026-11-30T05:50:20.807098+02:00",
+ "last_run": "2026-11-30T05:55:15.960142+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1396,6 +1396,10 @@
   {
    "d": "2026-11-30",
    "t": "Crude Oil Drops As Trump Offers More Time For Diplomacy To Resolve Iran Crisis By Kedia Advisory - Investing.com India"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Malaysia cuts reliance on Hormuz oil to 11% amid crisis - Free Malaysia Today"
   }
  ]
 }
