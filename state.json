@@ -4,12 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "caa664a171625186",
-  "europeanoilandgasfirmslikelydownplayedenergycrisisprofitsstu",
-  "b55eb3b2a5218694",
-  "usadministrationpushesvenezuelaandiraqtoleaveopecchevronshar",
-  "bf5e92824cacb903",
-  "atindianpointonthehudsonatransformerexplosionspilledthousand",
   "5cd3a38b5ba19862",
   "januarywticrudeoilcontractclosesdown060or07settlesat8308perb",
   "ccdeafbc52c3aa28",
@@ -603,7 +597,13 @@
   "fa31835f90c5944c",
   "opecfailstoagreeon2027oiloutputplanwhatisdrivingtherift",
   "86ced19254f69607",
-  "uscrudeoilimportsfromvenezuelainjulywerehighestsince2017"
+  "uscrudeoilimportsfromvenezuelainjulywerehighestsince2017",
+  "6577e6ffd984bddb",
+  "wastedwindandsolarpowercouldrunfactoriesanddatacenters",
+  "d64ec7843ef1dfaf",
+  "wtiandbrentcrudeoilpricesextendasopecdelays2027productiontar",
+  "40e1078c33bec2ed",
+  "premarket30november2026giftniftypointstopositivestartforindi"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 42
+  "count": 44
  },
- "last_run": "2026-11-30T05:15:20.105375+02:00",
+ "last_run": "2026-11-30T05:20:25.505760+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1388,6 +1388,10 @@
   {
    "d": "2026-11-30",
    "t": "Opec+ fails to agree on 2027 oil output plan: What is driving the rift - The Times of India"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "WTI and Brent Crude Oil Prices Extend as OPEC+ Delays 2027 Production Targets - FXLeaders"
   }
  ]
 }
