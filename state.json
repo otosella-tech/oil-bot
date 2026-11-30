@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "a69418242061515e",
-  "afterfloppingincarshydrogengetsasecondshotongermanfarms",
   "5ecc8ca0ea568ae2",
   "oilsettleslowerasrecoveringmiddleeastexportsbolstersurplusou",
   "ea543199e98d438b",
@@ -603,7 +601,9 @@
   "a48bfc7879436d6b",
   "opecfailstomakeprogressonkey2027decisionsasriftsemerge",
   "7b064eb244b2bfef",
-  "japanexpectslittlechangeinmiddleeastcrudesharefor2027"
+  "japanexpectslittlechangeinmiddleeastcrudesharefor2027",
+  "232342d8bda37f62",
+  "uspressuresiraqandvenezuelatoleaveopec"
  ],
  "releases_done": {},
  "last_digest": "2026-11-30",
@@ -615,7 +615,7 @@
   "date": "2026-11-30",
   "count": 60
  },
- "last_run": "2026-11-30T18:30:26.622960+02:00",
+ "last_run": "2026-11-30T18:35:22.420789+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1672,6 +1672,10 @@
   {
    "d": "2026-11-30",
    "t": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "US Pressures Iraq and Venezuela to Leave OPEC - Orinoco Tribune"
   }
  ]
 }
