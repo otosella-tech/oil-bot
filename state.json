@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "bbc444705c2c0aa9",
-  "iransrevolutionaryguardstwooiltankershitinstraitofhormuz",
-  "f23b48b996a86e04",
-  "2oiltankershitnavalminesinstraitofhormuziranianmediasays",
   "849f3e4656118b4a",
   "iransays2violatingoiltankershitseaminescatchfireinstraitofho",
   "8c80cd3b30d4ceca",
@@ -603,7 +599,11 @@
   "e716cc901e82a8ca",
   "chevronvsconocophillipswhichisthebetterdividendstockasoilpri",
   "2f9878b88fbc43e6",
-  "iraqigovernmentpanelurgeslegalactionagainstkurdishofficialso"
+  "iraqigovernmentpanelurgeslegalactionagainstkurdishofficialso",
+  "0cdb87a49ab83735",
+  "opecssurvivalfacestwotestsafterfumbleddeal",
+  "4839ec5a40da83b4",
+  "gabaroilfieldsurpasses75millionbarrelswith100000barrelsperda"
  ],
  "releases_done": {},
  "last_digest": "2026-11-30",
@@ -615,7 +615,7 @@
   "date": "2026-11-30",
   "count": 60
  },
- "last_run": "2026-11-30T15:05:16.195925+02:00",
+ "last_run": "2026-11-30T15:10:20.979841+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1588,6 +1588,10 @@
   {
    "d": "2026-11-30",
    "t": "OPEC+ holds off on setting monthly production quotas - www.engine.online"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "OPEC’s Survival Faces Two Tests After Fumbled Deal - Bloomberg.com"
   }
  ]
 }
