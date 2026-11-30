@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "645c076e483bf2ff",
-  "ukrainestrikesnurlinooilpumpingstationnearufa",
-  "c3fef7cb7a3ca8d7",
-  "iraqdelaysupto30millionbarrelsofcrudeoilshipments",
   "fb4b6dd5e8392c9d",
   "iraqsoilcrackdownpushforsovereigntyornewpowerstruggleal",
   "2f8a1eb0eca6554b",
@@ -603,7 +599,11 @@
   "e312c30eba190356",
   "ukmtoreportsmorehormuzattacksasushitsiranianminelayer",
   "7c982cc76a0f64d4",
-  "exclusiveiraqconsiderssuspendingopecmembershipamidcapacitycl"
+  "exclusiveiraqconsiderssuspendingopecmembershipamidcapacitycl",
+  "313311b8c53a6e3f",
+  "houthisclaimattacksonsaudiarabiasjeddahportgasfacilities",
+  "014b402f7aed3976",
+  "shouldyoubuysharesinharbourenergy"
  ],
  "releases_done": {},
  "last_digest": "2026-11-30",
@@ -615,7 +615,7 @@
   "date": "2026-11-30",
   "count": 60
  },
- "last_run": "2026-11-30T14:05:16.061143+02:00",
+ "last_run": "2026-11-30T14:10:20.694143+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1564,6 +1564,10 @@
   {
    "d": "2026-11-30",
    "t": "EXCLUSIVE: Iraq considers suspending OPEC membership amid capacity clash, sources say - Reuters"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Houthis Claim Attacks on Saudi Arabia's Jeddah Port, Gas Facilities - Marine News Magazine"
   }
  ]
 }
