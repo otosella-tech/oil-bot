@@ -4,12 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "8e6eb98c996e8d1f",
-  "keepingtargetssteadyopecsettokeepoilproductiontargetssteadys",
-  "0dda3cc265080e93",
-  "oilgaspricesfallasbrenttrimsweeklygainsaheadofopecmeeting",
-  "4850fdd622d484c8",
-  "wtioilflitswiththe8500astensionsinthemiddleeastthreatensuppl",
   "7f72f6737cb608c9",
   "crudepricesretreatonpossibleincreaseinopeccrudeoutput",
   "b068fc117e53cd42",
@@ -603,7 +597,13 @@
   "0b54aee7cffe0858",
   "georgiavoterstodecidefateof17billiondatacentermegaproject",
   "1e4c6ee6722ccc84",
-  "opecputsoffcontentiousproductioncapacitydecision"
+  "opecputsoffcontentiousproductioncapacitydecision",
+  "9d418be9e75bf901",
+  "crudeoiltradingalertgeopoliticalpremiumandglobalsupplyglutco",
+  "42c5b9a2321363be",
+  "crudeoilpricesfallforseconddayasmarkethopesfordiplomaticreso",
+  "1f73ff6e275c317f",
+  "crudeoilpricesselloffmorethan7oniranpeacetalkhopesaheadofusm"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 34
+  "count": 36
  },
- "last_run": "2026-11-30T04:15:18.468363+02:00",
+ "last_run": "2026-11-30T04:20:19.864504+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1364,6 +1364,14 @@
   {
    "d": "2026-11-30",
    "t": "Opec+ puts off contentious production capacity decision - Bangkok Post"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Crude oil prices fall for second day as market hopes for diplomatic resolution to Iran war - CNBC"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Crude oil prices sell off more than 7% on Iran peace talk hopes ahead of U.S. midterms - CNBC"
   }
  ]
 }
