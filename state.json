@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "1ab0b80b1ae376ea",
-  "howanoilfeudisdeepeningriftbetweenbaghdadandiraqskurdishregi",
   "3669a9bb73acd7fa",
   "oilfallstolowestlevelsinceaugust",
   "bc5a9785990a86b4",
@@ -603,7 +601,9 @@
   "4ba117b07e2ef38f",
   "oilpricesheadforfirstmonthlylossinfivemonthsdespiteiranwar",
   "83036910a36dcbb0",
-  "topcourtsideswithbaghdadoniraqikurdistansbordersandoil"
+  "topcourtsideswithbaghdadoniraqikurdistansbordersandoil",
+  "5eeea6cbdba2b949",
+  "petronascutsrelianceonstraitofhormuzlinkedcrudeoilto11"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 50
+  "count": 52
  },
- "last_run": "2026-11-30T06:10:21.450869+02:00",
+ "last_run": "2026-11-30T06:13:59.015092+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1408,6 +1408,10 @@
   {
    "d": "2026-11-30",
    "t": "Oil prices head for first monthly loss in five months despite Iran war - Iran International"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Petronas cuts reliance on Strait of Hormuz-linked crude oil to 11% - The Sun Malaysia"
   }
  ]
 }
