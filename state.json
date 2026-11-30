@@ -4,10 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "0b54aee7cffe0858",
-  "georgiavoterstodecidefateof17billiondatacentermegaproject",
-  "78420391281fd9de",
-  "oilupfortheweekbutdownforthemonthasmiddleeastviolencechallen",
   "d62a388a47de9e7d",
   "80ofcrudeoilexporteddependentonimports",
   "87adbfdff95cc8ac",
@@ -603,7 +599,11 @@
   "7fedb70ee5dcf5bb",
   "oilpricesmixedmaybebuoyedbysupplyconcerns",
   "acb6ea719e845a9f",
-  "oilheadsforfirstmonthlylossinfiveonmiddleeastexports"
+  "oilheadsforfirstmonthlylossinfiveonmiddleeastexports",
+  "d48ba06ab8296747",
+  "opecdelays2027oilquotadecisionamidiranwar",
+  "77e6570203018937",
+  "nigeriamaygethigheropeccrudeoilquotajune2027"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-11-30",
-  "count": 30
+  "count": 32
  },
- "last_run": "2026-11-30T03:55:15.906000+02:00",
+ "last_run": "2026-11-30T04:00:32.071727+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1352,6 +1352,14 @@
   {
    "d": "2026-11-30",
    "t": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting - Bloomberg.com"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "OPEC+ delays 2027 oil quota decision amid Iran war - Iran International"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Nigeria may get higher OPEC crude oil quota June 2027 - Punch Newspapers"
   }
  ]
 }
