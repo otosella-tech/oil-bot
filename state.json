@@ -4,8 +4,6 @@
   "Brent": 90.71
  },
  "seen": [
-  "a5c07c74b77e2f85",
-  "dronesstrikerussiasnovoshakhtinskoilrefineryandsamarapipelin",
   "72a2bc8c658bcc25",
   "energymarketwrapcrudeoilpricessurgebrenttops96",
   "bf05144217002416",
@@ -603,7 +601,9 @@
   "33a2621d67d0474a",
   "refineryoutagespumpingupfuelpricesmorethancostofcrudeoil",
   "958fa0d54d958ebd",
-  "currentpriceofoilasofnovember22026"
+  "currentpriceofoilasofnovember22026",
+  "2c9f58b1d0a7fcee",
+  "globaloilpricesfallinasianmarkets"
  ],
  "releases_done": {},
  "last_digest": "2026-11-29",
@@ -615,7 +615,7 @@
   "date": "2026-11-30",
   "count": 60
  },
- "last_run": "2026-11-30T07:00:30.763548+02:00",
+ "last_run": "2026-11-30T07:05:15.911761+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
