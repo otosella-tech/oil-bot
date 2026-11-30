@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "1ad76cea79b92173",
-  "opecdelaysreviewofmembersoiloutputcapacitydefers2027quotadec",
-  "e0220e284cb5be68",
-  "saudiarabiarampsupoilexportsafternearlythreemonthlowwhatsate",
   "5e61de34d99b895d",
   "opecalliesextendoiloutputreviewto2027amiddisputeswaruncertai",
   "5038b89b96ddd420",
@@ -603,7 +599,11 @@
   "5ecc8ca0ea568ae2",
   "oilsettleslowerasrecoveringmiddleeastexportsbolstersurplusou",
   "8f0d0b23babc248c",
-  "iraqioilministrydeniesmovingtowardssuspensionofopecmembershi"
+  "iraqioilministrydeniesmovingtowardssuspensionofopecmembershi",
+  "a4417f5c6c04a4e3",
+  "donaldtrumpissueddrillbabydrillrealitycheck",
+  "35c9839ed5e3c9ab",
+  "theiraqigovernmentisnegotiatingwithhezbollahmilitiastosecure"
  ],
  "releases_done": {},
  "last_digest": "2026-11-30",
@@ -615,7 +615,7 @@
   "date": "2026-11-30",
   "count": 60
  },
- "last_run": "2026-11-30T18:50:21.785355+02:00",
+ "last_run": "2026-11-30T18:55:17.498959+02:00",
  "sent_stories": [
   {
    "d": "2026-11-27",
@@ -1680,6 +1680,10 @@
   {
    "d": "2026-11-30",
    "t": "Iraqi Oil Ministry denies moving towards suspension of OPEC membership or withdrawal from the group, state media reports - Newsquawk"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "The Iraqi government is negotiating with Hezbollah militias to secure crude oil supplies for the post-Hormuz period - Il Sole 24 ORE"
   }
  ]
 }
