@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "d239a79dafb8f3c6",
-  "stockmarketasiarisesasaisharesreboundoilpricesup",
   "b0caccb197efff65",
   "oilpricesheadformonthlylossdespiteescalatingmiddleeasttensio",
   "05b76c9f9326ddd7",
@@ -603,7 +601,9 @@
   "a42bfde388b050ac",
   "oilpostsfirstmonthlydropsincejune",
   "329793132f114a5f",
-  "indiascalesbackemergencydollarwindowforstateoilrefiners"
+  "indiascalesbackemergencydollarwindowforstateoilrefiners",
+  "4d8be330b4761216",
+  "crudeoilwtibrentoutlook1dec2026backwardatedcurve"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 30
  },
- "last_run": "2026-12-01T10:05:15.324799+02:00",
+ "last_run": "2026-12-01T10:10:19.529249+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
