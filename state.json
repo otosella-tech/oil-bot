@@ -4,12 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "e0050279bbfc42be",
-  "oilpricesrisebutareontrackfornovemberdecline",
-  "52665bc1f290c9bc",
-  "usfuturesriseasnvidiasjensenhuangheadstothehill",
-  "d85d34a54db410df",
-  "makingthestraitofhormuzlessrelevantwouldcost40billionbutstil",
   "69e746b5ec284cc2",
   "currentpriceofoilasofnovember242026",
   "15e17ce868d03604",
@@ -603,7 +597,13 @@
   "9555f9e4e1de09d4",
   "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
   "fafbc96015397f42",
-  "dieselpowerhouserussiarampsupimportsafterdronestrikes"
+  "dieselpowerhouserussiarampsupimportsafterdronestrikes",
+  "5d7821832b5b0a16",
+  "crudeoilrisessharplyismmanufacturingpmitopsestimates",
+  "aa8eda30d5e7f0ba",
+  "oilpriceforecastbrentjumps3asmiddleeastsupplyrisksreturn",
+  "d463f7f6dd2c8dab",
+  "iraqdeniesintentiontosuspendopecmembership"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T19:20:22.023787+02:00",
+ "last_run": "2026-12-01T19:25:16.478122+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1660,6 +1660,10 @@
   {
    "d": "2026-12-01",
    "t": "Diesel Powerhouse Russia Ramps Up Imports After Drone Strikes - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Iraq denies intention to suspend OPEC membership - Arab News"
   }
  ]
 }
