@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "366a4b80bc35f096",
-  "dangoterefineryiporaises2billionamidstronginterest",
   "64b01683e3f3b3f4",
   "usshaleepstocksq3teardownmatadorresourcesvstherest",
   "1051162f2b657bbc",
@@ -603,7 +601,9 @@
   "3f9aef44d2abfc66",
   "bitcoinstallsnear61kasisraeliranstrikereportliftsoil",
   "02570c8c40aaae9d",
-  "iraqdeniesdisputewithsaudiarabiaplanstoleaveopec"
+  "iraqdeniesdisputewithsaudiarabiaplanstoleaveopec",
+  "80f6cd85060560e3",
+  "nigeriasdangoteoilrefinerylistssharesafterafricasbiggestipo"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T19:45:21.099402+02:00",
+ "last_run": "2026-12-01T19:50:21.128043+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1676,6 +1676,10 @@
   {
    "d": "2026-12-01",
    "t": "Iraq Denies Dispute With Saudi Arabia, Plans to Leave OPEC - Egypt Oil & Gas"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Nigeria’s Dangote oil refinery lists shares after Africa’s biggest IPO - CNBC Africa"
   }
  ]
 }
