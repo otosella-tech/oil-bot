@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "5ecc8ca0ea568ae2",
-  "oilsettleslowerasrecoveringmiddleeastexportsbolstersurplusou",
   "8f0d0b23babc248c",
   "iraqioilministrydeniesmovingtowardssuspensionofopecmembershi",
   "a4417f5c6c04a4e3",
@@ -603,7 +601,9 @@
   "3aef093bbf5d3989",
   "oilfuturesriseasmiddleeasttensionspersist",
   "6c5afab286b4ca4f",
-  "worldchiptradepassesoilandgasitadatashow"
+  "worldchiptradepassesoilandgasitadatashow",
+  "b2e8bc92f23655c9",
+  "supplyrisksliftcrudeoilprices"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T22:35:18.805274+02:00",
+ "last_run": "2026-12-01T22:40:20.022171+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
