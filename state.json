@@ -4,12 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "3ee435cf5b1650f1",
-  "iraqssomodelayssomebasracrudeloadingtodecemberfromnovemberdu",
-  "2c6ed877a342a481",
-  "repsurgefederalactiononabandonedondoprojectstoavertoilproduc",
-  "403f1c72fee1d8fa",
-  "oilgainsbutheadsforfirstmonthlylosssincejuneonmiddleeastexpo",
   "8e5ac00821fca00a",
   "uaeagreestohelpjapanreplenishitsdepletedcrudestockpiles",
   "c0986e64385534c0",
@@ -603,7 +597,13 @@
   "8afbf33e5d6a7cae",
   "uscrudeoilstockpilesriseforthirdstraightweek",
   "a074e544a9431048",
-  "oilpricesedgeupamidfreshattackssurpluswarnings"
+  "oilpricesedgeupamidfreshattackssurpluswarnings",
+  "1dd66468c0977e3e",
+  "ttffallsto91asspotlngarbitragefavorseuropeoverasia",
+  "0eaddd1adc088440",
+  "oilrisesaftersteepnovemberdeclinewithfocusonsupplyandopec",
+  "a04f271d60cc2e27",
+  "oilclimbsashormuzriskstestsupplyoutlook"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-01T15:25:22.019656+02:00",
+ "last_run": "2026-12-01T15:30:32.706551+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1584,6 +1584,10 @@
   {
    "d": "2026-12-01",
    "t": "Oil prices edge up amid fresh attacks, surplus warnings - Transport Topics"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Oil Rises After Steep November Decline, With Focus on Supply and OPEC - WSJ"
   }
  ]
 }
