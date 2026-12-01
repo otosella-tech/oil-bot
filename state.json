@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "e6ebc831f69b3a09",
-  "oilpricessetforfirstmonthlylosssincejunedespitetensionsinthe",
   "88ced00e804a48bb",
   "omancrudeoilpricedropsbyusd522",
   "be67ab820bc3b3e0",
@@ -603,7 +601,9 @@
   "62165324115cf943",
   "pakistaninflationstaysabovetargetdespiteoilpricerelief",
   "59cf941d56324c08",
-  "asiaseabornecrudeoilimportshitrecordhighbutfuelremainstightr"
+  "asiaseabornecrudeoilimportshitrecordhighbutfuelremainstightr",
+  "2af7df440496c08f",
+  "rbiscalesbackdollarwindowforstateoilrefinersasrupeerecovers"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 59
  },
- "last_run": "2026-12-01T15:40:26.952866+02:00",
+ "last_run": "2026-12-01T15:45:20.823847+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
