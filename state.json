@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "58166235a2af2ad4",
-  "exclusiveiraqdeniesintentiontosuspendopecmembershipdisputewi",
-  "32e2c4d312cb0bbf",
-  "oils100warpremiumisfadingwhatareinvestorsdoingwithusoandxle",
   "445c3ffa2d6f7389",
   "iraqdeniesplanstosuspendopecmembershiporwithdrawfromorganiza",
   "1917b5d6e1a4f929",
@@ -603,7 +599,11 @@
   "e65372e4ed022265",
   "wtipriceforecastbreakoutstrengthensascrudeoiltargets91",
   "05902905070de45a",
-  "crudeinventoriesmatchforecastsignalingsteadyoildemandbyinves"
+  "crudeinventoriesmatchforecastsignalingsteadyoildemandbyinves",
+  "50e3147cad95878a",
+  "gaspricesfallbelow350forthefirsttimesinceearlydaysofiranwar",
+  "ad347249fe3a8ad2",
+  "eptoabsorb73ofbrazilsus590bnenergyinvestmentneeds"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -615,151 +615,11 @@
   "Brent": 89.21
  },
  "llm": {
-  "date": "2026-12-01",
-  "count": 60
+  "date": "2026-12-02",
+  "count": 2
  },
- "last_run": "2026-12-02T00:15:21.219136+02:00",
+ "last_run": "2026-12-02T00:20:20.570319+02:00",
  "sent_stories": [
-  {
-   "d": "2026-11-28",
-   "t": "'The risk of OPEC fracture is rising': 4 countries have left the alliance — can Trump push Venezuela and Iraq out, too? - Yahoo Finance"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "US Administration Pushes Venezuela and Iraq to Leave OPEC; Chevron Shares Hold Firm - BigGo Finance"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "At Indian Point on the Hudson, a transformer explosion spilled thousands of gallons of oil toward the river, and the reactor shut down automatically within seconds - Energies Media"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Trans Mountain to Ship Fully Loaded Tankers by Summer, CEO Says - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "U.S. Pressures Venezuela, Iraq on OPEC Exit - 조선일보"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "U.S. Pressures Venezuela, Iraq to Exit OPEC - 조선일보"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Thousands protest in Irbil as Baghdad moves to seize Kurdish oil and border control - AP News"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Fire reported near oil refinery in Russia's Rostov Oblast amid Ukrainian drone attack - The Kyiv Independent"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Iranian Hardliners Call for Tanker Convoy to Defy U.S. Blockade - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO - CNBC"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Iraq: Truck Suspected of Transporting Smuggled Oil Seized in Kirkuk - Yemen Online"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "US military rejects Iranian claims of attack on aircraft carrier Abraham Lincoln - Arab News"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Indian Oil Stock And Dividend Yield In Focus After Dangote Refinery IPO - Yahoo Finance"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Drones Strike Russia’s Novoshakhtinsk Oil Refinery and Samara Pipeline Hub - Kyiv Post"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Drones Strike Russia’s Novoshakhtinsk Refinery and Samara Oil Hub - Kyiv Post"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Brent Crude Gains 3% In First Weekly Rise In November Ahead Of OPEC+ Meeting - Forbes Middle East"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war - CNBC"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Oil prices ease to two-month lows as US downplays further Iran strikes - Reuters"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "How the Strait of Hormuz Crisis Proved Energy Independence Is a Myth - The National Interest"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Hormuz Oil Throughput Falls to 54% of Prewar as Ship-to-Ship Route Hits Limits - https://houseofsaud.com/"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Oil Prices Fall Friday as Markets Await OPEC+ Decision – Brent Posts First Weekly Gain in November, WTI Extends Losing Streak - EnergyNow.com"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Drones hit Novoshakhtinsk oil refinery in Russia’s Rostov region - Around Prague"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "OPEC+ will decide on Sunday the level of oil supply and the new production quotas for 2027 - Informat.ro"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Iraq becomes India’s second-largest crude supplier since Middle East war began as Strait of Hormuz oil fl - The Times of India"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen - CNN"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia - Bloomberg.com"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal - Ukrinform"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says - The Kyiv Independent"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Iran warns Iraq against siding with Trump as US tightens economic chokehold - New York Post"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Brent crude briefly dips below $90 for first time since August on Iran hopes - CNBC"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "Brent Rose After Strikes on Saudi Oil Sites, but U.S. Pump Prices Kept Falling. Here Is What the Inventories Say - Energy News Beat"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure"
-  },
   {
    "d": "2026-11-29",
    "t": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters"
@@ -1719,6 +1579,10 @@
   {
    "d": "2026-12-01",
    "t": "Oil gains on Iran war worries and short-covering ahead of Thanksgiving holiday - Reuters"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News"
   }
  ]
 }
