@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "2515f3322c9556c3",
-  "crudeoilpricesfallbelow90abarrelasvanceblamesgopelectiondefe",
-  "0cbbce91e4d6a160",
-  "naturalgasandoilforecastopecdelays2027calltojunecanbrentclea",
   "0c533d7c8782d74e",
   "usdestroysiranianvesseltryingtolayminesinstraitofhormuzunite",
   "918167ccafd713c3",
@@ -603,7 +599,11 @@
   "8411aff5d635f307",
   "asianstockspoisedtogainastechrallybuildsmarketswrap",
   "c99c76c0d9c018cd",
-  "governmentfinalizesfirstpetroleumpricecapcompensationat1tril"
+  "governmentfinalizesfirstpetroleumpricecapcompensationat1tril",
+  "4a914d71ff5fbdd6",
+  "iraqrulesoutopecexitdespitedisputeoveroilproductionquotas",
+  "026a6ce105509844",
+  "oilpricesclimbamidmiddleeastsupplyconcerns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 28
+  "count": 30
  },
- "last_run": "2026-12-01T09:30:25.055328+02:00",
+ "last_run": "2026-12-01T09:35:15.504950+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1524,6 +1524,10 @@
   {
    "d": "2026-12-01",
    "t": "Oil: Strait of Hormuz disruption reshapes flows – Societe Generale - FXStreet"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas"
   }
  ]
 }
