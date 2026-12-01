@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "aca3fc9ad3ae729e",
-  "oilpricesriseasopecpostponesproductiondecisionamidsupplyconc",
-  "256bbec5550a7c76",
-  "currentpriceofoilasofnovember42026",
   "59f03b063812cf28",
   "crudeoilprices30nov2026opecsteadywarrisk",
   "810af6a862e09ef4",
@@ -603,7 +599,11 @@
   "cad274b37fca8ca0",
   "majorindianrefinerstandsbymideastoilsuppliersdespitewar",
   "da525b21f99485bc",
-  "cadfirmsasoiladvancesandusdollarrallypauses"
+  "cadfirmsasoiladvancesandusdollarrallypauses",
+  "9a565838f8016fc2",
+  "recoveryinoilproductiondrivespricesdownnearly20innovember",
+  "47da143a0fa581a2",
+  "straitofhormuzdisruptionsfuelpushtodevelopalternativeoilrout"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-12-01T11:00:30.750952+02:00",
+ "last_run": "2026-12-01T11:05:16.459399+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1540,6 +1540,10 @@
   {
    "d": "2026-12-01",
    "t": "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Strait of Hormuz disruptions fuel push to develop alternative oil routes - Baton Rouge Business Report"
   }
  ]
 }
