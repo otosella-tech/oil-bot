@@ -1,13 +1,9 @@
 {
  "price_base": {
   "WTI": 84.0,
-  "Brent": 88.8
+  "Brent": 90.89
  },
  "seen": [
-  "8e5ac00821fca00a",
-  "uaeagreestohelpjapanreplenishitsdepletedcrudestockpiles",
-  "c0986e64385534c0",
-  "centcomtankerscarryingnearly2billionbarrelsofcrudeoilfromour",
   "e6ebc831f69b3a09",
   "oilpricessetforfirstmonthlylosssincejunedespitetensionsinthe",
   "88ced00e804a48bb",
@@ -603,7 +599,11 @@
   "0eaddd1adc088440",
   "oilrisesaftersteepnovemberdeclinewithfocusonsupplyandopec",
   "a04f271d60cc2e27",
-  "oilclimbsashormuzriskstestsupplyoutlook"
+  "oilclimbsashormuzriskstestsupplyoutlook",
+  "62165324115cf943",
+  "pakistaninflationstaysabovetargetdespiteoilpricerelief",
+  "59cf941d56324c08",
+  "asiaseabornecrudeoilimportshitrecordhighbutfuelremainstightr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 59
  },
- "last_run": "2026-12-01T15:35:16.301958+02:00",
+ "last_run": "2026-12-01T15:40:26.952866+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
