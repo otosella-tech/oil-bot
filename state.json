@@ -4,12 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "3d1d305be1c82ac0",
-  "opecdeadlockedasiraqdemandshigheroilproductionquota",
-  "0cb53eeace1f2413",
-  "oilproductionfreezeexpectedopecfacesa5millionbarrelsurplusri",
-  "637096d07cb10823",
-  "oilfuturescrudehigherbutheadsforsteepmonthlylosses",
   "04eec00d5234e6a2",
   "japanpetroleumgroupheadsaysnobigchangesin2027mideastoilcontr",
   "e1d66218058260d2",
@@ -603,7 +597,13 @@
   "38b9ecaa12668ca8",
   "crudeoilstraitofhormuz1dec2026pricesfirmonminethreat",
   "9e2350443da57639",
-  "rystadwarnsoilmarketcouldface5millionbarreldailysurplusin202"
+  "rystadwarnsoilmarketcouldface5millionbarreldailysurplusin202",
+  "545ef4ccd97f64c2",
+  "oilpricesheadformonthlylossdespiteescalatingmiddleeasttensio",
+  "94472280a9f50da3",
+  "chinascrudeimportstoreboundin2027butmisspeakcnoocthinktanksa",
+  "fb092820fab5061e",
+  "wtiforecastholdsabove8300asmixedcuescapgains"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 32
  },
- "last_run": "2026-12-01T10:15:22.258934+02:00",
+ "last_run": "2026-12-01T10:20:20.550807+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
