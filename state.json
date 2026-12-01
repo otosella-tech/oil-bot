@@ -4,12 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "56ce12f01577327f",
-  "targatobuykinetikin133billiondealtoexpandpermiangasfootprint",
-  "1a2a2ac7665c9bbd",
-  "iraqseeks59millionbpdoilproductioncapacityinopecdeals",
-  "5e99a8d8a0555966",
-  "isirancarryingoutdoubletapattacksonshipspassingthroughhormuz",
   "5aeab941bd62ecea",
   "tiffmacklemsaysbusinessesabsorbedtheoilshocksofarbuthighergr",
   "2ac5b92bfa55aa50",
@@ -603,7 +597,13 @@
   "696e4ae117cd3319",
   "oilmarketsshrugoffrenewedmilitaryescalationinthestraitofhorm",
   "8b7b051d20a28daa",
-  "canadacommoditiesoilpricesriseonrenewedattacksonshippinginth"
+  "canadacommoditiesoilpricesriseonrenewedattacksonshippinginth",
+  "c17a75aabcd47e6c",
+  "eumovestostrengthencarbonbordertaxrules",
+  "efe68915db46f4b9",
+  "iraqsignalsitwantsoiloutputboostamidopecspat",
+  "d310fa4e7ed61788",
+  "brentandwticruderise11asstraitofhormuzshippingincidentsoffse"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T17:25:18.306402+02:00",
+ "last_run": "2026-12-01T17:30:29.790670+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1620,6 +1620,14 @@
   {
    "d": "2026-12-01",
    "t": "Canada Commodities: Oil Prices Rise on Renewed Attacks on Shipping in The Strait of Hormuz - Moomoo"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Iraq signals it wants oil output boost amid OPEC spat - Transport Topics"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations - Yahoo Finance"
   }
  ]
 }
