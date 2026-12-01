@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "afaadca3ef19b1dc",
-  "saudienergyministersaysopecisnotbreakingupafterreportiraqisc",
-  "42f45ed7120692ed",
-  "gaspricesaretumblinginilandcouldfallevenmore",
   "2ce14bc4735589bf",
   "oilstocksinuspetroleumreservesinktolowestlevelssince1982",
   "6295be6acf7bd3e3",
@@ -603,7 +599,11 @@
   "00c892c5ea2237b7",
   "treasuryyieldsandoilpricesaresurgingwhythistimeitcouldactual",
   "b14aaaf9b9a80351",
-  "usequityindexesriseascommunicationservicestechnologyboostait"
+  "usequityindexesriseascommunicationservicestechnologyboostait",
+  "494522ad63aa28fb",
+  "usgaspricesslipbelow350agallonasoilretreatsandwinterdemandco",
+  "2c33bd0f438acbc0",
+  "contentsofa1953sfshipwreckarewashinguponthecaliforniacoast"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 4
  },
- "last_run": "2026-12-02T00:35:16.407770+02:00",
+ "last_run": "2026-12-02T00:40:19.663755+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
