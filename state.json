@@ -4,12 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "6090aa48999e2f5a",
-  "iraqleanstowardopecsuspensionaftercapacityreviewdisputeal",
-  "a786367d2d458469",
-  "iraqipaneltargetskurdishgovernmentoilfirmsandbarzanisson",
-  "11b4266545889fbf",
-  "transmountaintoshipfullyloadedtankersbysummer",
   "61eee61f32ca518a",
   "opecdivisionsexposeuncertaintyoverfutureoilsupply",
   "55fc3c654a4a0dee",
@@ -603,7 +597,13 @@
   "b70bf9f149f66fc4",
   "housevoteputsusenergypermittingreforminfocus",
   "9cf180b89d521c19",
-  "baghdadtargetsforeignfirmsandlocaloperatorsinescalatingcrack"
+  "baghdadtargetsforeignfirmsandlocaloperatorsinescalatingcrack",
+  "de555fdddcb90aaf",
+  "uscrudeoutputoildemandroseinseptembereiasays",
+  "66802ad2f673e2d7",
+  "oilpricesreboundonmiddleeastshippingthreatsafterwtiandbrents",
+  "580dd50b3a872b7c",
+  "oilsteadiesaftergainasmideastattacksoutweighglutfears"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 8
+  "count": 10
  },
- "last_run": "2026-12-02T01:40:20.083964+02:00",
+ "last_run": "2026-12-02T01:45:20.114465+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1595,6 +1595,10 @@
   {
    "d": "2026-12-02",
    "t": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil - Iran International"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil Steadies After Gain as Mideast Attacks Outweigh Glut Fears - Bloomberg.com"
   }
  ]
 }
