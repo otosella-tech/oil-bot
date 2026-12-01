@@ -4,12 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "5a5bd0d3c8133ee6",
-  "wtioilislookingfordirectionaround8300despiteongoingattacksin",
-  "fc5865167517a9d4",
-  "opecholdsoffonsettingmonthlyproductionquotas",
-  "667f20eb4ee7b67a",
-  "trumpwantstoputanendtoopecsinfluenceontheoilmarket",
   "e716cc901e82a8ca",
   "chevronvsconocophillipswhichisthebetterdividendstockasoilpri",
   "2f9878b88fbc43e6",
@@ -603,7 +597,13 @@
   "a6366607c63de0b3",
   "oilrises4asmideastdisruptionscountersupplyglutconcern",
   "8d8114f1b0267a21",
-  "tankerspilledcrudeoilintoarthurkillsunday"
+  "tankerspilledcrudeoilintoarthurkillsunday",
+  "6cd173a971cbe74c",
+  "crudeoilcarrierorderssurgeforkoreanshipbuilders",
+  "2d1a65c44cd9083c",
+  "irantargetinghormuztugboatsusedinoilshipping",
+  "e1d609edd7559d1f",
+  "whyisoiluptodaywticrudejumps49to8647asiranattacksonhormuztan"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T17:40:20.718831+02:00",
+ "last_run": "2026-12-01T17:45:21.254491+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1632,6 +1632,14 @@
   {
    "d": "2026-12-01",
    "t": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Iran Targeting Hormuz Tugboats Used in Oil Shipping - Yahoo"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague"
   }
  ]
 }
