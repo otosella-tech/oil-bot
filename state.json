@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "dcaf553ca864f735",
-  "petrobrasstockandoilsupplysignalsthatcouldshiftintegratedene",
-  "2f2cceb7beb58742",
-  "indiaoilimportswhyrussiancrudeislosinggroundtogulfoil",
   "05734822c504f13d",
   "twowellsarethefirstfocusfornewadvisorsatduneoildunxfonehitli",
   "986954469c1793a0",
@@ -603,7 +599,11 @@
   "ace255bd88393bcf",
   "crudeoilpriceforecastrisingsupplycouldlimittherecovery",
   "47af608a6160cb7c",
-  "chordenergyexpectsfourthquarteroilproductionnearlowerendofgu"
+  "chordenergyexpectsfourthquarteroilproductionnearlowerendofgu",
+  "757a0836647e057e",
+  "iranboostsgassupplywithnewprojects",
+  "ed0581f3c81d6510",
+  "oilrisesnearly3asmideastdisruptionscountersupplyglutconcern"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T16:25:18.071433+02:00",
+ "last_run": "2026-12-01T16:30:27.532425+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1596,6 +1596,10 @@
   {
    "d": "2026-12-01",
    "t": "COMMENTARY: Middle East crude oil exports trend lower amid fake Iran stalemate - Reuters"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Iran Boosts Gas Supply with New Projects"
   }
  ]
 }
