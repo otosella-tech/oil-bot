@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "8496451605350880",
-  "ashighoilpricescurbdemandfreshsignsofglutappear",
   "06a69cdf03e11955",
   "petrochinabets63billiononethylenedespiteglobalsupplyglut",
   "60053b00aeee548d",
@@ -603,7 +601,9 @@
   "32f1e668c76db54b",
   "willbrentcrudeoilpricebreakhigherasbuyersupportandresistance",
   "7db8d052f389de3a",
-  "goldbitcoinandoilnavigatingthedecemberfedgauntletafterabruis"
+  "goldbitcoinandoilnavigatingthedecemberfedgauntletafterabruis",
+  "0bb5de00a73d420d",
+  "aftera20plungeinoilpricesisthemarketbettingonoversupplymulti"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 40
+  "count": 42
  },
- "last_run": "2026-12-01T11:40:19.177501+02:00",
+ "last_run": "2026-12-01T11:45:20.279347+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1552,6 +1552,10 @@
   {
    "d": "2026-12-01",
    "t": "Opec is not breaking up, says Saudi energy minister after reports of Iraq leaving - The National"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "After a 20% plunge in oil prices, is the market betting on \"oversupply\"? Multiple institutions warn: Do not celebrate too early. - 富途牛牛"
   }
  ]
 }
