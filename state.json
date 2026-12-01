@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "05734822c504f13d",
-  "twowellsarethefirstfocusfornewadvisorsatduneoildunxfonehitli",
   "986954469c1793a0",
   "russianoilinindiatradesatwidestdiscountsincejuly",
   "36e118bbbbd74ed8",
@@ -603,7 +601,9 @@
   "757a0836647e057e",
   "iranboostsgassupplywithnewprojects",
   "ed0581f3c81d6510",
-  "oilrisesnearly3asmideastdisruptionscountersupplyglutconcern"
+  "oilrisesnearly3asmideastdisruptionscountersupplyglutconcern",
+  "54fae57c6fdeb0f2",
+  "dangoteoilrefineryseekingratingforits10yearbondceosays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T16:35:18.528367+02:00",
+ "last_run": "2026-12-01T16:40:20.529017+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1600,6 +1600,10 @@
   {
    "d": "2026-12-01",
    "t": "Iran Boosts Gas Supply with New Projects"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Dangote oil refinery seeking rating for its 10-year bond, CEO says - CNBC Africa"
   }
  ]
 }
