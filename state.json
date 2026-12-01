@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "3cf9363284ea7fe8",
-  "europeanpetrolpricesneariranwarlowsasrefineriescrankupproduc",
   "8f146f50d77c38de",
   "oilopecdelays2027quotadecisionasriskpremiumfadesing",
   "c27ae44c57d2d121",
@@ -603,7 +601,9 @@
   "df98dc08e8dd1b75",
   "crudeoilpricesglobal1dec2026softeronmiddleeastflows",
   "3a0089e0ae774a27",
-  "wtipriceforecastclingstogainsabove8300bullslackconvictionami"
+  "wtipriceforecastclingstogainsabove8300bullslackconvictionami",
+  "be2a0a54ae42569c",
+  "oilgainsmorethan1asmideastdisruptionscountersupplyglutconcer"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 32
  },
- "last_run": "2026-12-01T10:25:15.322983+02:00",
+ "last_run": "2026-12-01T10:30:25.121287+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
