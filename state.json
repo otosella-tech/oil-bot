@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "e547f3580329bd3b",
-  "currentpriceofoilasofnovember232026",
-  "f36bab7600c02f04",
-  "oilpricessetforfirstmonthlydeclinesincejuneasriftsemergeatop",
   "f2741c5dc1e36653",
   "middleeastwaroilabove95bblamidincessantattacksoncommercialve",
   "5d9f574d253e0de7",
@@ -603,7 +599,11 @@
   "4c25c49b1153c268",
   "oilrisesaftersteepnovemberdeclinewithfocusonsupplyandopecmar",
   "dcdc90b54b6fdfb4",
-  "viewopecsfoundersarerunningoutofreasonstostay"
+  "viewopecsfoundersarerunningoutofreasonstostay",
+  "308afdc66d1ebea3",
+  "dangoteweighsnewyorklistingforafricasbiggestrefinery",
+  "3b778cba1642c567",
+  "oilrises1asmideastdisruptionscountersupplyglutconcern"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-01T14:25:15.256992+02:00",
+ "last_run": "2026-12-01T14:30:31.158760+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1568,6 +1568,10 @@
   {
    "d": "2026-12-01",
    "t": "Xclusiv Shipbrokers: Venezuela’s oil revival reshapes global tanker demand - safety4sea"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Dangote Weighs New York Listing for Africa’s Biggest Refinery"
   }
  ]
 }
