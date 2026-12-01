@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "d6e2587fffd32569",
-  "banksharessnap2dayfalltoriseupto33keyreasonsbehindrebound",
-  "15aa741b12826153",
-  "oilpriceseasetotwomonthlowsasusdownplaysfurtheriranstrikes",
   "d239a79dafb8f3c6",
   "stockmarketasiarisesasaisharesreboundoilpricesup",
   "b0caccb197efff65",
@@ -603,7 +599,11 @@
   "2788789ef5f05909",
   "kuwaitjapantoexpandjointcrudeoilstockpilingto4millionbarrels",
   "4349c98ae808dfb4",
-  "oilpricesrisemorethan1asmiddleeastattacksheightensupplyconce"
+  "oilpricesrisemorethan1asmiddleeastattacksheightensupplyconce",
+  "a42bfde388b050ac",
+  "oilpostsfirstmonthlydropsincejune",
+  "329793132f114a5f",
+  "indiascalesbackemergencydollarwindowforstateoilrefiners"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 30
  },
- "last_run": "2026-12-01T10:00:37.294135+02:00",
+ "last_run": "2026-12-01T10:05:15.324799+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
