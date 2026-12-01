@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "689ab8ec4cc5a971",
-  "mexicosexportsrise302inoctober",
-  "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026",
   "a48bfc7879436d6b",
   "opecfailstomakeprogressonkey2027decisionsasriftsemerge",
   "7b064eb244b2bfef",
@@ -603,7 +599,11 @@
   "808c73b3cc5471af",
   "wticrudeoilsettlesat8641up487canbuyerscarryitto89",
   "8f8e1cf8222f9ce6",
-  "oilpricesriseassupplyconcernspersist"
+  "oilpricesriseassupplyconcernspersist",
+  "84d374cccbf15386",
+  "petrobrasliftsspendingto122b",
+  "3d44bb1e90abf874",
+  "crudeoilpricessoaronglobalsupplyconcerns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T22:20:23.476724+02:00",
+ "last_run": "2026-12-01T22:25:17.158835+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
