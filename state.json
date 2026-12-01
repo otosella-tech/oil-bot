@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "c27ae44c57d2d121",
-  "currentpriceofoilasofnovember32026",
   "c418d7fd9000df08",
   "petrotalupdatesonbretaadevelopmentdrillingandproduction",
   "fba9564b9fb24bd5",
@@ -603,7 +601,9 @@
   "be2a0a54ae42569c",
   "oilgainsmorethan1asmideastdisruptionscountersupplyglutconcer",
   "44e57bcf1f139415",
-  "crudeoilpricesriseasstraitofhormuzattackspersist"
+  "crudeoilpricesriseasstraitofhormuzattackspersist",
+  "1ef90e00e329b8af",
+  "aneconomybuiltonsandwithoutsecuritymiddleeastreelsfromcontra"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 34
  },
- "last_run": "2026-12-01T10:35:14.593196+02:00",
+ "last_run": "2026-12-01T10:40:20.800261+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
