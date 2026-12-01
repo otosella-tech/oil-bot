@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "9c03f2d0266627ee",
-  "iranwartodictateoilmarketdynamicsinneartermrbcsays",
   "afaadca3ef19b1dc",
   "saudienergyministersaysopecisnotbreakingupafterreportiraqisc",
   "42f45ed7120692ed",
@@ -603,7 +601,9 @@
   "36ebcc2f70b82983",
   "oilfuturesgainasmarketaddsbackmiddleeastriskpremium",
   "00c892c5ea2237b7",
-  "treasuryyieldsandoilpricesaresurgingwhythistimeitcouldactual"
+  "treasuryyieldsandoilpricesaresurgingwhythistimeitcouldactual",
+  "b14aaaf9b9a80351",
+  "usequityindexesriseascommunicationservicestechnologyboostait"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 4
  },
- "last_run": "2026-12-02T00:30:23.723360+02:00",
+ "last_run": "2026-12-02T00:35:16.407770+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
