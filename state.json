@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "6295be6acf7bd3e3",
-  "chinaspushforcentralasianconnectivitygainsspeed",
   "c5479771ed248b75",
   "oilpricesrisebutremainsetforfirstmonthlylosssincejune",
   "29db19d9a2f85ea9",
@@ -603,7 +601,9 @@
   "2c33bd0f438acbc0",
   "contentsofa1953sfshipwreckarewashinguponthecaliforniacoast",
   "2e58f0e1beb1d5ca",
-  "360energypulsewhatmatteredthismonthinenergy"
+  "360energypulsewhatmatteredthismonthinenergy",
+  "48eae2ba693edcd0",
+  "blmannouncesfebruary2027saleofoilandgasleasesinnewmexicoando"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 4
  },
- "last_run": "2026-12-02T00:50:19.929280+02:00",
+ "last_run": "2026-12-02T00:55:25.884877+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
