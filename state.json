@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "9d2f5d38d9449108",
-  "currentpriceofoilasofnov102026",
   "fa0fdfab0b58146b",
   "usdeep",
   "62aed8220a858c0c",
@@ -603,7 +601,9 @@
   "59fd2cb0a08b78e1",
   "indiaeasesdeepwaterrevenuesharingrulestoattractglobaloilcomp",
   "16cb8d743e149d3e",
-  "howsoaringdieselpriceshaveraisedcostsacrosstheusoilpatch"
+  "howsoaringdieselpriceshaveraisedcostsacrosstheusoilpatch",
+  "dea32e288c793778",
+  "oilrises1asmideastdisruptionscountersupplyglutconcerneuronex"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 47
  },
- "last_run": "2026-12-01T13:55:15.966040+02:00",
+ "last_run": "2026-12-01T14:00:31.543933+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
