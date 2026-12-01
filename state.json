@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "39e6287277714966",
-  "areversallurksbehindtheplummetinoilpricesmarketsarepricingin",
   "26a95c250e125d79",
   "canadastransmountaintogaugeshippinginterestbyearlyjanuaryino",
   "f12992009fc18d7c",
@@ -603,7 +601,9 @@
   "36d40b23f74693bf",
   "oilgainsover1asmideastdisruptionscountersupplyglutconcern",
   "b5bb367a6083b25c",
-  "globaloilmarketrisksbigbigsurplusin2027rystadwarns"
+  "globaloilmarketrisksbigbigsurplusin2027rystadwarns",
+  "089fbef4355e9ce8",
+  "oilstraitofhormuzdisruptionreshapesflowssocietegenerale"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 26
+  "count": 28
  },
- "last_run": "2026-12-01T09:00:30.278880+02:00",
+ "last_run": "2026-12-01T09:05:23.031098+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1520,6 +1520,10 @@
   {
    "d": "2026-12-01",
    "t": "Global Oil Market Risks ‘Big, Big Surplus’ in 2027, Rystad Warns - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Oil: Strait of Hormuz disruption reshapes flows – Societe Generale - FXStreet"
   }
  ]
 }
