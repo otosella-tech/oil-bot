@@ -4,8 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "ed730a67d5f79ed5",
-  "malaysiacutsrelianceonhormuzoilto11amidcrisis",
   "23c85caae013fb71",
   "opecpassesthebuckagaincrudeoilmonthlychartmayrecordfirstdecl",
   "4ba117b07e2ef38f",
@@ -603,7 +601,9 @@
   "9fc646c8ed4b6910",
   "whyaregasolineanddieselstillsoexpensive",
   "cd83129d900a9505",
-  "petrotalinbrittanywithproductionandnewoildrilling"
+  "petrotalinbrittanywithproductionandnewoildrilling",
+  "1e9ca1519c3f2716",
+  "iranisnowattackingthefleetoftugboatskeepinghormuzopen"
  ],
  "releases_done": {},
  "last_digest": "2026-11-30",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-01",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-01T04:30:24.455000+02:00",
+ "last_run": "2026-12-01T04:35:15.540542+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1500,6 +1500,10 @@
   {
    "d": "2026-12-01",
    "t": "Trump’s Keystone XL Oil Pipeline Revival Dream is Up to the US, Canada Says - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open - WSJ"
   }
  ]
 }
