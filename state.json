@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "313311b8c53a6e3f",
-  "houthisclaimattacksonsaudiarabiasjeddahportgasfacilities",
   "014b402f7aed3976",
   "shouldyoubuysharesinharbourenergy",
   "56ce12f01577327f",
@@ -603,7 +601,9 @@
   "b0b06c67363aeb36",
   "iraqsignalstooilmajorsitwantsoutputboostamidopecspat",
   "5695bf34249890b2",
-  "calebfranzencrudeoilbreaksbelow200daymacloudafterninemonthso"
+  "calebfranzencrudeoilbreaksbelow200daymacloudafterninemonthso",
+  "696e4ae117cd3319",
+  "oilmarketsshrugoffrenewedmilitaryescalationinthestraitofhorm"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T16:55:15.867663+02:00",
+ "last_run": "2026-12-01T17:00:33.330024+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1612,6 +1612,10 @@
   {
    "d": "2026-12-01",
    "t": "Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz"
   }
  ]
 }
