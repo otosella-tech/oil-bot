@@ -4,10 +4,6 @@
   "Brent": 88.8
  },
  "seen": [
-  "8068d31dfb7468c8",
-  "oilpricesclimbamidstopecindecisiononproduction",
-  "79ed712d75aab102",
-  "usbuildsjust10ofpowerlinesneededtomeetdemand",
   "08245e65989925f8",
   "chinacutslngimportsashighglobalgaspricesbite",
   "dcfa62e13fc43e11",
@@ -603,7 +599,11 @@
   "073442ec80818a7a",
   "currentpriceofoilasofdec12026",
   "81cbacb31e897e73",
-  "glutreactions"
+  "glutreactions",
+  "9f71582c08198c10",
+  "currentpriceofoilasofdecember12026",
+  "26d5c31f2139948a",
+  "uscrudeoilsanknearly21innovemberitsworstmonthlylossinsixyear"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 51
  },
- "last_run": "2026-12-01T14:35:17.663803+02:00",
+ "last_run": "2026-12-01T14:40:20.679888+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
