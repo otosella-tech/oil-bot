@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "a539aa9647883567",
-  "chevronstartswellinsurgeofoildrillingoffshorenamibia",
   "2024e032d24f4aa4",
   "opeckeepsoilproductionpolicyunchangeddefersdecisionon2027tar",
   "8a6253d6a42582cc",
@@ -603,7 +601,9 @@
   "ff9a6b81aa8cb314",
   "europewinstheraceforusspotlngaschinastepsback",
   "41702438bd4375ab",
-  "oilspikeandsoliddataputthedollarbackincharge"
+  "oilspikeandsoliddataputthedollarbackincharge",
+  "f9325f797917a681",
+  "socarsrefineryinturkeyditchesrussiancrudeforiraqioil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T18:45:20.176293+02:00",
+ "last_run": "2026-12-01T18:50:19.246568+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1644,6 +1644,10 @@
   {
    "d": "2026-12-01",
    "t": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil - Bloomberg.com"
   }
  ]
 }
