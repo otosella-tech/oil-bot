@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "dbf3a84c3799cee4",
-  "crudeoilpricesface20monthlylossassupplyconcernsgrow",
-  "6514156314c6168d",
-  "bloodoilanddronesthenextcongressmustaskwhoisprofitingfromthe",
   "e0050279bbfc42be",
   "oilpricesrisebutareontrackfornovemberdecline",
   "52665bc1f290c9bc",
@@ -603,7 +599,11 @@
   "30164ab88d28c6d9",
   "exxonseeksiraqexpansionwith1millionbarreladayoilfield",
   "bcc94c6458e61eb2",
-  "indianrupeeslipsafterrbiasksoilfirmstopartlytapmarketfordoll"
+  "indianrupeeslipsafterrbiasksoilfirmstopartlytapmarketfordoll",
+  "9555f9e4e1de09d4",
+  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
+  "fafbc96015397f42",
+  "dieselpowerhouserussiarampsupimportsafterdronestrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -615,7 +615,7 @@
   "date": "2026-12-01",
   "count": 60
  },
- "last_run": "2026-12-01T19:15:21.414231+02:00",
+ "last_run": "2026-12-01T19:20:22.023787+02:00",
  "sent_stories": [
   {
    "d": "2026-11-28",
@@ -1656,6 +1656,10 @@
   {
    "d": "2026-12-01",
    "t": "Exxon Seeks Iraq Expansion With 1 Million Barrel a Day Oil Field - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Diesel Powerhouse Russia Ramps Up Imports After Drone Strikes - Bloomberg.com"
   }
  ]
 }
