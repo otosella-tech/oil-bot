@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "b5c4396736b522ac",
-  "uninterruptedmiddleeastexportsmayreduceseveresupplyshortfall",
-  "3bc2d1cc4028c536",
-  "iranwardominatesoilmarketasrbcsaysopecdecisionstakeabackseat",
   "03e050ea74e7b155",
   "iraqdeniesreportsonopecwithdrawalplansdailysabah",
   "f494efe4adbd0f70",
@@ -603,7 +599,11 @@
   "f01ed104ea514e19",
   "baghdadkurdistangovernmentsreachagreementonthreeoffourissues",
   "619d5e07f8021a2f",
-  "canadasoilsandsproducersweighfasterexpansion"
+  "canadasoilsandsproducersweighfasterexpansion",
+  "2556380068cd672d",
+  "crudeoilfuturesjan7clmainusrisingagain",
+  "2d35dd691a141b91",
+  "bpsignsoilexplorationlicenseforoffshorevenezuelafield"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-02T01:10:21.931351+02:00",
+ "last_run": "2026-12-02T01:15:19.140142+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1587,6 +1587,10 @@
   {
    "d": "2026-12-02",
    "t": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "BP Signs Oil Exploration License for Offshore Venezuela Field - Bloomberg.com"
   }
  ]
 }
