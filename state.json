@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "8c52efa23f236960",
-  "houthissubmitnewpeaceproposaltosaudiarabiathroughoman",
   "5677078841eca2be",
   "russiasrosneftreports71surgeinninemonthnetprofit",
   "e6f0699609df8e43",
@@ -603,7 +601,9 @@
   "60ac3aaefa07f13e",
   "egyptpreparestoreceivetwomillionbarrelsofoilfromiraq",
   "032e23969d51140f",
-  "iranianoilistricklingthroughtheusblockadeofhormuz"
+  "iranianoilistricklingthroughtheusblockadeofhormuz",
+  "b7a63fb7f41eccbe",
+  "thecommoditiesfeedoilmarketralliesamidpersiangulfattacks"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 18
  },
- "last_run": "2026-12-02T04:10:30.635779+02:00",
+ "last_run": "2026-12-02T04:15:20.958984+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
