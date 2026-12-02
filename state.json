@@ -4,14 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "da525b21f99485bc",
-  "cadfirmsasoiladvancesandusdollarrallypauses",
-  "9a565838f8016fc2",
-  "recoveryinoilproductiondrivespricesdownnearly20innovember",
-  "47da143a0fa581a2",
-  "straitofhormuzdisruptionsfuelpushtodevelopalternativeoilrout",
-  "8184f27eea3c886a",
-  "oilstocksinusstrategicpetroleumreservefalltolowestlevelsince",
   "9280d83fa8d4bacb",
   "opecisnotbreakingupsayssaudienergyministerafterreportsofiraq",
   "6bd8ffa09d3edc74",
@@ -603,7 +595,15 @@
   "5ceaea23be242054",
   "asiascrudeoilimportshitrecordhighasmiddleeasternshipmentsreb",
   "d814db508ae7f457",
-  "indianrupeetumblesduetorisingoilpricesrallyingusdollar"
+  "indianrupeetumblesduetorisingoilpricesrallyingusdollar",
+  "0799b7196e7788e7",
+  "currentpriceofoilasofdecember22026",
+  "5960304d04dc5514",
+  "crudeoilpricestodaybrentnears96ashormuztensionstriggerfreshr",
+  "be425e57d7e35501",
+  "brentapproaches96ashormuzshippingdisruptionskeepoilsupplyris",
+  "70a94a833a89e227",
+  "japanpasseslawtosubsidizeoilshipmentsbypassingstraitofhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T14:00:39.705326+02:00",
+ "last_run": "2026-12-02T14:05:26.133029+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1732,6 +1732,18 @@
   {
    "d": "2026-12-02",
    "t": "Oil extends rally as attacks on Gulf shipping mount - Reuters"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Crude Oil Prices Today: Brent Nears $96 as Hormuz Tensions Trigger Fresh Rally. Can Oil Cross $100? - Coinpedia"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Brent Approaches $96 as Hormuz Shipping Disruptions Keep Oil Supply Risks in Focus - Yahoo Finance UK"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Japan passes law to subsidize oil shipments bypassing Strait of Hormuz - safety4sea"
   }
  ]
 }
