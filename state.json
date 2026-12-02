@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "d19660d0b7cbc9e2",
-  "cornfarmerswantmoreethanolinyourgasrefinerssayyoullpayforit",
   "d9140179f6e22222",
   "williransdecliningrialleadtorenewedwar",
   "355d48c55231e9be",
@@ -603,7 +601,9 @@
   "fe4dd183f03cf7b8",
   "smallbusinessesarepayingmoreforoilrelatedcosts",
   "e5e33e3b16f9dd2b",
-  "oilsteadiesafter5rallyastankerattacksthreatengulfcrudeexport"
+  "oilsteadiesafter5rallyastankerattacksthreatengulfcrudeexport",
+  "2e5b44e12b35ca3a",
+  "japanenactslawtoaiddiversificationofoilroutesfromstraitofhor"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 24
+  "count": 26
  },
- "last_run": "2026-12-02T05:45:18.549292+02:00",
+ "last_run": "2026-12-02T05:50:19.279974+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1627,6 +1627,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil steadies after 5% rally as tanker attacks threaten Gulf crude exports - Investing.com"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Japan enacts law to aid diversification of oil routes from Strait of Hormuz - Japan Wire by Kyodo News"
   }
  ]
 }
