@@ -4,8 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "30164ab88d28c6d9",
-  "exxonseeksiraqexpansionwith1millionbarreladayoilfield",
   "bcc94c6458e61eb2",
   "indianrupeeslipsafterrbiasksoilfirmstopartlytapmarketfordoll",
   "9555f9e4e1de09d4",
@@ -603,7 +601,9 @@
   "eeb01c84a7ae18ac",
   "whohasenergysecurity",
   "28b196733f874616",
-  "stocksmixedastradersweighaitradefedpath"
+  "stocksmixedastradersweighaitradefedpath",
+  "eaf6b0f6fede4d96",
+  "oilglutfearseaseasglobalcrudeinventoriesshowsignsoftightenin"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T20:40:21.107447+02:00",
+ "last_run": "2026-12-02T20:45:20.744781+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
