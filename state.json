@@ -4,10 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "8ccc3b9d39ebb209",
-  "oilpricesriseassupplyconcernspersistupdate",
-  "8afbf33e5d6a7cae",
-  "uscrudeoilstockpilesriseforthirdstraightweek",
   "a074e544a9431048",
   "oilpricesedgeupamidfreshattackssurpluswarnings",
   "1dd66468c0977e3e",
@@ -603,7 +599,11 @@
   "81cbacb31e897e73",
   "glutreactions",
   "f9454cf787c5f256",
-  "aramcodoublesdownoneastwestpipelinehittwicebyirantheniraq"
+  "aramcodoublesdownoneastwestpipelinehittwicebyirantheniraq",
+  "c876fdb24544fa67",
+  "kenyaentersglobaloilmarketasrutolaunchesfirstcrudeexports",
+  "2ee39c3fad98c256",
+  "onedaytheseoilwellswillrundrybuttheschoolshospitalsinfrastru"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T16:20:20.929035+02:00",
+ "last_run": "2026-12-02T16:25:18.654797+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
