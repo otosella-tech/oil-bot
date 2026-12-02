@@ -4,8 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "0eaddd1adc088440",
-  "oilrisesaftersteepnovemberdeclinewithfocusonsupplyandopec",
   "a04f271d60cc2e27",
   "oilclimbsashormuzriskstestsupplyoutlook",
   "62165324115cf943",
@@ -603,7 +601,9 @@
   "c505a3a61ffe46d7",
   "japanboostscoalpoweroutputduetohighlngprices",
   "9894e0ab0a26d5ef",
-  "ourambitionmustgobeyondextractingandexportingcrudeoiltorefin"
+  "ourambitionmustgobeyondextractingandexportingcrudeoiltorefin",
+  "024680f659ef3776",
+  "crudeoilpriceforecastrisinginventoriesthreatentherecovery"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T16:35:17.641878+02:00",
+ "last_run": "2026-12-02T16:40:20.339034+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
