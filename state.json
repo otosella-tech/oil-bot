@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "4a914d71ff5fbdd6",
-  "iraqrulesoutopecexitdespitedisputeoveroilproductionquotas",
   "026a6ce105509844",
   "oilpricesclimbamidmiddleeastsupplyconcerns",
   "fbb5e36414667f2f",
@@ -603,7 +601,9 @@
   "96a6d2bb5240c4b9",
   "globalcuesrisingcrudeoilpricesdragsensex852pointslowerniftys",
   "eb16348516538968",
-  "theusistryingtokeepthestraitofhormuzopenchinaisbenefiting"
+  "theusistryingtokeepthestraitofhormuzopenchinaisbenefiting",
+  "a2a1684e2d69b967",
+  "theeusrussianlngimportbillhits11billionaheadofban"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T12:25:17.462628+02:00",
+ "last_run": "2026-12-02T12:30:26.704423+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1700,6 +1700,10 @@
   {
    "d": "2026-12-02",
    "t": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting. - The New York Times"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban"
   }
  ]
 }
