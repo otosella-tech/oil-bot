@@ -4,10 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "5f86ce6ba5d347d7",
-  "oilpricesriseover1onmideastdisruptionssupplyglutconcerns",
-  "373a0a97d515d959",
-  "oilpriceforecastingsystemdrivenbygeopoliticalnewsusesllms",
   "0953b5bd359eb6e0",
   "arabiandrillingtoldtoidle5rigs",
   "cdcfd0d5735afa41",
@@ -603,7 +599,11 @@
   "bc62458f7b8b16a7",
   "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
   "12dd83087035b65f",
-  "oilpricesclimbasiranintensifiesattacksontankers"
+  "oilpricesclimbasiranintensifiesattacksontankers",
+  "61f014459352ce75",
+  "oilpricesriseabout1onshippingattacksinstraitofhormuz",
+  "f77fc21f6c328cb5",
+  "crudeoilfuturesrisemarginallytrackingglobaltrends"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T11:25:16.469009+02:00",
+ "last_run": "2026-12-02T11:30:27.069755+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1684,6 +1684,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil Prices Climb as Iran Intensifies Attacks on Tankers - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz - Charlotte Observer"
   }
  ]
 }
