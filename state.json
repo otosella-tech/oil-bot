@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "6a5267169c5d3a3a",
-  "rystadwarnsofmassive5millionbpdoilglutin2027",
   "bf1be200bcdda2f0",
   "stockpilingenergysecuritythegulfandasiascomplementarypursuit",
   "60c9d526758fbbde",
@@ -603,7 +601,9 @@
   "10c26ab081836ec1",
   "kenyastartscommercialoilproductioninbidtodiversifyexports",
   "07fb73d4b937cb48",
-  "oilpipelinestockstowatchasenbridgeandtcenergyfacefreshdemand"
+  "oilpipelinestockstowatchasenbridgeandtcenergyfacefreshdemand",
+  "d3a31c2c5bb1899c",
+  "kenyaoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T14:40:20.114260+02:00",
+ "last_run": "2026-12-02T14:45:20.383098+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
