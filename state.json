@@ -4,8 +4,6 @@
   "Brent": 92.84
  },
  "seen": [
-  "46d72dbe9a89b1fb",
-  "clashoveroilsmugglingpointstowidercontestoveriraqspoliticalo",
   "c3926047e035664b",
   "globalcrudeoilpricesdeclinesignificantlyinnovember",
   "58c13254804c9d2c",
@@ -603,7 +601,9 @@
   "e5adb79432a633fa",
   "japanenactslawtohelpcompaniessecurecrudeoilthroughroutesothe",
   "48e39f6b0c87c953",
-  "kenyalaunchesoilproductionafternearly15yearsofwaiting"
+  "kenyalaunchesoilproductionafternearly15yearsofwaiting",
+  "55822ba1e3ad796f",
+  "oilpricesedgehigherasiranresumesattacksonships"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 50
+  "count": 52
  },
- "last_run": "2026-12-02T10:00:31.912985+02:00",
+ "last_run": "2026-12-02T10:05:17.039070+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1664,6 +1664,10 @@
   {
    "d": "2026-12-02",
    "t": "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil Prices Edge Higher As Iran Resumes Attacks On Ships - MarketForces Africa"
   }
  ]
 }
