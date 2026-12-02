@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "2b8f1426912dcdd3",
-  "opecsrealfloorisbaghdadnottheoilprice",
-  "db82df9e72266815",
-  "oilandgasinthecapitalsinvestmentandprojectscontinuemovingfor",
   "aa8ec8aade8041ae",
   "recoveryinmiddleeastenergyexportsknockscrudeoilpriceslower",
   "454d54a0e1cb7c20",
@@ -603,7 +599,11 @@
   "1903b62a5ecc9856",
   "crudeoilreboundsnotablybasemetalsbroadlyriseexchinabasemetal",
   "ab03ee1c3e22b362",
-  "argentinas51billionlnggambleisabetonasiandemand"
+  "argentinas51billionlnggambleisabetonasiandemand",
+  "d494c88d2690645b",
+  "oilpricesurges5astrumpshutsdownanotherirandealprospect",
+  "f8678632d3d3accf",
+  "ciccglobalenergymarketstorebalanceaftersupplyshocksby2027bre"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 14
+  "count": 16
  },
- "last_run": "2026-12-02T03:05:15.533812+02:00",
+ "last_run": "2026-12-02T03:10:18.862541+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1607,6 +1607,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil gains nearly 5% on 1 December as Hormuz fears mount - Nation Thailand"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect - Yahoo Finance"
   }
  ]
 }
