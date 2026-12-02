@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "cd35c6b28333f220",
-  "governmentfinalizesfirstoilpriceceilingcompensationat1trilli",
   "36d40b23f74693bf",
   "oilgainsover1asmideastdisruptionscountersupplyglutconcern",
   "b5bb367a6083b25c",
@@ -603,7 +601,9 @@
   "4ff09ab9ee2869c6",
   "nigeriasdangoteoilrefinerysharesslipdayafterlistingstockbrok",
   "51e66e9d29c9616f",
-  "kenyabeginscrudeoilexportsafter14yeardelay"
+  "kenyabeginscrudeoilexportsafter14yeardelay",
+  "0e5f8c9fc4d6a5e6",
+  "kenyabeginscommercialcrudeoilproductionafternearlya15yearwai"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T11:40:20.779690+02:00",
+ "last_run": "2026-12-02T11:45:20.986321+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
