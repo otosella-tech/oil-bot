@@ -606,16 +606,16 @@
   "crudeoilpricetodayinindiamcxcrudegainsnearly1asbrentrisesabo"
  ],
  "releases_done": {},
- "last_digest": "2026-12-01",
+ "last_digest": "2026-12-02",
  "digest_prices": {
-  "WTI": 83.63,
-  "Brent": 89.21
+  "WTI": 87.13,
+  "Brent": 92.98
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 36
+  "count": 42
  },
- "last_run": "2026-12-02T07:55:17.169899+02:00",
+ "last_run": "2026-12-02T08:00:30.238542+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
