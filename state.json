@@ -4,10 +4,6 @@
   "Brent": 92.84
  },
  "seen": [
-  "c76d83ba51bc6f7b",
-  "globaloilpricesriseamidmiddleeastdisruptions",
-  "faf8f2d32f73aed7",
-  "malaysiaspalmoilglutdegradessupplyhaltsmillprocessing",
   "2ea5ee5a523e1bc2",
   "crudeoilpceandpredictinginterestrates",
   "139651871d9b11b6",
@@ -603,7 +599,11 @@
   "f8176011a7a83376",
   "brenttops95ashormuzattacksiranstandoffrattleoilmarketsopecpu",
   "f34d528e4f170a74",
-  "oilgrowingsupplysurpluspointstolowerpricesin2027ing"
+  "oilgrowingsupplysurpluspointstolowerpricesin2027ing",
+  "0e438fc627a1ff95",
+  "oilextendsgainsonstraitofhormuzattacksrisingsupplytempersral",
+  "a8cf7d77ebca7b6e",
+  "wtiforecastbullsretaincontrolabove8500confluence"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 54
+  "count": 56
  },
- "last_run": "2026-12-02T10:30:27.029824+02:00",
+ "last_run": "2026-12-02T10:35:18.665067+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1672,6 +1672,10 @@
   {
    "d": "2026-12-02",
    "t": "Brent Tops $95 as Hormuz Attacks, Iran Standoff Rattle Oil Markets; OPEC+ Pushes 2027 Quota Call to June - BigGo Finance"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil extends gains on Strait of Hormuz attacks, rising supply tempers rally - The Times of India"
   }
  ]
 }
