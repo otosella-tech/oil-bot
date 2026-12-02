@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "f4a553f3fab0af52",
-  "indiascentralbankrollsbackspecialdollarsupportforoilrefiners",
   "c36b34d12a23a6ae",
   "explainerhowsoaringdieselpriceshaveraisedcostsacrosstheusoil",
   "59fd2cb0a08b78e1",
@@ -603,7 +601,9 @@
   "01eb1be1e40a6d6c",
   "rbieasesfxcurbsrestoreshalfofoilrefinersdollardemandtomarket",
   "7d7e194e6ac88113",
-  "brentcrudeoilholdsnear95ashormuzminestrikesoffsetglutworries"
+  "brentcrudeoilholdsnear95ashormuzminestrikesoffsetglutworries",
+  "f55c95fcb0951ac5",
+  "crudeoiliscaughtbetweenmiddleeasttensionsandweakeningdemandr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T15:05:21.687064+02:00",
+ "last_run": "2026-12-02T15:10:19.452451+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
