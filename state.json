@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "6bd8ffa09d3edc74",
-  "inpexagreeswithadnoctoexpandcrudeoilofftakefrom2027",
   "32f1e668c76db54b",
   "willbrentcrudeoilpricebreakhigherasbuyersupportandresistance",
   "7db8d052f389de3a",
@@ -603,7 +601,9 @@
   "70a94a833a89e227",
   "japanpasseslawtosubsidizeoilshipmentsbypassingstraitofhormuz",
   "ef2cc126357d263c",
-  "top10oilgascompaniesincanada"
+  "top10oilgascompaniesincanada",
+  "dbe49e2bc92d1d09",
+  "currentpriceofoilasofdec22026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T14:20:28.104841+02:00",
+ "last_run": "2026-12-02T14:25:23.021073+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
