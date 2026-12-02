@@ -4,14 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "2470839e662775cb",
-  "yourtuesdaydec1guidefivethingstodointheoilcity",
-  "a8a5e83f6ae07ede",
-  "eurozonebanksmayhaveyettoseeworstofoilshockecbsays",
-  "ace255bd88393bcf",
-  "crudeoilpriceforecastrisingsupplycouldlimittherecovery",
-  "47af608a6160cb7c",
-  "chordenergyexpectsfourthquarteroilproductionnearlowerendofgu",
   "757a0836647e057e",
   "iranboostsgassupplywithnewprojects",
   "ed0581f3c81d6510",
@@ -603,7 +595,15 @@
   "19db834d0aebc13a",
   "hawaiiimportsfueltosupplementitsloneoilrefinery",
   "fe57f9e888984ebf",
-  "crudeoilinventoriessurgepastexpectationsimpactingmarketsenti"
+  "crudeoilinventoriessurgepastexpectationsimpactingmarketsenti",
+  "f2e86590c6aba80e",
+  "oilpricesclimbdespitecrudeinventorybuild",
+  "af95e227f2ecab3f",
+  "useiacrudeoilinventories33mlnbarrelsinlatestweekfromprevious",
+  "2e4d5858bd2f15db",
+  "ustotalweeklyeiacrudeoilstocksriseby300000barrelsafterprior1",
+  "7fb417487060a34b",
+  "oilpricesriseashormuzattacksoutweighsupplyglutfears"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T17:35:17.987546+02:00",
+ "last_run": "2026-12-02T17:40:21.247980+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1791,6 +1791,10 @@
   {
    "d": "2026-12-02",
    "t": "Crude Oil Inventories Surge Past Expectations, Impacting Market Sentiment - Investing.com"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil prices rise as Hormuz attacks outweigh supply glut fears - ET Chemicals"
   }
  ]
 }
