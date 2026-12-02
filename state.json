@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "a88a94358f61a185",
-  "exxonswindfalloilprofitsrewarditsceoscontrarianbets",
   "3dc2a8db99a2f0ec",
   "oilheadsforfirstmonthlylossinfiveonmiddleeastexports",
   "388d20475a06a01d",
@@ -603,7 +601,9 @@
   "1aa5b01aa4065b80",
   "oilpricesclimbamidstraitofhormuzattackssupplyriskscontinue",
   "6a55c5eae28e8dac",
-  "gaspricesfallbelow350nationwidebutmuchofwnyremainsabove4"
+  "gaspricesfallbelow350nationwidebutmuchofwnyremainsabove4",
+  "5b9a7e51d1fe2653",
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 30
  },
- "last_run": "2026-12-02T06:35:15.399772+02:00",
+ "last_run": "2026-12-02T06:40:19.510072+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
