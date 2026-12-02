@@ -4,14 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "3c6b01d6700d8123",
-  "oilrisesasmideastdisruptionscountersupplyglutconcern",
-  "40146d2666f81284",
-  "howugandawillextract330000tonsannumoflpgfromitscrudeoilproje",
-  "328f73ac7b84e560",
-  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
-  "01eb1be1e40a6d6c",
-  "rbieasesfxcurbsrestoreshalfofoilrefinersdollardemandtomarket",
   "6247e70b02fd10a9",
   "ftse100rises065asminingsharesextendgainsandoilpricesclimbonh",
   "3213b31b31b378ca",
@@ -603,7 +595,15 @@
   "8a448d9d00df7182",
   "rystadwarnsofmassive5millionbpdoilglutin2027",
   "7b31913012b0eb7e",
-  "dailybriefkenyabeginscommercialoilproduction14yearsafterdisc"
+  "dailybriefkenyabeginscommercialoilproduction14yearsafterdisc",
+  "c4c453fb64e41a1b",
+  "gaspricesfallbelow350agallonforfirsttimeinnearly9months",
+  "2d39598c689e1bf5",
+  "kenyastartsfirstoilatextullowfieldsafter15years",
+  "2a1f8b9383f9b130",
+  "wticlimbstotwoweekhighasmiddleeastoilsupplyrisksresurface",
+  "7e7e77192d7c038f",
+  "govtapprovestk15332crcrudeoilimportsfor2027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T14:55:18.018991+02:00",
+ "last_run": "2026-12-02T15:00:43.215723+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
