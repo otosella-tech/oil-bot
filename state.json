@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "d9140179f6e22222",
-  "williransdecliningrialleadtorenewedwar",
   "355d48c55231e9be",
   "opecfacesfractureasiraqconsidersexitoveroilproductionlimits",
   "5b9a7e51d1fe2653",
@@ -603,7 +601,9 @@
   "e5e33e3b16f9dd2b",
   "oilsteadiesafter5rallyastankerattacksthreatengulfcrudeexport",
   "2e5b44e12b35ca3a",
-  "japanenactslawtoaiddiversificationofoilroutesfromstraitofhor"
+  "japanenactslawtoaiddiversificationofoilroutesfromstraitofhor",
+  "2aef62286f199108",
+  "oilshockleavesfederalreservefacinggrowthandinflationdilemma"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 26
  },
- "last_run": "2026-12-02T06:05:15.548862+02:00",
+ "last_run": "2026-12-02T06:10:19.870989+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
