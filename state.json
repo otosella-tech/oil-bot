@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "cd79e0101622902b",
-  "iraqpmmeetskurdistanoilcompanieswithusenvoybarracktodiscussh",
   "5f86ce6ba5d347d7",
   "oilpricesriseover1onmideastdisruptionssupplyglutconcerns",
   "373a0a97d515d959",
@@ -603,7 +601,9 @@
   "db4cc7ef1b51d7c9",
   "eiaforecastsalaskancrudeoilproductiontogrow13in2027",
   "bc62458f7b8b16a7",
-  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption"
+  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
+  "12dd83087035b65f",
+  "oilpricesclimbasiranintensifiesattacksontankers"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 58
+  "count": 60
  },
- "last_run": "2026-12-02T11:20:20.479616+02:00",
+ "last_run": "2026-12-02T11:25:16.469009+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1680,6 +1680,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil Prices Climb as Iran Intensifies Attacks on Tankers - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
