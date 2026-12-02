@@ -1,13 +1,9 @@
 {
  "price_base": {
-  "WTI": 85.86,
+  "WTI": 87.58,
   "Brent": 92.84
  },
  "seen": [
-  "1e9ca1519c3f2716",
-  "iranisnowattackingthefleetoftugboatskeepinghormuzopen",
-  "f5b12ffc5ef212b7",
-  "iraqdeniesconsideringsuspendingopecmembership",
   "4fece0775db9c645",
   "japanandkuwaitwillexpandjointcrudeoilstockpiling",
   "919ff13dc4f73467",
@@ -603,7 +599,11 @@
   "282215177694ba74",
   "kenyatostartgreatriftoilproductionafternearly15yearwait",
   "5297251927666a74",
-  "rubberpricesclimbedasoilroseandtheyenslipped"
+  "rubberpricesclimbedasoilroseandtheyenslipped",
+  "1ec81d00f50378c0",
+  "japankuwaittoexpandjointcrudeoilstockpiling",
+  "aa030c71c7953fd0",
+  "indigosharesaredownnearly4andrisingcrudeoilpricesisnottheonl"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 46
  },
- "last_run": "2026-12-02T09:35:16.952410+02:00",
+ "last_run": "2026-12-02T09:40:19.418974+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
