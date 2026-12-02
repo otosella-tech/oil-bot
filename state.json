@@ -4,8 +4,6 @@
   "Brent": 92.84
  },
  "seen": [
-  "6ee609f8a0d1fe5a",
-  "rubberpricesslipasoilfallsandratebetsrise",
   "75373205726361bf",
   "oilpriceforecastwtiandbrentriskdeeperlossesasexportsrise",
   "46d72dbe9a89b1fb",
@@ -603,7 +601,9 @@
   "c706dc0856e61035",
   "oilsteadiesafterfirstmonthlydropsincejuneassupplyrises",
   "bc3417c58a1d51fb",
-  "oilpricesriseamidstraitofhormuzsupplyconcerns"
+  "oilpricesriseamidstraitofhormuzsupplyconcerns",
+  "e5adb79432a633fa",
+  "japanenactslawtohelpcompaniessecurecrudeoilthroughroutesothe"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-12-02T09:50:20.647323+02:00",
+ "last_run": "2026-12-02T09:55:16.915209+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1660,6 +1660,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
