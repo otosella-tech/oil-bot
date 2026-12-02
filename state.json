@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "c36b34d12a23a6ae",
-  "explainerhowsoaringdieselpriceshaveraisedcostsacrosstheusoil",
   "59fd2cb0a08b78e1",
   "indiaeasesdeepwaterrevenuesharingrulestoattractglobaloilcomp",
   "16cb8d743e149d3e",
@@ -603,7 +601,9 @@
   "7d7e194e6ac88113",
   "brentcrudeoilholdsnear95ashormuzminestrikesoffsetglutworries",
   "f55c95fcb0951ac5",
-  "crudeoiliscaughtbetweenmiddleeasttensionsandweakeningdemandr"
+  "crudeoiliscaughtbetweenmiddleeasttensionsandweakeningdemandr",
+  "9248c9df8065164e",
+  "gulfoilexportsedgedowninnovemberasshipattacksstaynearrecordh"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T15:10:19.452451+02:00",
+ "last_run": "2026-12-02T15:15:21.495388+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1760,6 +1760,10 @@
   {
    "d": "2026-12-02",
    "t": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries - APAC Media"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters"
   }
  ]
 }
