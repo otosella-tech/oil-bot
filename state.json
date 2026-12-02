@@ -4,10 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "dea32e288c793778",
-  "oilrises1asmideastdisruptionscountersupplyglutconcerneuronex",
-  "4acd13c457bf04d6",
-  "xclusivshipbrokersvenezuelasoilrevivalreshapesglobaltankerde",
   "0876f0d366868e96",
   "commentsthedevelopmentsthatshapedoilandgasin2026",
   "a8c4f01ca32377be",
@@ -603,7 +599,11 @@
   "d79d828f2e598a73",
   "indiascentralbankrollsbackspecialdollarsupportforoilrefiners",
   "52496bc4a4d1f65d",
-  "kenyajoinsoilproducingnationsascommercialoutputbegins"
+  "kenyajoinsoilproducingnationsascommercialoutputbegins",
+  "a1b8e465e7151e47",
+  "vitolsayshormuzcrisishasleftalastingriskpremiumonlng",
+  "4fa53273bfe245b9",
+  "hormuzworkaroundskeepmideastoilflowingbutrisksmountdailysaba"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T15:25:18.540961+02:00",
+ "last_run": "2026-12-02T15:30:28.012379+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1764,6 +1764,14 @@
   {
    "d": "2026-12-02",
    "t": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Vitol Says Hormuz Crisis Has Left a Lasting Risk Premium on LNG"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Hormuz workarounds keep Mideast oil flowing, but risks mount | Daily Sabah - Daily Sabah"
   }
  ]
 }
