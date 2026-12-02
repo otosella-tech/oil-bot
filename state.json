@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "efad7e785633d741",
-  "japanallocatesextrastoragecapacityforuaeoilplanstobuy8millio",
   "5a2bbfb94bead769",
   "theoilgluteveryoneexpectedislookingincreasinglyelusive",
   "461e5588ceb2b734",
@@ -603,7 +601,9 @@
   "dd3f10a84ad317d0",
   "grainandlivestockseeriskonrallywithequitieshighercrudeoil",
   "7d838b4ade0a8f06",
-  "attacksontankersrockedtheglobaloilmarketbutpricessurprisedby"
+  "attacksontankersrockedtheglobaloilmarketbutpricessurprisedby",
+  "ddd330da2ea08a7c",
+  "inpexexpandscrudeoildealwithadnocfrom2027"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 22
  },
- "last_run": "2026-12-02T04:55:16.603068+02:00",
+ "last_run": "2026-12-02T05:00:33.943970+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
