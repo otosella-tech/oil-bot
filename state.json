@@ -4,10 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "f4cbb9fe1397f375",
-  "bigoilturnselectricitysuppliertobigtech",
-  "c706dc0856e61035",
-  "oilsteadiesafterfirstmonthlydropsincejuneassupplyrises",
   "7764eeacfa442fc7",
   "aaareportsgeorgiagaspricesslideafterthanksgiving",
   "7d0cb6672cbfacd4",
@@ -603,7 +599,11 @@
   "4ce996d061d94d3c",
   "oilmarketrisksbigbigsurplusin2027rystadwarns",
   "879f8b498d583a63",
-  "crudeoilfuturesextendgainsonreportsofmoreattacksonvesselsins"
+  "crudeoilfuturesextendgainsonreportsofmoreattacksonvesselsins",
+  "c12b07aa34d053da",
+  "legendaryinvestorwarrenbuffettdiesat96",
+  "d8713138fbc5048f",
+  "iranthreatensgulfoilexportsastrumpsayshesnotlookingforadeal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 34
+  "count": 36
  },
- "last_run": "2026-12-02T07:25:15.635725+02:00",
+ "last_run": "2026-12-02T07:30:30.006130+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1644,6 +1644,10 @@
   {
    "d": "2026-12-02",
    "t": "Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz - BusinessLine"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Legendary Investor Warren Buffett Dies at 96"
   }
  ]
 }
