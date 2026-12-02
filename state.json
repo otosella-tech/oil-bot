@@ -4,12 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "87feea0e7821470f",
-  "oilgainsamidsupplydisruptionconcerns",
-  "047d56fd74c1ab7f",
-  "kurdistanoiloutputpmmeetsfirms",
-  "d8288c379dd277fc",
-  "oilpricesclimbasiranintensifiesattacksontankers",
   "cd79e0101622902b",
   "iraqpmmeetskurdistanoilcompanieswithusenvoybarracktodiscussh",
   "5f86ce6ba5d347d7",
@@ -603,7 +597,13 @@
   "2348da4607b008ff",
   "rupeeretreatsbelow93usdonoutflowspartialreturnofoilrefinersd",
   "fbc071d82af7cc7d",
-  "crudeoilusyieldsweighondstreetsensexplunges1270points"
+  "crudeoilusyieldsweighondstreetsensexplunges1270points",
+  "4256d2ff3d5078ed",
+  "oilpricesandustreasuryyieldsriseintandemthismaynotsignalacri",
+  "db4cc7ef1b51d7c9",
+  "eiaforecastsalaskancrudeoilproductiontogrow13in2027",
+  "bc62458f7b8b16a7",
+  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 56
+  "count": 58
  },
- "last_run": "2026-12-02T11:15:23.270284+02:00",
+ "last_run": "2026-12-02T11:20:20.479616+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1676,6 +1676,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil extends gains on Strait of Hormuz attacks, rising supply tempers rally - The Times of India"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
   }
  ]
 }
