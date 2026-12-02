@@ -4,8 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "6cd173a971cbe74c",
-  "crudeoilcarrierorderssurgeforkoreanshipbuilders",
   "2d1a65c44cd9083c",
   "irantargetinghormuztugboatsusedinoilshipping",
   "e1d609edd7559d1f",
@@ -603,7 +601,9 @@
   "8b96f89e5df77694",
   "gulfoilshipmentsslipinnovemberamidpersistentattacksontankers",
   "66fb69b6a42e821c",
-  "eparemoves2000gallonsofoilwatermixfromottawariver"
+  "eparemoves2000gallonsofoilwatermixfromottawariver",
+  "9119b779b8cc3e40",
+  "iranwarenergyshockthreatenstoforceanotherukratehike"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T18:55:17.855813+02:00",
+ "last_run": "2026-12-02T19:00:35.475159+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1811,6 +1811,10 @@
   {
    "d": "2026-12-02",
    "t": "Gulf Oil Shipments Slip in November Amid Persistent Attacks on Tankers - Egypt Oil & Gas"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Iran War Energy Shock Threatens to Force Another UK Rate Hike"
   }
  ]
 }
