@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "c99c76c0d9c018cd",
-  "governmentfinalizesfirstpetroleumpricecapcompensationat1tril",
   "4a914d71ff5fbdd6",
   "iraqrulesoutopecexitdespitedisputeoveroilproductionquotas",
   "026a6ce105509844",
@@ -603,7 +601,9 @@
   "08e37e73d3a8848a",
   "ushousepasseslandmarkenergypermittingreformbill",
   "96a6d2bb5240c4b9",
-  "globalcuesrisingcrudeoilpricesdragsensex852pointslowerniftys"
+  "globalcuesrisingcrudeoilpricesdragsensex852pointslowerniftys",
+  "eb16348516538968",
+  "theusistryingtokeepthestraitofhormuzopenchinaisbenefiting"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T12:20:23.618969+02:00",
+ "last_run": "2026-12-02T12:25:17.462628+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1696,6 +1696,10 @@
   {
    "d": "2026-12-02",
    "t": "EU Forces Boarded Russian Shadow Fleet Oil Tanker in Arabian Sea - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting. - The New York Times"
   }
  ]
 }
