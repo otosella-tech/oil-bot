@@ -4,8 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "bf1be200bcdda2f0",
-  "stockpilingenergysecuritythegulfandasiascomplementarypursuit",
   "60c9d526758fbbde",
   "russianoilgiantrosneftsprofitsoarsonglobalpricerally",
   "3c6b01d6700d8123",
@@ -603,7 +601,9 @@
   "07fb73d4b937cb48",
   "oilpipelinestockstowatchasenbridgeandtcenergyfacefreshdemand",
   "d3a31c2c5bb1899c",
-  "kenyaoil"
+  "kenyaoil",
+  "8a448d9d00df7182",
+  "rystadwarnsofmassive5millionbpdoilglutin2027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T14:45:20.383098+02:00",
+ "last_run": "2026-12-02T14:50:24.602323+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1752,6 +1752,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil Pipeline Stocks To Watch As Enbridge And TC Energy Face Fresh Demand Tests - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027 - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
