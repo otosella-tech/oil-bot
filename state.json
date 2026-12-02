@@ -4,10 +4,6 @@
   "Brent": 92.84
  },
  "seen": [
-  "251117a76d8a6b97",
-  "roiasiaseabornecrudeoilimportshitrecordhighbutfuelremainstig",
-  "c8d80fc43acb30aa",
-  "commentaryasiaseabornecrudeoilimportshitrecordhighbutfuelrem",
   "8917bc4b432e7c52",
   "uscrudeoilendswithlargestmonthlylosssincemarch2020usonysearc",
   "f70ce0d52a174f6d",
@@ -603,7 +599,11 @@
   "3bcbfbc7fe4b4748",
   "iraqisecurityforcesannouncecontinuedcrackdownonoilsmugglinga",
   "fc58f9f58dfcdc57",
-  "palmoilrisesaschineseandindianbuyingboostsentiment"
+  "palmoilrisesaschineseandindianbuyingboostsentiment",
+  "5527bf331303fb7d",
+  "oilpricesclimbasiranintensifiesthreatstogulfoilexports",
+  "e16fae5027537816",
+  "waterhasbecomeasimportantasoilinaiboomveoliaceosays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 42
+  "count": 44
  },
- "last_run": "2026-12-02T08:25:18.215003+02:00",
+ "last_run": "2026-12-02T08:30:27.078659+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1648,6 +1648,10 @@
   {
    "d": "2026-12-02",
    "t": "Legendary Investor Warren Buffett Dies at 96"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports"
   }
  ]
 }
