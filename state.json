@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "e866ea50d61e329d",
-  "oilsettlesmixedastradersassessopecdecisionsupplyoutlook",
   "eeba32d997647d8c",
   "azerbaijansoildeclineischangingeuropesfavouritebarrel",
   "d19660d0b7cbc9e2",
@@ -603,7 +601,9 @@
   "5a2bbfb94bead769",
   "theoilgluteveryoneexpectedislookingincreasinglyelusive",
   "75d67231edb0ed16",
-  "palmoilclimbsascrudeoilstrengthrenewsbiodieseldemand"
+  "palmoilclimbsascrudeoilstrengthrenewsbiodieseldemand",
+  "fe4dd183f03cf7b8",
+  "smallbusinessesarepayingmoreforoilrelatedcosts"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 22
  },
- "last_run": "2026-12-02T05:30:25.050210+02:00",
+ "last_run": "2026-12-02T05:35:15.310366+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
