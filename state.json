@@ -4,10 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "2a06782417fa274b",
-  "iraqseeksoilmajorsoutputboost",
-  "114387169312aedd",
-  "oilmarketshavebecomedangerouslycomfortablewithtankerattacks",
   "10448728f6021a9a",
   "dollarclimbsafterdataasoilpricesjump",
   "3c4b9ca8211d65df",
@@ -603,7 +599,11 @@
   "5b3bff2901644f40",
   "oilpricesclimbasgulfshippingrisksescalate",
   "4b3dc2cb98c40d74",
-  "colombiaamendsregulationtostreamlinelicensingforoilminingand"
+  "colombiaamendsregulationtostreamlinelicensingforoilminingand",
+  "3af9f344e2b541b8",
+  "whygovernmentsarewalkingbacknuclearpowerphaseouts",
+  "4ebd68e27fd29de9",
+  "usemergencyoilstockpileplungestolowsnotseensince1982"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T19:55:21.505322+02:00",
+ "last_run": "2026-12-02T20:00:33.434214+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1815,6 +1815,10 @@
   {
    "d": "2026-12-02",
    "t": "Iran War Energy Shock Threatens to Force Another UK Rate Hike"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "US emergency oil stockpile plunges to lows not seen since 1982 - CNN"
   }
  ]
 }
