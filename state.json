@@ -4,10 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "daa5dc78776b8613",
-  "oilrisesover4asdemandreboundsmiddleeastsupplydisruptedeurone",
-  "0e7b6c795b96c876",
-  "oilupnearly5onsupplyconcernsamidrisingregionaltension",
   "69e746b5ec284cc2",
   "currentpriceofoilasofnovember242026",
   "3485060f8c975965",
@@ -603,7 +599,11 @@
   "6397dc52e98d2e29",
   "risingenergydemandsupportsenbridges2027outlook",
   "5273857a1173261c",
-  "uscrudeoilstockpilesroseforafourthstraightweekbeatingforecas"
+  "uscrudeoilstockpilesroseforafourthstraightweekbeatingforecas",
+  "7f4e84695aa307a1",
+  "uscongresspassessweepingbipartisanpermittingreformlegislatio",
+  "a0636617d808da7a",
+  "bpawardedlicenseoffshorevenezuela"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T22:30:26.253604+02:00",
+ "last_run": "2026-12-02T22:35:17.300487+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1843,6 +1843,10 @@
   {
    "d": "2026-12-02",
    "t": "Oil News: Crude Oil Rally Tested as Tanker Attacks Meet Rising US Inventories - FXEmpire"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "bp awarded license offshore Venezuela - Oil & Gas Journal"
   }
  ]
 }
