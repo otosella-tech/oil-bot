@@ -4,12 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "fafbc96015397f42",
-  "dieselpowerhouserussiarampsupimportsafterdronestrikes",
-  "5d7821832b5b0a16",
-  "crudeoilrisessharplyismmanufacturingpmitopsestimates",
-  "aa8eda30d5e7f0ba",
-  "oilpriceforecastbrentjumps3asmiddleeastsupplyrisksreturn",
   "d463f7f6dd2c8dab",
   "iraqdeniesintentiontosuspendopecmembership",
   "7173dc2d02cb72bd",
@@ -603,7 +597,13 @@
   "073442ec80818a7a",
   "currentpriceofoilasofdec12026",
   "785dad90064fb423",
-  "newcanadianpipelinewouldexportlngfromthebeaufortsea"
+  "newcanadianpipelinewouldexportlngfromthebeaufortsea",
+  "b76eaf2214971aa2",
+  "usemergencyoilreservesfalltolowestlevelsince1982",
+  "8504eb476f9d8d22",
+  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
+  "a9ff28fbb1e6a0e8",
+  "palmoilpricesriseover3amidstrongercrudeoilpricesandaweakerri"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T21:00:35.162529+02:00",
+ "last_run": "2026-12-02T21:05:18.407537+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1835,6 +1835,10 @@
   {
    "d": "2026-12-02",
    "t": "New Canadian Pipeline Would Export LNG from the Beaufort Sea"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Crude Oil Prices Surge on Concerns Over Global Supply Disruptions - Yahoo Finance"
   }
  ]
 }
