@@ -1,15 +1,9 @@
 {
  "price_base": {
   "WTI": 87.58,
-  "Brent": 96.03
+  "Brent": 92.86
  },
  "seen": [
-  "34acaf1779e3ce8f",
-  "indianasgastaxespoisedtoresumesaturdayat625centsagallon",
-  "d315805aee801f1a",
-  "therecoveryinoilpricescoupledwithapullbackintheusdollarhasst",
-  "4c25c49b1153c268",
-  "oilrisesaftersteepnovemberdeclinewithfocusonsupplyandopecmar",
   "dcdc90b54b6fdfb4",
   "viewopecsfoundersarerunningoutofreasonstostay",
   "308afdc66d1ebea3",
@@ -603,7 +597,13 @@
   "3d2ad7bbe2ab9468",
   "stocksmixedasdollarholdsgainsonhawkishfedbets",
   "f7786b1a5d67c598",
-  "kenyajoinscommercialoilproducingnations14yearsaftercrudedisc"
+  "kenyajoinscommercialoilproducingnations14yearsaftercrudedisc",
+  "cbc47410004fd8ec",
+  "goldedgeshigheraheadofusadpemploymentdata",
+  "7c4eaf1b7b2b566b",
+  "chinamerchantsportdropsbraziloilterminaldealinsecondoverseas",
+  "da75f6a72297c0d6",
+  "dukeofoilmunster"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T15:40:19.937815+02:00",
+ "last_run": "2026-12-02T15:45:19.898652+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
