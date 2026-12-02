@@ -4,8 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "ed0581f3c81d6510",
-  "oilrisesnearly3asmideastdisruptionscountersupplyglutconcern",
   "54fae57c6fdeb0f2",
   "dangoteoilrefineryseekingratingforits10yearbondceosays",
   "eb7721d800dfdeb2",
@@ -603,7 +601,9 @@
   "7fb417487060a34b",
   "oilpricesriseashormuzattacksoutweighsupplyglutfears",
   "c26875815ce7d5c6",
-  "saudicrudediscountsputpressureonrussianoilsalestoindia"
+  "saudicrudediscountsputpressureonrussianoilsalestoindia",
+  "0f54ecdb2696c989",
+  "ustotalcrudeoilstocksriseinweekendednov27"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T17:50:21.109264+02:00",
+ "last_run": "2026-12-02T17:55:17.180109+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
