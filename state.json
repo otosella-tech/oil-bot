@@ -4,14 +4,6 @@
   "Brent": 96.03
  },
  "seen": [
-  "6247e70b02fd10a9",
-  "ftse100rises065asminingsharesextendgainsandoilpricesclimbonh",
-  "3213b31b31b378ca",
-  "japansinpexexpandscrudeoilsupplyagreementwithadnoc",
-  "f55c95fcb0951ac5",
-  "crudeoiliscaughtbetweenmiddleeasttensionsandweakeningdemandr",
-  "8ed345df9cd6a842",
-  "effectsofpurslaneseedoilongrowthlipidsfattyacidsandlipidmeta",
   "f4a553f3fab0af52",
   "indiascentralbankrollsbackspecialdollarsupportforoilrefiners",
   "c36b34d12a23a6ae",
@@ -603,7 +595,15 @@
   "2a1f8b9383f9b130",
   "wticlimbstotwoweekhighasmiddleeastoilsupplyrisksresurface",
   "7e7e77192d7c038f",
-  "govtapprovestk15332crcrudeoilimportsfor2027"
+  "govtapprovestk15332crcrudeoilimportsfor2027",
+  "328f73ac7b84e560",
+  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
+  "6e773e40ddf788d5",
+  "chinaposupplyremainsampleinlatenovember2026asrisingpropylene",
+  "01eb1be1e40a6d6c",
+  "rbieasesfxcurbsrestoreshalfofoilrefinersdollardemandtomarket",
+  "7d7e194e6ac88113",
+  "brentcrudeoilholdsnear95ashormuzminestrikesoffsetglutworries"
  ],
  "releases_done": {},
  "last_digest": "2026-12-02",
@@ -615,7 +615,7 @@
   "date": "2026-12-02",
   "count": 60
  },
- "last_run": "2026-12-02T15:00:43.215723+02:00",
+ "last_run": "2026-12-02T15:05:21.687064+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1756,6 +1756,10 @@
   {
    "d": "2026-12-02",
    "t": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027 - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries - APAC Media"
   }
  ]
 }
