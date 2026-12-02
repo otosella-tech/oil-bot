@@ -4,8 +4,6 @@
   "Brent": 90.89
  },
  "seen": [
-  "e6f0699609df8e43",
-  "nigeriangrowthpicksupinthirdquarteraidedbyoil",
   "fa26dc1f78b3a8f0",
   "currentpriceofoilasofnov232026",
   "2e3bd74b697d1ae6",
@@ -603,7 +601,9 @@
   "b7a63fb7f41eccbe",
   "thecommoditiesfeedoilmarketralliesamidpersiangulfattacks",
   "a49dd9999dde28a6",
-  "oilpricesriseamidmiddleeasttensionswsj"
+  "oilpricesriseamidmiddleeasttensionswsj",
+  "c0ea3056135adc2d",
+  "oilpricesextendgainsonshippingattacksinstraitofhormuz"
  ],
  "releases_done": {
   "2026-12-01|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-02",
-  "count": 18
+  "count": 20
  },
- "last_run": "2026-12-02T04:25:15.358894+02:00",
+ "last_run": "2026-12-02T04:30:23.949688+02:00",
  "sent_stories": [
   {
    "d": "2026-11-29",
@@ -1615,6 +1615,10 @@
   {
    "d": "2026-12-02",
    "t": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz - Reuters"
   }
  ]
 }
