@@ -4,8 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "537c5813a94fbd17",
   "niftyfacesgapdownstartascrudeoilpricesandusyieldsrise",
   "cc7f990cf3a56d2b",
@@ -603,7 +601,9 @@
   "22bd93a1970aa419",
   "saudiarabiasnonoileconomyshowssignsofstrain",
   "912d356415d03db2",
-  "exxonmobilinspectsvenezuelanoilprojectaheadofpotentialreturn"
+  "exxonmobilinspectsvenezuelanoilprojectaheadofpotentialreturn",
+  "2bd154fb12d69e51",
+  "tankerattacksinthestraitofhormuzleadtodeclineinmiddleeastcru"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-03",
-  "count": 58
+  "count": 60
  },
- "last_run": "2026-12-03T11:45:20.115076+02:00",
+ "last_run": "2026-12-03T11:50:25.864221+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1744,6 +1744,10 @@
   {
    "d": "2026-12-03",
    "t": "Saudi Arabia's Non-Oil Economy Shows Signs of Strain - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Tanker attacks in the Strait of Hormuz lead to decline in Middle East crude oil exports - Moomoo"
   }
  ]
 }
