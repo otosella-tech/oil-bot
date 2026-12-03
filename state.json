@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "51e66e9d29c9616f",
-  "kenyabeginscrudeoilexportsafter14yeardelay",
-  "0e5f8c9fc4d6a5e6",
-  "kenyabeginscommercialcrudeoilproductionafternearlya15yearwai",
   "f91999ee4f73c52a",
   "kenyastartsgreatriftoilproductionafternearly15yearwait",
   "3ea80f1e6d9dc99b",
@@ -603,7 +599,11 @@
   "4e5930123585991b",
   "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline",
   "6387883d18315131",
-  "ukrainiandroneshitoilrefineryinrussiasnizhnekamsk"
+  "ukrainiandroneshitoilrefineryinrussiasnizhnekamsk",
+  "a44e840717c6059b",
+  "eusanctionsandukrainianstrikesputrussiaslngtradeatrisk",
+  "d33a3bb5237dd864",
+  "blmannouncesfebruary2027saleofoilgasleasesinnewmexicoandokla"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-03",
   "count": 60
  },
- "last_run": "2026-12-03T16:55:17.844315+02:00",
+ "last_run": "2026-12-03T17:00:35.820463+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1800,6 +1800,10 @@
   {
    "d": "2026-12-03",
    "t": "Ukrainian drones hit oil refinery in Russia's Nizhnekamsk - Ukrinform"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "EU Sanctions and Ukrainian Strikes Put Russia’s LNG Trade at Risk"
   }
  ]
 }
