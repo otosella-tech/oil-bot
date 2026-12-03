@@ -4,10 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "b14aaaf9b9a80351",
-  "usequityindexesriseascommunicationservicestechnologyboostait",
-  "494522ad63aa28fb",
-  "usgaspricesslipbelow350agallonasoilretreatsandwinterdemandco",
   "2c33bd0f438acbc0",
   "contentsofa1953sfshipwreckarewashinguponthecaliforniacoast",
   "2e58f0e1beb1d5ca",
@@ -603,7 +599,11 @@
   "abada82d289f23b0",
   "commoditycornercrudeoilrisesforthirddayonusirantensionsgoldg",
   "786d8cfe252afe25",
-  "changeisgonnacomeepsclingtotight2026investmentpathguidetomor"
+  "changeisgonnacomeepsclingtotight2026investmentpathguidetomor",
+  "bc182953b2762275",
+  "oilrisesforathirddayasgulfshippingattacksincreasesupplyworri",
+  "58166235a2af2ad4",
+  "exclusiveiraqdeniesintentiontosuspendopecmembershipdisputewi"
  ],
  "releases_done": {
   "2026-12-02|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-03",
-  "count": 23
+  "count": 25
  },
- "last_run": "2026-12-03T04:15:18.709845+02:00",
+ "last_run": "2026-12-03T04:20:20.650321+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1679,6 +1679,14 @@
   {
    "d": "2026-12-03",
    "t": "Oil is still flowing out of the Middle East despite the Iran war. The workarounds aren’t sustainable - Fast Company"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters"
   }
  ]
 }
