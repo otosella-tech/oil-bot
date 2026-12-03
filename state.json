@@ -4,8 +4,6 @@
   "Brent": 92.86
  },
  "seen": [
-  "ba6617d5f9f6f7a9",
-  "wticrudeoilstabilizesasbuyersprepareforanotherupsideattempt",
   "5a2bbfb94bead769",
   "theoilgluteveryoneexpectedislookingincreasinglyelusive",
   "75d67231edb0ed16",
@@ -603,7 +601,9 @@
   "032e23969d51140f",
   "iranianoilistricklingthroughtheusblockadeofhormuz",
   "dd3f10a84ad317d0",
-  "grainandlivestockseeriskonrallywithequitieshighercrudeoil"
+  "grainandlivestockseeriskonrallywithequitieshighercrudeoil",
+  "55f89654ff820a9f",
+  "brentcruderisestoaboutaed350abarrelasattacksonhormuzshipping"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-03",
-  "count": 50
+  "count": 52
  },
- "last_run": "2026-12-03T10:45:19.081247+02:00",
+ "last_run": "2026-12-03T10:50:30.078897+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1728,6 +1728,10 @@
   {
    "d": "2026-12-03",
    "t": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Brent crude rises to about AED 350 a barrel as attacks on Hormuz shipping mount and Iran threatens energy sites - Oil & Gas Middle East"
   }
  ]
 }
