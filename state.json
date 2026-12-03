@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "879f8b498d583a63",
-  "crudeoilfuturesextendgainsonreportsofmoreattacksonvesselsins",
-  "c12b07aa34d053da",
-  "legendaryinvestorwarrenbuffettdiesat96",
   "d8713138fbc5048f",
   "iranthreatensgulfoilexportsastrumpsayshesnotlookingforadeal",
   "541a4bf0fa3321c3",
@@ -603,7 +599,11 @@
   "5f17cb878e3197db",
   "oilfuturescrudeoffearlymonthhighsmideasttensionseyed",
   "940e6e409cc4894a",
-  "opecriskscouldweakenoilpricefloor"
+  "opecriskscouldweakenoilpricefloor",
+  "115add7ed5348f65",
+  "russiasoilandgasrevenuejumps45innovemberasiranwarliftsprices",
+  "47835bd6316c3532",
+  "theshockingrealityofglobalcommercialcrudeinventories"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-03",
   "count": 60
  },
- "last_run": "2026-12-03T12:50:20.254425+02:00",
+ "last_run": "2026-12-03T12:55:15.531510+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1752,6 +1752,10 @@
   {
    "d": "2026-12-03",
    "t": "Singapore Shares Surge Nearly 1% as Oil Climbs - Yahoo Finance Singapore"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Russia's Oil and Gas Revenue Jumps 45% in November as Iran War Lifts Prices - ASHARQ AL-AWSAT English"
   }
  ]
 }
