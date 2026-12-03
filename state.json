@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "7d7e194e6ac88113",
-  "brentcrudeoilholdsnear95ashormuzminestrikesoffsetglutworries",
-  "f55c95fcb0951ac5",
-  "crudeoiliscaughtbetweenmiddleeasttensionsandweakeningdemandr",
   "9248c9df8065164e",
   "gulfoilexportsedgedowninnovemberasshipattacksstaynearrecordh",
   "d79d828f2e598a73",
@@ -603,7 +599,11 @@
   "bceaab7736d7fef0",
   "brentoilforecastiraqeyesopecexitisthe2027supplyglutpricedin",
   "cd78dd2069793748",
-  "rankedtheworldslargeststrategicoilreserves"
+  "rankedtheworldslargeststrategicoilreserves",
+  "74315944505921b9",
+  "oilfallsnearly2asmarketweighsmountingsupplyandgulftankeratta",
+  "495d362a42a2e355",
+  "naturalgaswtioilbrentoilforecastsoilretreatsastraderstakepro"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-03",
   "count": 60
  },
- "last_run": "2026-12-03T21:15:19.347214+02:00",
+ "last_run": "2026-12-03T21:20:23.458048+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1840,6 +1840,10 @@
   {
    "d": "2026-12-03",
    "t": "ExxonMobil evaluates Venezuelan oil project with Russian ownership ties - Oil & Gas 360"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks - The Globe and Mail"
   }
  ]
 }
