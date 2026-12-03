@@ -4,12 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "4256d2ff3d5078ed",
-  "oilpricesandustreasuryyieldsriseintandemthismaynotsignalacri",
-  "db4cc7ef1b51d7c9",
-  "eiaforecastsalaskancrudeoilproductiontogrow13in2027",
-  "bc62458f7b8b16a7",
-  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
   "12dd83087035b65f",
   "oilpricesclimbasiranintensifiesattacksontankers",
   "61f014459352ce75",
@@ -603,7 +597,13 @@
   "ac4bfc496a2d2ba6",
   "forecastupdateforcrudeoil03122026",
   "fa209e6d951a443e",
-  "venezuelasorinocobeltdrawsenigeoparkandcontinentalresources"
+  "venezuelasorinocobeltdrawsenigeoparkandcontinentalresources",
+  "c28a48fca1bc6056",
+  "oilpriceseaseastradersassessfightingoverhormuz",
+  "4204f01842392cd6",
+  "dearthofnewoilfieldskeepsbrazilsselfsufficiencyconcernsalive",
+  "995f836ee911da36",
+  "oilisstillflowingfromthemideastbutthesituationisfragileandvu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-03",
   "count": 60
  },
- "last_run": "2026-12-03T16:10:26.706660+02:00",
+ "last_run": "2026-12-03T16:15:20.773358+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1784,6 +1784,10 @@
   {
    "d": "2026-12-03",
    "t": "Ukraine strikes major Russian oil refinery in Tatarstan, General Staff says - The Kyiv Independent"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Oil prices ease as traders assess fighting over Hormuz - Transport Topics"
   }
  ]
 }
