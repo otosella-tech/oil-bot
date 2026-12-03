@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "36f3f8f8783c4512",
-  "crudeoilpricetodayinindiamcxcrudegainsnearly1asbrentrisesabo",
-  "0b1df4730798dced",
-  "naturalgasandoilforecastbrenteyes9651ashormuzminesliftoil",
   "3bcbfbc7fe4b4748",
   "iraqisecurityforcesannouncecontinuedcrackdownonoilsmugglinga",
   "fc58f9f58dfcdc57",
@@ -603,7 +599,11 @@
   "6c9ae0fc5915123b",
   "oilpriceforecast2027howfarcouldbrentcrudefall",
   "8586a4b69c8cae86",
-  "crudeoilpullsbackbutremainssupportedasusiranfightinginthestr"
+  "crudeoilpullsbackbutremainssupportedasusiranfightinginthestr",
+  "7e920f5e867294d9",
+  "oilpricesdeclineasrisingusinventoriesoffsetmiddleeastsupplyc",
+  "cc53daac74dd6b4b",
+  "generalstaffconfirmedthestrikeontherussianoilrefininggiantta"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-03",
   "count": 60
  },
- "last_run": "2026-12-03T13:25:16.510553+02:00",
+ "last_run": "2026-12-03T13:30:25.236583+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1760,6 +1760,10 @@
   {
    "d": "2026-12-03",
    "t": "Crude oil pulls back but remains supported as US-Iran fighting in the Strait of Hormuz intensifies - investingLive"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "General Staff confirmed the strike on the Russian oil-refining giant \"Taneco\" more than 1,000 km away - Українські Національні Новини (УНН)"
   }
  ]
 }
