@@ -4,12 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "dbe49e2bc92d1d09",
-  "currentpriceofoilasofdec22026",
-  "fc5990c5e4758158",
-  "iranisbeatingtheusblockadewithtruckslpgandshipswaps",
-  "69cef18db57939e2",
-  "inpexagreeswithadnoctoexpandcrudeoilofftakefrom2027",
   "10c26ab081836ec1",
   "kenyastartscommercialoilproductioninbidtodiversifyexports",
   "07fb73d4b937cb48",
@@ -603,7 +597,13 @@
   "e91165766ca32e52",
   "crudeoilpricestodaybrentnears96ashormuztensionstriggerfreshr",
   "e5adb79432a633fa",
-  "japanenactslawtohelpcompaniessecurecrudeoilthroughroutesothe"
+  "japanenactslawtohelpcompaniessecurecrudeoilthroughroutesothe",
+  "887c9e6bb74d158b",
+  "energyindustryfacesacostlyencryptionresetafternsasaiwarning",
+  "83d4551bc7ea9fac",
+  "saudiarabiabattlesforitseconomyashouthishitoilandfinancialta",
+  "0a733b325497ecb0",
+  "americasoilcushionisbackto1982levelsasgulfshippingattackscli"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-03",
   "count": 60
  },
- "last_run": "2026-12-03T19:55:15.767051+02:00",
+ "last_run": "2026-12-03T20:00:34.510586+02:00",
  "sent_stories": [
   {
    "d": "2026-11-30",
@@ -1824,6 +1824,14 @@
   {
    "d": "2026-12-03",
    "t": "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Energy Industry Faces a Costly Encryption Reset After NSA's AI Warning"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets - The New York Times"
   }
  ]
 }
