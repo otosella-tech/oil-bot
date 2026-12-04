@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "1f9f231a7fac6527",
-  "theindypodcastpresentsfieldnotesepisode4fromspillstosableall",
   "ae14212bbd80bcde",
   "kenyalaunchesoilproductionafternearly15yearsofwaiting",
   "9b68e963766953d3",
@@ -603,7 +601,9 @@
   "6c2c059ba4ee3667",
   "cloggedandconsideredbrokenasimplefilterturnedouttobeoneofthe",
   "52bcaa5efe7b8bbe",
-  "crudemarketsignoreattacksfocusonsurplus"
+  "crudemarketsignoreattacksfocusonsurplus",
+  "99d0ade6667e951a",
+  "whythecrudeoilselloffcameasspeculativemoneyleftpositions"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-05T01:20:19.248703+02:00",
+ "last_run": "2026-12-05T01:25:15.140577+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
