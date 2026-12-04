@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "940e6e409cc4894a",
-  "opecriskscouldweakenoilpricefloor",
   "115add7ed5348f65",
   "russiasoilandgasrevenuejumps45innovemberasiranwarliftsprices",
   "47835bd6316c3532",
@@ -603,7 +601,9 @@
   "92f56a7377572a97",
   "usstrikessecondiranianseadronetryingtolayminesinstraitofhorm",
   "a6ffa92e27f0c194",
-  "cushingsoilinventoryslippedagainwhileusroseinpastweek"
+  "cushingsoilinventoryslippedagainwhileusroseinpastweek",
+  "a43c2af816ab65c1",
+  "brazilstradesurplusrises33ashigheroilpricesboostexports"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T20:50:20.230285+02:00",
+ "last_run": "2026-12-04T20:55:16.703819+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
