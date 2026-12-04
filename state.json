@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "8b33d9404a75f056",
-  "currentpriceofoilasofdecember32026",
   "fc0b34d712ee5f07",
   "crudeoilpriceforecastfourstraightinventorybuildschallengebul",
   "ad5f39c42110d1bf",
@@ -603,7 +601,9 @@
   "b8e22ff9aa21eda9",
   "exxoninspectedkeyvenezuelaoilprojectwherechinahasstakesource",
   "36cca3e0d85e5c91",
-  "iraqmakesfirstoildiscoveryinnajafestimates34bbbl"
+  "iraqmakesfirstoildiscoveryinnajafestimates34bbbl",
+  "00eea2ba9691b8e1",
+  "oilpostsbacktobacklossesonabundantsupplyoutlook"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T23:40:18.900310+02:00",
+ "last_run": "2026-12-04T23:45:23.862167+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
