@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "5ff38fdcc197e21e",
-  "middleeasttensionspushbrentcrudenear95wtinears87amidtankerat",
   "ff3deb7d219b95df",
   "venezuelasoppositionvowstoattract200billionenergyinvestment",
   "808c73b3cc5471af",
@@ -603,7 +601,9 @@
   "0264d8bbc476bd9b",
   "estoniawarnsrussiariskslosingbalticseaaccessinwartime",
   "2f288e054a84fe10",
-  "opecchiefwarnsgroupscriticsagainstseekingitsdemise"
+  "opecchiefwarnsgroupscriticsagainstseekingitsdemise",
+  "ce774e723634c690",
+  "russiarampsuparcticlngshipmentstoasiaaheadofeuban"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-12-04T13:55:16.135546+02:00",
+ "last_run": "2026-12-04T14:00:33.838754+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1444,6 +1444,10 @@
   {
    "d": "2026-12-04",
    "t": "OPEC Chief Warns Group’s Critics Against Seeking Its Demise - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Russia Ramps Up Arctic LNG Shipments to Asia Ahead of EU Ban"
   }
  ]
 }
