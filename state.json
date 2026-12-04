@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "7885bc10fa85fc4e",
-  "epainvestigatingottawarivermysterysheen",
   "863125daf91e17c2",
   "grainsextendrallywithoiladdwarexportpremium",
   "b199ad0ff6a13f82",
@@ -603,7 +601,9 @@
   "b8275d17d755fbc2",
   "oilfallsasmarketweighsmountingsupplyandgulftankerattacks",
   "6d5635e24108c3e2",
-  "crudeoilpricetodaybrentfuturesfallasusproductionincreases"
+  "crudeoilpricetodaybrentfuturesfallasusproductionincreases",
+  "363486f3a73ead36",
+  "oilextendsrallyasmountingattacksongulfshippingraisesupplycon"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 18
+  "count": 20
  },
- "last_run": "2026-12-04T06:40:19.990425+02:00",
+ "last_run": "2026-12-04T06:45:18.998249+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1396,6 +1396,10 @@
   {
    "d": "2026-12-04",
    "t": "Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters"
   }
  ]
 }
