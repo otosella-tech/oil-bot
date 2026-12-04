@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "b199ad0ff6a13f82",
-  "concernsoversupplydisruptionsboostcrudeoilprices",
   "c6d2e96fb62fb013",
   "uscrudeoilinventoriesrisemorethanexpectedup328millionbarrels",
   "8b96f89e5df77694",
@@ -603,7 +601,9 @@
   "363486f3a73ead36",
   "oilextendsrallyasmountingattacksongulfshippingraisesupplycon",
   "f8b02a5c0eaa769b",
-  "oilextendsdeclineasrisingussupplyoffsetsmiddleeastdisruption"
+  "oilextendsdeclineasrisingussupplyoffsetsmiddleeastdisruption",
+  "863125daf91e17c2",
+  "grainsextendrallywithoiladdwarexportpremium"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 20
  },
- "last_run": "2026-12-04T06:50:20.677793+02:00",
+ "last_run": "2026-12-04T06:55:15.853459+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
