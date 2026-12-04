@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "39c1317572ff0671",
-  "oilandgasexposureisnottheonlyhormuztradeinetfs",
   "cfe716dd0894c550",
   "opinionalaskaoilworthmorefornowdontgetusedtoit",
   "dd212e1030f7adde",
@@ -603,7 +601,9 @@
   "81c8f5f85b86fe65",
   "riskoffsentimentandglobalglutfearspressurecrudeoilprices",
   "fc7b7b291c5eb236",
-  "oildrillingincanadadrivesincreaseinnorthamericanrigcount"
+  "oildrillingincanadadrivesincreaseinnorthamericanrigcount",
+  "64abbff44120bd6c",
+  "iransrevolutionaryguardsaysoiltankerexplodeseastofstraitofho"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T22:50:26.325078+02:00",
+ "last_run": "2026-12-04T22:55:16.389773+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1553,6 +1553,10 @@
   {
    "d": "2026-12-04",
    "t": "China’s Floating Hoard of Iranian Oil Cargoes Comes to an End - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
