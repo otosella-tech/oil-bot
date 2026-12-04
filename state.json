@@ -4,10 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "03c9a9b726f575c3",
-  "oilnewscrudeoilrallytestedastankerattacksmeetrisingusinvento",
-  "33798472f4c63e58",
-  "gulfoilexportsslipamidescalatingshippingrisks",
   "78ffe2206d4c015b",
   "eiauscrudeoilinventoriesup33millionbbl",
   "0f94fdbf3f302a16",
@@ -603,7 +599,11 @@
   "b1c46935071afd11",
   "oilslipsasusstockpilebuildoffsetsgulfshippingattacksbrenthol",
   "9555f9e4e1de09d4",
-  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions"
+  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
+  "d34686d3dc9e05ac",
+  "indiasgasolinebenchmarkfalls28butpainatthepumppersists",
+  "c13c5b4c4874e334",
+  "iraqannouncesoildiscoverynearsaudiborderwithupto4billionbarr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 34
+  "count": 36
  },
- "last_run": "2026-12-04T10:55:16.543753+02:00",
+ "last_run": "2026-12-04T11:00:31.318336+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1416,6 +1416,10 @@
   {
    "d": "2026-12-04",
    "t": "Oil Falls 20% From Peak In The Middle Of The Hormuz War - houseofsaud.com"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Iraq announces oil discovery near Saudi border with up to 4 billion barrels in estimated reserves - Middle East Monitor"
   }
  ]
 }
