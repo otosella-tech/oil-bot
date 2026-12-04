@@ -4,12 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "115add7ed5348f65",
-  "russiasoilandgasrevenuejumps45innovemberasiranwarliftsprices",
-  "47835bd6316c3532",
-  "theshockingrealityofglobalcommercialcrudeinventories",
-  "d2d8e07f5321a391",
-  "francetoannounceeightnewnuclearreactorsinmajoratomicpowerpus",
   "36659b59f3021be0",
   "oilnewscrudeoilsellerspressasusstockbuildtestsgulfriskpremiu",
   "656fe6a8ba162823",
@@ -603,7 +597,13 @@
   "a6ffa92e27f0c194",
   "cushingsoilinventoryslippedagainwhileusroseinpastweek",
   "a43c2af816ab65c1",
-  "brazilstradesurplusrises33ashigheroilpricesboostexports"
+  "brazilstradesurplusrises33ashigheroilpricesboostexports",
+  "7c80738c26990c26",
+  "oilfallsafterusemploymentdeclinescrudeinventoriesbuildeurone",
+  "5f6a25d4fcbb605f",
+  "naturalgaswtioilbrentoilforecastsoilretreatsastradersclosepo",
+  "620f059091c3b14d",
+  "mapping150shipattacksinstraitofhormuzandbeyondamidiranuswar"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T21:00:31.055033+02:00",
+ "last_run": "2026-12-04T21:05:16.685459+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1539,6 +1539,10 @@
   {
    "d": "2026-12-04",
    "t": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - KATV"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera"
   }
  ]
 }
