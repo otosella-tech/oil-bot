@@ -4,10 +4,6 @@
   "Brent": 87.98
  },
  "seen": [
-  "6371315bb12a71b3",
-  "chinasoildemandtofallto290mtonnesby2060cnpcreport",
-  "0d2c244ed7578112",
-  "epanamestartaassourceofottawariveroilspill",
   "4b411b629debd371",
   "oilpricesup021226",
   "d6d105e3c1dc4ad0",
@@ -603,7 +599,11 @@
   "ed34068ced4e7771",
   "oilsandsinvestorralliesshareholdersagainststrathconadeal",
   "03091f39627c8167",
-  "iranclaimsthreemoretankershitminesinhormuz"
+  "iranclaimsthreemoretankershitminesinhormuz",
+  "d1bd60e221589bfd",
+  "briansullivanwhyoilcouldfallto60abarrelnextyear",
+  "b9bcdfab95ce008b",
+  "widerrussianuralsdiscountsfailtostemindiassaudioilbuying"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T17:15:20.107041+02:00",
+ "last_run": "2026-12-04T17:20:19.927384+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1492,6 +1492,10 @@
   {
    "d": "2026-12-04",
    "t": "Iran Claims Three More Tankers Hit Mines in Hormuz"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Wider Russian Urals discounts fail to stem India's Saudi oil buying - Reuters"
   }
  ]
 }
