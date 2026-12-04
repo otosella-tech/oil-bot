@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "f35f8e556915504f",
-  "oilfuturescrudeoffearlymonthhighsmideastoilflowseyed",
   "03b84a816b7f9656",
   "oilpricesretreatasrisinguscrudeinventoriesandrecordproductio",
   "c412a7830ae76433",
@@ -603,7 +601,9 @@
   "255f50541e36363e",
   "kpcprojectssh93billionrevenuefromcrudeoildeal",
   "8586a4b69c8cae86",
-  "crudeoilpullsbackbutremainssupportedasusiranfightinginthestr"
+  "crudeoilpullsbackbutremainssupportedasusiranfightinginthestr",
+  "da36ee4b68bfbfcb",
+  "januarywticrudeoilcontractclosesdown121or14settlesat8315perb"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T21:35:15.803129+02:00",
+ "last_run": "2026-12-04T21:40:19.202611+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
