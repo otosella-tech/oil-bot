@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "f2a9c5c89a8046ea",
-  "appliedimpactroboticsraisesus5millionforoiltankinspectiontec",
-  "7891c82d7188ba97",
-  "singaporesharessurgenearly1asoilclimbs",
   "5f17cb878e3197db",
   "oilfuturescrudeoffearlymonthhighsmideasttensionseyed",
   "940e6e409cc4894a",
@@ -603,7 +599,11 @@
   "349438303c992a8d",
   "usoilgasrigcountstillstuckinthemud",
   "d646fd945e58e6b9",
-  "middleeastoilrecoverysufferssetbackfromattacksontankers"
+  "middleeastoilrecoverysufferssetbackfromattacksontankers",
+  "5b9a7e51d1fe2653",
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
+  "92f56a7377572a97",
+  "usstrikessecondiranianseadronetryingtolayminesinstraitofhorm"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T20:40:22.896436+02:00",
+ "last_run": "2026-12-04T20:45:30.275538+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1535,6 +1535,10 @@
   {
    "d": "2026-12-04",
    "t": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - KATV"
   }
  ]
 }
