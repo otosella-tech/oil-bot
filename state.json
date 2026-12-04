@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "19db834d0aebc13a",
-  "hawaiiimportsfueltosupplementitsloneoilrefinery",
-  "fe57f9e888984ebf",
-  "crudeoilinventoriessurgepastexpectationsimpactingmarketsenti",
   "f2e86590c6aba80e",
   "oilpricesclimbdespitecrudeinventorybuild",
   "af95e227f2ecab3f",
@@ -603,7 +599,11 @@
   "d0e9f1260f15ab0f",
   "ukraineandrussianresistancestrikeoneofrussiaslargestoilrefin",
   "328f73ac7b84e560",
-  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports"
+  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
+  "35541977af58c7f2",
+  "oilinchesupaftermorethan2dropinvestorseyemiddleeastdisruptio",
+  "03c9a98fea687fd4",
+  "philippineinflationeasesto74onratehikesoilretreat"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 14
  },
- "last_run": "2026-12-04T03:45:19.281182+02:00",
+ "last_run": "2026-12-04T03:50:19.153515+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
