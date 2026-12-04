@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "f6aba768e9fb481a",
-  "crudeoilpricessoaronglobalsupplyconcerns",
   "476a2854179aea9a",
   "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted",
   "dc59a7a2d137325c",
@@ -603,7 +601,9 @@
   "a293231c2d2bd48e",
   "iraqversusopecitstimeforiraqtotaketheopecexitdoor",
   "23ef95a0cd2cd032",
-  "iraqmovestodisplaceiraniancrudeinthechinesemarketwired"
+  "iraqmovestodisplaceiraniancrudeinthechinesemarketwired",
+  "ef44c5757633ef12",
+  "oilpricesextendlossesasrisinguspetroleumsuppliesoffsetmiddle"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 54
  },
- "last_run": "2026-12-04T14:35:15.357711+02:00",
+ "last_run": "2026-12-04T14:40:19.969500+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
