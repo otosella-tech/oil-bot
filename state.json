@@ -4,8 +4,6 @@
   "Brent": 87.98
  },
  "seen": [
-  "9fa462c8b067cb66",
-  "eiareportsariseinuscrudeoilstocks",
   "710284eb5824f10a",
   "uscrudeoilinventoriesroseforafourthweekbeatingforecasts",
   "9e70701fd3b21307",
@@ -603,7 +601,9 @@
   "37f309edf2a98df2",
   "imperialpetroleumincannouncesthedateforthereleaseofthethirdq",
   "603484b5fd4ca979",
-  "oilgasjobsandnewsrigzoneempowersprofessionalsinoilandgas"
+  "oilgasjobsandnewsrigzoneempowersprofessionalsinoilandgas",
+  "781887b696038707",
+  "whytrumpsbiggestoildealeverwithvenezuelaishittingcanadasbott"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T18:00:35.376969+02:00",
+ "last_run": "2026-12-04T18:05:15.183325+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
