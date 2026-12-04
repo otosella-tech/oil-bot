@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "36659b59f3021be0",
-  "oilnewscrudeoilsellerspressasusstockbuildtestsgulfriskpremiu",
   "656fe6a8ba162823",
   "fetsaa90dayoilstocksbufferiswhollyinadequateforeuropesenergy",
   "6c9ae0fc5915123b",
@@ -603,7 +601,9 @@
   "5f6a25d4fcbb605f",
   "naturalgaswtioilbrentoilforecastsoilretreatsastradersclosepo",
   "620f059091c3b14d",
-  "mapping150shipattacksinstraitofhormuzandbeyondamidiranuswar"
+  "mapping150shipattacksinstraitofhormuzandbeyondamidiranuswar",
+  "ead31f5a8690dc89",
+  "enibeginsdrillinginjunn5toincreaseoilproduction"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T21:10:19.496945+02:00",
+ "last_run": "2026-12-04T21:15:27.370193+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
