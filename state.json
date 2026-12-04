@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "ae14212bbd80bcde",
-  "kenyalaunchesoilproductionafternearly15yearsofwaiting",
   "9b68e963766953d3",
   "yourthursdaydec3guidefivethingstodointheoilcity",
   "dffec6b839078387",
@@ -603,7 +601,9 @@
   "52bcaa5efe7b8bbe",
   "crudemarketsignoreattacksfocusonsurplus",
   "99d0ade6667e951a",
-  "whythecrudeoilselloffcameasspeculativemoneyleftpositions"
+  "whythecrudeoilselloffcameasspeculativemoneyleftpositions",
+  "0c1b07ea9c5df560",
+  "exportboundoilshieldedfromlocaltaxtexasjusticessay1"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-05T01:30:25.915905+02:00",
+ "last_run": "2026-12-05T01:35:20.706984+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
