@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "0b179ff15672c970",
-  "crudeoiltakesabreatherfromrallyaspersiangulfattacksslowusinv",
   "386d2ad9e7bc6beb",
   "the2027oilglutexistsonpapernotinthetanks",
   "ad4ac9dc5e911812",
@@ -603,7 +601,9 @@
   "476a2854179aea9a",
   "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted",
   "ecb2e39907e25520",
-  "oilpricesextenddeclineasusoutputhitsrecorddespitegulfsecurit"
+  "oilpricesextenddeclineasusoutputhitsrecorddespitegulfsecurit",
+  "08022cbe9d5db3a4",
+  "grainmarketsunderpressureasdollarrisesandcrudeoilfalls"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 56
  },
- "last_run": "2026-12-04T15:15:21.180196+02:00",
+ "last_run": "2026-12-04T15:20:21.448449+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
