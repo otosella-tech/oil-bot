@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "44c57710c09c801b",
-  "saudiarabiasnon",
   "dddb023b1d466c54",
   "oilrisesforthirddayasgulfshippingattacksfuelsupplyfears",
   "22bd93a1970aa419",
@@ -603,7 +601,9 @@
   "0b1866e85b0fc83a",
   "theoilindustryisseekingimmunity",
   "032e23969d51140f",
-  "iranianoilistricklingthroughtheusblockadeofhormuz"
+  "iranianoilistricklingthroughtheusblockadeofhormuz",
+  "35a41ac3cca3f1f2",
+  "oilpricesdropasusemploymentratesdeclinecrudeinventoriesincre"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T20:20:19.121407+02:00",
+ "last_run": "2026-12-04T20:25:16.716388+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
