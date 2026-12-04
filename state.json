@@ -1,13 +1,9 @@
 {
  "price_base": {
   "WTI": 84.06,
-  "Brent": 89.14
+  "Brent": 91.48
  },
  "seen": [
-  "5be89b773968a759",
-  "naturalgaswtioilbrentoilforecastsoilmarketstestnewhighsasreb",
-  "89f5e13b947c6b76",
-  "seehowexxonisrevampingitsbiggestrefinerytomakemorediesel",
   "03c9a9b726f575c3",
   "oilnewscrudeoilrallytestedastankerattacksmeetrisingusinvento",
   "33798472f4c63e58",
@@ -603,7 +599,11 @@
   "282491901076cc33",
   "oilfuturescrudeextendslosseswipesoutearlyweekgains",
   "199859225cade286",
-  "ustradedeallowercrudeoilpricestoaidcadsaysrbigovernor"
+  "ustradedeallowercrudeoilpricestoaidcadsaysrbigovernor",
+  "b1c46935071afd11",
+  "oilslipsasusstockpilebuildoffsetsgulfshippingattacksbrenthol",
+  "9555f9e4e1de09d4",
+  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 34
  },
- "last_run": "2026-12-04T10:40:19.327889+02:00",
+ "last_run": "2026-12-04T10:45:20.359440+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
