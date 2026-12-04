@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "ed4ee117cafe5df3",
-  "crudepricesunderpinnedbyglobalsupplydisruptions",
   "dc582d3fc87ad23f",
   "whichfundswithoilandgasexposurefittheiranoilrisk",
   "4f2c7b28e35720a6",
@@ -603,7 +601,9 @@
   "185dc66ac2f5a472",
   "gulfoilexportsplungeasgluttalkgrows",
   "69e746b5ec284cc2",
-  "currentpriceofoilasofnovember242026"
+  "currentpriceofoilasofnovember242026",
+  "03c9a9b726f575c3",
+  "oilnewscrudeoilrallytestedastankerattacksmeetrisingusinvento"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 42
+  "count": 44
  },
- "last_run": "2026-12-04T12:50:19.813708+02:00",
+ "last_run": "2026-12-04T12:55:15.185059+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1432,6 +1432,10 @@
   {
    "d": "2026-12-04",
    "t": "Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Oil News: Crude Oil Rally Tested as Tanker Attacks Meet Rising US Inventories - FXEmpire"
   }
  ]
 }
