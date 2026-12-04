@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "af95e227f2ecab3f",
-  "useiacrudeoilinventories33mlnbarrelsinlatestweekfromprevious",
-  "2e4d5858bd2f15db",
-  "ustotalweeklyeiacrudeoilstocksriseby300000barrelsafterprior1",
   "7fb417487060a34b",
   "oilpricesriseashormuzattacksoutweighsupplyglutfears",
   "c26875815ce7d5c6",
@@ -603,7 +599,11 @@
   "03c9a98fea687fd4",
   "philippineinflationeasesto74onratehikesoilretreat",
   "e3735fec60318cf3",
-  "coasttocoastjonesactwaiverkeepsfuelsflowingtocaliforniatheea"
+  "coasttocoastjonesactwaiverkeepsfuelsflowingtocaliforniatheea",
+  "d477a29280572679",
+  "opiniontheoilpriceisrightbutthequestionisforhowlong",
+  "26b9c6c500936e96",
+  "oilpricesclimbdespitecrudeinventorybuild"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 14
  },
- "last_run": "2026-12-04T04:05:15.908782+02:00",
+ "last_run": "2026-12-04T04:10:19.506448+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
