@@ -4,8 +4,6 @@
   "Brent": 87.98
  },
  "seen": [
-  "7f7aa2dbd61040a2",
-  "energymarketsadapttothehormuzshock",
   "af2ad8283dcee8c7",
   "australiagreenlightsmassivecoalmineextensiondespiteclimatego",
   "086ac04329cdbc9d",
@@ -603,7 +601,9 @@
   "2df7c7bdc2c0ef4a",
   "bccrudeoilfuturestheregister",
   "9fa462c8b067cb66",
-  "eiareportsariseinuscrudeoilstocks"
+  "eiareportsariseinuscrudeoilstocks",
+  "72741b35d3fd9237",
+  "massisnowofferingheatingoilassistancetomiddleclassresidentsh"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T18:10:21.428505+02:00",
+ "last_run": "2026-12-04T18:15:29.709342+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
