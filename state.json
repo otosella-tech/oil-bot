@@ -4,12 +4,6 @@
   "Brent": 89.14
  },
  "seen": [
-  "b76eaf2214971aa2",
-  "usemergencyoilreservesfalltolowestlevelsince1982",
-  "8504eb476f9d8d22",
-  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
-  "a9ff28fbb1e6a0e8",
-  "palmoilpricesriseover3amidstrongercrudeoilpricesandaweakerri",
   "5be89b773968a759",
   "naturalgaswtioilbrentoilforecastsoilmarketstestnewhighsasreb",
   "89f5e13b947c6b76",
@@ -603,7 +597,13 @@
   "e6667bb149ecaa90",
   "crudeoilprices4dec2026backwardationsoftensafterstockbuild",
   "a276805505f273df",
-  "oilpricesdipassupplyfearseasebrenthoversat92"
+  "oilpricesdipassupplyfearseasebrenthoversat92",
+  "073442ec80818a7a",
+  "currentpriceofoilasofdec12026",
+  "282491901076cc33",
+  "oilfuturescrudeextendslosseswipesoutearlyweekgains",
+  "199859225cade286",
+  "ustradedeallowercrudeoilpricestoaidcadsaysrbigovernor"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 34
  },
- "last_run": "2026-12-04T10:35:16.816168+02:00",
+ "last_run": "2026-12-04T10:40:19.327889+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
