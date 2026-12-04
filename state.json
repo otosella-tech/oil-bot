@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "7fb417487060a34b",
-  "oilpricesriseashormuzattacksoutweighsupplyglutfears",
   "c26875815ce7d5c6",
   "saudicrudediscountsputpressureonrussianoilsalestoindia",
   "0f54ecdb2696c989",
@@ -603,7 +601,9 @@
   "d477a29280572679",
   "opiniontheoilpriceisrightbutthequestionisforhowlong",
   "26b9c6c500936e96",
-  "oilpricesclimbdespitecrudeinventorybuild"
+  "oilpricesclimbdespitecrudeinventorybuild",
+  "906ae4a1fce6d4be",
+  "oilpriceseasemarginallyasussuppliesofferreliefbutmiddleeastt"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 14
  },
- "last_run": "2026-12-04T04:15:18.739879+02:00",
+ "last_run": "2026-12-04T04:20:18.923958+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
