@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "f2a9c5c89a8046ea",
   "appliedimpactroboticsraisesus5millionforoiltankinspectiontec",
   "7891c82d7188ba97",
@@ -603,7 +601,9 @@
   "c00be1aa6e735dac",
   "theweekinoilcrudebetweensurplusprospectsmiddleeastattacks",
   "349438303c992a8d",
-  "usoilgasrigcountstillstuckinthemud"
+  "usoilgasrigcountstillstuckinthemud",
+  "d646fd945e58e6b9",
+  "middleeastoilrecoverysufferssetbackfromattacksontankers"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T20:35:15.988346+02:00",
+ "last_run": "2026-12-04T20:40:22.896436+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1531,6 +1531,10 @@
   {
    "d": "2026-12-04",
    "t": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg.com"
   }
  ]
 }
