@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "66fb69b6a42e821c",
-  "eparemoves2000gallonsofoilwatermixfromottawariver",
   "9119b779b8cc3e40",
   "iranwarenergyshockthreatenstoforceanotherukratehike",
   "8ef0369804d0a168",
@@ -603,7 +601,9 @@
   "7ec967ae7736e6d7",
   "oilpricesdown031226",
   "f6d6c6c38b5cccec",
-  "iraqseeks59millionbpdoilproductioncapacityinopecdeals"
+  "iraqseeks59millionbpdoilproductioncapacityinopecdeals",
+  "13ea2757e4ecf742",
+  "oilspillreportednearphillips66refineryinnewjersey"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 22
  },
- "last_run": "2026-12-04T07:20:18.657215+02:00",
+ "last_run": "2026-12-04T07:25:22.251829+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
