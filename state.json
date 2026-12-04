@@ -4,10 +4,6 @@
   "Brent": 87.98
  },
  "seen": [
-  "af2ad8283dcee8c7",
-  "australiagreenlightsmassivecoalmineextensiondespiteclimatego",
-  "086ac04329cdbc9d",
-  "oilpricesslipassupplysurplusexpectationsoutweighmiddleeastte",
   "5b152bacd0bac518",
   "oilextendsrallyasfreshattacksonhormuzshipmentsraisesupplyfea",
   "c35140cdc636166c",
@@ -603,7 +599,11 @@
   "9fa462c8b067cb66",
   "eiareportsariseinuscrudeoilstocks",
   "72741b35d3fd9237",
-  "massisnowofferingheatingoilassistancetomiddleclassresidentsh"
+  "massisnowofferingheatingoilassistancetomiddleclassresidentsh",
+  "7fe798a87f4271f1",
+  "chinasfloatingstockpileofiranianoilcomestoanend",
+  "62745a49ee2e4e55",
+  "exportboundoilshieldedfromlocaltaxtexastopcourtrules"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T18:15:29.709342+02:00",
+ "last_run": "2026-12-04T18:20:30.900632+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
