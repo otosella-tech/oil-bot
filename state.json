@@ -4,10 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "e17317f221e43d77",
-  "alaskaoilworthmorefornowdontgetusedtoit",
-  "2242838599f4e8b4",
-  "useiacrudeoilstockschangenov273288mvsexp04mprev1109m",
   "4fd164ee9bc73cb2",
   "oilextendsrallyasmountingattacksongulfshippingraisesupplycon",
   "7885bc10fa85fc4e",
@@ -603,7 +599,11 @@
   "3857d67db976df8f",
   "uscrudeoilstockpilesextendbuildtofourweeks",
   "20c031cf6b3477ae",
-  "increasedoilinventoriessentcrudepricesdownnearly3"
+  "increasedoilinventoriessentcrudepricesdownnearly3",
+  "bc431adcac0dec33",
+  "venezuelasigns64billioncontinentalresourcesoildealastermsrem",
+  "b8275d17d755fbc2",
+  "oilfallsasmarketweighsmountingsupplyandgulftankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-04T06:15:18.302603+02:00",
+ "last_run": "2026-12-04T06:20:19.345783+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1392,6 +1392,10 @@
   {
    "d": "2026-12-04",
    "t": "Canada's crude exports to China hit record on Venezuela supply shift - S&P Global"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC"
   }
  ]
 }
