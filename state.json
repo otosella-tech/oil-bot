@@ -4,10 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "686d8d64d0dc8ad0",
-  "dowjonestopenergyheadlinesat4pmetoilrisesdespitegrowingsuppl",
-  "20395adf9e25bf09",
-  "kenyastartsfirstoilatextullowfields",
   "831ca0468261d694",
   "usequitymarketsmixedamidrisinggovernmentbondyieldscrudeoilpr",
   "ed4ee117cafe5df3",
@@ -603,7 +599,11 @@
   "2b9bcd02c5c4f848",
   "europeisburningthroughitsgasreservesatthefastestpaceinadecad",
   "78ffe2206d4c015b",
-  "eiauscrudeoilinventoriesup33millionbbl"
+  "eiauscrudeoilinventoriesup33millionbbl",
+  "c23a66f7d9086a8e",
+  "oilpricesextendlossesasrisingusinventoriesoffsetmiddleeastsu",
+  "185dc66ac2f5a472",
+  "gulfoilexportsplungeasgluttalkgrows"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 40
+  "count": 42
  },
- "last_run": "2026-12-04T12:30:26.404819+02:00",
+ "last_run": "2026-12-04T12:35:15.376572+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1428,6 +1428,10 @@
   {
    "d": "2026-12-04",
    "t": "Oil prices fall as ample supply outweighs Hormuz risks - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
