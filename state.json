@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "0b1866e85b0fc83a",
-  "theoilindustryisseekingimmunity",
   "e8cf94a988ddfe65",
   "crudeoilprices3dec2026frontmonthsuponrisk",
   "ac4cefd1235d90ba",
@@ -603,7 +601,9 @@
   "c5fcb025e0b37e8c",
   "fundamentalstakeoverfromthewarpremiumwhileiranscur",
   "dd3f10a84ad317d0",
-  "grainandlivestockseeriskonrallywithequitieshighercrudeoil"
+  "grainandlivestockseeriskonrallywithequitieshighercrudeoil",
+  "0e5ee621c09bd1ae",
+  "oilmutedaspositivesupplysignsviewithwarrisks"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T19:35:16.679673+02:00",
+ "last_run": "2026-12-04T19:40:23.054644+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1522,6 +1522,10 @@
   {
    "d": "2026-12-04",
    "t": "Fundamentals take over from the war premium while Iran's cur - Kpler"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Oil Muted as Positive Supply Signs Vie With War Risks - WSJ"
   }
  ]
 }
