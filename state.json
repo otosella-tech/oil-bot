@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "831ca0468261d694",
-  "usequitymarketsmixedamidrisinggovernmentbondyieldscrudeoilpr",
   "ed4ee117cafe5df3",
   "crudepricesunderpinnedbyglobalsupplydisruptions",
   "dc582d3fc87ad23f",
@@ -603,7 +601,9 @@
   "c23a66f7d9086a8e",
   "oilpricesextendlossesasrisingusinventoriesoffsetmiddleeastsu",
   "185dc66ac2f5a472",
-  "gulfoilexportsplungeasgluttalkgrows"
+  "gulfoilexportsplungeasgluttalkgrows",
+  "69e746b5ec284cc2",
+  "currentpriceofoilasofnovember242026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 42
  },
- "last_run": "2026-12-04T12:35:15.376572+02:00",
+ "last_run": "2026-12-04T12:40:19.698945+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
