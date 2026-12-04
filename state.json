@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "4ec9039a8e669afe",
-  "iranwarspursgulfexporterstoexpandoverseasoilstorage",
   "d5d11b48c5ef1c41",
   "presidentwilliamsamoeirutoflagsoffthefirstconsignmentofcrude",
   "c0eb65fb8db431cf",
@@ -603,7 +601,9 @@
   "af9cdb239439d596",
   "oilrisesdespitegrowingsupplybufferagainstmiddleeastdisruptio",
   "1c75cf2518b382ab",
-  "brentfalls25ondec3asusoiloutputhitsarecord"
+  "brentfalls25ondec3asusoiloutputhitsarecord",
+  "ec35ea95ea864085",
+  "opecisfightingovermarketsharebeforetheglutevenarrives"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-04T03:20:28.955203+02:00",
+ "last_run": "2026-12-04T03:25:24.647779+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1380,6 +1380,10 @@
   {
    "d": "2026-12-04",
    "t": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme - gCaptain"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives"
   }
  ]
 }
