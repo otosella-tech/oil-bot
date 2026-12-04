@@ -4,8 +4,6 @@
   "Brent": 89.14
  },
  "seen": [
-  "785dad90064fb423",
-  "newcanadianpipelinewouldexportlngfromthebeaufortsea",
   "b76eaf2214971aa2",
   "usemergencyoilreservesfalltolowestlevelsince1982",
   "8504eb476f9d8d22",
@@ -603,7 +601,9 @@
   "6695c0a193109ff4",
   "oilfalls20frompeakinthemiddleofthehormuzwar",
   "e6667bb149ecaa90",
-  "crudeoilprices4dec2026backwardationsoftensafterstockbuild"
+  "crudeoilprices4dec2026backwardationsoftensafterstockbuild",
+  "a276805505f273df",
+  "oilpricesdipassupplyfearseasebrenthoversat92"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 34
  },
- "last_run": "2026-12-04T10:30:26.106443+02:00",
+ "last_run": "2026-12-04T10:35:16.816168+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
