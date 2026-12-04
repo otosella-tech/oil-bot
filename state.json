@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "a0636617d808da7a",
-  "bpawardedlicenseoffshorevenezuela",
   "978cc71f1c8e8a81",
   "gaspricesfallbelow350forthefirsttimesincetrumpstartedwarwith",
   "57889189cae3191d",
@@ -603,7 +601,9 @@
   "8b726b0bc2e6aeff",
   "fuellingthefuturewhyindiaisbettingbigonrefineries",
   "79ae8bd5f1606065",
-  "oilpricesfallasusinventorieseasesupplyconcerns"
+  "oilpricesfallasusinventorieseasesupplyconcerns",
+  "9561dd15792263b4",
+  "spainoctobercrudeoilimportsfall64yy"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 38
  },
- "last_run": "2026-12-04T11:25:16.124767+02:00",
+ "last_run": "2026-12-04T11:30:32.763409+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
