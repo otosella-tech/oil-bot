@@ -4,12 +4,6 @@
   "Brent": 87.98
  },
  "seen": [
-  "bb5d65c9b9b6c825",
-  "brentcrudeup07onhormuzrisk",
-  "f77560ab70fd4156",
-  "governmentbarrelsnotaglut",
-  "d8336577567a8f49",
-  "naturalgasandoilforecasthormuzattacksliftoilathirddaycanbren",
   "2aa8a19b6bead01f",
   "oilrisesforthirddayasgulfshippingattacksraisesupplyfears",
   "86d851e1d96fdeae",
@@ -603,7 +597,13 @@
   "cdc769531cd08042",
   "ukmullschangestowindpowertradetoslashgridbalancingcost",
   "2a3dcddd30eaf770",
-  "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90"
+  "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90",
+  "52eccc135e10dfc7",
+  "oilpricesfallmorethan2assupplyconcernsease",
+  "16c20f5c80b08bf5",
+  "oilpricesfallasbrentnears90andwtitraderswatch80",
+  "fcc610946d3c2687",
+  "estoniawarnsrussiariskslosingbalticseainwartime"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T17:40:20.689450+02:00",
+ "last_run": "2026-12-04T17:45:21.208111+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1496,6 +1496,10 @@
   {
    "d": "2026-12-04",
    "t": "Wider Russian Urals discounts fail to stem India's Saudi oil buying - Reuters"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Estonia Warns Russia Risks Losing Baltic Sea in War Time - Bloomberg.com"
   }
  ]
 }
