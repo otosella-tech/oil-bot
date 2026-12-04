@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "c358cbf5a8f4a2b3",
-  "currentpriceofoilasofdec32026",
   "ff82982c3619874b",
   "oilretreatsastradingthinshormuzclashesremaininfocus",
   "b7b52440c92a742a",
@@ -603,7 +601,9 @@
   "5ba714350ceebd6e",
   "petrodelphiaspotlightsphillyspivotalroleintheoilindustry",
   "c3fc5d6b8fbf862e",
-  "oilfallsafterusemploymentdeclinescrudeinventoriesbuild"
+  "oilfallsafterusemploymentdeclinescrudeinventoriesbuild",
+  "abada82d289f23b0",
+  "commoditycornercrudeoilrisesforthirddayonusirantensionsgoldg"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -619,7 +619,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T21:55:16.029727+02:00",
+ "last_run": "2026-12-04T22:00:35.020270+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
