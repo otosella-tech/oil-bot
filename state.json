@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "402dca357512c348",
-  "eumovestoscrapits90gasstoragemandate",
   "9ad90811748cfde8",
   "nasdaqdownover100pointsuscrudeoilinventoriesrise",
   "5b3bff2901644f40",
@@ -603,7 +601,9 @@
   "f1c7a3a088694131",
   "canaramcoreallypump12millionbarrelsadayin10days",
   "b68be6f06e2e5488",
-  "oilpricesslidedespiteescalatingattacksongulfenergyinfrastruc"
+  "oilpricesslidedespiteescalatingattacksongulfenergyinfrastruc",
+  "ce4aa446310117c4",
+  "eiaweeklycrudeoilinventories3288kvs363kexpected"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 24
  },
- "last_run": "2026-12-04T07:45:19.427436+02:00",
+ "last_run": "2026-12-04T07:50:19.850409+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
