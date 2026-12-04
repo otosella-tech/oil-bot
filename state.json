@@ -4,8 +4,6 @@
   "Brent": 90.98
  },
  "seen": [
-  "8ef0369804d0a168",
-  "environmentaladvocatessueoveroilandgasdrillinginohiosonlynat",
   "ce4aa446310117c4",
   "eiaweeklycrudeoilinventories3288kvs363kexpected",
   "402dca357512c348",
@@ -603,7 +601,9 @@
   "13ea2757e4ecf742",
   "oilspillreportednearphillips66refineryinnewjersey",
   "1a8e6f874cf642af",
-  "whyistheukdelayingadecisiononrosebankoiluntil2027"
+  "whyistheukdelayingadecisiononrosebankoiluntil2027",
+  "f1c7a3a088694131",
+  "canaramcoreallypump12millionbarrelsadayin10days"
  ],
  "releases_done": {},
  "last_digest": "2026-12-03",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 22
  },
- "last_run": "2026-12-04T07:35:16.319402+02:00",
+ "last_run": "2026-12-04T07:40:19.926538+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
