@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "fcb8670a0837e705",
-  "oilpriceforecastcouldcrudefallbelow80asusinventoriesrise",
   "7807aa4f181d9440",
   "oildownover2asuscrudeinventoriesrise",
   "be291b7973b2a019",
@@ -603,7 +601,9 @@
   "6333a93641b37f4b",
   "azerbaijanoilregiontiessolidifyatauthorsbookpresentationinoi",
   "fc0b34d712ee5f07",
-  "crudeoilpriceforecastfourstraightinventorybuildschallengebul"
+  "crudeoilpriceforecastfourstraightinventorybuildschallengebul",
+  "66ea38c5f40900d3",
+  "cmewticrudeoilfuturesdrop3to83on4thweekofinventorybuilds"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-05T00:10:20.156650+02:00",
+ "last_run": "2026-12-05T00:15:25.095071+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
