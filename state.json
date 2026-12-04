@@ -4,8 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "dc582d3fc87ad23f",
-  "whichfundswithoilandgasexposurefittheiranoilrisk",
   "4f2c7b28e35720a6",
   "new3dplatformcouldmakechinasfastnuclearpipelineevenfaster",
   "5c78f1b8bc98dec8",
@@ -603,7 +601,9 @@
   "69e746b5ec284cc2",
   "currentpriceofoilasofnovember242026",
   "03c9a9b726f575c3",
-  "oilnewscrudeoilrallytestedastankerattacksmeetrisingusinvento"
+  "oilnewscrudeoilrallytestedastankerattacksmeetrisingusinvento",
+  "06a0c4cf5243fa8d",
+  "oilextendsdeclineasrisingusinventoriesoffsetmiddleeastdisrup"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 44
  },
- "last_run": "2026-12-04T12:55:15.185059+02:00",
+ "last_run": "2026-12-04T13:00:32.138095+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
