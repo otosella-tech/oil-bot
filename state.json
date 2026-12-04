@@ -4,12 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "dddb023b1d466c54",
-  "oilrisesforthirddayasgulfshippingattacksfuelsupplyfears",
-  "22bd93a1970aa419",
-  "saudiarabiasnonoileconomyshowssignsofstrain",
-  "912d356415d03db2",
-  "exxonmobilinspectsvenezuelanoilprojectaheadofpotentialreturn",
   "2bd154fb12d69e51",
   "tankerattacksinthestraitofhormuzleadtodeclineinmiddleeastcru",
   "5b9a7e51d1fe2653",
@@ -603,7 +597,13 @@
   "032e23969d51140f",
   "iranianoilistricklingthroughtheusblockadeofhormuz",
   "35a41ac3cca3f1f2",
-  "oilpricesdropasusemploymentratesdeclinecrudeinventoriesincre"
+  "oilpricesdropasusemploymentratesdeclinecrudeinventoriesincre",
+  "23d741c988c23a5c",
+  "crudepricesdeclineonriskoffsentimentandpossibleglobalsurplus",
+  "7c5f7c24f97ba427",
+  "weeklyoilforecastbrentnears90aswtislidestoward80",
+  "c00be1aa6e735dac",
+  "theweekinoilcrudebetweensurplusprospectsmiddleeastattacks"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T20:25:16.716388+02:00",
+ "last_run": "2026-12-04T20:30:28.409412+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
