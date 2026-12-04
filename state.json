@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "ec9bb9f18d6407c6",
-  "oilfallsasinvestorsweighmountingsupplyagainstgulfshippingatt",
   "f4b48243fe817b21",
   "oilpriceforecasthormuzattacksfuelwtiandbrentrebound",
   "bfc89c2f39296876",
@@ -603,7 +601,9 @@
   "f53ae8705ffda535",
   "eveningupdateforcrudeoil04122026",
   "27bf178c14a2b9b6",
-  "oilpricestumbleasdemandfearsovershadowhormuzrisks"
+  "oilpricestumbleasdemandfearsovershadowhormuzrisks",
+  "9b7759fdf6b5ad58",
+  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -615,7 +615,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T18:50:21.594214+02:00",
+ "last_run": "2026-12-04T18:55:16.090840+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
