@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "0679a8e2665e24d1",
-  "whymorecrudewillnotsolvethedieselsqueeze",
-  "bf369f8a35b5a84e",
-  "risingsoybeanoilpricesboostsoybeancrushingmarginsinbrazil",
   "8b33d9404a75f056",
   "currentpriceofoilasofdecember32026",
   "fc0b34d712ee5f07",
@@ -603,7 +599,11 @@
   "48b0c6c802d1ac18",
   "earthsoresbeatmostasteroidsanewspaceminingreportfinds",
   "78d0eee3376c964b",
-  "exclusiveexxoninspectedkeyvenezuelaoilprojectwherechinahasst"
+  "exclusiveexxoninspectedkeyvenezuelaoilprojectwherechinahasst",
+  "b8e22ff9aa21eda9",
+  "exxoninspectedkeyvenezuelaoilprojectwherechinahasstakesource",
+  "36cca3e0d85e5c91",
+  "iraqmakesfirstoildiscoveryinnajafestimates34bbbl"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T23:05:21.063999+02:00",
+ "last_run": "2026-12-04T23:10:23.200647+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
