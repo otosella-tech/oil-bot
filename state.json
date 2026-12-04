@@ -4,10 +4,6 @@
   "Brent": 91.48
  },
  "seen": [
-  "07d9cf1d2418f059",
-  "willoilpriceskeeprisingindecember2026",
-  "ec1b86312af5a92a",
-  "houseapprovalofpermittingreformactdrawspraisefromenergyleade",
   "e9cc6ebbb69d7e01",
   "oilgainsasiransabrerattlingintensifiesbuthormuzflowsremainin",
   "bbf69fa5c2838b90",
@@ -603,7 +599,11 @@
   "1ce51c4ce488aace",
   "currentpriceofoilasofnovember302026",
   "263c278881893b92",
-  "oilglutseenbymacquarieafteryearofheadspinningtwists"
+  "oilglutseenbymacquarieafteryearofheadspinningtwists",
+  "24efcb5008b01804",
+  "forecastupdateforcrudeoil04122026",
+  "dd1ce9a9dad8b703",
+  "iranclaimsmoretankershittingseaminesinstraitofhormuzdespiteu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-04",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-04",
-  "count": 54
+  "count": 56
  },
- "last_run": "2026-12-04T15:05:28.036725+02:00",
+ "last_run": "2026-12-04T15:10:26.336922+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
@@ -1468,6 +1468,10 @@
   {
    "d": "2026-12-04",
    "t": "Iraq Moves to Displace Iranian Crude in the Chinese Market - Wired-Gov"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection - CBS News"
   }
  ]
 }
