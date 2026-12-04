@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "42bc352f9c1c8876",
-  "parpacificwindsdowncitiinventoryarrangementandtakestransfero",
   "91cc473b769901cd",
   "oilfuturescrudeoffearlymonthhighsmideastcrudeflowseyed",
   "55d4a8ef18d89a2f",
@@ -603,7 +601,9 @@
   "c358cbf5a8f4a2b3",
   "currentpriceofoilasofdec32026",
   "5f47d0ba7b87dfcb",
-  "chinasfloatinghoardofiranianoilcargoescomestoanend"
+  "chinasfloatinghoardofiranianoilcargoescomestoanend",
+  "ac0c88ec8a86da27",
+  "pdvsanoincreaseofoilpricessubsidypoliciestoremaininplace"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -619,7 +619,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-04T22:10:21.785012+02:00",
+ "last_run": "2026-12-04T22:15:18.746000+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
