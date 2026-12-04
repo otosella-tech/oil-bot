@@ -4,12 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "ad5f39c42110d1bf",
-  "russia",
-  "677f0e7506ffc545",
-  "viewctedivoireisafricasemergingoilpowerhouse",
-  "85af9b446dc3b1e5",
-  "factboxwhathas100daysofuseconomicpressuremeantforiran",
   "fcb8670a0837e705",
   "oilpriceforecastcouldcrudefallbelow80asusinventoriesrise",
   "7807aa4f181d9440",
@@ -603,7 +597,13 @@
   "00eea2ba9691b8e1",
   "oilpostsbacktobacklossesonabundantsupplyoutlook",
   "8ffe03e0a7705788",
-  "oilpricesfallfridayasusjoblossesandrisinginventoriesfuelover"
+  "oilpricesfallfridayasusjoblossesandrisinginventoriesfuelover",
+  "5fcd68639b0302e6",
+  "blockchainrecordsandthepaperworkbehindlouisianasoilandgasroy",
+  "6333a93641b37f4b",
+  "azerbaijanoilregiontiessolidifyatauthorsbookpresentationinoi",
+  "fc0b34d712ee5f07",
+  "crudeoilpriceforecastfourstraightinventorybuildschallengebul"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-05T00:00:30.007543+02:00",
+ "last_run": "2026-12-05T00:05:16.328580+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
