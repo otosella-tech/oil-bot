@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "e91165766ca32e52",
-  "crudeoilpricestodaybrentnears96ashormuztensionstriggerfreshr",
   "e5adb79432a633fa",
   "japanenactslawtohelpcompaniessecurecrudeoilthroughroutesothe",
   "887c9e6bb74d158b",
@@ -603,7 +601,9 @@
   "b835c5fde17a01c5",
   "trumplosesbidtosellseizedoiltankerinsanctionsblow",
   "0799b7196e7788e7",
-  "currentpriceofoilasofdecember22026"
+  "currentpriceofoilasofdecember22026",
+  "e370d27bb1c94593",
+  "iranevadesusblockadetransportingoiloverlandandseatouaeasiaru"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 18
+  "count": 20
  },
- "last_run": "2026-12-05T12:25:14.201221+02:00",
+ "last_run": "2026-12-05T12:30:29.410301+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
@@ -1332,6 +1332,10 @@
   {
    "d": "2026-12-05",
    "t": "Brent Crude Falls 4% to $91.39 as 3.3 Million Barrel US Inventory Build Counters Hormuz Attacks - HDFC Sky"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Iran evades US blockade, transporting oil over land and sea to UAE, Asia, Russia - report - The Jerusalem Post"
   }
  ]
 }
