@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "942079472a7ba306",
   "riskoffsentimentinassetmarketspressurescrudeprices",
   "601534828f025dfe",
@@ -603,7 +601,9 @@
   "c39fc0309737cb75",
   "isiranswarmovinggulfenergycustomerstoamerica",
   "085f22ad11bcc37f",
-  "his2025tundrahadmetalshavingsintheoilpansohetradeditfora2026"
+  "his2025tundrahadmetalshavingsintheoilpansohetradeditfora2026",
+  "3ac2a873574d5166",
+  "isiranswarhandingthegulfsoilandgascustomerstoamerica"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 33
+  "count": 34
  },
- "last_run": "2026-12-05T23:20:20.137024+02:00",
+ "last_run": "2026-12-05T23:25:23.349102+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
