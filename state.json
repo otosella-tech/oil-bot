@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "8551de1d6f976a1d",
-  "bpsetsup6billionfundinvestinginustreasuriestodrawlineunderde",
-  "504a2d46eb0de6b7",
-  "crudeoilextendsgainsamidprolongedmiddleeasttensionsastrumpru",
   "75abcf3034d37348",
   "iranclandestinelyexports1bninoilproductspastusnavalblockader",
   "10a9728de929ffb9",
@@ -603,7 +599,11 @@
   "bc34923ac4e028b9",
   "oilfirmwithindianrootsisquietlybuildinganigerianempire",
   "355d4c6c4a77cd47",
-  "oilpricesfallonweakusjobsdatarisinginventories"
+  "oilpricesfallonweakusjobsdatarisinginventories",
+  "8451fd74b98ccc5e",
+  "saudiarabiacutsalloilpricestoasiaforjanuary2027",
+  "857787ade196b314",
+  "iranevadeshormuzblockadeexportingoiloverlandseatouaeasiaruss"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 16
+  "count": 17
  },
- "last_run": "2026-12-05T11:00:31.239463+02:00",
+ "last_run": "2026-12-05T11:05:14.354505+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
