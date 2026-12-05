@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "d90dad8f9b8c9f63",
-  "oilslipsasriskoffmoodgripsmarketsmarkettalk",
   "def5e95a3a8bce26",
   "willsustainedoilpricestrengthboosteogsprofitability",
   "a4a9d76f903b9e81",
@@ -603,7 +601,9 @@
   "81f91cd164d427a9",
   "goldjumpsto382010asoilslidesandthedollardipsinfridaytrading",
   "17a0ee79ef2c1259",
-  "usoilreservehitslowestlevelinmorethanfourdecades"
+  "usoilreservehitslowestlevelinmorethanfourdecades",
+  "4f7175acecceecdc",
+  "wtioilsinksasinventorybuilddrownsoutstraitofhormuzrisks"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 6
+  "count": 7
  },
- "last_run": "2026-12-05T06:25:15.112987+02:00",
+ "last_run": "2026-12-05T06:30:32.576063+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
