@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "af6c3be95659ecf9",
-  "chevronannounces2027capexbudgetof185to195billion",
-  "e15b834d3327bf46",
-  "the2027oilglutisaforecastdrainedreservesandtightrefineriesar",
   "0c91915a776a565a",
   "aisthirstforwaterisbecomingathreattoitsexpansion",
   "73795c61fc313e67",
@@ -603,7 +599,11 @@
   "d5bb73e928ca0b5f",
   "fiveoiltankersexplodeandcatchfireineasternstraitofhormuz",
   "380259effcaee40d",
-  "baghdadrestartsfuelsupplytokurdistanshortlyafterrenegingonag"
+  "baghdadrestartsfuelsupplytokurdistanshortlyafterrenegingonag",
+  "188b7ae9d0cb6b45",
+  "iranclaims5oiltankershaveexplodedandothermideastnews",
+  "9d01f49f801665a5",
+  "wticrudeoilsettlesat8436assellerseyethe200hourmovingaverage"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 31
+  "count": 32
  },
- "last_run": "2026-12-05T22:50:17.931820+02:00",
+ "last_run": "2026-12-05T22:55:15.397271+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
