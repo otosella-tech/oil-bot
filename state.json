@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "e2c0b2fff2bbd982",
-  "renewablesreallydolowerelectricitypricesthebillishidingit",
   "a7aa2f622c946706",
   "whyisoildowntodaywtifalls31to8431abarrelasbrenttradesat9630d",
   "9d01f49f801665a5",
@@ -603,7 +601,9 @@
   "dc56182123bac011",
   "fivetankerscaughtinhormuzexplosionfollowingallegedviolations",
   "9fd72492dd4db45a",
-  "crudeoiltumblesasusinventorydataovershadowsconcernsofgulfsup"
+  "crudeoiltumblesasusinventorydataovershadowsconcernsofgulfsup",
+  "0cedc0027b788c51",
+  "iranbracesforawinterofblackoutsandgasshortages"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 28
+  "count": 29
  },
- "last_run": "2026-12-05T21:55:16.027615+02:00",
+ "last_run": "2026-12-05T22:00:36.128759+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
