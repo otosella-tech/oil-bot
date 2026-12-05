@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "4e5930123585991b",
-  "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline",
-  "6387883d18315131",
-  "ukrainiandroneshitoilrefineryinrussiasnizhnekamsk",
   "a44e840717c6059b",
   "eusanctionsandukrainianstrikesputrussiaslngtradeatrisk",
   "d33a3bb5237dd864",
@@ -603,7 +599,11 @@
   "812267e4382f80a9",
   "nationwidegasstationfuelpricesfallfor29thconsecutiveweek",
   "448d5ab2f7d374a1",
-  "oilfallsmorethan2asusstockpilesgrow"
+  "oilfallsmorethan2asusstockpilesgrow",
+  "c8e761565895eb58",
+  "brentcrudesettlesnear93asstraitofhormuzattacksandusiranexcha",
+  "bc62458f7b8b16a7",
+  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-05T04:45:24.954451+02:00",
+ "last_run": "2026-12-05T04:50:19.078894+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
@@ -1321,6 +1321,14 @@
   {
    "d": "2026-12-05",
    "t": "Court Dismisses US Forfeiture Claim for Oil Tanker Seized off Venezuela - The Maritime Executive"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Brent crude settles near $93 as Strait of Hormuz attacks and US-Iran exchanges drive volatile oil trading - Energies Media"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
   }
  ]
 }
