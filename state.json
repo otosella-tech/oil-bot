@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "75abcf3034d37348",
-  "iranclandestinelyexports1bninoilproductspastusnavalblockader",
   "10a9728de929ffb9",
   "whyusgasolinepriceshaveplungedbynearly1pergallon",
   "20a4be382b5d0fb7",
@@ -603,7 +601,9 @@
   "8451fd74b98ccc5e",
   "saudiarabiacutsalloilpricestoasiaforjanuary2027",
   "857787ade196b314",
-  "iranevadeshormuzblockadeexportingoiloverlandseatouaeasiaruss"
+  "iranevadeshormuzblockadeexportingoiloverlandseatouaeasiaruss",
+  "8b33d9404a75f056",
+  "currentpriceofoilasofdecember32026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -615,7 +615,7 @@
   "date": "2026-12-05",
   "count": 17
  },
- "last_run": "2026-12-05T11:05:14.354505+02:00",
+ "last_run": "2026-12-05T11:10:21.409159+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
