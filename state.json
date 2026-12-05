@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "491ad6a90a767aac",
-  "uscrudeinventoriessurgeby33millionbarrelsasoutputhitssixthst",
   "263c5f03c08293e6",
   "wtipriceforecastbullishrecoverytargets9068resistance",
   "368bcfd19e4f3a99",
@@ -603,7 +601,9 @@
   "2a8457931e4be897",
   "trumpofficialsclaimuscouldget35bfrombizarrelukoildeal",
   "9262d3d65e78b128",
-  "latinamericanheavycrudediscountswideninnovdespitetightersupp"
+  "latinamericanheavycrudediscountswideninnovdespitetightersupp",
+  "132002723171db68",
+  "iransrevolutionaryguardssaytheyhit5tankersinstraitofhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -612,291 +612,11 @@
   "Brent": 91.63
  },
  "llm": {
-  "date": "2026-12-05",
-  "count": 38
+  "date": "2026-12-06",
+  "count": 2
  },
- "last_run": "2026-12-06T00:25:14.846836+02:00",
+ "last_run": "2026-12-06T00:30:29.171830+02:00",
  "sent_stories": [
-  {
-   "d": "2026-12-02",
-   "t": "Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "BP Signs Oil Exploration License for Offshore Venezuela Field - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "West weighs more shadow fleet boardings, EU-inspected tanker carried Iranian oil - Iran International"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Steadies After Gain as Mideast Attacks Outweigh Glut Fears - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies As Three Tankers Hit Mines In Hormuz - FXEmpire"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil gains nearly 5% on 1 December as Hormuz fears mount - Nation Thailand"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz - Reuters"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Attacks on tankers rocked the global oil market, but prices surprised by stabilizing - Українські Національні Новини (УНН)"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil steadies after 5% rally as tanker attacks threaten Gulf crude exports - Investing.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Japan enacts law to aid diversification of oil routes from Strait of Hormuz - Japan Wire by Kyodo News"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Liberia-Flagged Tanker Targeted While Exiting Strait of Hormuz - Ship & Bunker"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Prices Climb Amid Strait of Hormuz Attacks, Supply Risks Continue - Global Banking & Finance Review"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Steadies After Surge as Mideast Attacks Outweigh Glut Fears - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz - BusinessLine"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Legendary Investor Warren Buffett Dies at 96"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Prices Rise as Attacks on Shipping Renew Supply Concerns - WSJ"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajansı"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz - Anadolu Ajansı"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Prices Edge Higher As Iran Resumes Attacks On Ships - MarketForces Africa"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Brent Tops $95 as Hormuz Attacks, Iran Standoff Rattle Oil Markets; OPEC+ Pushes 2027 Quota Call to June - BigGo Finance"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil extends gains on Strait of Hormuz attacks, rising supply tempers rally - The Times of India"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Prices Climb as Iran Intensifies Attacks on Tankers - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz - Charlotte Observer"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Nigeria’s Dangote oil refinery shares slip day after listing, stockbrokers say - CNBC Africa"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "EU Forces Boarded Russian Shadow Fleet Oil Tanker in Arabian Sea - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting. - The New York Times"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Japan Passes Law to Provide Financial Support for Crude Imports Outside Strait of Hormuz - Ship & Bunker"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil continues to rise amid attacks on vessels in the Strait of Hormuz - Українські Національні Новини (УНН)"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Japan Enacts Law to Diversify Crude Oil Procurement Away From Hormuz; Subsidies to Cover Extra Costs of Circuitous Shipping - BigGo Finance"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil rises as tanker attacks threaten to disrupt Gulf crude exports - Investing.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil extends rally as attacks on Gulf shipping mount - Reuters"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Crude Oil Prices Today: Brent Nears $96 as Hormuz Tensions Trigger Fresh Rally. Can Oil Cross $100? - Coinpedia"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Brent Approaches $96 as Hormuz Shipping Disruptions Keep Oil Supply Risks in Focus - Yahoo Finance UK"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Japan passes law to subsidize oil shipments bypassing Strait of Hormuz - safety4sea"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Pipeline Stocks To Watch As Enbridge And TC Energy Face Fresh Demand Tests - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027 - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries - APAC Media"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Vitol Says Hormuz Crisis Has Left a Lasting Risk Premium on LNG"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Hormuz workarounds keep Mideast oil flowing, but risks mount | Daily Sabah - Daily Sabah"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Aramco Doubles Down On East-West Pipeline Hit Twice, By Iran Then Iraq - houseofsaud.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "U.S. Weighs Polish Plan to Intercept Russian Missiles Over Ukraine"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Crude Oil Inventories Surge Past Expectations, Impacting Market Sentiment - Investing.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil prices rise as Hormuz attacks outweigh supply glut fears - ET Chemicals"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Saudi crude discounts put pressure on Russian oil sales to India - Business Standard"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Gulf Oil Shipments Slip in November Amid Persistent Attacks on Tankers - Egypt Oil & Gas"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Iran War Energy Shock Threatens to Force Another UK Rate Hike"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "US emergency oil stockpile plunges to lows not seen since 1982 - CNN"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Saudi Arabia, Iraq and Russia joins Africa's largest country to defend global oil supplies as maritime disruptions threaten energy markets - Business Insider Africa"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion - WSJ"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "New Canadian Pipeline Would Export LNG from the Beaufort Sea"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Crude Oil Prices Surge on Concerns Over Global Supply Disruptions - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Oil News: Crude Oil Rally Tested as Tanker Attacks Meet Rising US Inventories - FXEmpire"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "bp awarded license offshore Venezuela - Oil & Gas Journal"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Gas prices fall below $3.50 for the first time since Trump started war with Iran - The Independent"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Gulf Oil Exports Plunge as Glut Talk Grows"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Which Funds With Oil And Gas Exposure Fit The Iran Oil Risk? - Yahoo Finance"
-  },
   {
    "d": "2026-12-03",
    "t": "Iran Threatens Gulf Oil Terminals So Strait Of Hormuz Won’t Matter - https://houseofsaud.com/"
@@ -1360,6 +1080,10 @@
   {
    "d": "2026-12-05",
    "t": "Iran claims 5 oil tankers have exploded trying to transit Strait of Hormuz - The Times of Israel"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz - DW.com"
   }
  ]
 }
