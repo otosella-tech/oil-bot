@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "af661d6d3664bc5b",
-  "oilpricesstayelevatedwillexxonmobilsupstreambenefit",
   "d90dad8f9b8c9f63",
   "oilslipsasriskoffmoodgripsmarketsmarkettalk",
   "def5e95a3a8bce26",
@@ -603,7 +601,9 @@
   "fe77f8903bd445cb",
   "inlastactdepartingaideamanagersdeclinetoadvancearcticrefugeo",
   "81f91cd164d427a9",
-  "goldjumpsto382010asoilslidesandthedollardipsinfridaytrading"
+  "goldjumpsto382010asoilslidesandthedollardipsinfridaytrading",
+  "17a0ee79ef2c1259",
+  "usoilreservehitslowestlevelinmorethanfourdecades"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-05",
   "count": 6
  },
- "last_run": "2026-12-05T05:50:19.157190+02:00",
+ "last_run": "2026-12-05T05:55:20.747800+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
