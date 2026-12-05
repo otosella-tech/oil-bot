@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "cfe63dd81701e862",
-  "chevroncutsusshalespendingasoverseasoilinvestmentsurges",
   "9fd72492dd4db45a",
   "crudeoiltumblesasusinventorydataovershadowsconcernsofgulfsup",
   "ebadcfd96c2933d7",
@@ -603,7 +601,9 @@
   "0f62beab0966cd49",
   "isopecabouttoimplode",
   "ce1a1b73496ff44b",
-  "energybriefswhatsaffectingcrudeoilprices"
+  "energybriefswhatsaffectingcrudeoilprices",
+  "420fea4ef2d66964",
+  "explosionsfiresreportedaboard5oiltankersinstraitofhormuziran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 24
+  "count": 26
  },
- "last_run": "2026-12-05T21:25:16.498306+02:00",
+ "last_run": "2026-12-05T21:30:26.062646+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
@@ -1340,6 +1340,10 @@
   {
    "d": "2026-12-05",
    "t": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe - Bloomberg"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran - Anadolu Ajansı"
   }
  ]
 }
