@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "601534828f025dfe",
-  "oilfallsastraderstakeprofits",
   "b7104d66da3bf741",
   "increaseoilinventoriessentcrudepricesdownnearly3",
   "df95c454f7709d50",
@@ -603,7 +601,9 @@
   "3ac2a873574d5166",
   "isiranswarhandingthegulfsoilandgascustomerstoamerica",
   "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf"
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
+  "5cdf7a406a312bb9",
+  "iranclaims5oiltankershaveexplodedtryingtotransitstraitofhorm"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-12-05T23:30:23.383524+02:00",
+ "last_run": "2026-12-05T23:35:16.488266+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
@@ -1356,6 +1356,10 @@
   {
    "d": "2026-12-05",
    "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Iran claims 5 oil tankers have exploded trying to transit Strait of Hormuz - The Times of Israel"
   }
  ]
 }
