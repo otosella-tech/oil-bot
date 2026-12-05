@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "2f15febc0159d83b",
-  "gulfoilexportsedgedowninnovemberasshipattacksstaynearrecordh",
   "ce1a1b73496ff44b",
   "energybriefswhatsaffectingcrudeoilprices",
   "da69d2f0d8663672",
@@ -603,7 +601,9 @@
   "0a9516694c61eaf6",
   "cananunderwaterkitefinallymaketidalpowercommerciallyviable",
   "ea3138ea25d58fae",
-  "oilpricesdiponexcesssupplyoutlookbrentposts5weeklyloss"
+  "oilpricesdiponexcesssupplyoutlookbrentposts5weeklyloss",
+  "4cbb05542f134b03",
+  "currentpriceofoilasofnovember182026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -615,7 +615,7 @@
   "date": "2026-12-05",
   "count": 24
  },
- "last_run": "2026-12-05T20:20:21.305379+02:00",
+ "last_run": "2026-12-05T20:25:15.293569+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
