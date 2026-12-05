@@ -606,16 +606,16 @@
   "oilpricesstayhighcannogfullycapturetheearningsupside"
  ],
  "releases_done": {},
- "last_digest": "2026-12-04",
+ "last_digest": "2026-12-05",
  "digest_prices": {
-  "WTI": 83.82,
-  "Brent": 89.6
+  "WTI": 83.15,
+  "Brent": 91.63
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 9
+  "count": 15
  },
- "last_run": "2026-12-05T07:55:16.075315+02:00",
+ "last_run": "2026-12-05T08:00:29.188683+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
