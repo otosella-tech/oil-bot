@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "d33a3bb5237dd864",
-  "blmannouncesfebruary2027saleofoilgasleasesinnewmexicoandokla",
-  "290c7be008fd4f8a",
-  "canadacommoditiesoilpriceslowermidmorningdespitecontinuingun",
   "c502ddb2d6198289",
   "oilslipsasrisingsupplyoffsetsgulfsecurityfears",
   "17a0ee79ef2c1259",
@@ -603,7 +599,11 @@
   "bc62458f7b8b16a7",
   "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
   "09b5de78051ef838",
-  "yoursaturdaydec5guidefivethingstodointheoilcity"
+  "yoursaturdaydec5guidefivethingstodointheoilcity",
+  "4e5930123585991b",
+  "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline",
+  "e65372e4ed022265",
+  "wtipriceforecastbreakoutstrengthensascrudeoiltargets91"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-05T05:25:16.881955+02:00",
+ "last_run": "2026-12-05T05:30:24.231773+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
@@ -1329,6 +1329,10 @@
   {
    "d": "2026-12-05",
    "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Oil slumps to 3-month low on increased Middle East flows, Libyan pipeline restart - Reuters"
   }
  ]
 }
