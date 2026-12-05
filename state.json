@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "f2ce221aefdde9b2",
-  "oilfallsmorethan2asusstockpilesgrow",
   "bc62458f7b8b16a7",
   "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
   "4e5930123585991b",
@@ -603,7 +601,9 @@
   "d1feaa5e5719990e",
   "oilpriceforecasteiaexpectsbrenttofallto77bylate2027",
   "5dc62b1dd432295d",
-  "trumpsaysusrunningvenezuelaclaims65bbarrelsofoilbelongtoamer"
+  "trumpsaysusrunningvenezuelaclaims65bbarrelsofoilbelongtoamer",
+  "812267e4382f80a9",
+  "nationwidegasstationfuelpricesfallfor29thconsecutiveweek"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-05",
   "count": 2
  },
- "last_run": "2026-12-05T04:30:24.847193+02:00",
+ "last_run": "2026-12-05T04:35:14.449096+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
