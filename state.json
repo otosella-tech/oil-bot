@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "2371a1b2151787d0",
-  "egpcbakerhughestargethigheroutputfrom100egyptianoilwells",
-  "ac4bfc496a2d2ba6",
-  "forecastupdateforcrudeoil03122026",
   "fa209e6d951a443e",
   "venezuelasorinocobeltdrawsenigeoparkandcontinentalresources",
   "c28a48fca1bc6056",
@@ -603,7 +599,11 @@
   "cc04bdbe9b055555",
   "courtdismissesusforfeitureclaimforoiltankerseizedoffvenezuel",
   "e6a96177e9c6bf09",
-  "nationwidegaspricesfallfor29thconsecutiveweek"
+  "nationwidegaspricesfallfor29thconsecutiveweek",
+  "80c4edf2629518e4",
+  "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdatausony",
+  "2ad423eea792071d",
+  "spiritusco2directaircapturesupportseorintheoilfieldpipelinef"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-05",
   "count": 2
  },
- "last_run": "2026-12-05T02:35:15.464413+02:00",
+ "last_run": "2026-12-05T02:40:18.859987+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
