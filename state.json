@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "fa209e6d951a443e",
-  "venezuelasorinocobeltdrawsenigeoparkandcontinentalresources",
   "c28a48fca1bc6056",
   "oilpriceseaseastradersassessfightingoverhormuz",
   "4204f01842392cd6",
@@ -603,7 +601,9 @@
   "80c4edf2629518e4",
   "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdatausony",
   "2ad423eea792071d",
-  "spiritusco2directaircapturesupportseorintheoilfieldpipelinef"
+  "spiritusco2directaircapturesupportseorintheoilfieldpipelinef",
+  "d156480466608b15",
+  "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdata"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-05",
   "count": 2
  },
- "last_run": "2026-12-05T02:50:18.791454+02:00",
+ "last_run": "2026-12-05T02:55:17.161387+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
