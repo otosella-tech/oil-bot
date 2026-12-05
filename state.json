@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "def5e95a3a8bce26",
-  "willsustainedoilpricestrengthboosteogsprofitability",
   "a4a9d76f903b9e81",
   "ukrainianforcesstrikemajortanecooilrefineryinrussia",
   "578300a74052bff0",
@@ -603,7 +601,9 @@
   "17a0ee79ef2c1259",
   "usoilreservehitslowestlevelinmorethanfourdecades",
   "4f7175acecceecdc",
-  "wtioilsinksasinventorybuilddrownsoutstraitofhormuzrisks"
+  "wtioilsinksasinventorybuilddrownsoutstraitofhormuzrisks",
+  "3d44bb1e90abf874",
+  "crudeoilpricessoaronglobalsupplyconcerns"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-05",
   "count": 7
  },
- "last_run": "2026-12-05T06:40:19.168418+02:00",
+ "last_run": "2026-12-05T06:45:18.564887+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
