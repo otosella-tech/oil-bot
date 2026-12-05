@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "9e9ecc3b0f07b8c7",
-  "crudepricesretreatonriskoffsentimentinassetmarkets",
   "2b6064685841cf32",
   "czechrefinertakesitstaxbattletobrussels",
   "19f8213a0bfd9781",
@@ -603,7 +601,9 @@
   "f52ece2a2b937e4f",
   "ohioepadiscoverssourceofoilinottawariver",
   "69cef18db57939e2",
-  "inpexagreeswithadnoctoexpandcrudeoilofftakefrom2027"
+  "inpexagreeswithadnoctoexpandcrudeoilofftakefrom2027",
+  "22bd93a1970aa419",
+  "saudiarabiasnonoileconomyshowssignsofstrain"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-05",
-  "count": 23
+  "count": 24
  },
- "last_run": "2026-12-05T14:40:18.312055+02:00",
+ "last_run": "2026-12-05T14:45:18.707686+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
