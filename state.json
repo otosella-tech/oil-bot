@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "a4a9d76f903b9e81",
-  "ukrainianforcesstrikemajortanecooilrefineryinrussia",
   "578300a74052bff0",
   "trumpsdieseldealwithputinendswithoutasingledelivery",
   "b7b39199f262b5bb",
@@ -603,7 +601,9 @@
   "4f7175acecceecdc",
   "wtioilsinksasinventorybuilddrownsoutstraitofhormuzrisks",
   "3d44bb1e90abf874",
-  "crudeoilpricessoaronglobalsupplyconcerns"
+  "crudeoilpricessoaronglobalsupplyconcerns",
+  "daf47521b7610207",
+  "eniaimstoincreaseoilproductionatjunn5"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-05",
   "count": 7
  },
- "last_run": "2026-12-05T06:45:18.564887+02:00",
+ "last_run": "2026-12-05T06:50:27.990050+02:00",
  "sent_stories": [
   {
    "d": "2026-12-02",
