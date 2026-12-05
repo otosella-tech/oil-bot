@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "dffec6b839078387",
-  "oilfallsto9358asdollarhits21monthhighonfed",
   "0f8902987ca94fb6",
   "shellboostsvitooilrecoverywithnewwaterinjectionprojectingulf",
   "73729f26375380d2",
@@ -603,7 +601,9 @@
   "0c1b07ea9c5df560",
   "exportboundoilshieldedfromlocaltaxtexasjusticessay1",
   "740d95d8177792d7",
-  "saturnpays177mmforvikingbarrelsbaytexisselling"
+  "saturnpays177mmforvikingbarrelsbaytexisselling",
+  "94556fafaab2eed5",
+  "currentpriceofoilasofnovember202026"
  ],
  "releases_done": {
   "2026-12-04|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-04",
   "count": 60
  },
- "last_run": "2026-12-05T02:00:32.028049+02:00",
+ "last_run": "2026-12-05T02:05:15.303744+02:00",
  "sent_stories": [
   {
    "d": "2026-12-01",
