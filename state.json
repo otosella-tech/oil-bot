@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "2b9bcd02c5c4f848",
-  "europeisburningthroughitsgasreservesatthefastestpaceinadecad",
   "78ffe2206d4c015b",
   "eiauscrudeoilinventoriesup33millionbbl",
   "c23a66f7d9086a8e",
@@ -603,7 +601,9 @@
   "c8d80fc43acb30aa",
   "commentaryasiaseabornecrudeoilimportshitrecordhighbutfuelrem",
   "51d0fdca8bec539e",
-  "sp500energyindexreachesrecordhighasbrentcrudesurpasses117per"
+  "sp500energyindexreachesrecordhighasbrentcrudesurpasses117per",
+  "c0619503be738ce1",
+  "londonsaiboomisshortonjobsoxfordeconomicswarns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 60
  },
- "last_run": "2026-12-06T19:55:23.423943+02:00",
+ "last_run": "2026-12-06T20:00:27.554822+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1184,6 +1184,10 @@
   {
    "d": "2026-12-06",
    "t": "How the Iran War Is Permanently Reshaping Global Energy Markets"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "London's AI Boom Is Short on Jobs, Oxford Economics Warns"
   }
  ]
 }
