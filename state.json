@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "1202816a2b614bd6",
-  "trumpsironcladblockadehascostiranover33billionussayswashingt",
   "b1384232edb89a8f",
   "aramcoceosaudicanreach12mbarrelsdayin10days",
   "024680f659ef3776",
@@ -603,7 +601,9 @@
   "f9d6cd881d0e819a",
   "iransays5oiltankersexplodedinstraitofhormuzandblamestheships",
   "79282a5fd6aa1409",
-  "russianearsasecondgasroutetochinaaseuropeclosesitsmarket"
+  "russianearsasecondgasroutetochinaaseuropeclosesitsmarket",
+  "f2aca5808bfdf0b0",
+  "fiveoiltankerscatchfireinstraitofhormuziransays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-06T02:00:39.097343+02:00",
+ "last_run": "2026-12-06T02:05:17.695516+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1092,6 +1092,10 @@
   {
    "d": "2026-12-06",
    "t": "Russia Nears a Second Gas Route to China as Europe Closes Its Market"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera"
   }
  ]
 }
