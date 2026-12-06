@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "282491901076cc33",
-  "oilfuturescrudeextendslosseswipesoutearlyweekgains",
   "199859225cade286",
   "ustradedeallowercrudeoilpricestoaidcadsaysrbigovernor",
   "b1c46935071afd11",
@@ -603,7 +601,9 @@
   "d80af98671be3425",
   "ciasaysiranwillhavenooilmoneyforthefirsttimein47years",
   "5268cac5d584a5b0",
-  "oilfuturesmaystayunderpressurenextweekamidgeopoliticaltensio"
+  "oilfuturesmaystayunderpressurenextweekamidgeopoliticaltensio",
+  "073442ec80818a7a",
+  "currentpriceofoilasofdec12026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 51
  },
- "last_run": "2026-12-06T14:50:19.250910+02:00",
+ "last_run": "2026-12-06T14:55:19.634753+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
