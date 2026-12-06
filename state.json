@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "d34686d3dc9e05ac",
-  "indiasgasolinebenchmarkfalls28butpainatthepumppersists",
   "c13c5b4c4874e334",
   "iraqannouncesoildiscoverynearsaudiborderwithupto4billionbarr",
   "b199ad0ff6a13f82",
@@ -603,7 +601,9 @@
   "cc583eff97757293",
   "houthisreportairstrikesonoilfacilityinyemenscapitalsanaa",
   "7df9e5032d207b3d",
-  "oilspillsjustbecausecontaminantsdisappeardoesntmeantheirtoxi"
+  "oilspillsjustbecausecontaminantsdisappeardoesntmeantheirtoxi",
+  "5d5f77070a51ffdb",
+  "thingscangooutofcontroliransaraghchias5oiltankersexplodeinst"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 53
+  "count": 55
  },
- "last_run": "2026-12-06T15:45:19.434876+02:00",
+ "last_run": "2026-12-06T15:50:19.683388+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1168,6 +1168,10 @@
   {
    "d": "2026-12-06",
    "t": "Iran Says Tanker Hit Mine East Of Hormuz - Kurdistan24"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "‘Things can go out of control’: Iran’s Araghchi as 5 oil tankers explode in Strait of Hormuz - The Indian Express"
   }
  ]
 }
