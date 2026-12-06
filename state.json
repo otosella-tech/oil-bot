@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "9c327973add16a1e",
-  "oilpricesdroponoversupplyfearsamidrisingusproductionandinven",
   "2004e1599a09d9de",
   "howanomanismugglerscovebecamefrontlineiniranswaronshipping",
   "6558d92186e932f9",
@@ -603,7 +601,9 @@
   "f6d6c6c38b5cccec",
   "iraqseeks59millionbpdoilproductioncapacityinopecdeals",
   "e58afc16771e693c",
-  "usfeddecisionoilfiistodriveindianmarketsthisweek"
+  "usfeddecisionoilfiistodriveindianmarketsthisweek",
+  "83d6eee21122471d",
+  "usimportsofiraqicrudeoilsurge116to93000barrelsperday"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 47
+  "count": 49
  },
- "last_run": "2026-12-06T11:05:18.581157+02:00",
+ "last_run": "2026-12-06T11:10:19.664442+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1156,6 +1156,10 @@
   {
    "d": "2026-12-06",
    "t": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "US imports of Iraqi crude oil surge 116% to 93,000 barrels per day - IraqiNews"
   }
  ]
 }
