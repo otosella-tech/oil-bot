@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "20c031cf6b3477ae",
-  "increasedoilinventoriessentcrudepricesdownnearly3",
   "bc431adcac0dec33",
   "venezuelasigns64billioncontinentalresourcesoildealastermsrem",
   "b8275d17d755fbc2",
@@ -603,7 +601,9 @@
   "6c89e0419c8328e4",
   "iranclaims5oiltankersexplodedtryingtotransitstraitofhormuz",
   "e6e547852135efd2",
-  "iranclaimsfiveoiltankerscaughtfirewhilecrossingstraitofhormu"
+  "iranclaimsfiveoiltankerscaughtfirewhilecrossingstraitofhormu",
+  "3857d67db976df8f",
+  "uscrudeoilstockpilesextendbuildtofourweeks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 17
  },
- "last_run": "2026-12-06T05:40:19.005889+02:00",
+ "last_run": "2026-12-06T05:45:18.985645+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
