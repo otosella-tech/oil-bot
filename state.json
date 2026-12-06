@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "e3735fec60318cf3",
-  "coasttocoastjonesactwaiverkeepsfuelsflowingtocaliforniatheea",
   "d477a29280572679",
   "opiniontheoilpriceisrightbutthequestionisforhowlong",
   "26b9c6c500936e96",
@@ -603,7 +601,9 @@
   "328f73ac7b84e560",
   "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
   "d6548a9553cb6703",
-  "currentpriceofoilasofnovember112026"
+  "currentpriceofoilasofnovember112026",
+  "3e785e3407816480",
+  "currentpriceofoilasofnov192026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 12
  },
- "last_run": "2026-12-06T04:15:18.077532+02:00",
+ "last_run": "2026-12-06T04:20:19.204919+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
