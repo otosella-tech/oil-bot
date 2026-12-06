@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "5256b03f775d2147",
-  "inpexcrudeofftakegrowsfrom2027",
   "f469d99e7a94e5e3",
   "oilpricesextendlossesasglobalsupplyconcernsease",
   "af285d960dbbb61c",
@@ -603,7 +601,9 @@
   "4239ccb68c0b175c",
   "oilpricesslidedespiteescalatingattacksongulfenergyinfrastruc",
   "9aa0b0f2c116c58f",
-  "ciachiefsaysiransoilrevenuewilldryupbyyearend"
+  "ciachiefsaysiransoilrevenuewilldryupbyyearend",
+  "7277ce87e728fc2c",
+  "ciachiefpredictsiranwillrunoutofoilrevenuethismonth"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 41
  },
- "last_run": "2026-12-06T09:55:16.257643+02:00",
+ "last_run": "2026-12-06T10:00:29.942524+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
