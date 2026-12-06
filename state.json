@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "14cb2e660534e1b7",
-  "oilpricesfallasamplesupplyoutweighshormuzrisks",
   "6c8d98437fbaa7f8",
   "goldslumpsasdollarralliesaheadofusjobsreport",
   "2b9bcd02c5c4f848",
@@ -603,7 +601,9 @@
   "268b5332208ecf60",
   "japandatapreviewforecastersseeanotherhotproducerpriceinflati",
   "26f0f5e465a5968d",
-  "crudeoilextendsdeclineonminordeescalationsignalsbutpersisten"
+  "crudeoilextendsdeclineonminordeescalationsignalsbutpersisten",
+  "c8d80fc43acb30aa",
+  "commentaryasiaseabornecrudeoilimportshitrecordhighbutfuelrem"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 60
  },
- "last_run": "2026-12-06T19:20:18.304307+02:00",
+ "last_run": "2026-12-06T19:25:16.113201+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
