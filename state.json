@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "af285d960dbbb61c",
-  "forecasterssee66to88oilin2027chinalookslikeadipbuyernotthede",
   "f1320de4ca8231d1",
   "inpexagreestoexpandadnoccrudeoilofftakefrom2027",
   "d0d7fb0f09643f42",
@@ -603,7 +601,9 @@
   "7277ce87e728fc2c",
   "ciachiefpredictsiranwillrunoutofoilrevenuethismonth",
   "57a5e56f86c7be37",
-  "fivetankerscatchfireineasternstraitofhormuz"
+  "fivetankerscatchfireineasternstraitofhormuz",
+  "605f39394cc2bcf7",
+  "explosionshit5oiltankersinhormuzamidrisinggulftensions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 43
+  "count": 45
  },
- "last_run": "2026-12-06T10:45:27.020491+02:00",
+ "last_run": "2026-12-06T10:50:22.393256+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1148,6 +1148,10 @@
   {
    "d": "2026-12-06",
    "t": "Five Tankers Catch Fire in Eastern Strait of Hormuz - Tasnim"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Explosions Hit 5 Oil Tankers in Hormuz Amid Rising Gulf Tensions - Deccan Chronicle"
   }
  ]
 }
