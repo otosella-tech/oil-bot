@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "b199ad0ff6a13f82",
-  "concernsoversupplydisruptionsboostcrudeoilprices",
   "79b33f732d35eb3d",
   "oilextendsdeclineasglutconcernsoutweighmideastattacks",
   "76f5377f3d1d9cb0",
@@ -603,7 +601,9 @@
   "5d5f77070a51ffdb",
   "thingscangooutofcontroliransaraghchias5oiltankersexplodeinst",
   "f3ff3dfa7f3738e0",
-  "usnavalblockadewillcauseirantolosealloilrevenuebyyearsendcia"
+  "usnavalblockadewillcauseirantolosealloilrevenuebyyearsendcia",
+  "5349e923b89f58c6",
+  "armeniastieswithirandrawscrutinyoncapitolhillamidussanctions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-06T16:00:28.573462+02:00",
+ "last_run": "2026-12-06T16:05:19.743739+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1172,6 +1172,10 @@
   {
    "d": "2026-12-06",
    "t": "‘Things can go out of control’: Iran’s Araghchi as 5 oil tankers explode in Strait of Hormuz - The Indian Express"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Armenia’s ties with Iran draw scrutiny on Capitol Hill amid US sanctions push - The Jerusalem Post"
   }
  ]
 }
