@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "363486f3a73ead36",
-  "oilextendsrallyasmountingattacksongulfshippingraisesupplycon",
   "f8b02a5c0eaa769b",
   "oilextendsdeclineasrisingussupplyoffsetsmiddleeastdisruption",
   "863125daf91e17c2",
@@ -603,7 +601,9 @@
   "8b57906c35551907",
   "costoflivingpeoplegoingwithoutheatingduetodiabolicalpriceofo",
   "23a3e35452097455",
-  "howtheoilmarketcouldmovefromfaminetoglut"
+  "howtheoilmarketcouldmovefromfaminetoglut",
+  "26fc93bb6dd9b538",
+  "isfahanoilrefineryraisescrudeprocessingcapacityto470000bpdce"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 19
+  "count": 21
  },
- "last_run": "2026-12-06T06:45:21.504577+02:00",
+ "last_run": "2026-12-06T06:50:18.183414+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1112,6 +1112,10 @@
   {
    "d": "2026-12-06",
    "t": "CIA chief warns Iran of oil revenue collapse, says Putin may delay Ukraine peace talks until spring - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Isfahan Oil Refinery raises crude processing capacity to 470,000 bpd: CEO - IranOilGas"
   }
  ]
 }
