@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "6d5635e24108c3e2",
-  "crudeoilpricetodaybrentfuturesfallasusproductionincreases",
   "363486f3a73ead36",
   "oilextendsrallyasmountingattacksongulfshippingraisesupplycon",
   "f8b02a5c0eaa769b",
@@ -603,7 +601,9 @@
   "d5b6e1ef614f6bb2",
   "ciachiefwarnsiranofoilrevenuecollapsesaysputinmaydelayukrain",
   "8b57906c35551907",
-  "costoflivingpeoplegoingwithoutheatingduetodiabolicalpriceofo"
+  "costoflivingpeoplegoingwithoutheatingduetodiabolicalpriceofo",
+  "23a3e35452097455",
+  "howtheoilmarketcouldmovefromfaminetoglut"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 19
  },
- "last_run": "2026-12-06T06:35:16.610778+02:00",
+ "last_run": "2026-12-06T06:40:17.798243+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
