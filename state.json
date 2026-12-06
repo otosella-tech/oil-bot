@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "906ae4a1fce6d4be",
-  "oilpriceseasemarginallyasussuppliesofferreliefbutmiddleeastt",
-  "238efd81fed6755d",
-  "canadascrudeexportstochinahitrecordonvenezuelasupplyshift",
   "c67a56b59a59a282",
   "kenyajoinsranksofafricanoilproducerswithfirstturkanaflows",
   "26726c4103498c5e",
@@ -603,7 +599,11 @@
   "cc7f4fbd5e68c990",
   "oilmarketreportnovember2026iea",
   "d477a29280572679",
-  "opiniontheoilpriceisrightbutthequestionisforhowlong"
+  "opiniontheoilpriceisrightbutthequestionisforhowlong",
+  "d590ea98de9c4f7f",
+  "irantolosealloilrevenuebyendofyearciachiefsays",
+  "6d266305e3795a82",
+  "ciadirectorbyendofmonthiranwillhavenomoreoilrevenue"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 12
+  "count": 14
  },
- "last_run": "2026-12-06T04:45:18.811686+02:00",
+ "last_run": "2026-12-06T04:50:18.544931+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1100,6 +1100,10 @@
   {
    "d": "2026-12-06",
    "t": "Gold Soars Amid Plunge In Cryptocurrency, Slump In Crude Oil - Nasdaq"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says - Bloomberg.com"
   }
  ]
 }
