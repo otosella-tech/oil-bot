@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "5ecc8ca0ea568ae2",
-  "oilsettleslowerasrecoveringmiddleeastexportsbolstersurplusou",
   "739cb47a3c2cdd76",
   "petronaskiskadee1oildiscoverymarksninthsuccessfulwellinsurin",
   "7a7eeb74e2ecbd4e",
@@ -603,7 +601,9 @@
   "279732a179a9c2f6",
   "europefacesitstoughestwinterenergytestsince2022",
   "9f01e52dab0ca118",
-  "ciadirectorirantorunoutofoilrevenuebyendofmonth"
+  "ciadirectorirantorunoutofoilrevenuebyendofmonth",
+  "baf5bfc5ae1e25eb",
+  "iranadmitstheusblockadeismorehostilemoreviciousandmoreuglyth"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 60
  },
- "last_run": "2026-12-06T23:10:26.438034+02:00",
+ "last_run": "2026-12-06T23:15:18.702267+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1196,6 +1196,10 @@
   {
    "d": "2026-12-06",
    "t": "IRGC Navy: Oil Tanker Explodes While Transferring Crude Oil East of Strait of Hormuz - WANA News Agency"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war - Fortune"
   }
  ]
 }
