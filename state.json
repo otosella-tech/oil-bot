@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "7ec967ae7736e6d7",
-  "oilpricesdown031226",
   "f6d6c6c38b5cccec",
   "iraqseeks59millionbpdoilproductioncapacityinopecdeals",
   "13ea2757e4ecf742",
@@ -603,7 +601,9 @@
   "e83d81ecf19fa854",
   "explosionsfireshitfiveoiltankersinstraitofhormuzamidrisinggu",
   "5cda88ac8d900d2b",
-  "explosionsreportedaboardfiveoiltankersinstraitofhormuzasusir"
+  "explosionsreportedaboardfiveoiltankersinstraitofhormuzasusir",
+  "a2d00eb831bb41fd",
+  "iranclaimsfiveoiltankersexplodedwhiletransferringcrudeoilnea"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-06T08:20:21.750634+02:00",
+ "last_run": "2026-12-06T08:25:15.724843+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1124,6 +1124,10 @@
   {
    "d": "2026-12-06",
    "t": "Explosions Reported Aboard Five Oil Tankers in Strait of Hormuz as US-Iran Tensions Escalate - Open Magazine"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Iran claims five oil tankers exploded while transferring crude oil near Strait of Hormuz - Mid-Day"
   }
  ]
 }
