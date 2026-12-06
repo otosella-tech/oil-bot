@@ -4,12 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "1a8e6f874cf642af",
-  "whyistheukdelayingadecisiononrosebankoiluntil2027",
-  "f1c7a3a088694131",
-  "canaramcoreallypump12millionbarrelsadayin10days",
-  "b68be6f06e2e5488",
-  "oilpricesslidedespiteescalatingattacksongulfenergyinfrastruc",
   "ce4aa446310117c4",
   "eiaweeklycrudeoilinventories3288kvs363kexpected",
   "a56631e73178da28",
@@ -603,7 +597,13 @@
   "7e0a7711865a0a6b",
   "explosionsfireshit5oiltankersinhormuzamidrisinggulftensions",
   "a34b0936381ea6eb",
-  "iranclaimsfivetankerexplosionsinhormuzasusprobesf16crash"
+  "iranclaimsfivetankerexplosionsinhormuzasusprobesf16crash",
+  "211487c0f75a7877",
+  "venezuelaoppositionplansreviewofoilcontractsifelected",
+  "c9a20442dd328f80",
+  "ciachiefsaysiranwillrunoutofoiltoexportbyyearsendasusblockad",
+  "1498c80365e2bfde",
+  "ratcliffewarnscubaandpredictstheendofiranianoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-06T09:15:20.216790+02:00",
+ "last_run": "2026-12-06T09:20:19.346184+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1136,6 +1136,10 @@
   {
    "d": "2026-12-06",
    "t": "Iran claims five tanker explosions in Hormuz as US probes F-16 crash - Nation Thailand"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Ratcliffe Warns Cuba and Predicts the End of Iranian Oil - voz.us"
   }
  ]
 }
