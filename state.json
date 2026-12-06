@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "78ffe2206d4c015b",
-  "eiauscrudeoilinventoriesup33millionbbl",
   "c23a66f7d9086a8e",
   "oilpricesextendlossesasrisingusinventoriesoffsetmiddleeastsu",
   "185dc66ac2f5a472",
@@ -603,7 +601,9 @@
   "51d0fdca8bec539e",
   "sp500energyindexreachesrecordhighasbrentcrudesurpasses117per",
   "c0619503be738ce1",
-  "londonsaiboomisshortonjobsoxfordeconomicswarns"
+  "londonsaiboomisshortonjobsoxfordeconomicswarns",
+  "00f8fc5ee7cca4ed",
+  "shafaqnewsiraqoilexportstoussurge116"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 60
  },
- "last_run": "2026-12-06T20:15:19.628267+02:00",
+ "last_run": "2026-12-06T20:20:19.000837+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1188,6 +1188,10 @@
   {
    "d": "2026-12-06",
    "t": "London's AI Boom Is Short on Jobs, Oxford Economics Warns"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Shafaq News..Iraq oil exports to US surge 116% - شفق نيوز"
   }
  ]
 }
