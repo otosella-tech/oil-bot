@@ -4,12 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "af9cdb239439d596",
-  "oilrisesdespitegrowingsupplybufferagainstmiddleeastdisruptio",
-  "1c75cf2518b382ab",
-  "brentfalls25ondec3asusoiloutputhitsarecord",
-  "ec35ea95ea864085",
-  "opecisfightingovermarketsharebeforetheglutevenarrives",
   "d0e9f1260f15ab0f",
   "ukraineandrussianresistancestrikeoneofrussiaslargestoilrefin",
   "328f73ac7b84e560",
@@ -603,7 +597,13 @@
   "4ea0919bd36a3aea",
   "thepermiansnextoilboomliesdeeper",
   "df941ce0e3e43411",
-  "saudiarabiacutspricesforallcrudeoilgradesexportedtoasia"
+  "saudiarabiacutspricesforallcrudeoilgradesexportedtoasia",
+  "f8fed48eee7e73d9",
+  "yoursundaydec6guidetwothingstodointheoilcity",
+  "ee7ddea496d7a60f",
+  "goldsoarsamidplungeincryptocurrencyslumpincrudeoil",
+  "f54896b409f0113b",
+  "britainmovestobannewnorthseaoillicenses"
  ],
  "releases_done": {},
  "last_digest": "2026-12-05",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 9
+  "count": 11
  },
- "last_run": "2026-12-06T02:35:14.666514+02:00",
+ "last_run": "2026-12-06T02:40:18.205577+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1096,6 +1096,10 @@
   {
    "d": "2026-12-06",
    "t": "Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Gold Soars Amid Plunge In Cryptocurrency, Slump In Crude Oil - Nasdaq"
   }
  ]
 }
