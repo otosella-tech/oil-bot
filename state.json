@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "6695c0a193109ff4",
-  "oilfalls20frompeakinthemiddleofthehormuzwar",
   "e6667bb149ecaa90",
   "crudeoilprices4dec2026backwardationsoftensafterstockbuild",
   "a276805505f273df",
@@ -603,7 +601,9 @@
   "710b3cef115d9c0c",
   "iraqresumessendingpetroleumproductstokurdistanregionministry",
   "21d6b89a321caedf",
-  "whatitcoststofillupagreatlakesfreighter"
+  "whatitcoststofillupagreatlakesfreighter",
+  "b623e50295e150c1",
+  "shafaqnewsoiltankerstrikesmineeastofhormuziransays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-06T13:55:20.259409+02:00",
+ "last_run": "2026-12-06T14:00:30.759188+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-06",
    "t": "US imports of Iraqi crude oil surge 116% to 93,000 barrels per day - IraqiNews"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "Shafaq News..Oil tanker strikes mine east of Hormuz, Iran says - شفق نيوز"
   }
  ]
 }
