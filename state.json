@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "e6667bb149ecaa90",
-  "crudeoilprices4dec2026backwardationsoftensafterstockbuild",
-  "a276805505f273df",
-  "oilpricesdipassupplyfearseasebrenthoversat92",
   "073442ec80818a7a",
   "currentpriceofoilasofdec12026",
   "282491901076cc33",
@@ -603,7 +599,11 @@
   "21d6b89a321caedf",
   "whatitcoststofillupagreatlakesfreighter",
   "b623e50295e150c1",
-  "shafaqnewsoiltankerstrikesmineeastofhormuziransays"
+  "shafaqnewsoiltankerstrikesmineeastofhormuziransays",
+  "b0d3fd43a9b6cf2a",
+  "crudeoiloutlooksupplyglutmaykeeppriceslowdespiterisingmiddle",
+  "d80af98671be3425",
+  "ciasaysiranwillhavenooilmoneyforthefirsttimein47years"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-06",
   "count": 51
  },
- "last_run": "2026-12-06T14:00:30.759188+02:00",
+ "last_run": "2026-12-06T14:05:16.971102+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
