@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "8b726b0bc2e6aeff",
-  "fuellingthefuturewhyindiaisbettingbigonrefineries",
   "79ae8bd5f1606065",
   "oilpricesfallasusinventorieseasesupplyconcerns",
   "9561dd15792263b4",
@@ -603,7 +601,9 @@
   "a001346ed684509d",
   "theoilsandsbehindyourgastankupnorth90000acrossthese3canadian",
   "70b30f188c28ff40",
-  "rosebankoilandgasfieldwhytheukhasdelayeditsdecision"
+  "rosebankoilandgasfieldwhytheukhasdelayeditsdecision",
+  "c48db0dd14915fda",
+  "5oiltankersexplodediransays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-06",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-06T17:50:19.822928+02:00",
+ "last_run": "2026-12-06T17:55:15.463282+02:00",
  "sent_stories": [
   {
    "d": "2026-12-03",
@@ -1176,6 +1176,10 @@
   {
    "d": "2026-12-06",
    "t": "Armenia’s ties with Iran draw scrutiny on Capitol Hill amid US sanctions push - The Jerusalem Post"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "5 oil tankers exploded, Iran says - TelegraphHerald.com"
   }
  ]
 }
