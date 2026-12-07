@@ -4,8 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "9f23513ecad58491",
-  "whyusgasolinepriceshaveplungedbynearly1pergallon",
   "ec1e1033040b0c05",
   "xomsstrongbalancesheetoffersacushionagainstoilvolatility",
   "4f85f9062b3e0df1",
@@ -603,7 +601,9 @@
   "21013856adc18452",
   "opecscrudeproductionslippedonsaudisetbacksurveyshows",
   "a48316e314897aa3",
-  "russiabanspowergriddataasukrainiandronesclosein"
+  "russiabanspowergriddataasukrainiandronesclosein",
+  "ae51b4c85a30a440",
+  "depletedonshoreinventoriesexposeoiltosimmeringgeopoliticaltu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T19:35:16.859584+02:00",
+ "last_run": "2026-12-07T19:40:20.644410+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
