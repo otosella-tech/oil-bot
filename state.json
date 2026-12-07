@@ -1,11 +1,9 @@
 {
  "price_base": {
   "WTI": 84.04,
-  "Brent": 93.33
+  "Brent": 91.44
  },
  "seen": [
-  "355d4c6c4a77cd47",
-  "oilpricesfallonweakusjobsdatarisinginventories",
   "8451fd74b98ccc5e",
   "saudiarabiacutsalloilpricestoasiaforjanuary2027",
   "857787ade196b314",
@@ -603,7 +601,9 @@
   "aaaf3c074098850f",
   "iranhits5tankersofffujairahstraitofhormuzbypass",
   "3d31232f9c98b75d",
-  "currentpriceofoilasofnovember162026"
+  "currentpriceofoilasofnovember162026",
+  "7a61921c5569b156",
+  "tatneftcapsfuelsalesasukrainiandronescripplerussiansupply"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T18:25:15.700285+02:00",
+ "last_run": "2026-12-07T18:30:25.699765+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1156,6 +1156,10 @@
   {
    "d": "2026-12-07",
    "t": "Iran Hits 5 Tankers Off Fujairah, Strait Of Hormuz Bypass - https://houseofsaud.com/"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply"
   }
  ]
 }
