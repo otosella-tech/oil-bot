@@ -4,10 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "5ceaea23be242054",
-  "asiascrudeoilimportshitrecordhighasmiddleeasternshipmentsreb",
-  "b835c5fde17a01c5",
-  "trumplosesbidtosellseizedoiltankerinsanctionsblow",
   "0799b7196e7788e7",
   "currentpriceofoilasofdecember22026",
   "e370d27bb1c94593",
@@ -603,7 +599,11 @@
   "28053c06a5e8d5e3",
   "crudeoilpriceeveningupdatefortoday07122026",
   "879e57043ca7c56c",
-  "wisdomtreewticrudeoil3xdailyshortsecuritiesisinxs2819844387r"
+  "wisdomtreewticrudeoil3xdailyshortsecuritiesisinxs2819844387r",
+  "341c7d2be7fa0ea3",
+  "teslaandspacexcalloffmergerovervaluation",
+  "590699dae2642ced",
+  "opeccrudeproductiondrops610000bpdinnovemberamidsaudisetback"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T19:55:16.847652+02:00",
+ "last_run": "2026-12-07T20:00:35.533736+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1172,6 +1172,10 @@
   {
    "d": "2026-12-07",
    "t": "Russia Bans Power Grid Data as Ukrainian Drones Close In"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "OPEC crude production drops 610,000 BPD in November amid Saudi setback - Crypto Briefing"
   }
  ]
 }
