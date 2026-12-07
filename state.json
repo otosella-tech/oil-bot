@@ -4,10 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "52bcaa5efe7b8bbe",
-  "crudemarketsignoreattacksfocusonsurplus",
-  "99d0ade6667e951a",
-  "whythecrudeoilselloffcameasspeculativemoneyleftpositions",
   "0c1b07ea9c5df560",
   "exportboundoilshieldedfromlocaltaxtexasjusticessay1",
   "740d95d8177792d7",
@@ -603,7 +599,11 @@
   "220bb1c8d8003920",
   "brentcrudeoilpricerisesasfreshtankerattacksrenewconcernsover",
   "1693cd5cd968d4d1",
-  "oilrisesover1abarrelonsupplyconcernstankerattacksasharqal"
+  "oilrisesover1abarrelonsupplyconcernstankerattacksasharqal",
+  "f36660e27dcc086b",
+  "dieseltightnesspersistsdespiteamplecrudeoilsuppliesrfd",
+  "4d49cf41579a214a",
+  "brentclimbsabove93aslowermiddleeastshipmentforecastssupporto"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T15:00:33.221739+02:00",
+ "last_run": "2026-12-07T15:05:17.097572+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
