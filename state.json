@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "03091f39627c8167",
-  "iranclaimsthreemoretankershitminesinhormuz",
-  "d1bd60e221589bfd",
-  "briansullivanwhyoilcouldfallto60abarrelnextyear",
   "b9bcdfab95ce008b",
   "widerrussianuralsdiscountsfailtostemindiassaudioilbuying",
   "cdc769531cd08042",
@@ -603,7 +599,11 @@
   "4797a206c01424d4",
   "crudeoildeclinesasrisinguscrudeandfuelstockseasesupplydisrup",
   "029c3b322febdc1f",
-  "newavenuesforcorruptiondemocratswantanswersfromtrumponvenezu"
+  "newavenuesforcorruptiondemocratswantanswersfromtrumponvenezu",
+  "1cdcc5e33683ff27",
+  "commentaryasiasrefinersbattleforprofitsashighfuelpricescanto",
+  "a36d1322fc043e9e",
+  "attacksontankersnearfujairahathreattooilshuttlingtrade"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 20
+  "count": 22
  },
- "last_run": "2026-12-07T07:05:14.640160+02:00",
+ "last_run": "2026-12-07T07:10:18.436974+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1024,6 +1024,10 @@
   {
    "d": "2026-12-07",
    "t": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’ - CNN"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade - Bloomberg"
   }
  ]
 }
