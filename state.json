@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "2ea2a47b5b7fd8d2",
-  "venezuelaoilcontractswillbereviewedandcouldbechangedifopposi",
-  "72c7811aa652a6e5",
-  "rebuffingiraqexitreportsopecchiefwarnsofoilmarketturmoilifal",
   "6a68135360d05317",
   "whyenergyinfrastructureoffersasteadierenergyplay",
   "93b100018c7c81fa",
@@ -603,7 +599,11 @@
   "9b7759fdf6b5ad58",
   "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
   "92556331793f45ea",
-  "britainsbiggestundevelopedoilfieldfacesfreshdelays"
+  "britainsbiggestundevelopedoilfieldfacesfreshdelays",
+  "7d9939b69cf3e1ff",
+  "crudeoilfuturesriseonpositiveglobaltrends",
+  "c58b5847350a7a14",
+  "oilpricesclimbasustargetstotalshutdownofiranianexports"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 38
  },
- "last_run": "2026-12-07T09:40:20.048579+02:00",
+ "last_run": "2026-12-07T09:45:20.736124+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
