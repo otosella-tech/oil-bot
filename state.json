@@ -4,8 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "e3c1fd722a3454e6",
-  "currentpriceofoilasofnovember132026",
   "27ffbe8f2c9fba16",
   "floridasoilboomandcitruscounty",
   "2b1317fef1222823",
@@ -603,7 +601,9 @@
   "d6dd7f8074544890",
   "nigeriajetfuelexportearningsmorethandoubleinq3statsofficesay",
   "a6286a1b81effa63",
-  "permianrisksoilcutduetotoxicwaterproblemsstudysays"
+  "permianrisksoilcutduetotoxicwaterproblemsstudysays",
+  "0207a2ec6f693412",
+  "oilfalls1onmixedsupplyoutlook"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T21:35:27.510770+02:00",
+ "last_run": "2026-12-07T21:40:21.949238+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
