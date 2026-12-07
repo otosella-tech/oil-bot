@@ -4,10 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "cc04bdbe9b055555",
-  "courtdismissesusforfeitureclaimforoiltankerseizedoffvenezuel",
-  "e6a96177e9c6bf09",
-  "nationwidegaspricesfallfor29thconsecutiveweek",
   "80c4edf2629518e4",
   "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdatausony",
   "2ad423eea792071d",
@@ -603,7 +599,11 @@
   "9ea1a148bdbc8bbc",
   "oilpricesparegainsastradersweighrenewedmiddleeastsupplyconce",
   "e0635e8426b03938",
-  "usstrikestankertryingtobreachblockadeagainstiran"
+  "usstrikestankertryingtobreachblockadeagainstiran",
+  "9573580165949c6e",
+  "oilpriceforecastwtiandbrentstayrangeboundasrisksmount",
+  "94556fafaab2eed5",
+  "currentpriceofoilasofnovember202026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T15:30:26.333605+02:00",
+ "last_run": "2026-12-07T15:35:15.242803+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
