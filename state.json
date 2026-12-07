@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "ea3138ea25d58fae",
-  "oilpricesdiponexcesssupplyoutlookbrentposts5weeklyloss",
-  "4cbb05542f134b03",
-  "currentpriceofoilasofnovember182026",
   "0f62beab0966cd49",
   "isopecabouttoimplode",
   "ce1a1b73496ff44b",
@@ -603,7 +599,11 @@
   "07da0a155eda6527",
   "brentcrudeoiltrimsgainswithtradersmonitoringmiddleeastexport",
   "ada281c41cd69586",
-  "saudicutsalloilpricestoasiaforjan2027"
+  "saudicutsalloilpricestoasiaforjan2027",
+  "15669c775ab0ce87",
+  "currentpriceofoilasofnovember252026",
+  "69e746b5ec284cc2",
+  "currentpriceofoilasofnovember242026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T22:10:24.816034+02:00",
+ "last_run": "2026-12-07T22:15:20.257832+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
