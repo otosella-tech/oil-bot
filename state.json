@@ -4,8 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "2b1317fef1222823",
-  "ilovemlpsandthatsexactlywhyimnotbuyingthemyet",
   "0a9516694c61eaf6",
   "cananunderwaterkitefinallymaketidalpowercommerciallyviable",
   "ea3138ea25d58fae",
@@ -603,7 +601,9 @@
   "0207a2ec6f693412",
   "oilfalls1onmixedsupplyoutlook",
   "e3c1fd722a3454e6",
-  "currentpriceofoilasofnovember132026"
+  "currentpriceofoilasofnovember132026",
+  "07da0a155eda6527",
+  "brentcrudeoiltrimsgainswithtradersmonitoringmiddleeastexport"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T21:45:22.953890+02:00",
+ "last_run": "2026-12-07T21:50:27.226462+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
