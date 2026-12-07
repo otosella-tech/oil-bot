@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "52eccc135e10dfc7",
-  "oilpricesfallmorethan2assupplyconcernsease",
   "16c20f5c80b08bf5",
   "oilpricesfallasbrentnears90andwtitraderswatch80",
   "fcc610946d3c2687",
@@ -603,7 +601,9 @@
   "17b3298c72d787a8",
   "oilflatriskofftonelikelyweighingonsentiment",
   "57b060d13ffe5dd6",
-  "najafoilfindputat34bnbarrels"
+  "najafoilfindputat34bnbarrels",
+  "580dc6a76ade6ee7",
+  "oilrisesover1abarrelonsupplyconcernstankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-12-07T07:30:29.113916+02:00",
+ "last_run": "2026-12-07T07:35:15.055784+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1028,6 +1028,10 @@
   {
    "d": "2026-12-07",
    "t": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade - Bloomberg"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Reuters"
   }
  ]
 }
