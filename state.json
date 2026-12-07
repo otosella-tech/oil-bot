@@ -4,14 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "4e5930123585991b",
-  "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline",
-  "e65372e4ed022265",
-  "wtipriceforecastbreakoutstrengthensascrudeoiltargets91",
-  "5d042f43492a5873",
-  "wticrudeoilfuturesdrop3to83on4thweekofinventorybuilds",
-  "fe77f8903bd445cb",
-  "inlastactdepartingaideamanagersdeclinetoadvancearcticrefugeo",
   "81f91cd164d427a9",
   "goldjumpsto382010asoilslidesandthedollardipsinfridaytrading",
   "17a0ee79ef2c1259",
@@ -603,7 +595,15 @@
   "660d00ba6aa54836",
   "ciawarnsukrainewarwilldragonthroughwinter",
   "566a41c069aadcff",
-  "norwayreachesbudgetdealtightensrestrictionsonoilexplorationi"
+  "norwayreachesbudgetdealtightensrestrictionsonoilexplorationi",
+  "bc62458f7b8b16a7",
+  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
+  "86ced19254f69607",
+  "uscrudeoilimportsfromvenezuelainjulywerehighestsince2017",
+  "33a2621d67d0474a",
+  "refineryoutagespumpingupfuelpricesmorethancostofcrudeoil",
+  "9b1af86db2a00b14",
+  "crudeoilpricesandrefinerymarginsgenerallyincreasedthroughout"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T17:00:37.189128+02:00",
+ "last_run": "2026-12-07T17:05:17.712142+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1128,6 +1128,14 @@
   {
    "d": "2026-12-07",
    "t": "CIA Warns Ukraine War Will Drag On Through Winter"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Refinery outages pumping up fuel prices more than cost of crude oil - Federal Reserve Bank of Dallas"
   }
  ]
 }
