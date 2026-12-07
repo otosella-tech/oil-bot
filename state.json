@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "7c10f657daf0f7b3",
-  "weeklyfuelreport",
   "d95ca8d81c7e2910",
   "natodividedovershootingdownrussianmissilesoverukraine",
   "be46871cfe5ca027",
@@ -603,7 +601,9 @@
   "5dec108db0d0bf16",
   "crudeoilpricetodaybrentfuturesgainonfreshreportsofattacksonv",
   "3b5e8c30f8762fba",
-  "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc"
+  "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc",
+  "2c3f27d8218cdd2c",
+  "iranmayrunoutofoiltosellbyendofdecemberunderusblockade"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 18
  },
- "last_run": "2026-12-07T06:40:18.711305+02:00",
+ "last_run": "2026-12-07T06:45:19.965394+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
