@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "a0c7897ea868434d",
-  "peoplegoingwithoutheatingduetodiabolicalpriceofoil",
   "3bb45d92b96ff07b",
   "equinorfarmsdown30baydunordstaketopetronas",
   "4ea0919bd36a3aea",
@@ -603,7 +601,9 @@
   "ed6af884a58fa6d5",
   "chinaimportsfirstvenezuelanoilcargoessincemadurosouster",
   "f2aca5808bfdf0b0",
-  "fiveoiltankerscatchfireinstraitofhormuziransays"
+  "fiveoiltankerscatchfireinstraitofhormuziransays",
+  "47de4001b6155cd4",
+  "russianearsasecondgasroutetochinaaseuropeclosesitsmarket"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 6
+  "count": 8
  },
- "last_run": "2026-12-08T01:05:16.734189+02:00",
+ "last_run": "2026-12-08T01:10:20.164835+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1004,6 +1004,10 @@
   {
    "d": "2026-12-08",
    "t": "Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Russia Nears a Second Gas Route to China as Europe Closes Its Market - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
