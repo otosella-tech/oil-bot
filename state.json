@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "dd3f10a84ad317d0",
-  "grainandlivestockseeriskonrallywithequitieshighercrudeoil",
-  "0e5ee621c09bd1ae",
-  "oilmutedaspositivesupplysignsviewithwarrisks",
   "10694692e22cb8f0",
   "chevronstockandoilmajorsfacinganewtestfromshippingrisks",
   "0b1866e85b0fc83a",
@@ -603,7 +599,11 @@
   "62eae61c521ccc1c",
   "oilupamidrussiaoilexportconcernsmiddleeasttensions",
   "70791fdd59c1e68e",
-  "crudeoilpricesglobal7dec2026bearishcurvesignalssurplus"
+  "crudeoilpricesglobal7dec2026bearishcurvesignalssurplus",
+  "db8b3c7d6a9d3d26",
+  "cyberattackforceslgenergysolutiontohaltbatteryproductionworl",
+  "c5fcb025e0b37e8c",
+  "fundamentalstakeoverfromthewarpremiumwhileiranscur"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 40
+  "count": 42
  },
- "last_run": "2026-12-07T10:25:15.716417+02:00",
+ "last_run": "2026-12-07T10:30:24.083274+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1056,6 +1056,14 @@
   {
    "d": "2026-12-07",
    "t": "Oil Futures: Crude higher after fresh wave of tanker strikes - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Fundamentals take over from the war premium while Iran's cur - Kpler"
   }
  ]
 }
