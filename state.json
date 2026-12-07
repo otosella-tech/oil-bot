@@ -4,8 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "ace255bd88393bcf",
-  "crudeoilpriceforecastrisingsupplycouldlimittherecovery",
   "87559302ef0138c8",
   "healthysurplusofoilexpectedin2027",
   "acc274112559eda7",
@@ -603,7 +601,9 @@
   "7da2bf9af6078728",
   "ciadirectorsaysiranwillbeoutofoilbytheendofdecember",
   "1867c84c507412fb",
-  "whyaweakeropeccouldbebadnewsforamericanoilproducers"
+  "whyaweakeropeccouldbebadnewsforamericanoilproducers",
+  "cc9507ae7ab952ec",
+  "oilfuturescrudeoffhighsdespitefreshwaveoftankerstrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T19:00:33.298047+02:00",
+ "last_run": "2026-12-07T19:05:15.938944+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-07",
    "t": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil futures: Crude off highs despite fresh wave of tanker strikes - Quantum Commodity Intelligence"
   }
  ]
 }
