@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "f9d6cd881d0e819a",
-  "iransays5oiltankersexplodedinstraitofhormuzandblamestheships",
-  "79282a5fd6aa1409",
-  "russianearsasecondgasroutetochinaaseuropeclosesitsmarket",
-  "f2aca5808bfdf0b0",
-  "fiveoiltankerscatchfireinstraitofhormuziransays",
   "1a2cc6a9d50d8e17",
   "yoursundaydec6guidefivethingstodointheoilcity",
   "a0c7897ea868434d",
@@ -603,7 +597,13 @@
   "363638cd4fab7dc4",
   "thegeopoliticsofoil",
   "3c255902bdde6329",
-  "releaseholidaysinoilcountry5050returns"
+  "releaseholidaysinoilcountry5050returns",
+  "33e6fa11d9a22cf1",
+  "chinausesaiweatherforecaststocutdatacenterpowercosts",
+  "2dafe82a4a8e1c95",
+  "crudeoiltankersmakeacomebackafterlngandcontainershipboom",
+  "ed6af884a58fa6d5",
+  "chinaimportsfirstvenezuelanoilcargoessincemadurosouster"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-08T00:55:15.476902+02:00",
+ "last_run": "2026-12-08T01:00:31.001826+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -996,6 +996,10 @@
   {
    "d": "2026-12-08",
    "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster - Bloomberg.com"
   }
  ]
 }
