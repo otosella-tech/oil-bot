@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "5cdf7a406a312bb9",
   "iranclaims5oiltankershaveexplodedtryingtotransitstraitofhorm",
   "2a8457931e4be897",
@@ -603,7 +601,9 @@
   "2133894ca7a4ecff",
   "newuspermittinglawchangesthelegallandscapeforenergydevelopme",
   "a5b1ffe01c96fa13",
-  "grainscloselowercattlehighermondaydec72026"
+  "grainscloselowercattlehighermondaydec72026",
+  "f1b9f15ad822a102",
+  "laseruraniumenrichmentgetsitsfirstcommerciallicense"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T23:55:24.365426+02:00",
+ "last_run": "2026-12-08T00:00:31.588633+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
