@@ -4,8 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "d156480466608b15",
-  "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdata",
   "3824e0655067db0f",
   "brentdips14ondec4asusjobsfallandoilstocksrise",
   "999f88617f900894",
@@ -603,7 +601,9 @@
   "13d9732c3d4f51c5",
   "oilrisesastankerattacksaddtosupplyconcerns",
   "712af2e2204db755",
-  "currentpriceofoilasofdecember72026"
+  "currentpriceofoilasofdecember72026",
+  "158273d205d0ddff",
+  "currentpriceofoilasofdec72026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T15:50:20.001484+02:00",
+ "last_run": "2026-12-07T15:55:15.942490+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
