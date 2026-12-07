@@ -4,10 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "bc62458f7b8b16a7",
-  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
-  "09b5de78051ef838",
-  "yoursaturdaydec5guidefivethingstodointheoilcity",
   "4e5930123585991b",
   "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline",
   "e65372e4ed022265",
@@ -603,7 +599,11 @@
   "c6a2e17e0d393c75",
   "december7usmarketupdatesupportandresistancelevelsfor18instru",
   "cd9ee45110996247",
-  "indiacanadadiscussenhancedtradeincrudeoillnglpgexploreenergy"
+  "indiacanadadiscussenhancedtradeincrudeoillnglpgexploreenergy",
+  "660d00ba6aa54836",
+  "ciawarnsukrainewarwilldragonthroughwinter",
+  "566a41c069aadcff",
+  "norwayreachesbudgetdealtightensrestrictionsonoilexplorationi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T16:55:17.009610+02:00",
+ "last_run": "2026-12-07T17:00:37.189128+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1124,6 +1124,10 @@
   {
    "d": "2026-12-07",
    "t": "Six Possible Tanker Attacks Off UAE Raise Maritime Security Concerns - Marine News Magazine"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "CIA Warns Ukraine War Will Drag On Through Winter"
   }
  ]
 }
