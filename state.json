@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "23ef95a0cd2cd032",
-  "iraqmovestodisplaceiraniancrudeinthechinesemarketwired",
   "ef44c5757633ef12",
   "oilpricesextendlossesasrisinguspetroleumsuppliesoffsetmiddle",
   "9f71582c08198c10",
@@ -603,7 +601,9 @@
   "58cd03f7df67dcf8",
   "oilslipsforthirdsessiononconcernsaboutrisingsuppliesuseconom",
   "62d3ebd9b5a2cc68",
-  "macquariesees3millionbpdglobaloilsurplusin2027"
+  "macquariesees3millionbpdglobaloilsurplusin2027",
+  "a293231c2d2bd48e",
+  "iraqversusopecitstimeforiraqtotaketheopecexitdoor"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-07T03:10:17.769681+02:00",
+ "last_run": "2026-12-07T03:15:18.788244+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -984,6 +984,10 @@
   {
    "d": "2026-12-07",
    "t": "Destroying Russian ballistic missile launchers, disabling oil refineries — Ukraine's top commander details wins on Armed Forces Day - The Kyiv Independent"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Iraq versus OPEC: it’s time for Iraq to take the OPEC exit door - Fortune"
   }
  ]
 }
