@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "5a7f8af545352b56",
-  "the2027oilglutexistsonpapernotinthetanks",
   "9dbcc6739616af87",
   "whyisraelistargetingpalestinesolivetreeswhenoilismorethanjus",
   "32a9ca0524f887fb",
@@ -603,7 +601,9 @@
   "fd6b8b1bedcd19ea",
   "wtireboundstonear8350amidongoingmiddleeasttensions",
   "11484971dca36863",
-  "oilpricetodaydecember7brentcruderisesto93after2dayfallamidri"
+  "oilpricetodaydecember7brentcruderisesto93after2dayfallamidri",
+  "76fe2854ac4b8de4",
+  "oilhasstoppedfearinghormuzitshouldfearthepipeline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 8
+  "count": 10
  },
- "last_run": "2026-12-07T05:00:30.484315+02:00",
+ "last_run": "2026-12-07T05:05:16.537390+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -996,6 +996,10 @@
   {
    "d": "2026-12-07",
    "t": "Oil Price Today (December 7): Brent crude rises to $93 after 2-day fall amid rising Iran attacks. Where ar - The Economic Times"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil Has Stopped Fearing Hormuz. It Should Fear the Pipeline - Modern Diplomacy"
   }
  ]
 }
