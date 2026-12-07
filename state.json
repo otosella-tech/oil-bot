@@ -4,8 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "17a0ee79ef2c1259",
-  "usoilreservehitslowestlevelinmorethanfourdecades",
   "4f7175acecceecdc",
   "wtioilsinksasinventorybuilddrownsoutstraitofhormuzrisks",
   "3d44bb1e90abf874",
@@ -603,7 +601,9 @@
   "9b1af86db2a00b14",
   "crudeoilpricesandrefinerymarginsgenerallyincreasedthroughout",
   "4e5930123585991b",
-  "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline"
+  "oilslumpsto3monthlowonincreasedmiddleeastflowslibyanpipeline",
+  "16d3773380c218f5",
+  "opeciruenergydialogue1sthighlevelmeetingiruworldroadtranspor"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T17:20:28.043349+02:00",
+ "last_run": "2026-12-07T17:25:16.858669+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
