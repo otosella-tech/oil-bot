@@ -4,8 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "39356539487c5a9f",
-  "brentcrudefalls4to9139as33millionbarrelusinventorybuildcount",
   "8d9fd8aa2167cbe0",
   "oilpricesstayhighcannogfullycapturetheearningsupside",
   "dcc60227f0a963ad",
@@ -603,7 +601,9 @@
   "e27a974fca36c307",
   "oilpricesfallasweakusjobsdatapressuredemand",
   "c6858d34c3cc7bcb",
-  "whatunderpinschinasenergyresilienceamidglobaloilcrisis"
+  "whatunderpinschinasenergyresilienceamidglobaloilcrisis",
+  "1049140d57bb6906",
+  "theoillessonwarrenbuffettwrotein1979"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T17:55:17.272639+02:00",
+ "last_run": "2026-12-07T18:00:35.253649+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1144,6 +1144,10 @@
   {
    "d": "2026-12-07",
    "t": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "The Oil Lesson Warren Buffett Wrote in 1979"
   }
  ]
 }
