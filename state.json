@@ -4,10 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
-  "92f56a7377572a97",
-  "usstrikessecondiranianseadronetryingtolayminesinstraitofhorm",
   "a6ffa92e27f0c194",
   "cushingsoilinventoryslippedagainwhileusroseinpastweek",
   "a43c2af816ab65c1",
@@ -603,7 +599,11 @@
   "6497b5f15cec6212",
   "tankerattacksbeyondhormuzthreatengulfoilexportrecovery",
   "12ec89eb3051837a",
-  "chinamerchantsabandonsbrazilianoilterminalacquisition"
+  "chinamerchantsabandonsbrazilianoilterminalacquisition",
+  "0dbb579284009031",
+  "usoilgasrigcountstillstuckinthemud",
+  "c733a7dd9a3ed119",
+  "howtwoindianbrothersbuiltanoilempireinnigeriaafter15billionf"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 44
  },
- "last_run": "2026-12-07T11:45:19.325193+02:00",
+ "last_run": "2026-12-07T11:50:29.012739+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
