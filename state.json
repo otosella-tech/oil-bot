@@ -4,12 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "781887b696038707",
-  "whytrumpsbiggestoildealeverwithvenezuelaishittingcanadasbott",
-  "2df7c7bdc2c0ef4a",
-  "bccrudeoilfuturestheregister",
-  "9fa462c8b067cb66",
-  "eiareportsariseinuscrudeoilstocks",
   "72741b35d3fd9237",
   "massisnowofferingheatingoilassistancetomiddleclassresidentsh",
   "7fe798a87f4271f1",
@@ -603,7 +597,13 @@
   "11e0d90215cce4cc",
   "oilpricesfallforthirdsessionamidsupplyconcernsuseconomicworr",
   "97052682c1d039b3",
-  "russiaopenstalkswithghanaforgoldforoilswapdeal"
+  "russiaopenstalkswithghanaforgoldforoilswapdeal",
+  "2091248285de23c2",
+  "oilpricesreboundasfreshattacksrenewmiddleeastsupplyconcerns",
+  "0ee7fbfbf1cc5e6c",
+  "vietnamoilandgasstocksfaceearningstestafterstrongrally",
+  "8970c7a2a0ad60f3",
+  "iransmaritimecontrolextendsbeyondthestraitofhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 32
+  "count": 34
  },
- "last_run": "2026-12-07T09:00:32.069669+02:00",
+ "last_run": "2026-12-07T09:05:16.105168+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1036,6 +1036,14 @@
   {
    "d": "2026-12-07",
    "t": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns - WSJ"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Iran’s Maritime Control Extends Beyond the Strait of Hormuz - WANA News Agency"
   }
  ]
 }
