@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "fcc610946d3c2687",
-  "estoniawarnsrussiariskslosingbalticseainwartime",
-  "518249a7d2b386c9",
-  "oilpricesedgelowerasrisingussupplyoffsetsstraitofhormuzdisru",
   "37f309edf2a98df2",
   "imperialpetroleumincannouncesthedateforthereleaseofthethirdq",
   "603484b5fd4ca979",
@@ -603,7 +599,11 @@
   "580dc6a76ade6ee7",
   "oilrisesover1abarrelonsupplyconcernstankerattacks",
   "685a28de89e46dbc",
-  "naturalgasandoilforecastbrentclears9250assauditrimsasiaprice"
+  "naturalgasandoilforecastbrentclears9250assauditrimsasiaprice",
+  "41814468ffe328d4",
+  "oilpricesedgehigherasfreshtankerattacksrattlemarkets",
+  "75154d9156df0ecf",
+  "indiasongcappointssunilkumaraschairman"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 24
+  "count": 26
  },
- "last_run": "2026-12-07T07:40:18.293170+02:00",
+ "last_run": "2026-12-07T07:45:18.322318+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1032,6 +1032,10 @@
   {
    "d": "2026-12-07",
    "t": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets"
   }
  ]
 }
