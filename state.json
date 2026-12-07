@@ -4,10 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "a6ffa92e27f0c194",
-  "cushingsoilinventoryslippedagainwhileusroseinpastweek",
-  "a43c2af816ab65c1",
-  "brazilstradesurplusrises33ashigheroilpricesboostexports",
   "7c80738c26990c26",
   "oilfallsafterusemploymentdeclinescrudeinventoriesbuildeurone",
   "5f6a25d4fcbb605f",
@@ -603,7 +599,11 @@
   "0dbb579284009031",
   "usoilgasrigcountstillstuckinthemud",
   "c733a7dd9a3ed119",
-  "howtwoindianbrothersbuiltanoilempireinnigeriaafter15billionf"
+  "howtwoindianbrothersbuiltanoilempireinnigeriaafter15billionf",
+  "5b9a7e51d1fe2653",
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
+  "635e84998e78fae4",
+  "wticrudeoilismiddleeastcalmrealorjustquiet"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 44
  },
- "last_run": "2026-12-07T11:50:29.012739+02:00",
+ "last_run": "2026-12-07T11:55:15.825987+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
