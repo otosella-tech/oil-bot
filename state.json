@@ -4,8 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "7595c8541f57d654",
-  "equinordiscoversnewreservoirthatcouldholdbetween19millionand",
   "119e55e0a98de385",
   "sunlightreshapesspilledoilandmolecularstructurehelpsexplainh",
   "9f23513ecad58491",
@@ -603,7 +601,9 @@
   "6b11ded2c12250fc",
   "howiranusconflictgrewnigeriasoiloutputto451bnin10months",
   "bb7214409cee926b",
-  "citigroupccitiregisterstwocrudeoiletnseriesonnysearca"
+  "citigroupccitiregisterstwocrudeoiletnseriesonnysearca",
+  "21013856adc18452",
+  "opecscrudeproductionslippedonsaudisetbacksurveyshows"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T19:15:20.445908+02:00",
+ "last_run": "2026-12-07T19:20:21.741052+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1164,6 +1164,10 @@
   {
    "d": "2026-12-07",
    "t": "Oil futures: Crude off highs despite fresh wave of tanker strikes - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows - Bloomberg"
   }
  ]
 }
