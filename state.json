@@ -1,11 +1,9 @@
 {
  "price_base": {
   "WTI": 82.31,
-  "Brent": 91.44
+  "Brent": 89.61
  },
  "seen": [
-  "0a9516694c61eaf6",
-  "cananunderwaterkitefinallymaketidalpowercommerciallyviable",
   "ea3138ea25d58fae",
   "oilpricesdiponexcesssupplyoutlookbrentposts5weeklyloss",
   "4cbb05542f134b03",
@@ -603,7 +601,9 @@
   "e3c1fd722a3454e6",
   "currentpriceofoilasofnovember132026",
   "07da0a155eda6527",
-  "brentcrudeoiltrimsgainswithtradersmonitoringmiddleeastexport"
+  "brentcrudeoiltrimsgainswithtradersmonitoringmiddleeastexport",
+  "ada281c41cd69586",
+  "saudicutsalloilpricestoasiaforjan2027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T22:00:32.364068+02:00",
+ "last_run": "2026-12-07T22:05:18.121661+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
