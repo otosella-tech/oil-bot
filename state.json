@@ -4,10 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "80c4edf2629518e4",
-  "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdatausony",
-  "2ad423eea792071d",
-  "spiritusco2directaircapturesupportseorintheoilfieldpipelinef",
   "d156480466608b15",
   "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdata",
   "3824e0655067db0f",
@@ -603,7 +599,11 @@
   "9573580165949c6e",
   "oilpriceforecastwtiandbrentstayrangeboundasrisksmount",
   "94556fafaab2eed5",
-  "currentpriceofoilasofnovember202026"
+  "currentpriceofoilasofnovember202026",
+  "13d9732c3d4f51c5",
+  "oilrisesastankerattacksaddtosupplyconcerns",
+  "712af2e2204db755",
+  "currentpriceofoilasofdecember72026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T15:35:15.242803+02:00",
+ "last_run": "2026-12-07T15:40:21.757760+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1116,6 +1116,10 @@
   {
    "d": "2026-12-07",
    "t": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil rises as tanker attacks add to supply concerns - Reuters"
   }
  ]
 }
