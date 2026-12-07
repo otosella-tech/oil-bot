@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "32a9ca0524f887fb",
-  "uscrudeoilinventoriesdipasproductinventoriesincrease",
   "559117671a5dfb33",
   "newavenuesforcorruptiondemocratswantanswersfromtrumponvenezu",
   "dedcd34ac1cbd6c4",
@@ -603,7 +601,9 @@
   "76fe2854ac4b8de4",
   "oilhasstoppedfearinghormuzitshouldfearthepipeline",
   "93aadbdecc68913d",
-  "brentwticruderiseslightlyastradersweighsupplyrecoveryagainst"
+  "brentwticruderiseslightlyastradersweighsupplyrecoveryagainst",
+  "448627837d0fa2dd",
+  "ussaysitdisabledtankertryingtoruniranblockadeashormuztalksst"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-07T05:20:18.009030+02:00",
+ "last_run": "2026-12-07T05:25:14.768368+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1000,6 +1000,10 @@
   {
    "d": "2026-12-07",
    "t": "Oil Has Stopped Fearing Hormuz. It Should Fear the Pipeline - Modern Diplomacy"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC"
   }
  ]
 }
