@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "0f62beab0966cd49",
-  "isopecabouttoimplode",
-  "ce1a1b73496ff44b",
-  "energybriefswhatsaffectingcrudeoilprices",
   "420fea4ef2d66964",
   "explosionsfiresreportedaboard5oiltankersinstraitofhormuziran",
   "dc56182123bac011",
@@ -603,7 +599,11 @@
   "15669c775ab0ce87",
   "currentpriceofoilasofnovember252026",
   "69e746b5ec284cc2",
-  "currentpriceofoilasofnovember242026"
+  "currentpriceofoilasofnovember242026",
+  "4320a3d3e3b6ac79",
+  "photostheoilcenterfestivaloflights",
+  "4cbb05542f134b03",
+  "currentpriceofoilasofnovember182026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T22:15:20.257832+02:00",
+ "last_run": "2026-12-07T22:20:21.387170+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
