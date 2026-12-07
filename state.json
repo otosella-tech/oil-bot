@@ -4,10 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "5ffd16065787cee7",
-  "line5pipelinepermitchallengescontinueacrossthegreatlakes",
-  "bbb310af57404dcb",
-  "usodoesntholdoilhereswhatinvestorsactuallyownandwhethertheet",
   "276e5c4c578ec4ab",
   "europetargetsfuelsupplytorussiainmeetingonshadowfleetdeterre",
   "4382d6f09371d363",
@@ -603,7 +599,11 @@
   "8d3579f76a5e10c8",
   "indiasupertankeramongvesselsattackedoffuaeovertheweekend",
   "a1df5b8c915e9b0f",
-  "oilpricestodaybrentat929wtiat843"
+  "oilpricestodaybrentat929wtiat843",
+  "6e456198b707a379",
+  "oilgainsoniranwarworriesandshortcoveringaheadofthanksgivingh",
+  "c4cbe4b00b4d47cd",
+  "irantargetsgulfoilexportalternativeastankersarestruckatfujai"
  ],
  "releases_done": {},
  "last_digest": "2026-12-06",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-07T06:20:16.809827+02:00",
+ "last_run": "2026-12-07T06:25:14.957424+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1012,6 +1012,14 @@
   {
    "d": "2026-12-07",
    "t": "India supertanker among vessels attacked off UAE over the weekend - Arab News"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil gains on Iran war worries and short-covering ahead of Thanksgiving holiday - Reuters"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Iran targets Gulf oil export alternative as tankers are struck at Fujairah transfer hub - FXStreet"
   }
  ]
 }
