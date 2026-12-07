@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "565a58281625af13",
-  "fiveoiltankerscatchfireinstraitofhormuzirgcnavysays",
   "f9d6cd881d0e819a",
   "iransays5oiltankersexplodedinstraitofhormuzandblamestheships",
   "79282a5fd6aa1409",
@@ -603,7 +601,9 @@
   "859acc8f0d4e6ea3",
   "opiniondontmistakeanoilshockforanoverheatedeconomy",
   "363638cd4fab7dc4",
-  "thegeopoliticsofoil"
+  "thegeopoliticsofoil",
+  "3c255902bdde6329",
+  "releaseholidaysinoilcountry5050returns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 2
  },
- "last_run": "2026-12-08T00:50:19.283330+02:00",
+ "last_run": "2026-12-08T00:55:15.476902+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
