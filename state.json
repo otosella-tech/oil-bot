@@ -4,8 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "740d95d8177792d7",
-  "saturnpays177mmforvikingbarrelsbaytexisselling",
   "94556fafaab2eed5",
   "currentpriceofoilasofnovember202026",
   "cc04bdbe9b055555",
@@ -603,7 +601,9 @@
   "4d49cf41579a214a",
   "brentclimbsabove93aslowermiddleeastshipmentforecastssupporto",
   "7d7f20de7c994859",
-  "howgulfoilreachesbuyerswhileiraniantankerssitidle"
+  "howgulfoilreachesbuyerswhileiraniantankerssitidle",
+  "9ea1a148bdbc8bbc",
+  "oilpricesparegainsastradersweighrenewedmiddleeastsupplyconce"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T15:20:20.399272+02:00",
+ "last_run": "2026-12-07T15:25:15.922789+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
