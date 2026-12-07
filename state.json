@@ -4,14 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "7c80738c26990c26",
-  "oilfallsafterusemploymentdeclinescrudeinventoriesbuildeurone",
-  "5f6a25d4fcbb605f",
-  "naturalgaswtioilbrentoilforecastsoilretreatsastradersclosepo",
-  "620f059091c3b14d",
-  "mapping150shipattacksinstraitofhormuzandbeyondamidiranuswar",
-  "ead31f5a8690dc89",
-  "enibeginsdrillinginjunn5toincreaseoilproduction",
   "36659b59f3021be0",
   "oilnewscrudeoilsellerspressasusstockbuildtestsgulfriskpremiu",
   "21ec85ecc7ecf538",
@@ -603,7 +595,15 @@
   "5b9a7e51d1fe2653",
   "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "635e84998e78fae4",
-  "wticrudeoilismiddleeastcalmrealorjustquiet"
+  "wticrudeoilismiddleeastcalmrealorjustquiet",
+  "f7190f18231c25fe",
+  "oilrisesalmost2onsupplyconcernstankerattacks",
+  "52c0bedc06282db4",
+  "oiledgeshigherastradersweighsupplyrisks",
+  "9060d9e4a39267b8",
+  "oilpricesriseover1amidsupplyconcernsandtankerattacks",
+  "b64ddcab8dfb61a8",
+  "useaitohelptap54billionbarrelsofoilsaysnigeriaofficial"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 44
+  "count": 46
  },
- "last_run": "2026-12-07T12:00:32.850859+02:00",
+ "last_run": "2026-12-07T12:05:18.401412+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1068,6 +1068,14 @@
   {
    "d": "2026-12-07",
    "t": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil rises almost 2% on supply concerns, tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil Prices Rise Over $1 Amid Supply Concerns and Tanker Attacks - Global Banking & Finance Review"
   }
  ]
 }
