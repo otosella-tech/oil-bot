@@ -4,8 +4,6 @@
   "Brent": 93.33
  },
  "seen": [
-  "d1feaa5e5719990e",
-  "oilpriceforecasteiaexpectsbrenttofallto77bylate2027",
   "5dc62b1dd432295d",
   "trumpsaysusrunningvenezuelaclaims65bbarrelsofoilbelongtoamer",
   "812267e4382f80a9",
@@ -603,7 +601,9 @@
   "efc893f65bb5d816",
   "sixpossibletankerattacksoffuaeraisemaritimesecurityconcerns",
   "13ed85dd3542cbd0",
-  "tsxfuturesriseonoilreboundbocratecalllooms"
+  "tsxfuturesriseonoilreboundbocratecalllooms",
+  "8b79c7535cd9e0b0",
+  "usdieselpricesdipbelow550forfirsttimesinceaugust"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T16:25:16.421273+02:00",
+ "last_run": "2026-12-07T16:30:31.953928+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
