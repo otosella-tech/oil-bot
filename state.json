@@ -4,8 +4,6 @@
   "Brent": 91.44
  },
  "seen": [
-  "8b33d9404a75f056",
-  "currentpriceofoilasofdecember32026",
   "ace255bd88393bcf",
   "crudeoilpriceforecastrisingsupplycouldlimittherecovery",
   "87559302ef0138c8",
@@ -603,7 +601,9 @@
   "cdb8e5b16008f2fe",
   "indiacanadadiscussboostingtradeincrudeoillnglpginvestmentsin",
   "7da2bf9af6078728",
-  "ciadirectorsaysiranwillbeoutofoilbytheendofdecember"
+  "ciadirectorsaysiranwillbeoutofoilbytheendofdecember",
+  "1867c84c507412fb",
+  "whyaweakeropeccouldbebadnewsforamericanoilproducers"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-07",
   "count": 60
  },
- "last_run": "2026-12-07T18:55:15.608391+02:00",
+ "last_run": "2026-12-07T19:00:33.298047+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
