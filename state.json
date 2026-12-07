@@ -4,8 +4,6 @@
   "Brent": 91.47
  },
  "seen": [
-  "9b7759fdf6b5ad58",
-  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
   "92556331793f45ea",
   "britainsbiggestundevelopedoilfieldfacesfreshdelays",
   "8d4dd60b12b112ca",
@@ -603,7 +601,9 @@
   "7a9084981a1e6d94",
   "fiveoiltankerscatchfireinstraitofhormuz",
   "0d4f22b587423b74",
-  "oilrisesonmideastsupplyconcernsamidshippingincidentshouthisa"
+  "oilrisesonmideastsupplyconcernsamidshippingincidentshouthisa",
+  "0c84376c9c27505a",
+  "oilpricestumbleasdemandfearsovershadowhormuzrisks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-07",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-12-07T09:25:15.913824+02:00",
+ "last_run": "2026-12-07T09:30:24.973950+02:00",
  "sent_stories": [
   {
    "d": "2026-12-04",
@@ -1048,6 +1048,10 @@
   {
    "d": "2026-12-07",
    "t": "Five oil tankers catch fire in Strait of Hormuz - Tabnak"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
