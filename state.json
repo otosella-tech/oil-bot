@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "b00b6224906cc0b2",
-  "oilpricesretreatasdemandsignalsweighonmarkets",
   "cea8f92de3bf6f37",
   "europeangasfallsbelow80forfirsttimesinceoctober",
   "da9d085173f0812a",
@@ -603,7 +601,9 @@
   "64237f63e5ff9472",
   "crudeoiledgeslowerustradedeficitwidensinoctober",
   "6ebbd9cd839a1bdf",
-  "bessentsaysiranseconomyiscollapsingasmoresanctionstargetoilt"
+  "bessentsaysiranseconomyiscollapsingasmoresanctionstargetoilt",
+  "9e4868edb7523d4a",
+  "iranwillsoonbeunabletosellanyoilbecauseofblockadeusofficials"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T19:20:28.143579+02:00",
+ "last_run": "2026-12-08T19:25:16.448333+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1196,6 +1196,10 @@
   {
    "d": "2026-12-08",
    "t": "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Reuters"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say - WSJ"
   }
  ]
 }
