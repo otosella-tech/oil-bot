@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "d6548a9553cb6703",
-  "currentpriceofoilasofnovember112026",
   "3e785e3407816480",
   "currentpriceofoilasofnov192026",
   "cc7f4fbd5e68c990",
@@ -603,7 +601,9 @@
   "25a901a3910507dd",
   "qatarlngsqueezetoextendinto2029",
   "5700cd794c44e1ea",
-  "usdollarandcrudeoildeclinelmecopperlmezinclmetinandshfealumi"
+  "usdollarandcrudeoildeclinelmecopperlmezinclmetinandshfealumi",
+  "328f73ac7b84e560",
+  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 11
  },
- "last_run": "2026-12-08T02:35:28.876033+02:00",
+ "last_run": "2026-12-08T02:40:22.798291+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
