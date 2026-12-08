@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "11484971dca36863",
-  "oilpricetodaydecember7brentcruderisesto93after2dayfallamidri",
   "76fe2854ac4b8de4",
   "oilhasstoppedfearinghormuzitshouldfearthepipeline",
   "93aadbdecc68913d",
@@ -603,7 +601,9 @@
   "11ba9f8c20cb9ebc",
   "chinasdecembergasolineexportslikelytorebounddieselsteadysour",
   "4531a3b82fa7feb9",
-  "thehuntforrussiasshadowfleetaishinesalightonputinssecretarma"
+  "thehuntforrussiasshadowfleetaishinesalightonputinssecretarma",
+  "476a2854179aea9a",
+  "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 53
  },
- "last_run": "2026-12-08T12:45:20.496860+02:00",
+ "last_run": "2026-12-08T12:50:26.000623+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
