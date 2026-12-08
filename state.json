@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "cc9507ae7ab952ec",
-  "oilfuturescrudeoffhighsdespitefreshwaveoftankerstrikes",
-  "6b11ded2c12250fc",
-  "howiranusconflictgrewnigeriasoiloutputto451bnin10months",
   "bb7214409cee926b",
   "citigroupccitiregisterstwocrudeoiletnseriesonnysearca",
   "21013856adc18452",
@@ -603,7 +599,11 @@
   "227cf21da963b314",
   "aramcojanuaryoilpricebelowsaudifiscalbreakeven2027",
   "33472faa3cc45d0a",
-  "videooffshorestop5oilandgasdiscoveriesof2026"
+  "videooffshorestop5oilandgasdiscoveriesof2026",
+  "d01fa361b529da59",
+  "russiasignalsunchangedopecoutputpolicyheadinginto2027",
+  "be81cf82618f11dd",
+  "usdieselpricestostayhighinto2027amidiranconflictft"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 3
+  "count": 5
  },
- "last_run": "2026-12-09T00:35:16.076382+02:00",
+ "last_run": "2026-12-09T00:40:29.889970+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1191,6 +1191,10 @@
   {
    "d": "2026-12-09",
    "t": "Nearly Half of Russia’s Oil Refining Capacity Idle Due to Ukrainian Strikes — Reuters - Мілітарний"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Russia signals unchanged OPEC+ output policy heading into 2027 - Oil & Gas 360"
   }
  ]
 }
