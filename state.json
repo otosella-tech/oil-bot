@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "c358cbf5a8f4a2b3",
-  "currentpriceofoilasofdec32026",
   "20015fe1f7307f33",
   "chinasoilgiantsarewinningbigfromthegulfcrisis",
   "221b851b8d2be6bc",
@@ -603,7 +601,9 @@
   "9925a22a9e85781c",
   "chinasnovembercrudeimportsjumptoprewarlevelsgasintakefalls",
   "184dfe6c0ec489ad",
-  "usresidentialsolarinstallationshitasix"
+  "usresidentialsolarinstallationshitasix",
+  "b4a60fc2c6a659e8",
+  "brentbreaksbelow90asthe2027demandoutlookdarkens"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T18:30:26.085378+02:00",
+ "last_run": "2026-12-08T18:35:19.307869+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
