@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "9060d9e4a39267b8",
-  "oilpricesriseover1amidsupplyconcernsandtankerattacks",
   "b64ddcab8dfb61a8",
   "useaitohelptap54billionbarrelsofoilsaysnigeriaofficial",
   "c57dd93d5167dc78",
@@ -603,7 +601,9 @@
   "8b33d9404a75f056",
   "currentpriceofoilasofdecember32026",
   "521f9aaad6fc8ed2",
-  "crudeoiltickshigherasmiddleeastshippingrisksmountcl1comcommo"
+  "crudeoiltickshigherasmiddleeastshippingrisksmountcl1comcommo",
+  "01fd60cf0f8b0242",
+  "crudeoilextendslosingstreakassupplyoptimismoutweighshormuzte"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T17:40:20.407747+02:00",
+ "last_run": "2026-12-08T17:45:19.797984+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1176,6 +1176,10 @@
   {
    "d": "2026-12-08",
    "t": "US vows Iran won't sell 'a single drop of oil' as it announces new sanctions - www.thenationalnews.com"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Crude oil extends losing streak as supply optimism outweighs Hormuz tensions - PSU Watch"
   }
  ]
 }
