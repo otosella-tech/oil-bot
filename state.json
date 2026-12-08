@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "7df9e5032d207b3d",
-  "oilspillsjustbecausecontaminantsdisappeardoesntmeantheirtoxi",
   "5d5f77070a51ffdb",
   "thingscangooutofcontroliransaraghchias5oiltankersexplodeinst",
   "f3ff3dfa7f3738e0",
@@ -603,7 +601,9 @@
   "12265a69a686ddad",
   "chinatradesurplusswellsclosertorecorddespiteimportsurge",
   "a36a5cffe405e04f",
-  "wtiholdssteadyabove8050amidmixedsupplyoutlook"
+  "wtiholdssteadyabove8050amidmixedsupplyoutlook",
+  "fb8378f07ed03bff",
+  "exxonmobiltodivestfromindonesiascepuoilandgasblockupstreamre"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 31
  },
- "last_run": "2026-12-08T08:20:20.867385+02:00",
+ "last_run": "2026-12-08T08:25:22.277052+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
