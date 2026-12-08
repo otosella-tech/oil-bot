@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "7a61921c5569b156",
-  "tatneftcapsfuelsalesasukrainiandronescripplerussiansupply",
-  "cdb8e5b16008f2fe",
-  "indiacanadadiscussboostingtradeincrudeoillnglpginvestmentsin",
   "7da2bf9af6078728",
   "ciadirectorsaysiranwillbeoutofoilbytheendofdecember",
   "1867c84c507412fb",
@@ -603,7 +599,11 @@
   "0cf1876e00151427",
   "wtipriceforecastcrudeoiltestscriticaltrendsupport",
   "d3b97b9d06988f14",
-  "kenyastartspumpingcrudeoilafternear15yearwait"
+  "kenyastartspumpingcrudeoilafternear15yearwait",
+  "38d2000b0b7c4aee",
+  "whogetspaidwhenenergyrebalancesabigpicturelookatoilgasandlng",
+  "811d1d82ea610452",
+  "nearlyhalfofrussiasoilrefiningcapacityidleduetoukrainianstri"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 1
+  "count": 3
  },
- "last_run": "2026-12-09T00:10:20.887126+02:00",
+ "last_run": "2026-12-09T00:15:19.504879+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1187,6 +1187,10 @@
   {
    "d": "2026-12-08",
    "t": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Nearly Half of Russia’s Oil Refining Capacity Idle Due to Ukrainian Strikes — Reuters - Мілітарний"
   }
  ]
 }
