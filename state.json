@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "c9a20442dd328f80",
-  "ciachiefsaysiranwillrunoutofoiltoexportbyyearsendasusblockad",
   "1498c80365e2bfde",
   "ratcliffewarnscubaandpredictstheendofiranianoil",
   "4239ccb68c0b175c",
@@ -603,7 +601,9 @@
   "8ea7171e28850dfe",
   "oilpricetodaydecember8brentcrudedipsbelow90downfor4thdayassu",
   "b370c37c6ab72d22",
-  "wtislidesbelow8050overoneweeklowassupplyconcernscountergeopo"
+  "wtislidesbelow8050overoneweeklowassupplyconcernscountergeopo",
+  "e2a18736cd414dc1",
+  "chinasnovembercrudeoilimportssurgebacktoprewarlevels"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 15
+  "count": 17
  },
- "last_run": "2026-12-08T05:10:19.197733+02:00",
+ "last_run": "2026-12-08T05:15:19.068220+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1020,6 +1020,10 @@
   {
    "d": "2026-12-08",
    "t": "Iran’s Crude Oil Money Set To Run Out Days Before Trump’s New Year Deadline To Strike Again - https://houseofsaud.com/"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "China's November crude oil imports surge back to prewar levels - www.marketscreener.com"
   }
  ]
 }
