@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "0dbb579284009031",
-  "usoilgasrigcountstillstuckinthemud",
-  "c733a7dd9a3ed119",
-  "howtwoindianbrothersbuiltanoilempireinnigeriaafter15billionf",
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "635e84998e78fae4",
   "wticrudeoilismiddleeastcalmrealorjustquiet",
   "f7190f18231c25fe",
@@ -603,7 +597,13 @@
   "6b401a445f7e548a",
   "chinaimportsfirstvenoilcargoessincemaduroouster",
   "630f000532d6996a",
-  "tycoonreviledinvenezuelanowchasesgloryastrumpsoilman"
+  "tycoonreviledinvenezuelanowchasesgloryastrumpsoilman",
+  "afce2d3b8cd8d6a7",
+  "russiaearned525millionfromfuelsalesineuropeevenafter2026ban",
+  "3ef3fae645101d64",
+  "ushasprovenworldcanlivewithoutiranianoiltreasurychiefsays",
+  "80a0a6c2396f3aed",
+  "usvowsiranwontsellasingledropofoilasitannouncesnewsanctions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T17:25:16.931706+02:00",
+ "last_run": "2026-12-08T17:30:28.791058+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1168,6 +1168,14 @@
   {
    "d": "2026-12-08",
    "t": "Tycoon Reviled in Venezuela Now Chases Glory as Trump’s Oil Man - Bloomberg"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "US vows Iran won't sell 'a single drop of oil' as it announces new sanctions - www.thenationalnews.com"
   }
  ]
 }
