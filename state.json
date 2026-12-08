@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "e623f7a546ed8245",
-  "asiaturnstocoalaseuropeisforcedtobuyexpensivelng",
-  "09ffe89f9e8c1848",
-  "destroyingrussianballisticmissilelaunchersdisablingoilrefine",
   "0aa3fafc807640c2",
   "exxonmobilexecutivesinspectextraheavycrudeprojectlinkedtocnp",
   "6d4766caf2b950dd",
@@ -603,7 +599,11 @@
   "d2fde0151160185d",
   "crudeoilpricetodaybrentfuturesfallonsignsofimprovingglobalsu",
   "758d17f484c9e9ed",
-  "qatarilngtankerablazeafterstrikeinstraitofhormuz"
+  "qatarilngtankerablazeafterstrikeinstraitofhormuz",
+  "7a7eeb74e2ecbd4e",
+  "currentpriceofoilasofdecember42026",
+  "d2b256de4e7ff941",
+  "oilholdsthreedaydropasamplesupplyoutweighsshipattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 43
+  "count": 45
  },
- "last_run": "2026-12-08T11:15:20.274097+02:00",
+ "last_run": "2026-12-08T11:20:20.557536+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1064,6 +1064,10 @@
   {
    "d": "2026-12-08",
    "t": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks - Bloomberg.com"
   }
  ]
 }
