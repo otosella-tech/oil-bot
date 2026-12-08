@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "5d5f77070a51ffdb",
-  "thingscangooutofcontroliransaraghchias5oiltankersexplodeinst",
-  "f3ff3dfa7f3738e0",
-  "usnavalblockadewillcauseirantolosealloilrevenuebyyearsendcia",
   "5349e923b89f58c6",
   "armeniastieswithirandrawscrutinyoncapitolhillamidussanctions",
   "b199ad0ff6a13f82",
@@ -603,7 +599,11 @@
   "a36a5cffe405e04f",
   "wtiholdssteadyabove8050amidmixedsupplyoutlook",
   "fb8378f07ed03bff",
-  "exxonmobiltodivestfromindonesiascepuoilandgasblockupstreamre"
+  "exxonmobiltodivestfromindonesiascepuoilandgasblockupstreamre",
+  "f1f31fa9708f14fc",
+  "chinasnovembercrudeimportsrecovertoprewarlevelsonshorestocks",
+  "baef689be2c0edd7",
+  "oilpricesdown071226"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-08T08:30:24.683926+02:00",
+ "last_run": "2026-12-08T08:35:16.326941+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1040,6 +1040,10 @@
   {
    "d": "2026-12-08",
    "t": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "China's November crude imports recover to prewar levels, onshore stocks rise - Reuters"
   }
  ]
 }
