@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "0c84376c9c27505a",
-  "oilpricestumbleasdemandfearsovershadowhormuzrisks",
-  "9b7759fdf6b5ad58",
-  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
   "92556331793f45ea",
   "britainsbiggestundevelopedoilfieldfacesfreshdelays",
   "7d9939b69cf3e1ff",
@@ -603,7 +599,11 @@
   "03784fa1964b6aab",
   "currentpriceofoilasofdec82026",
   "a3a6950e937217c8",
-  "forecastupdateforcrudeoil08122026"
+  "forecastupdateforcrudeoil08122026",
+  "c59bfd8f448356d8",
+  "indiaallowsrefinerstousechineseshipsforgulfoilgasimports",
+  "c77f7958c939ce4f",
+  "iransaysoiltankercaughtfireafterhittingmineeastofstraitofhor"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T16:15:20.589037+02:00",
+ "last_run": "2026-12-08T16:20:20.071855+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1144,6 +1144,10 @@
   {
    "d": "2026-12-08",
    "t": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
