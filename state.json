@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "073442ec80818a7a",
-  "currentpriceofoilasofdec12026",
   "db3fcd35cf50c18b",
   "iransaystankerhitmineeastofhormuz",
   "cc583eff97757293",
@@ -603,7 +601,9 @@
   "3372deca434904d3",
   "oilpricestodaywtifallsto81brentto894",
   "747e9902384b74ae",
-  "brentcrudeslipsbelow90astradersshrugofftankerattacks"
+  "brentcrudeslipsbelow90astradersshrugofftankerattacks",
+  "d156bf2f2017a77d",
+  "exclusiverussianoilreachedeuafterbanearning500mnstudysays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 29
  },
- "last_run": "2026-12-08T08:00:31.141891+02:00",
+ "last_run": "2026-12-08T08:05:16.649133+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
