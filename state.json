@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "6497b5f15cec6212",
-  "tankerattacksbeyondhormuzthreatengulfoilexportrecovery",
   "12ec89eb3051837a",
   "chinamerchantsabandonsbrazilianoilterminalacquisition",
   "0dbb579284009031",
@@ -603,7 +601,9 @@
   "20dbdb045fb7c49b",
   "whythecollapseofcop31wontderailtheenergytransition",
   "748cfddd87e2235d",
-  "oilpricestickuponnewconcernsaboutsupplydisruptions"
+  "oilpricestickuponnewconcernsaboutsupplydisruptions",
+  "6b401a445f7e548a",
+  "chinaimportsfirstvenoilcargoessincemaduroouster"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T17:05:15.303226+02:00",
+ "last_run": "2026-12-08T17:10:20.572484+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
