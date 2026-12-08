@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "1dc6a27f10eacafe",
-  "newsbycnbctv18ontradingview20261207cnbctv6a965595e094b0",
   "7a9084981a1e6d94",
   "fiveoiltankerscatchfireinstraitofhormuz",
   "0d4f22b587423b74",
@@ -603,7 +601,9 @@
   "ad179a869c9c0aa1",
   "globaloilsuppliesunderthreatduetoanewwaveofattacksontankersi",
   "88fda2c5d1dee798",
-  "gridconstraintspromptfrequentukwarningsoftightpowersupply"
+  "gridconstraintspromptfrequentukwarningsoftightpowersupply",
+  "cafe64b121f71bc8",
+  "europeangasolinepricesfallbelowcrudecoststhreatenoildemand"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T15:35:15.981016+02:00",
+ "last_run": "2026-12-08T15:40:20.577366+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
