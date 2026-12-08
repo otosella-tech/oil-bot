@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "9d49fd492219d097",
-  "oilpricesextendlosingstreakassupplyconcernsweighonmarket",
-  "e0bbf0a8204654ca",
-  "yourmondaydec7guidefivethingstodointheoilcity",
   "7a20b4c1b02205fa",
   "tankerarrivalsnovember2026",
   "1ce51c4ce488aace",
@@ -603,7 +599,11 @@
   "073442ec80818a7a",
   "currentpriceofoilasofdec12026",
   "cdec4537ef6146f6",
-  "iocsharepricerisesascrudeoilextendslossesforfourthdaybrentsl"
+  "iocsharepricerisesascrudeoilextendslossesforfourthdaybrentsl",
+  "60086ec73bfe47e0",
+  "chinasettoreceivefirstvenezuelanoilsincemaduroscapture",
+  "102f04416a73605c",
+  "opecmarksadecadeofcoordinationinoilmarketsasharqal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 47
+  "count": 49
  },
- "last_run": "2026-12-08T12:25:15.268677+02:00",
+ "last_run": "2026-12-08T12:30:25.337798+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1072,6 +1072,14 @@
   {
    "d": "2026-12-08",
    "t": "Crude Oil Falls Nearly 2% for Third Straight Session Amid Tanker Attacks - www.tokenpost.com"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "OPEC+ Marks a Decade of Coordination in Oil Markets - ASHARQ AL-AWSAT English"
   }
  ]
 }
