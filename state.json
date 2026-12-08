@@ -4,14 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "50c2ec209a949408",
-  "weeklyrecappricehikesmaysupportgainsandnomuraspreferredbuypi",
-  "476a2854179aea9a",
-  "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted",
-  "c3a2c1e3c5d526b0",
-  "usdisablestankeringulfofomanaftercrewtriedtoviolatenavalbloc",
-  "fd6b8b1bedcd19ea",
-  "wtireboundstonear8350amidongoingmiddleeasttensions",
   "11484971dca36863",
   "oilpricetodaydecember7brentcruderisesto93after2dayfallamidri",
   "76fe2854ac4b8de4",
@@ -603,7 +595,15 @@
   "d9eff1458c617ba3",
   "crudeoilfallsonreneweddeescalationhopesbutpersistenthormuzte",
   "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026"
+  "currentpriceofoilasofnovember302026",
+  "cea25c323d77f5ac",
+  "oilpricessteadyassurplusconcernoutweighshormuzshippingriskeu",
+  "895e7b934ebf7f37",
+  "crudeoilpricesgulfregion8dec2026riskpremiumbuilds",
+  "11ba9f8c20cb9ebc",
+  "chinasdecembergasolineexportslikelytorebounddieselsteadysour",
+  "4531a3b82fa7feb9",
+  "thehuntforrussiasshadowfleetaishinesalightonputinssecretarma"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 51
+  "count": 53
  },
- "last_run": "2026-12-08T12:40:20.319403+02:00",
+ "last_run": "2026-12-08T12:45:20.496860+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1084,6 +1084,14 @@
   {
    "d": "2026-12-08",
    "t": "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Oil prices steady as surplus concern outweighs Hormuz shipping risk - Euronext Markets: Real-time Stock Market Data | live"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "The hunt for Russia's shadow fleet: AI shines a light on Putin's secret armada - BBC"
   }
  ]
 }
