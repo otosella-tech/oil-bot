@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "0aa3fafc807640c2",
-  "exxonmobilexecutivesinspectextraheavycrudeprojectlinkedtocnp",
   "6d4766caf2b950dd",
   "oilsteadyaftertwodaydropasmiddleeasthostilitiespersist",
   "6383af4d6953db27",
@@ -603,7 +601,9 @@
   "7a7eeb74e2ecbd4e",
   "currentpriceofoilasofdecember42026",
   "d2b256de4e7ff941",
-  "oilholdsthreedaydropasamplesupplyoutweighsshipattacks"
+  "oilholdsthreedaydropasamplesupplyoutweighsshipattacks",
+  "c83943f11bcfd467",
+  "namibiaandsonangolagreetodevelopwalvisbayoilsupplybase"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 45
  },
- "last_run": "2026-12-08T11:30:25.761552+02:00",
+ "last_run": "2026-12-08T11:35:17.333451+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
