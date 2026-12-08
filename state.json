@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "a34b0936381ea6eb",
-  "iranclaimsfivetankerexplosionsinhormuzasusprobesf16crash",
   "211487c0f75a7877",
   "venezuelaoppositionplansreviewofoilcontractsifelected",
   "c9a20442dd328f80",
@@ -603,7 +601,9 @@
   "44885f8c5f9342ee",
   "crudeoildeclineonrobustglobalsupplyweighsoncanadiandollar",
   "8d4ed0d353934baa",
-  "canoilbackedfinancingunlocktheiraqturkiyedevelopmentroad"
+  "canoilbackedfinancingunlocktheiraqturkiyedevelopmentroad",
+  "8ea7171e28850dfe",
+  "oilpricetodaydecember8brentcrudedipsbelow90downfor4thdayassu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 15
  },
- "last_run": "2026-12-08T04:55:16.129542+02:00",
+ "last_run": "2026-12-08T05:00:31.213456+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
