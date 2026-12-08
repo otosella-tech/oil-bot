@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "1049140d57bb6906",
-  "theoillessonwarrenbuffettwrotein1979",
   "8b8d6facbb1c5bb1",
   "oilnewscanshippingthreatsliftcrudeas2027surplusfearsgrow",
   "ac50349006610b36",
@@ -603,7 +601,9 @@
   "c36635dd3eaaa42e",
   "electrifiedhomescouldcutenergybillsbyupto76studyfinds",
   "42fbc1b236e6a538",
-  "koreaschipboomcarriesanoilstatewarning"
+  "koreaschipboomcarriesanoilstatewarning",
+  "da41f2af5507d586",
+  "trumpsoilmanisstrivingtoshedvillainimageinvenezuela"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T23:05:15.562881+02:00",
+ "last_run": "2026-12-08T23:10:20.744306+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1218,6 +1218,10 @@
   {
    "d": "2026-12-08",
    "t": "Tanker attacks risk holding up oil trade shuttles in Gulf - Transport Topics"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Trump's Oil Man Is Striving to Shed Villain Image in Venezuela - Bloomberg.com"
   }
  ]
 }
