@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "590699dae2642ced",
-  "opeccrudeproductiondrops610000bpdinnovemberamidsaudisetback",
   "19f058095568890e",
   "usremoveseighttankersfromsanctionslistinlatestofacreview",
   "5ceaea23be242054",
@@ -603,7 +601,9 @@
   "4ddfdbcfba86928c",
   "oilpricesstabilizedespitemiddleeasttankerattacks",
   "07e59f0629cba8ef",
-  "ussanctionsshippingnetworkoveriranianoiltreasurysays"
+  "ussanctionsshippingnetworkoveriranianoiltreasurysays",
+  "83f1c689e91b88c9",
+  "oilpricesriseasmiddleeastsupplyconcernsoffsetdemandfears"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 9
  },
- "last_run": "2026-12-09T01:40:17.761020+02:00",
+ "last_run": "2026-12-09T01:45:20.207335+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
