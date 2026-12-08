@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "8b8d6facbb1c5bb1",
-  "oilnewscanshippingthreatsliftcrudeas2027surplusfearsgrow",
   "ac50349006610b36",
   "europeannaturalgaspricesfall35amidglobalsupplysurplusforecas",
   "38c768a76227d84f",
@@ -603,7 +601,9 @@
   "42fbc1b236e6a538",
   "koreaschipboomcarriesanoilstatewarning",
   "da41f2af5507d586",
-  "trumpsoilmanisstrivingtoshedvillainimageinvenezuela"
+  "trumpsoilmanisstrivingtoshedvillainimageinvenezuela",
+  "a8badc9be2ec0f25",
+  "theoillessonwarrenbuffettwrotein1979"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T23:10:20.744306+02:00",
+ "last_run": "2026-12-08T23:15:20.660027+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1222,6 +1222,10 @@
   {
    "d": "2026-12-08",
    "t": "Trump's Oil Man Is Striving to Shed Villain Image in Venezuela - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "The Oil Lesson Warren Buffett Wrote in 1979 - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
