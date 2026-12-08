@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "0a23f7e78d28b7d6",
-  "russiasaysopectocontinuewithcurrentoiloutputquotasinto2027",
-  "8602268ef969ac3a",
-  "palmopenshigheraftertwofallingsessionsonfirmerdaliancrudeoil",
   "3592e2190ad3f352",
   "appliedimpactroboticsraises5mtocommercializeroboticoiltankin",
   "ded6bae72788a38e",
@@ -603,7 +599,11 @@
   "8a16cf77db9254d8",
   "whyistheusliftingsanctionsonsomeofiransshadowfleet",
   "67818207cc1f9cec",
-  "indialiftscurbsonchinesetankersforgulfoilimports"
+  "indialiftscurbsonchinesetankersforgulfoilimports",
+  "3682523da0bd2065",
+  "gasolinepricescontinuetofallhit9monthlow",
+  "287648e6acaf43c0",
+  "refillingglobaloilinventoriescouldbeapricecatalystin2027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T18:00:32.312311+02:00",
+ "last_run": "2026-12-08T18:05:17.441984+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
