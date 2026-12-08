@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "e27a974fca36c307",
-  "oilpricesfallasweakusjobsdatapressuredemand",
-  "c6858d34c3cc7bcb",
-  "whatunderpinschinasenergyresilienceamidglobaloilcrisis",
   "1049140d57bb6906",
   "theoillessonwarrenbuffettwrotein1979",
   "8b8d6facbb1c5bb1",
@@ -603,7 +599,11 @@
   "573a2d78f7966d53",
   "oilsnapslosingstreakamidgulftensions",
   "95766e627eb69746",
-  "tankerattacksriskholdingupoiltradeshuttlesingulf"
+  "tankerattacksriskholdingupoiltradeshuttlesingulf",
+  "c36635dd3eaaa42e",
+  "electrifiedhomescouldcutenergybillsbyupto76studyfinds",
+  "42fbc1b236e6a538",
+  "koreaschipboomcarriesanoilstatewarning"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T22:55:17.943923+02:00",
+ "last_run": "2026-12-08T23:00:35.014116+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
