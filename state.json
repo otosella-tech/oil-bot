@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "c48db0dd14915fda",
-  "5oiltankersexplodediransays",
   "7acf29362378e338",
   "howtheiranwarispermanentlyreshapingglobalenergymarkets",
   "683a3d489e0d808d",
@@ -603,7 +601,9 @@
   "b317c0af866c4daa",
   "roichinascrudeoilimportsroarinnovemberbutmaywhimperbyjanuary",
   "e93c6cb446ad7a6a",
-  "oilfuturescrudedeclinesforfourthsessionbrentdipsbelow90b"
+  "oilfuturescrudedeclinesforfourthsessionbrentdipsbelow90b",
+  "86ec7850558a8d3c",
+  "oilsupertankersboundforfujairahuturnafterrecentattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 33
+  "count": 35
  },
- "last_run": "2026-12-08T09:30:28.259713+02:00",
+ "last_run": "2026-12-08T09:35:18.007300+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1044,6 +1044,10 @@
   {
    "d": "2026-12-08",
    "t": "China's November crude imports recover to prewar levels, onshore stocks rise - Reuters"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks - Bloomberg.com"
   }
  ]
 }
