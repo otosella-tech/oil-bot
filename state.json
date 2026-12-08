@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "3857d67db976df8f",
-  "uscrudeoilstockpilesextendbuildtofourweeks",
   "d5b6e1ef614f6bb2",
   "ciachiefwarnsiranofoilrevenuecollapsesaysputinmaydelayukrain",
   "8b57906c35551907",
@@ -603,7 +601,9 @@
   "90de73d0c2fb6dc1",
   "bessentuswillridiranianregimeofitsoilrevenuebyendofmonth",
   "f61492966d0128e2",
-  "avenrockadvancescanadianenergyexpansionwithartisdeal"
+  "avenrockadvancescanadianenergyexpansionwithartisdeal",
+  "a5398418cf64b3dd",
+  "iranscrudeoilmoneysettorunoutdaysbeforetrumpsnewyeardeadline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 13
+  "count": 15
  },
- "last_run": "2026-12-08T03:35:14.387146+02:00",
+ "last_run": "2026-12-08T03:40:19.123209+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1016,6 +1016,10 @@
   {
    "d": "2026-12-08",
    "t": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Iran’s Crude Oil Money Set To Run Out Days Before Trump’s New Year Deadline To Strike Again - https://houseofsaud.com/"
   }
  ]
 }
