@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "bd2c85f62b53e983",
-  "brentcrudeoilincreasesrecoveryprospectsanalysis07122026",
   "5a6ce1a8fae739d8",
   "crudeoilrisesafterholdingabovekeysupportanalysis07122026",
   "4797a206c01424d4",
@@ -603,7 +601,9 @@
   "eaf66b2656d82dbc",
   "iraqoutlinesoilelectricityambitionsintalkswithusbusinesscoun",
   "8571f1cd61e97448",
-  "cardinalenergyltdannouncesexpanded2026budgetsanctioningofreg"
+  "cardinalenergyltdannouncesexpanded2026budgetsanctioningofreg",
+  "8f5f37aa28c12d59",
+  "oilpricesriseashormuzshippingriskoutweighssurplusconcern"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 59
+  "count": 60
  },
- "last_run": "2026-12-08T13:40:22.147112+02:00",
+ "last_run": "2026-12-08T13:45:20.908251+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1116,6 +1116,10 @@
   {
    "d": "2026-12-08",
    "t": "Cardinal Energy Ltd. Announces Expanded 2026 Budget, Sanctioning of Regional Thermal Oil Sales Pipeline, Monthly Dividend for December - Yahoo! Finance Canada"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Oil prices rise as Hormuz shipping risk outweighs surplus concern - The Globe and Mail"
   }
  ]
 }
