@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "9573580165949c6e",
-  "oilpriceforecastwtiandbrentstayrangeboundasrisksmount",
-  "94556fafaab2eed5",
-  "currentpriceofoilasofnovember202026",
-  "13d9732c3d4f51c5",
-  "oilrisesastankerattacksaddtosupplyconcerns",
   "712af2e2204db755",
   "currentpriceofoilasofdecember72026",
   "158273d205d0ddff",
@@ -603,7 +597,13 @@
   "cca1adc63a90fc41",
   "uslowersforecastsfor2027gasolinepricesasoilcruncheases",
   "6a2eb86b42eb4e85",
-  "theoilspillnobodyowned"
+  "theoilspillnobodyowned",
+  "64bf5dc2b29ff2fd",
+  "indiaeaseschinesetankerbanasshippingcostssoar",
+  "5b08ff9bcf288a56",
+  "eiaisloweringits2027gasolinepriceforecastascrudeoilpricesfal",
+  "650b6815ec3d0da9",
+  "worldcanfunctionwithoutiranianoilustreasurychiefdeclares"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T20:25:16.875962+02:00",
+ "last_run": "2026-12-08T20:30:26.207703+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1204,6 +1204,10 @@
   {
    "d": "2026-12-08",
    "t": "U.S. Sanctions Oil Smuggling Network With Russian Ties"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "India Eases Chinese Tanker Ban as Shipping Costs Soar"
   }
  ]
 }
