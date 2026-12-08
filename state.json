@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "cea8f92de3bf6f37",
-  "europeangasfallsbelow80forfirsttimesinceoctober",
   "da9d085173f0812a",
   "wticrudeoilelliottwaveanalysisandforecastfor071226111226",
   "0a539c0c08f470c2",
@@ -603,7 +601,9 @@
   "6ebbd9cd839a1bdf",
   "bessentsaysiranseconomyiscollapsingasmoresanctionstargetoilt",
   "9e4868edb7523d4a",
-  "iranwillsoonbeunabletosellanyoilbecauseofblockadeusofficials"
+  "iranwillsoonbeunabletosellanyoilbecauseofblockadeusofficials",
+  "535b0a99b9a76d6d",
+  "ussanctionsoilsmugglingnetworkwithrussianties"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T19:25:16.448333+02:00",
+ "last_run": "2026-12-08T19:30:28.322270+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1200,6 +1200,10 @@
   {
    "d": "2026-12-08",
    "t": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say - WSJ"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "U.S. Sanctions Oil Smuggling Network With Russian Ties"
   }
  ]
 }
