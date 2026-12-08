@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "eaf7f9cb03fca11c",
-  "petrobrasseekstoextendmanatigasfieldoutputto2034",
-  "637faea2620ede37",
-  "whatmakeschrdstockanattractiveinvestmentopportunityrightnow",
   "e27a974fca36c307",
   "oilpricesfallasweakusjobsdatapressuredemand",
   "c6858d34c3cc7bcb",
@@ -603,9 +599,15 @@
   "669924ecd9d12440",
   "eiaexpectsglobalcrudeoiltodroptoaverage85",
   "870a5ea9db5133e5",
-  "largefirereportedfollowingukrainianstrikeonoildepot"
+  "largefirereportedfollowingukrainianstrikeonoildepot",
+  "573a2d78f7966d53",
+  "oilsnapslosingstreakamidgulftensions",
+  "95766e627eb69746",
+  "tankerattacksriskholdingupoiltradeshuttlesingulf"
  ],
- "releases_done": {},
+ "releases_done": {
+  "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
+ },
  "last_digest": "2026-12-08",
  "digest_prices": {
   "WTI": 81.43,
@@ -615,7 +617,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T22:50:19.784609+02:00",
+ "last_run": "2026-12-08T22:55:17.943923+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1212,6 +1214,10 @@
   {
    "d": "2026-12-08",
    "t": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Tanker attacks risk holding up oil trade shuttles in Gulf - Transport Topics"
   }
  ]
 }
