@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "add32953cae451af",
-  "petronasacquires30stakeinequinors14bbaydunordproject",
   "b00b6224906cc0b2",
   "oilpricesretreatasdemandsignalsweighonmarkets",
   "cea8f92de3bf6f37",
@@ -603,7 +601,9 @@
   "a02a0ebdeb25589f",
   "oilpricesholdneartwoweeklowaseconomicworriesweigheuronextmar",
   "64237f63e5ff9472",
-  "crudeoiledgeslowerustradedeficitwidensinoctober"
+  "crudeoiledgeslowerustradedeficitwidensinoctober",
+  "6ebbd9cd839a1bdf",
+  "bessentsaysiranseconomyiscollapsingasmoresanctionstargetoilt"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T19:15:20.973784+02:00",
+ "last_run": "2026-12-08T19:20:28.143579+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1192,6 +1192,10 @@
   {
    "d": "2026-12-08",
    "t": "The Iran War Is Reshaping China’s Eurasian Trade Routes"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Reuters"
   }
  ]
 }
