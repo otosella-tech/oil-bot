@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "7a20b4c1b02205fa",
-  "tankerarrivalsnovember2026",
-  "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026",
   "ec382dacb71d4e46",
   "brentcrudesurgespast92perbarrelasoiltankersinstraitofhormuze",
   "99a8759b8311bafd",
@@ -603,7 +599,11 @@
   "60086ec73bfe47e0",
   "chinasettoreceivefirstvenezuelanoilsincemaduroscapture",
   "102f04416a73605c",
-  "opecmarksadecadeofcoordinationinoilmarketsasharqal"
+  "opecmarksadecadeofcoordinationinoilmarketsasharqal",
+  "755cc00558b0402e",
+  "oilfuturescrudesteadiesafterbrenttests90b",
+  "95a4d28d92b1c58a",
+  "goldholdssteadyasfedbeginstwodaymeeting"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 49
  },
- "last_run": "2026-12-08T12:30:25.337798+02:00",
+ "last_run": "2026-12-08T12:35:15.958883+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
