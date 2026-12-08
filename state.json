@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "db3fcd35cf50c18b",
-  "iransaystankerhitmineeastofhormuz",
-  "cc583eff97757293",
-  "houthisreportairstrikesonoilfacilityinyemenscapitalsanaa",
   "7df9e5032d207b3d",
   "oilspillsjustbecausecontaminantsdisappeardoesntmeantheirtoxi",
   "5d5f77070a51ffdb",
@@ -603,7 +599,11 @@
   "747e9902384b74ae",
   "brentcrudeslipsbelow90astradersshrugofftankerattacks",
   "d156bf2f2017a77d",
-  "exclusiverussianoilreachedeuafterbanearning500mnstudysays"
+  "exclusiverussianoilreachedeuafterbanearning500mnstudysays",
+  "12265a69a686ddad",
+  "chinatradesurplusswellsclosertorecorddespiteimportsurge",
+  "a36a5cffe405e04f",
+  "wtiholdssteadyabove8050amidmixedsupplyoutlook"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 29
+  "count": 31
  },
- "last_run": "2026-12-08T08:10:21.190814+02:00",
+ "last_run": "2026-12-08T08:15:27.457266+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1036,6 +1036,10 @@
   {
    "d": "2026-12-08",
    "t": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "China Trade Surplus Swells Closer to Record Despite Import Surge - Bloomberg.com"
   }
  ]
 }
