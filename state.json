@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "7acf29362378e338",
-  "howtheiranwarispermanentlyreshapingglobalenergymarkets",
   "683a3d489e0d808d",
   "cpcandformosatokeeppricesatpumpunchanged",
   "268b5332208ecf60",
@@ -603,7 +601,9 @@
   "e93c6cb446ad7a6a",
   "oilfuturescrudedeclinesforfourthsessionbrentdipsbelow90b",
   "86ec7850558a8d3c",
-  "oilsupertankersboundforfujairahuturnafterrecentattacks"
+  "oilsupertankersboundforfujairahuturnafterrecentattacks",
+  "c726b3505916e876",
+  "crudeoilpriceslipsasamplesupplyoutweighshormuzrisk"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 35
+  "count": 37
  },
- "last_run": "2026-12-08T09:35:18.007300+02:00",
+ "last_run": "2026-12-08T09:40:19.436341+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1048,6 +1048,10 @@
   {
    "d": "2026-12-08",
    "t": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Crude oil price slips as ample supply outweighs Hormuz risk - Business Standard"
   }
  ]
 }
