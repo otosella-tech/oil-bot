@@ -4,16 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "b64ddcab8dfb61a8",
-  "useaitohelptap54billionbarrelsofoilsaysnigeriaofficial",
-  "c57dd93d5167dc78",
-  "freightattheforefronthowindianrefinersarenavigatingacostlyse",
-  "055280fcfa424c5c",
-  "crudeoilmayriseto97beforefallingsilveralongtermbuyjonathanba",
-  "6bfa7e6a663c84d0",
-  "ukpowergridissuesfreshwarningaswindgenerationslumps",
-  "6f9e92c48244fd78",
-  "crudeoilcontinuestoconsolidateamidlackofmajormiddleeastdevel",
   "0a23f7e78d28b7d6",
   "russiasaysopectocontinuewithcurrentoiloutputquotasinto2027",
   "8602268ef969ac3a",
@@ -603,7 +593,17 @@
   "521f9aaad6fc8ed2",
   "crudeoiltickshigherasmiddleeastshippingrisksmountcl1comcommo",
   "01fd60cf0f8b0242",
-  "crudeoilextendslosingstreakassupplyoptimismoutweighshormuzte"
+  "crudeoilextendslosingstreakassupplyoptimismoutweighshormuzte",
+  "bb6bfb465aee671f",
+  "musksmega",
+  "60d09874c34a1620",
+  "whypricealonewontdecidesaudiuaecontestforasiasoilbuyersal",
+  "1d7fdf737a540a1f",
+  "crudeoiltickshigherasmiddleeastshippingrisksmount",
+  "8a16cf77db9254d8",
+  "whyistheusliftingsanctionsonsomeofiransshadowfleet",
+  "67818207cc1f9cec",
+  "indialiftscurbsonchinesetankersforgulfoilimports"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T17:55:18.238143+02:00",
+ "last_run": "2026-12-08T18:00:32.312311+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1180,6 +1180,14 @@
   {
    "d": "2026-12-08",
    "t": "Crude oil extends losing streak as supply optimism outweighs Hormuz tensions - PSU Watch"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet? - Al Jazeera"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports - Bloomberg"
   }
  ]
 }
