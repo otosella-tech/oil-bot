@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "3e785e3407816480",
-  "currentpriceofoilasofnov192026",
   "cc7f4fbd5e68c990",
   "oilmarketreportnovember2026iea",
   "d477a29280572679",
@@ -603,7 +601,9 @@
   "5700cd794c44e1ea",
   "usdollarandcrudeoildeclinelmecopperlmezinclmetinandshfealumi",
   "328f73ac7b84e560",
-  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports"
+  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
+  "ca3e290bc3a87e50",
+  "crudeoilfallsforthirdstraightsessionasresilientsupplyoutweig"
  ],
  "releases_done": {},
  "last_digest": "2026-12-07",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 11
  },
- "last_run": "2026-12-08T02:40:22.798291+02:00",
+ "last_run": "2026-12-08T02:45:22.258929+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
