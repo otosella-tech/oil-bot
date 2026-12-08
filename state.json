@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "bb7214409cee926b",
-  "citigroupccitiregisterstwocrudeoiletnseriesonnysearca",
   "21013856adc18452",
   "opecscrudeproductionslippedonsaudisetbacksurveyshows",
   "a48316e314897aa3",
@@ -603,7 +601,9 @@
   "d01fa361b529da59",
   "russiasignalsunchangedopecoutputpolicyheadinginto2027",
   "be81cf82618f11dd",
-  "usdieselpricestostayhighinto2027amidiranconflictft"
+  "usdieselpricestostayhighinto2027amidiranconflictft",
+  "c1ec2e320bea0195",
+  "eugasstorageretreatleaveseuropeexposedtolngprices"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 5
  },
- "last_run": "2026-12-09T00:55:16.221155+02:00",
+ "last_run": "2026-12-09T01:00:30.639023+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
