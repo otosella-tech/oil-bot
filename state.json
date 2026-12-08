@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "8d3579f76a5e10c8",
-  "indiasupertankeramongvesselsattackedoffuaeovertheweekend",
-  "a1df5b8c915e9b0f",
-  "oilpricestodaybrentat929wtiat843",
   "6e456198b707a379",
   "oilgainsoniranwarworriesandshortcoveringaheadofthanksgivingh",
   "c4cbe4b00b4d47cd",
@@ -603,7 +599,11 @@
   "2f830f0fc4c81b00",
   "washingtonandbeijingcompeteforenergyinfluenceinasia",
   "32a9ca0524f887fb",
-  "uscrudeoilinventoriesdipasproductinventoriesincrease"
+  "uscrudeoilinventoriesdipasproductinventoriesincrease",
+  "03489fb30f19de06",
+  "europeansharesadvanceasoilpricesdeclineaheadoffederalreserve",
+  "9a84b497fd63fbee",
+  "oilswingsafterthreedayslumpasattacksontankersmount"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-08",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-08T13:10:19.604571+02:00",
+ "last_run": "2026-12-08T13:15:23.072499+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
@@ -1104,6 +1104,10 @@
   {
    "d": "2026-12-08",
    "t": "A Tycoon Reviled in Venezuela Is Now Chasing Glory as Trump’s Oil Man - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount - Bloomberg.com"
   }
  ]
 }
