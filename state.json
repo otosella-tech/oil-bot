@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "7d62b652d5329025",
-  "oilpricesreboundnearly2asfreshtankerattacksrenewmiddleeastsu",
   "e97aef7a44df7a98",
   "oilpricehikeafterweeksofconsecutiverollbacksoilcompanieswill",
   "3f5c44fabd27dfcf",
@@ -603,7 +601,9 @@
   "69897e6776e33255",
   "crudeoilpricespressuredbydollarstrengthandriskoffsentiment",
   "4a166a2740891e15",
-  "chinasoilgiantsarewinningbigfromthegulfcrisis"
+  "chinasoilgiantsarewinningbigfromthegulfcrisis",
+  "c358cbf5a8f4a2b3",
+  "currentpriceofoilasofdec32026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-08",
   "count": 60
  },
- "last_run": "2026-12-08T18:45:21.181045+02:00",
+ "last_run": "2026-12-08T18:50:19.557342+02:00",
  "sent_stories": [
   {
    "d": "2026-12-05",
