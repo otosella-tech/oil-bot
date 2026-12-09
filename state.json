@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "f1f31fa9708f14fc",
-  "chinasnovembercrudeimportsrecovertoprewarlevelsonshorestocks",
-  "baef689be2c0edd7",
-  "oilpricesdown071226",
-  "b6ec51f13d2e6634",
-  "crudeoilpricedeclineasianpaintsindigoindianoilhpclbpcltyrest",
   "5288803f6169f773",
   "middleeast",
   "2e0606ab7f29eab3",
@@ -603,7 +597,13 @@
   "2455a872653d79d2",
   "sensitivewildlifeareasoncoloradosroanplateauleasedforoilandg",
   "13b3af036a470c79",
-  "whatwouldanoilmarketwithoutopecmean"
+  "whatwouldanoilmarketwithoutopecmean",
+  "e5082e31db78d4af",
+  "us",
+  "1749311e39fb34d9",
+  "oilpricesholdsteadyasmiddleeastsupplythreatsoffsetlargerthan",
+  "8ab90ffeb65e1150",
+  "oilslipsasuscrudeandfuelstocksbuildmorethanexpected"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 45
  },
- "last_run": "2026-12-09T14:25:16.058405+02:00",
+ "last_run": "2026-12-09T14:30:27.995499+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
