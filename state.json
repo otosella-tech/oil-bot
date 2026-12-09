@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "c96df1e97978c96d",
-  "naturalgaswtioilbrentoilforecastsoilpullsbackastradersignore",
-  "8f143a93143e1fd2",
-  "oilreboundsasgulftensionsrenewsupplyconcerns",
   "d6dd7f8074544890",
   "nigeriajetfuelexportearningsmorethandoubleinq3statsofficesay",
   "a6286a1b81effa63",
@@ -603,7 +599,11 @@
   "7a94b2932c5b640f",
   "princeabdulazizbinsalmansaysopecisnotbreakingup",
   "405716f80ba43dad",
-  "oilspillsjustbecausecontaminantsdisappeardoesntmeantheirtoxi"
+  "oilspillsjustbecausecontaminantsdisappeardoesntmeantheirtoxi",
+  "397b3c779a5fe901",
+  "crudepricescoolasusoilstocksclimbbutstraitofhormuzriskskeept",
+  "076fdd0d6b69295e",
+  "ustargetsiranianoilshippingnetworkledbyformerukrainianlawmak"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 11
+  "count": 13
  },
- "last_run": "2026-12-09T04:15:18.421899+02:00",
+ "last_run": "2026-12-09T04:20:20.105424+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1207,6 +1207,10 @@
   {
    "d": "2026-12-09",
    "t": "U.S. sanctions shipping network over Iranian oil, Treasury says - WWNY"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Crude prices cool as US oil stocks climb, but Strait of Hormuz risks keep traders cautious - The Times of India"
   }
  ]
 }
