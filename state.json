@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "d6dd7f8074544890",
-  "nigeriajetfuelexportearningsmorethandoubleinq3statsofficesay",
   "a6286a1b81effa63",
   "permianrisksoilcutduetotoxicwaterproblemsstudysays",
   "0207a2ec6f693412",
@@ -603,7 +601,9 @@
   "397b3c779a5fe901",
   "crudepricescoolasusoilstocksclimbbutstraitofhormuzriskskeept",
   "076fdd0d6b69295e",
-  "ustargetsiranianoilshippingnetworkledbyformerukrainianlawmak"
+  "ustargetsiranianoilshippingnetworkledbyformerukrainianlawmak",
+  "061cd4e24f5cdbce",
+  "princeabdulazizsaysopecnotbreakingupafteriraqdemands33quotai"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 13
+  "count": 15
  },
- "last_run": "2026-12-09T04:20:20.105424+02:00",
+ "last_run": "2026-12-09T04:25:15.693892+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1211,6 +1211,10 @@
   {
    "d": "2026-12-09",
    "t": "Crude prices cool as US oil stocks climb, but Strait of Hormuz risks keep traders cautious - The Times of India"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Prince Abdulaziz Says OPEC Not Breaking Up After Iraq Demands 33% Quota Increase - https://houseofsaud.com/"
   }
  ]
 }
