@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "ea8ff59ba58f103a",
-  "crudeoilslumpsasexcesssupplyconcernscontinuetoovershadowsupp",
   "572a2c2792c96680",
   "oildricorporationofamericaannouncesfirstquarteroffiscal2027r",
   "7f49fddaacc6ec22",
@@ -603,7 +601,9 @@
   "7023ea831a5d654d",
   "instaterefineriessupplymostofthetransportationfuelsconsumedi",
   "68a265febf8d5c1d",
-  "yourwednesdaydec9guidefivethingstodointheoilcity"
+  "yourwednesdaydec9guidefivethingstodointheoilcity",
+  "2d3a6ba5f7e77a00",
+  "currentpriceofoilasofdecember92026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 55
  },
- "last_run": "2026-12-09T16:20:30.164051+02:00",
+ "last_run": "2026-12-09T16:25:20.192997+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
