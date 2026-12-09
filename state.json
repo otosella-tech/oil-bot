@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "76917d0035def400",
-  "oilpricesfallforfourthconsecutivesessionassupplysurplusconce",
-  "04ef1efdcadb9d27",
-  "atycoonreviledinvenezuelaisnowchasinggloryastrumpsoilman",
   "2f830f0fc4c81b00",
   "washingtonandbeijingcompeteforenergyinfluenceinasia",
   "32a9ca0524f887fb",
@@ -603,7 +599,11 @@
   "0673bdbd8b96083b",
   "eiauscrudeoilinventoriesup24millionbbl",
   "d6ef013ce067fa42",
-  "usgovernmentwatchdogcallsforupdateofoffshoreoilspillregulati"
+  "usgovernmentwatchdogcallsforupdateofoffshoreoilspillregulati",
+  "7d7bedc569dad04d",
+  "crudeoilextendstrendhigher",
+  "297dd78a78e1159a",
+  "oilpricessteadyassurplusconcernoutweighshormuzshippingrisk"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T18:50:19.975876+02:00",
+ "last_run": "2026-12-09T18:55:56.223222+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1327,6 +1327,10 @@
   {
    "d": "2026-12-09",
    "t": "Goldman Sachs: Gulf Oil Exports Recover to 88% of 2025 Average Despite Hormuz Attacks - BigGo Finance"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Oil prices steady as surplus concern outweighs Hormuz shipping risk - CNBC"
   }
  ]
 }
