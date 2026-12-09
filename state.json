@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "32bc3dbcdaea7827",
-  "wticrudeoilholdssteadyamidmiddleeastsupplyconcernsandfedmeet",
   "fbae2be9efff6b89",
   "oilstocksinusstrategicpetroleumreservefalltolowestlevelonrec",
   "f0c2c28e35c23591",
@@ -603,7 +601,9 @@
   "b2b7cc781e572bfa",
   "usgasolinedistillateinventoriesseehugegains",
   "95bedb727cf48c61",
-  "lngexportscouldliftcanadiangaspricestouslevelsnotasias"
+  "lngexportscouldliftcanadiangaspricestouslevelsnotasias",
+  "cada71a4b8ec3feb",
+  "tightnessinoilsupplyeasingquietlygasolinecrackspreadscoolsig"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 11
  },
- "last_run": "2026-12-09T03:25:16.458336+02:00",
+ "last_run": "2026-12-09T03:30:30.255029+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
