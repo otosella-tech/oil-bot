@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "7f49fddaacc6ec22",
-  "indiansharesseenhigherasoilextendsslideaidoubtspersist",
   "d2fde0151160185d",
   "crudeoilpricetodaybrentfuturesfallonsignsofimprovingglobalsu",
   "758d17f484c9e9ed",
@@ -603,7 +601,9 @@
   "2d3a6ba5f7e77a00",
   "currentpriceofoilasofdecember92026",
   "bbccf053941d29d7",
-  "dangotegroupplans68"
+  "dangotegroupplans68",
+  "be401b33d0aae251",
+  "dangotegroupplans68billionexpansioninafrica"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 55
  },
- "last_run": "2026-12-09T16:35:19.327062+02:00",
+ "last_run": "2026-12-09T16:40:22.712407+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
