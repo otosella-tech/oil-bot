@@ -4,16 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "8142512c140fcca5",
-  "chinasoilimportssurgeaboveprewarlevels",
-  "f164a7a0a377fd6f",
-  "chinascrudeoilimportsroarinnovemberbutmaywhimperbyjanuaryrus",
-  "2e55a9cbf0e8e47d",
-  "healthyoilflowsintactbuttradingturnsnegativeonshiftingsentim",
-  "d8a8e02345e6c088",
-  "crudeoilpricesglobal8dec2026futurescurveturnsbearish",
-  "c5c425c6d7ce7839",
-  "oilpricesslipassupplysurplusconcernsoutweighmiddleeastshippi",
   "9f0ad7cd5ab698a5",
   "portfolioinflowsexporterdollarsalesliftrupeetooneweekhigh",
   "b3dc0624d35507bf",
@@ -603,7 +593,17 @@
   "fc47696c4f08363a",
   "eiakeepsoilpriceforecastsfor2027steady",
   "f9d3a05aa5cbfafc",
-  "exclusiverussianoilreachedeuafterbanearning500mnstudysays"
+  "exclusiverussianoilreachedeuafterbanearning500mnstudysays",
+  "f8769da315bf4338",
+  "dieselpricesfallagainascrudeoildropsbelow90amidiranwar",
+  "e26e80a5daf91698",
+  "commentarychinascrudeoilimportsroarinnovemberbutmaywhimperby",
+  "b3e8a73c7a1d8f64",
+  "iranssanctionsbustingoiltraderisoffdeathrowandbackinbusiness",
+  "88cb35f112461d06",
+  "chinascrudeoilimportsroarinnovemberbutmaywhimperbyjanuarythe",
+  "2d14d36cfb2ff112",
+  "forecastupdateforcrudeoil09122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 51
+  "count": 53
  },
- "last_run": "2026-12-09T15:40:27.305689+02:00",
+ "last_run": "2026-12-09T15:45:21.012635+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1276,6 +1276,14 @@
   {
    "d": "2026-12-09",
    "t": "Oil little changed as US stock builds offset Hormuz shipping risks - Reuters"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Diesel prices fall again as crude oil drops below $90 amid Iran war - FleetOwner"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters"
   }
  ]
 }
