@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "3372deca434904d3",
-  "oilpricestodaywtifallsto81brentto894",
   "747e9902384b74ae",
   "brentcrudeslipsbelow90astradersshrugofftankerattacks",
   "d156bf2f2017a77d",
@@ -603,7 +601,9 @@
   "5ec0675818d80a37",
   "omancrudeoilpricerisesusd083fananews",
   "fa1f31cfbc19dfa6",
-  "howweidentifiedoklahomaoilwellsatriskofexpellingtoxicwastewa"
+  "howweidentifiedoklahomaoilwellsatriskofexpellingtoxicwastewa",
+  "1806e0549037af7d",
+  "oilpriceseaseasuscrudefuelinventoriesrisefinancenews"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 45
  },
- "last_run": "2026-12-09T14:00:36.377636+02:00",
+ "last_run": "2026-12-09T14:05:28.603342+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
