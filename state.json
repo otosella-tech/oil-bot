@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "20dbdb045fb7c49b",
-  "whythecollapseofcop31wontderailtheenergytransition",
   "748cfddd87e2235d",
   "oilpricestickuponnewconcernsaboutsupplydisruptions",
   "6b401a445f7e548a",
@@ -603,7 +601,9 @@
   "94f55efb19802a9e",
   "crudeoilinventoriesrisemorethanexpectedimpactingpricesbyinve",
   "1c8f8cf27b739d8a",
-  "usturnstooiltraderstokeepmiddleeastcrudeflowing"
+  "usturnstooiltraderstokeepmiddleeastcrudeflowing",
+  "3cd5deade191a091",
+  "bmopickscanadianoilwinnersascrudepricesfacetougheroutlookin2"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-10T01:00:36.701062+02:00",
+ "last_run": "2026-12-10T01:05:19.571920+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
