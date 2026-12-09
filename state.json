@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "55eacd888db63ce9",
-  "stockmarkettodaygiftniftybitcoinpricestocrudeoilfivekeyfacto",
   "8c6664e90af7a5c9",
   "permianbasinoiloutputfacesthreatfromwaterdisposalcrunchnpcre",
   "f3c247a97fc02054",
@@ -603,7 +601,9 @@
   "2baba183c687a9d6",
   "oilpricesholdsteadyasrisingusinventoriesoffsetmiddleeastsupp",
   "ce903c9e1b84da4d",
-  "goldedgeshigherasyieldsdipaheadoffeddecision"
+  "goldedgeshigherasyieldsdipaheadoffeddecision",
+  "7d140178ea9c6e89",
+  "brenttradesnear91asusinventorygrowthandstraitofhormuzrisksin"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 39
+  "count": 41
  },
- "last_run": "2026-12-09T13:15:20.507967+02:00",
+ "last_run": "2026-12-09T13:20:22.390603+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1252,6 +1252,10 @@
   {
    "d": "2026-12-09",
    "t": "A Crucial Question Hangs over the Fed Meeting: What If Oil Prices Plunge Next Year? - Barron's"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Brent Trades Near $91 as US Inventory Growth and Strait of Hormuz Risks Influence Oil Markets - Yahoo Finance UK"
   }
  ]
 }
