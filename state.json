@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "547ccdadbd79a88b",
-  "oilsteadyaftertwodaydropasmiddleeasthostilitiespersist",
   "a36c77257e805fe1",
   "insightscaneorunlockmoreshaleoil",
   "c71624a1786475f5",
@@ -603,7 +601,9 @@
   "f62d438f787d98a4",
   "oiltankerattacksforceusoxleetfstofacecriticaltestunitedstate",
   "510cdfad536fedcc",
-  "vadinaremergesaskeycrudeoiltransferhubforsouthkorea"
+  "vadinaremergesaskeycrudeoiltransferhubforsouthkorea",
+  "1cd77a2fed2bac2a",
+  "oilpriceforecastwtiandbrentstrugglebelowkeymovingaverages"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T17:05:16.634283+02:00",
+ "last_run": "2026-12-09T17:10:23.055936+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
