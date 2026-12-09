@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "d09b0f8cbf0cf52d",
-  "inlastactdepartingaideamanagersdeclinetoadvancearcticrefugeo",
-  "e5643884be613cee",
-  "texasjusticesbolstertaxshieldforexportgoodsinoilruling",
   "0cad9685aa41a405",
   "oilsettlesdownalmost2onmixedsupplyoutlook",
   "bc61acb7adffe48b",
@@ -603,7 +599,11 @@
   "36ac10367ea6ecec",
   "morganstanleycutsbrentcrudeforecastciting2027surplus",
   "2f68ab1dbc0e6a37",
-  "eiaseesrobustoilinventoryrestockingacceleratingin2027"
+  "eiaseesrobustoilinventoryrestockingacceleratingin2027",
+  "eb49049fb1e2f57d",
+  "oilfuturescrudesteadiesatlowerlevelstankerattacksdownplayed",
+  "d3829305e867f24a",
+  "riskoffsentimentinassetmarketspressurescrudeoilprices"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 17
+  "count": 19
  },
- "last_run": "2026-12-09T06:20:19.191006+02:00",
+ "last_run": "2026-12-09T06:25:25.766576+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1219,6 +1219,10 @@
   {
    "d": "2026-12-09",
    "t": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Oil futures: Crude steadies at lower levels, tanker attacks downplayed - Quantum Commodity Intelligence"
   }
  ]
 }
