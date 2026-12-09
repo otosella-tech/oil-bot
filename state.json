@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "80a0a6c2396f3aed",
-  "usvowsiranwontsellasingledropofoilasitannouncesnewsanctions",
   "5b9a7e51d1fe2653",
   "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "8b33d9404a75f056",
@@ -603,7 +601,9 @@
   "5ceeeaaa2e62ad59",
   "oilsteadiesasrobustsupplyoutlookoutweighstankerattacks",
   "32e0af4ab6b01c43",
-  "japanfirmsseemiddleeastconflictoilpricesastopriskfor2027"
+  "japanfirmsseemiddleeastconflictoilpricesastopriskfor2027",
+  "9c10b8d8919c6512",
+  "wticrudeoilfuturesholdsupportassaudiaramcocutsprices"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-10",
   "count": 2
  },
- "last_run": "2026-12-10T01:40:20.757059+02:00",
+ "last_run": "2026-12-10T01:45:20.963482+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
