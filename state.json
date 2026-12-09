@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "c83943f11bcfd467",
-  "namibiaandsonangolagreetodevelopwalvisbayoilsupplybase",
-  "a22de3ca9b8e5cfb",
-  "chinascrudeoilimportsreach2026highat5031milliontons",
   "e9a0bdc1884d3a48",
   "crudeoilfallsnearly2forthirdstraightsessionamidtankerattacks",
   "65d6a420ea70d61d",
@@ -603,7 +599,11 @@
   "ea8ff59ba58f103a",
   "crudeoilslumpsasexcesssupplyconcernscontinuetoovershadowsupp",
   "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026"
+  "currentpriceofoilasofdecember42026",
+  "9b9c311c81512885",
+  "ustightensthenooseoniransoilrevenues",
+  "3545454adaa5cc81",
+  "shafaqnewsmineignitedoiltankernearhormuz"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1
@@ -615,9 +615,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-09T16:55:21.477449+02:00",
+ "last_run": "2026-12-09T17:00:39.134459+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1294,6 +1294,14 @@
   {
    "d": "2026-12-09",
    "t": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "U.S. Tightens the Noose on Iran’s Oil Revenues"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Shafaq News..Mine ignited oil tanker near Hormuz - شفق نيوز"
   }
  ]
 }
