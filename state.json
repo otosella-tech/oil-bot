@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026",
   "cea25c323d77f5ac",
   "oilpricessteadyassurplusconcernoutweighshormuzshippingriskeu",
   "895e7b934ebf7f37",
@@ -603,7 +601,9 @@
   "12ea7986e8b85034",
   "ustotalcrudeoilstocksfallinweekendeddec4",
   "dd9dbc72d30a12d8",
-  "usjapanrowover550billionjapaneseinvestmentescalates"
+  "usjapanrowover550billionjapaneseinvestmentescalates",
+  "2b7c44ebf14f5c2c",
+  "iransays2oiltankerscatchfireafterexplosionseastofstraitofhor"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T18:00:47.262352+02:00",
+ "last_run": "2026-12-09T18:05:23.654476+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1315,6 +1315,10 @@
   {
    "d": "2026-12-09",
    "t": "Iran Urges Households to Cut Heating as Gas Output Edges Higher"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Iran says 2 oil tankers catch fire after explosions east of Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
