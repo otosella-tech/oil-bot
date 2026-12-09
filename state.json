@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "4320a3d3e3b6ac79",
-  "photostheoilcenterfestivaloflights",
-  "4cbb05542f134b03",
-  "currentpriceofoilasofnovember182026",
   "d3829305e867f24a",
   "riskoffsentimentinassetmarketspressurescrudeoilprices",
   "d09b0f8cbf0cf52d",
@@ -603,7 +599,11 @@
   "d86bd0032120a2e4",
   "oilflatmiddleeastflowsseemresilient",
   "1dde4e1098e51c2a",
-  "dhtbetsbigonsupertankerswith10vlccnewbuilds"
+  "dhtbetsbigonsupertankerswith10vlccnewbuilds",
+  "0fc1ae83476e4f43",
+  "gevernovasnewaeroderivativepackagesforcanadianutilitywillsup",
+  "36ac10367ea6ecec",
+  "morganstanleycutsbrentcrudeforecastciting2027surplus"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 17
  },
- "last_run": "2026-12-09T06:10:18.121472+02:00",
+ "last_run": "2026-12-09T06:15:29.643281+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
