@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "718dc99541a4290e",
-  "crudepricessliponriskoffsentimentinassetmarkets",
   "424d658311a5ab04",
   "abudhabisxrgaramco",
   "32bc3dbcdaea7827",
@@ -603,7 +601,9 @@
   "38ca4de816861588",
   "soaringfreightcostswipeoutasianrefinersprofits",
   "f12e4736e52f4243",
-  "whyoilpriceshaveplunged20whilethestraitofhormuzisstillblocke"
+  "whyoilpriceshaveplunged20whilethestraitofhormuzisstillblocke",
+  "b2b7cc781e572bfa",
+  "usgasolinedistillateinventoriesseehugegains"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 11
  },
- "last_run": "2026-12-09T02:10:21.187055+02:00",
+ "last_run": "2026-12-09T02:15:20.260633+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
