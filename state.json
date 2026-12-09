@@ -4,10 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "1bd16c1cf7a505a1",
-  "oilpriceforecastwtiandbrentfallasoversupplyfearsgrow",
-  "67d1f29521b8c49c",
-  "indiacanadadiscussexpandingtradeincrudeoillnglpg",
   "245d71844bc27693",
   "brentcrudeoilfacesdownsidepressureanalysis08122026",
   "54a58379d0e67163",
@@ -603,7 +599,11 @@
   "4ce649fb917e6028",
   "oillittlechangedonsupplyglutfears",
   "0e5681d9a168e342",
-  "livingnearariskyoilwellinoklahomahereswhattoknow"
+  "livingnearariskyoilwellinoklahomahereswhattoknow",
+  "b2db9dceb1a5667e",
+  "acrucialquestionhangsoverthefedmeetingwhatifoilpricesplungen",
+  "a3d0c1bcd34d13ce",
+  "oilcostsaresohighiboilakettletowashup"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-09T12:20:19.835627+02:00",
+ "last_run": "2026-12-09T12:25:18.333054+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1248,6 +1248,10 @@
   {
    "d": "2026-12-09",
    "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "A Crucial Question Hangs over the Fed Meeting: What If Oil Prices Plunge Next Year? - Barron's"
   }
  ]
 }
