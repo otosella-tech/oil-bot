@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "11ba9f8c20cb9ebc",
-  "chinasdecembergasolineexportslikelytorebounddieselsteadysour",
   "4531a3b82fa7feb9",
   "thehuntforrussiasshadowfleetaishinesalightonputinssecretarma",
   "476a2854179aea9a",
@@ -603,7 +601,9 @@
   "1ce51c4ce488aace",
   "currentpriceofoilasofnovember302026",
   "6d3b4e430e0ae7bf",
-  "newmexicostatelandofficeenablespueblostoenforceoilandgasproh"
+  "newmexicostatelandofficeenablespueblostoenforceoilandgasproh",
+  "d4f6755a9e13a51a",
+  "qualityproblemscutusdemandforvenezuelanoil"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T18:25:16.019963+02:00",
+ "last_run": "2026-12-09T18:30:28.804894+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1319,6 +1319,10 @@
   {
    "d": "2026-12-09",
    "t": "Iran says 2 oil tankers catch fire after explosions east of Strait of Hormuz - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Quality Problems Cut U.S. Demand for Venezuelan Oil"
   }
  ]
 }
