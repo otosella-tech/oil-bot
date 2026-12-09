@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "755cc00558b0402e",
-  "oilfuturescrudesteadiesafterbrenttests90b",
   "95a4d28d92b1c58a",
   "goldholdssteadyasfedbeginstwodaymeeting",
   "d9eff1458c617ba3",
@@ -603,7 +601,9 @@
   "0a1f8f4affbe43b6",
   "usoilinventoriesclimbagain",
   "b84c2a7ac00807c8",
-  "eiauscrudeoilinventoriesupby24mbarrels"
+  "eiauscrudeoilinventoriesupby24mbarrels",
+  "f21e4b255d2e4eeb",
+  "useiacrudeoilinventories24mlnbarrelsinlatestweekfromprevious"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T17:45:19.296984+02:00",
+ "last_run": "2026-12-09T17:50:19.689497+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
