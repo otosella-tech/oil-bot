@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "328f73ac7b84e560",
-  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
   "ca3e290bc3a87e50",
   "crudeoilfallsforthirdstraightsessionasresilientsupplyoutweig",
   "9f71582c08198c10",
@@ -603,7 +601,9 @@
   "15669c775ab0ce87",
   "currentpriceofoilasofnovember252026",
   "8e50721f022c19dc",
-  "oilpriceslittlechangedamiduscrudestocksriseshippingrisks"
+  "oilpriceslittlechangedamiduscrudestocksriseshippingrisks",
+  "7f12127f92121070",
+  "ustreasurysanctionsrussianlednetworklinkedtoiranianoilsales"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 33
+  "count": 35
  },
- "last_run": "2026-12-09T09:50:20.039993+02:00",
+ "last_run": "2026-12-09T09:55:16.205056+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1240,6 +1240,10 @@
   {
    "d": "2026-12-09",
    "t": "Goldman Sachs Sees Gulf Oil Exports Recovering Despite Tanker Attacks"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales - The Maritime Executive"
   }
  ]
 }
