@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "b34a10176425ac0d",
-  "rupeeclosesatoneweekhighonforeigninflowsexporterhedging",
-  "eaf66b2656d82dbc",
-  "iraqoutlinesoilelectricityambitionsintalkswithusbusinesscoun",
-  "8571f1cd61e97448",
-  "cardinalenergyltdannouncesexpanded2026budgetsanctioningofreg",
   "8f5f37aa28c12d59",
   "oilpricesriseashormuzshippingriskoutweighssurplusconcern",
   "a00053dfde8bbd95",
@@ -603,7 +597,13 @@
   "25a3cc9eec82683f",
   "sp500edgesloweruscrudeoilinventoriesincrease",
   "875f6422421ed54f",
-  "eveningupdateforcrudeoil09122026"
+  "eveningupdateforcrudeoil09122026",
+  "67306a0d5ace66e1",
+  "thearchitectofirans220billionshadowoilnetworkisbackinbusines",
+  "9f3e1c2d2afd1e9c",
+  "exclusiveshellintalkswithbuyerslookingtorestartidledlouisian",
+  "48814d178ac2ddc7",
+  "twotankersexplodeduringcrudeoiltransfereastofhormuz"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T19:25:17.574269+02:00",
+ "last_run": "2026-12-09T19:30:34.527702+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1339,6 +1339,18 @@
   {
    "d": "2026-12-09",
    "t": "Crude Oil Prices Gain on Escalation of Attacks on Tankers in the Persian Gulf - Barchart.com"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "EXCLUSIVE: Shell in talks with buyers looking to restart idled Louisiana refinery, sources say - Reuters"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Two tankers explode during crude oil transfer east of Hormuz - Mehr News Agency"
   }
  ]
 }
