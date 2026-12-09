@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "5700cd794c44e1ea",
-  "usdollarandcrudeoildeclinelmecopperlmezinclmetinandshfealumi",
   "328f73ac7b84e560",
   "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
   "ca3e290bc3a87e50",
@@ -603,7 +601,9 @@
   "df2f39cd187b29c0",
   "indiasiocbuysbasraheavycrudefordecemberjanuarydeliverysource",
   "15669c775ab0ce87",
-  "currentpriceofoilasofnovember252026"
+  "currentpriceofoilasofnovember252026",
+  "8e50721f022c19dc",
+  "oilpriceslittlechangedamiduscrudestocksriseshippingrisks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 33
  },
- "last_run": "2026-12-09T09:35:16.475267+02:00",
+ "last_run": "2026-12-09T09:40:19.982693+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
