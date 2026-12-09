@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "a5b1ffe01c96fa13",
-  "grainscloselowercattlehighermondaydec72026",
-  "f1b9f15ad822a102",
-  "laseruraniumenrichmentgetsitsfirstcommerciallicense",
-  "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "5a7f8af545352b56",
   "the2027oilglutexistsonpapernotinthetanks",
   "2d59897890dcc7f9",
@@ -603,7 +597,13 @@
   "6b76221080129c3c",
   "chinasproducerpriceinflationeasesinnovemberamidloweroilprice",
   "5c76c25a065231cc",
-  "morganstanleytrimsoilforecastsonexpectedsurplus"
+  "morganstanleytrimsoilforecastsonexpectedsurplus",
+  "10a8f3788a2106ba",
+  "oilpricesinchupamidshippingrisksevenasuscrudestocksrise",
+  "ef454ad2944f3473",
+  "howtexasoilfuelsnorthcarolina",
+  "c286be1801570ebb",
+  "dontcountonoilpricestorestraininflation"
  ],
  "releases_done": {},
  "last_digest": "2026-12-08",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 21
  },
- "last_run": "2026-12-09T07:00:29.438557+02:00",
+ "last_run": "2026-12-09T07:05:15.535193+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
