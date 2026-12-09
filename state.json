@@ -4,14 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "44885f8c5f9342ee",
-  "crudeoildeclineonrobustglobalsupplyweighsoncanadiandollar",
-  "8d4ed0d353934baa",
-  "canoilbackedfinancingunlocktheiraqturkiyedevelopmentroad",
-  "8ea7171e28850dfe",
-  "oilpricetodaydecember8brentcrudedipsbelow90downfor4thdayassu",
-  "b370c37c6ab72d22",
-  "wtislidesbelow8050overoneweeklowassupplyconcernscountergeopo",
   "e2a18736cd414dc1",
   "chinasnovembercrudeoilimportssurgebacktoprewarlevels",
   "0c915f2466f76f9d",
@@ -603,7 +595,15 @@
   "69e746b5ec284cc2",
   "currentpriceofoilasofnovember242026",
   "94690da745063de5",
-  "chinasstockbuildingmayborrowcrudedemandfrom2027"
+  "chinasstockbuildingmayborrowcrudedemandfrom2027",
+  "54b10462aef406cd",
+  "howrussiasoiloutpostinindiaissendingfuelbackhome",
+  "e69e303255920c94",
+  "oillittlechangedamidgulfshippingrisksresilientexports",
+  "94556fafaab2eed5",
+  "currentpriceofoilasofnovember202026",
+  "bc62458f7b8b16a7",
+  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 35
+  "count": 37
  },
- "last_run": "2026-12-09T12:05:15.511135+02:00",
+ "last_run": "2026-12-09T12:10:20.754016+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1244,6 +1244,10 @@
   {
    "d": "2026-12-09",
    "t": "U.S. Treasury Sanctions Russian-Led Network Linked To Iranian Oil Sales - The Maritime Executive"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
   }
  ]
 }
