@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "572a2c2792c96680",
-  "oildricorporationofamericaannouncesfirstquarteroffiscal2027r",
   "7f49fddaacc6ec22",
   "indiansharesseenhigherasoilextendsslideaidoubtspersist",
   "d2fde0151160185d",
@@ -603,7 +601,9 @@
   "68a265febf8d5c1d",
   "yourwednesdaydec9guidefivethingstodointheoilcity",
   "2d3a6ba5f7e77a00",
-  "currentpriceofoilasofdecember92026"
+  "currentpriceofoilasofdecember92026",
+  "bbccf053941d29d7",
+  "dangotegroupplans68"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 55
  },
- "last_run": "2026-12-09T16:30:26.948415+02:00",
+ "last_run": "2026-12-09T16:35:19.327062+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
