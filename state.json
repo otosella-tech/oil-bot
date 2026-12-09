@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "904cceab6dd0151e",
-  "crudeoilfuturesettlenearsessionlowsearlierhighssawsellerslea",
   "2133894ca7a4ecff",
   "newuspermittinglawchangesthelegallandscapeforenergydevelopme",
   "a5b1ffe01c96fa13",
@@ -603,7 +601,9 @@
   "9ba6674f7ba255b4",
   "opecwouldmaintaincurrentoilquotasuntil2027accordingtorussia",
   "8a2ddc6c356d434c",
-  "chinascrudeoilimportsinnovemberreturntopreiranconflictlevels"
+  "chinascrudeoilimportsinnovemberreturntopreiranconflictlevels",
+  "6b76221080129c3c",
+  "chinasproducerpriceinflationeasesinnovemberamidloweroilprice"
  ],
  "releases_done": {
   "2026-12-08|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 21
  },
- "last_run": "2026-12-09T06:45:17.540626+02:00",
+ "last_run": "2026-12-09T06:50:17.844142+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
