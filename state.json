@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "a3a6950e937217c8",
-  "forecastupdateforcrudeoil08122026",
   "c59bfd8f448356d8",
   "indiaallowsrefinerstousechineseshipsforgulfoilgasimports",
   "c77f7958c939ce4f",
@@ -603,7 +601,9 @@
   "b859b39b1d873518",
   "iraqspivottowardegyptcouldreshapemiddleeasternenergyflows",
   "feac74692d0be9da",
-  "crudeoilfuturesoverview"
+  "crudeoilfuturesoverview",
+  "b7a0efd8a55e40d3",
+  "bkvstexasbuyamongworstoildealseveranalystsankeysays"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-09",
   "count": 60
  },
- "last_run": "2026-12-09T23:05:18.037735+02:00",
+ "last_run": "2026-12-09T23:10:22.819585+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
