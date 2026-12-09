@@ -4,12 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "d2fde0151160185d",
-  "crudeoilpricetodaybrentfuturesfallonsignsofimprovingglobalsu",
-  "758d17f484c9e9ed",
-  "qatarilngtankerablazeafterstrikeinstraitofhormuz",
-  "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026",
   "d2b256de4e7ff941",
   "oilholdsthreedaydropasamplesupplyoutweighsshipattacks",
   "c83943f11bcfd467",
@@ -603,7 +597,13 @@
   "bbccf053941d29d7",
   "dangotegroupplans68",
   "be401b33d0aae251",
-  "dangotegroupplans68billionexpansioninafrica"
+  "dangotegroupplans68billionexpansioninafrica",
+  "677b613798de9ae4",
+  "brentforecastcutleavesoilproducersacushionagainst2027surplus",
+  "f6917beb16d6c547",
+  "bgnsnapsupsenioroilandmetalstradersinfreshhiringspree",
+  "ea8ff59ba58f103a",
+  "crudeoilslumpsasexcesssupplyconcernscontinuetoovershadowsupp"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-09T16:40:22.712407+02:00",
+ "last_run": "2026-12-09T16:45:21.372267+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1288,6 +1288,10 @@
   {
    "d": "2026-12-09",
    "t": "China's Oil Imports Surge Above Pre-War Levels - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree - Bloomberg.com"
   }
  ]
 }
