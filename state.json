@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "9f71582c08198c10",
-  "currentpriceofoilasofdecember12026",
   "86f7edc3cd4b0546",
   "brentfallsbelowus90abarrelondec7assurpluslooms",
   "9dc4f6a2cdf99530",
@@ -603,7 +601,9 @@
   "7f12127f92121070",
   "ustreasurysanctionsrussianlednetworklinkedtoiranianoilsales",
   "773349ebf45c4e4b",
-  "zacksindustryoutlookhighlightsdiamondbackapapermianandchord"
+  "zacksindustryoutlookhighlightsdiamondbackapapermianandchord",
+  "a6b183370b7e8e49",
+  "crudeoilfallsforthirdstraightsessionasresilientsupplyoutweig"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-09",
   "count": 35
  },
- "last_run": "2026-12-09T10:15:21.017002+02:00",
+ "last_run": "2026-12-09T10:20:20.185890+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
