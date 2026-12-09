@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "5288803f6169f773",
-  "middleeast",
   "2e0606ab7f29eab3",
   "crudeoilpriceshittwoweeklowoneasingsupplyconcerns",
   "b317c0af866c4daa",
@@ -603,7 +601,9 @@
   "1749311e39fb34d9",
   "oilpricesholdsteadyasmiddleeastsupplythreatsoffsetlargerthan",
   "8ab90ffeb65e1150",
-  "oilslipsasuscrudeandfuelstocksbuildmorethanexpected"
+  "oilslipsasuscrudeandfuelstocksbuildmorethanexpected",
+  "f1f31fa9708f14fc",
+  "chinasnovembercrudeimportsrecovertoprewarlevelsonshorestocks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 45
+  "count": 47
  },
- "last_run": "2026-12-09T14:30:27.995499+02:00",
+ "last_run": "2026-12-09T14:35:16.297537+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1264,6 +1264,10 @@
   {
    "d": "2026-12-09",
    "t": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "China's November crude imports recover to prewar levels, onshore stocks rise - Reuters"
   }
  ]
 }
