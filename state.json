@@ -4,8 +4,6 @@
   "Brent": 89.61
  },
  "seen": [
-  "8c6664e90af7a5c9",
-  "permianbasinoiloutputfacesthreatfromwaterdisposalcrunchnpcre",
   "f3c247a97fc02054",
   "oilextendsdeclineassurplusconcernoutweighshormuzshippingrisk",
   "08484fc38147e1b1",
@@ -603,7 +601,9 @@
   "ce903c9e1b84da4d",
   "goldedgeshigherasyieldsdipaheadoffeddecision",
   "7d140178ea9c6e89",
-  "brenttradesnear91asusinventorygrowthandstraitofhormuzrisksin"
+  "brenttradesnear91asusinventorygrowthandstraitofhormuzrisksin",
+  "6210979632d372f3",
+  "qualityissueshurtusdemandforvenezuelanoilamidcompetitionnarr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-09",
-  "count": 41
+  "count": 43
  },
- "last_run": "2026-12-09T13:20:22.390603+02:00",
+ "last_run": "2026-12-09T13:25:17.027503+02:00",
  "sent_stories": [
   {
    "d": "2026-12-06",
@@ -1256,6 +1256,10 @@
   {
    "d": "2026-12-09",
    "t": "Brent Trades Near $91 as US Inventory Growth and Strait of Hormuz Risks Influence Oil Markets - Yahoo Finance UK"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Quality issues hurt US demand for Venezuelan oil amid competition, narrow margins - Reuters"
   }
  ]
 }
