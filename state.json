@@ -4,10 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "69897e6776e33255",
-  "crudeoilpricespressuredbydollarstrengthandriskoffsentiment",
-  "4a166a2740891e15",
-  "chinasoilgiantsarewinningbigfromthegulfcrisis",
   "c358cbf5a8f4a2b3",
   "currentpriceofoilasofdec32026",
   "d619f4701196db1a",
@@ -603,7 +599,11 @@
   "808fd785c0040008",
   "oilpricessteadyassupplyoutlookusinventorybuildweigh",
   "b3b0f36e2faed5e9",
-  "wtifallstonear8100duetosupplysurplusforecastssurgingusinvent"
+  "wtifallstonear8100duetosupplysurplusforecastssurgingusinvent",
+  "226f54a6eb3c05c3",
+  "brentbreaksbelow90asthe2027demandoutlookdarkens",
+  "60d09874c34a1620",
+  "whypricealonewontdecidesaudiuaecontestforasiasoilbuyersal"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-10",
   "count": 4
  },
- "last_run": "2026-12-10T03:55:15.992784+02:00",
+ "last_run": "2026-12-10T04:00:31.590432+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
