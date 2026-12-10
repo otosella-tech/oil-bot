@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "efe1ac02abcc4ab1",
-  "morganstanleycutsoilpriceforecastas2027supplyglutlooms",
   "69e746b5ec284cc2",
   "currentpriceofoilasofnovember242026",
   "94690da745063de5",
@@ -603,7 +601,9 @@
   "5874a324678b805a",
   "oilandgasreaps1trillionwindfallasgulfdisruptionforcessupplyr",
   "3857d67db976df8f",
-  "uscrudeoilstockpilesextendbuildtofourweeks"
+  "uscrudeoilstockpilesextendbuildtofourweeks",
+  "0404fba1830a67bc",
+  "ieamapswhereextremeweathermeetsthebottlenecksofglobaloilandg"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 59
  },
- "last_run": "2026-12-10T22:15:20.654947+02:00",
+ "last_run": "2026-12-10T22:20:19.656379+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
