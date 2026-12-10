@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "e92694075a60f4aa",
-  "oilpricesriseduetotensionsinhormuz",
   "90f08fb93471771c",
   "chinawillreceive13millionbarrelsofvenezuelancrudeoilafterone",
   "033a557553dc37ac",
@@ -603,7 +601,9 @@
   "6b301722f8d1b279",
   "oilpricesstayhighaboostforconocophillipsoperations",
   "f4b4c08273a0ea8e",
-  "usdcadliftedbypolicygapsofteroilweighsoncad"
+  "usdcadliftedbypolicygapsofteroilweighsoncad",
+  "5b39cab02de6bc70",
+  "canadacommoditiescrudeoilpricesedgehighermidmorningthursday"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 41
  },
- "last_run": "2026-12-10T17:05:15.787186+02:00",
+ "last_run": "2026-12-10T17:10:21.339798+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
