@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "0dc2ffee95f6c951",
-  "brentclimbsbackabove90asmiddleeasttensionsrise",
   "d215c5ada632b624",
   "crudeoilfuturesrisemarginallyamidpositiveglobaltrends",
   "cf3cd633b3ed5608",
@@ -603,7 +601,9 @@
   "073442ec80818a7a",
   "currentpriceofoilasofdec12026",
   "b2b0e6bbba033e8d",
-  "chinabriefing10december20262025oilpeakdiversifyeulaunchedcor"
+  "chinabriefing10december20262025oilpeakdiversifyeulaunchedcor",
+  "061d09566bfc1949",
+  "insiderussiasshadowfleetonetankersfulltrail"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-10T19:10:21.248336+02:00",
+ "last_run": "2026-12-10T19:15:20.310947+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1344,6 +1344,10 @@
   {
    "d": "2026-12-10",
    "t": "Oil ticks higher as tanker attack worries offset supply pressure - CNBC"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Inside Russia's shadow fleet: one tanker's full trail - Kpler"
   }
  ]
 }
