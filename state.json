@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "85b240499b00e3a3",
-  "oilsteadiesasmiddleeasttankerattackskeepmarketonedge",
   "823ea32531105fc4",
   "yourchoiceoffryingoilcouldchangehowmuchfatendsupinyourfriesn",
   "231122ccd11775bc",
@@ -603,7 +601,9 @@
   "ce6f6a8c2daa3e1d",
   "molreachesagreementonacquisitionofserbianoilcompanynis",
   "106317b09ecd4c3b",
-  "europeangaspriceshoverneartwo"
+  "europeangaspriceshoverneartwo",
+  "3d02973122130b04",
+  "europeangaspriceshoverneartwomonthlowsaslngfloodsin"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 33
  },
- "last_run": "2026-12-10T13:35:14.946115+02:00",
+ "last_run": "2026-12-10T13:40:19.432949+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
