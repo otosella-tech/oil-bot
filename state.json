@@ -4,10 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "008708f815ffca99",
-  "energybriefsattackscontinueinthemiddleeast",
-  "f36660e27dcc086b",
-  "dieseltightnesspersistsdespiteamplecrudeoilsuppliesrfd",
   "7a8b39328cfce052",
   "indiaallowsuseofchinesevesselsforgulfoilimports",
   "cca1adc63a90fc41",
@@ -603,7 +599,11 @@
   "e6636120cfe93b42",
   "oilpricestodaybrentcrudenear90despitepersiangulfattackswhyar",
   "9260413b0420b3e4",
-  "crudeoilpricesuccumbstonegativepressureanalysis10122026"
+  "crudeoilpricesuccumbstonegativepressureanalysis10122026",
+  "86108086038dfd98",
+  "sinopecseesrecorddropinchineseoildemandafteriranwar",
+  "f7fae1548221d433",
+  "oilpricestodaycrudeslipsasusstockpilesrisestrongerdollarweig"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 6
+  "count": 7
  },
- "last_run": "2026-12-10T06:25:15.350718+02:00",
+ "last_run": "2026-12-10T06:30:24.999840+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
