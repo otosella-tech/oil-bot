@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "5c76c25a065231cc",
-  "morganstanleytrimsoilforecastsonexpectedsurplus",
   "10a8f3788a2106ba",
   "oilpricesinchupamidshippingrisksevenasuscrudestocksrise",
   "ef454ad2944f3473",
@@ -603,7 +601,9 @@
   "aa818610adec8da8",
   "rystadseesgloballngoutputjumping66milliontonnesin2027",
   "1f30b0729f511565",
-  "americansaremoreworriedaboutheatingbillsthanchristmasgifts"
+  "americansaremoreworriedaboutheatingbillsthanchristmasgifts",
+  "b506ccbb14a40c2a",
+  "eveningupdateforcrudeoil10122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 45
  },
- "last_run": "2026-12-10T18:05:25.475437+02:00",
+ "last_run": "2026-12-10T18:10:19.484877+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
