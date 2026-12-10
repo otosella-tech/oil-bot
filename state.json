@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "97b53d97a17e69c2",
-  "bessenttoutssuccessofeconomicpressurecampaignoniran",
   "669924ecd9d12440",
   "eiaexpectsglobalcrudeoiltodroptoaverage85",
   "870a5ea9db5133e5",
@@ -603,7 +601,9 @@
   "0af0d4cbab346839",
   "oillittlechangedasgrowthinsupplycapspriceseuronextmarketsrea",
   "b9d7740dcdb9ab60",
-  "concernsovermiddleeastsupplydisruptionsliftcrudeoilprices"
+  "concernsovermiddleeastsupplydisruptionsliftcrudeoilprices",
+  "e8aec1e6264fc968",
+  "moreoiltankersappearreluctanttopickupcargoesnearhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 21
+  "count": 23
  },
- "last_run": "2026-12-10T10:15:21.226627+02:00",
+ "last_run": "2026-12-10T10:20:21.161552+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1280,6 +1280,10 @@
   {
    "d": "2026-12-10",
    "t": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz - Bloomberg.com"
   }
  ]
 }
