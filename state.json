@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "891117d48fb717b4",
-  "trionblueprintunlocksmexicanultradeepwatereconomics",
   "712af2e2204db755",
   "currentpriceofoilasofdecember72026",
   "96daef13a7ea9b65",
@@ -603,7 +601,9 @@
   "29cc2de4b743065a",
   "oilpriceforecastcrudefallsdespiteshrinkingemergencyreserves",
   "be15ba0420871a3c",
-  "oilpricesdown091226"
+  "oilpricesdown091226",
+  "01d78dae79872872",
+  "irancantstoptheoilwithoutalloutwaritdoesntwant"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-10T07:00:28.552131+02:00",
+ "last_run": "2026-12-10T07:05:17.493309+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1268,6 +1268,10 @@
   {
    "d": "2026-12-10",
    "t": "Strikes on oil refineries have forced Russia to transport its own oil to India and bring it back as gasoline over 26,000 km - Українські Національні Новини (УНН)"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want - Bloomberg"
   }
  ]
 }
