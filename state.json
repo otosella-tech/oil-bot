@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "80339b565e3b912b",
-  "canadiandollarstrengthensasoilpricesgainongeopoliticalriskpr",
   "2e06d137af73cb17",
   "higheroilpricessupportcanadiandollaramidgeopoliticalrisksfx",
   "037eb985acd7dbab",
@@ -603,7 +601,9 @@
   "fd60b1616e362923",
   "yourthursdaydec10guidefivethingstodointheoilcity",
   "58913baa8194f559",
-  "currentpriceofoilasofdec102026"
+  "currentpriceofoilasofdec102026",
+  "41396713d24264af",
+  "usnavalblockadechokedoffmorethan35biniranianoilrevenuecentco"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 33
  },
- "last_run": "2026-12-10T16:00:33.248937+02:00",
+ "last_run": "2026-12-10T16:05:16.041947+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
