@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "c2274a4442b4a96f",
-  "morganstanleyturnsbearishon2027oilmarketcutsbrentcrudeq1targ",
   "5ffbf298ab85666d",
   "crudeoilclimbsasinvestorsassessintensifyingsupplydisruptionc",
   "71029d3a9eb98f7b",
@@ -603,7 +601,9 @@
   "3709ef2917ca4eeb",
   "venezuelaearmarks41morespendingin2027onhigheroilflow",
   "fd7c27e7f6aeab34",
-  "wtipriceforecastkeypivotzonetestsbullishpotential"
+  "wtipriceforecastkeypivotzonetestsbullishpotential",
+  "fd798d4d9a140bb2",
+  "crudepricespressuredbydollarstrengthandweakstocks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 2
  },
- "last_run": "2026-12-11T00:15:19.768482+02:00",
+ "last_run": "2026-12-11T00:20:20.760974+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
