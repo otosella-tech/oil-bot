@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "bc62458f7b8b16a7",
-  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
   "dd9010043659ce7a",
   "brentcrudeoilpriceondec102026at500pmestcommoditiesprediction",
   "4ce649fb917e6028",
@@ -603,7 +601,9 @@
   "54b10462aef406cd",
   "howrussiasoiloutpostinindiaissendingfuelbackhome",
   "3ba38325cb435d8b",
-  "europesjetfuelmarketissuddenlylookingoversupplied"
+  "europesjetfuelmarketissuddenlylookingoversupplied",
+  "e9c854405741750b",
+  "crudeoilpricesexpectedtoeasein2027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 59
  },
- "last_run": "2026-12-10T22:50:20.653934+02:00",
+ "last_run": "2026-12-10T22:55:21.703455+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
