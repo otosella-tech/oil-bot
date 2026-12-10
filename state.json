@@ -4,10 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "a8badc9be2ec0f25",
-  "theoillessonwarrenbuffettwrotein1979",
-  "9ef39fa1c02b097d",
-  "greekshippingcompany4nationalsamongthosesanctionedbyusoverir",
   "b71b6005aab2b36f",
   "bessentsaysiranseconomyiscollapsingasfreshsanctionstargetoil",
   "38c768a76227d84f",
@@ -603,7 +599,11 @@
   "ffb063429c633c38",
   "iranwartestssaudirussiaoilallianceasgeopoliticaldivisionsthr",
   "93cd6d74ab169f2c",
-  "oilsteadyafterdropassupplyoutlookoutweighstankerattacks"
+  "oilsteadyafterdropassupplyoutlookoutweighstankerattacks",
+  "25c8b25ab839ed32",
+  "oilremainsintightrangeasgrowingsupplyoutweighsescalatingmide",
+  "e6d40ae8a7011de6",
+  "northdakotaoilcontaminationposeschallengesthatcouldcascadere"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 27
+  "count": 29
  },
- "last_run": "2026-12-10T11:35:16.063863+02:00",
+ "last_run": "2026-12-10T11:40:20.280784+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1292,6 +1292,10 @@
   {
    "d": "2026-12-10",
    "t": "Oil Steady After Drop as Supply Outlook Outweighs Tanker Attacks - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks - WSJ"
   }
  ]
 }
