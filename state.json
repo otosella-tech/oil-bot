@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "870a5ea9db5133e5",
-  "largefirereportedfollowingukrainianstrikeonoildepot",
   "573a2d78f7966d53",
   "oilsnapslosingstreakamidgulftensions",
   "95766e627eb69746",
@@ -603,7 +601,9 @@
   "e8aec1e6264fc968",
   "moreoiltankersappearreluctanttopickupcargoesnearhormuz",
   "b0614178b45ec981",
-  "chinafacesitsbiggestoildemandslumponrecord"
+  "chinafacesitsbiggestoildemandslumponrecord",
+  "0e6cfb1b290d2b27",
+  "oilfuturescrudesteadiesamidmixedsignalsbrentaround90b"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 23
  },
- "last_run": "2026-12-10T10:30:35.369570+02:00",
+ "last_run": "2026-12-10T10:35:15.866224+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
