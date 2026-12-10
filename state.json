@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "fff0f3b56db65cd7",
-  "globaloilmarketmayfaceoversupplymorganstanleylowersbrentcrud",
   "f08b074601ec47d2",
   "globaloilpricesreversehigherasmiddleeastsupplyrisksresurface",
   "3857d67db976df8f",
@@ -603,7 +601,9 @@
   "614e09d3ae04f308",
   "oilandgasindustryreaps1trillionwindfallfromiranwarwoodmacken",
   "0c56de10ecba14cc",
-  "januarywticrudeoilcontractclosesdown010or01settlesat8191perb"
+  "januarywticrudeoilcontractclosesdown010or01settlesat8191perb",
+  "7d094991c5855793",
+  "crudebet"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 59
  },
- "last_run": "2026-12-10T21:55:16.581332+02:00",
+ "last_run": "2026-12-10T22:00:32.661587+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
