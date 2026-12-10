@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "0fc1ae83476e4f43",
-  "gevernovasnewaeroderivativepackagesforcanadianutilitywillsup",
   "36ac10367ea6ecec",
   "morganstanleycutsbrentcrudeforecastciting2027surplus",
   "2f68ab1dbc0e6a37",
@@ -603,7 +601,9 @@
   "89fecf406ac667c1",
   "oilpriceforecastwtiholds80supportdespiteusstockbuilds",
   "cb2e9042820fcdcd",
-  "centcomsaysblockadecostiranover35binoilrevenueiranmayenter20"
+  "centcomsaysblockadecostiranover35binoilrevenueiranmayenter20",
+  "fa3944e40486ead7",
+  "tankerownersgrowincreasinglywaryoftransfersoutsidehormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 35
+  "count": 37
  },
- "last_run": "2026-12-10T16:35:19.648520+02:00",
+ "last_run": "2026-12-10T16:40:23.709977+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1312,6 +1312,10 @@
   {
    "d": "2026-12-10",
    "t": "US Presses Shipping Companies To Increase Oil Traffic Through Strait of Hormuz - The Media Line"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz"
   }
  ]
 }
