@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "10a8f3788a2106ba",
-  "oilpricesinchupamidshippingrisksevenasuscrudestocksrise",
   "ef454ad2944f3473",
   "howtexasoilfuelsnorthcarolina",
   "c286be1801570ebb",
@@ -603,7 +601,9 @@
   "1f30b0729f511565",
   "americansaremoreworriedaboutheatingbillsthanchristmasgifts",
   "b506ccbb14a40c2a",
-  "eveningupdateforcrudeoil10122026"
+  "eveningupdateforcrudeoil10122026",
+  "e6971ba1a468a6d5",
+  "currentpriceofoilasofdecember102026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 45
  },
- "last_run": "2026-12-10T18:10:19.484877+02:00",
+ "last_run": "2026-12-10T18:15:20.757681+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
