@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "6b76221080129c3c",
-  "chinasproducerpriceinflationeasesinnovemberamidloweroilprice",
   "5c76c25a065231cc",
   "morganstanleytrimsoilforecastsonexpectedsurplus",
   "10a8f3788a2106ba",
@@ -603,7 +601,9 @@
   "844b304d3c111920",
   "russiasbalticcrudeoilexportsrise73asrefiningslumps",
   "aa818610adec8da8",
-  "rystadseesgloballngoutputjumping66milliontonnesin2027"
+  "rystadseesgloballngoutputjumping66milliontonnesin2027",
+  "1f30b0729f511565",
+  "americansaremoreworriedaboutheatingbillsthanchristmasgifts"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 45
  },
- "last_run": "2026-12-10T17:55:20.305127+02:00",
+ "last_run": "2026-12-10T18:00:31.426245+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
