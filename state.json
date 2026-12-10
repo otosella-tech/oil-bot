@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "2baba183c687a9d6",
-  "oilpricesholdsteadyasrisingusinventoriesoffsetmiddleeastsupp",
   "ce903c9e1b84da4d",
   "goldedgeshigherasyieldsdipaheadoffeddecision",
   "7d140178ea9c6e89",
@@ -603,7 +601,9 @@
   "9b08dddd5a5b4e11",
   "guyanascrudeexportstop15billioninfirsthalf2026asoutputjumps4",
   "e18716390a236b83",
-  "usiranconflictreportedlydrivesheatingoilpricesup70"
+  "usiranconflictreportedlydrivesheatingoilpricesup70",
+  "9a7895d802329b7e",
+  "guyanagovernmentdeniesmediareportsregardingprofitshareinoili"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 2
  },
- "last_run": "2026-12-11T00:50:19.982267+02:00",
+ "last_run": "2026-12-11T00:55:15.812494+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
