@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "2f68ab1dbc0e6a37",
-  "eiaseesrobustoilinventoryrestockingacceleratingin2027",
   "eb49049fb1e2f57d",
   "oilfuturescrudesteadiesatlowerlevelstankerattacksdownplayed",
   "d3829305e867f24a",
@@ -603,7 +601,9 @@
   "fa3944e40486ead7",
   "tankerownersgrowincreasinglywaryoftransfersoutsidehormuz",
   "525f9d3921c852f6",
-  "whatwouldiranloseifiraqtookcontrolofitsoilandgasasharqal"
+  "whatwouldiranloseifiraqtookcontrolofitsoilandgasasharqal",
+  "63f8a7aa606a3680",
+  "iranshutsdownpublicinstitutionsasenergycrisisdeepens"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 39
+  "count": 41
  },
- "last_run": "2026-12-10T16:55:16.430653+02:00",
+ "last_run": "2026-12-10T17:00:33.378795+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1320,6 +1320,10 @@
   {
    "d": "2026-12-10",
    "t": "What Would Iran Lose if Iraq Took Control of Its Oil and Gas? - ASHARQ AL-AWSAT English"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Iran Shuts Down Public Institutions as Energy Crisis Deepens"
   }
  ]
 }
