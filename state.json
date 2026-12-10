@@ -4,12 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "fa0d397520c88c18",
-  "indiaeaseschinashippingrestrictionsasrefinersseekgulfoilandg",
-  "5f1c89799755e5d5",
-  "touristsfromtexasfindfirstartifactclearlyfromjesustimeatchor",
-  "dd330b31c2dcf085",
-  "slbwinsnewchevronjvdrillingcontractextensionsinvenezuela",
   "2be5c31cc47850be",
   "equinorexpectstopaynorwayover60000aminuteintaxesin2026",
   "008708f815ffca99",
@@ -603,7 +597,13 @@
   "016a6b61ac72006a",
   "thekenyapipelinecompanyplcnsekpchascompletedthereceiptingpro",
   "228b56b8f25c37e3",
-  "oilandgascompaniesareabandoningwellsthatleakchemicalsintothe"
+  "oilandgascompaniesareabandoningwellsthatleakchemicalsintothe",
+  "4fb1b6fdfcba8756",
+  "midweekoilwrapbrentcrudeholdsbelow90despiteiranshormuzthreat",
+  "b281de80271b9ed6",
+  "fccpcmonitorsdecliningcrudeoilpricestoensurepassthroughtocon",
+  "e6636120cfe93b42",
+  "oilpricestodaybrentcrudenear90despitepersiangulfattackswhyar"
  ],
  "releases_done": {
   "2026-12-09|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-10T05:40:19.155464+02:00",
+ "last_run": "2026-12-10T05:45:19.672953+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1263,6 +1263,10 @@
   {
    "d": "2026-12-10",
    "t": "Oil Steadies as Robust Supply Outlook Outweighs Tanker Attacks - Bloomberg"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Midweek Oil Wrap: Brent Crude Holds Below $90 Despite Iran’s Hormuz Threats As US Oil Inventories Climb - Stocktwits"
   }
  ]
 }
