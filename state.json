@@ -4,12 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "95766e627eb69746",
-  "tankerattacksriskholdingupoiltradeshuttlesingulf",
-  "c36635dd3eaaa42e",
-  "electrifiedhomescouldcutenergybillsbyupto76studyfinds",
-  "42fbc1b236e6a538",
-  "koreaschipboomcarriesanoilstatewarning",
   "da41f2af5507d586",
   "trumpsoilmanisstrivingtoshedvillainimageinvenezuela",
   "a8badc9be2ec0f25",
@@ -603,7 +597,13 @@
   "0e6cfb1b290d2b27",
   "oilfuturescrudesteadiesamidmixedsignalsbrentaround90b",
   "378d2e52f2abc0b3",
-  "chloridescarepushesbakkenbarrelsontodapl"
+  "chloridescarepushesbakkenbarrelsontodapl",
+  "669924ecd9d12440",
+  "eiaexpectsglobalcrudeoiltodroptoaverage85",
+  "7cf223283dde6707",
+  "crudeoilpricespressuredbydollarstrengthandriskoffsentiment",
+  "ffb063429c633c38",
+  "iranwartestssaudirussiaoilallianceasgeopoliticaldivisionsthr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-10",
-  "count": 23
+  "count": 25
  },
- "last_run": "2026-12-10T11:20:20.480050+02:00",
+ "last_run": "2026-12-10T11:25:16.015186+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
@@ -1284,6 +1284,10 @@
   {
    "d": "2026-12-10",
    "t": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Iran War Tests Saudi-Russia Oil Alliance as Geopolitical Divisions Threaten OPEC+ - Modern Diplomacy"
   }
  ]
 }
