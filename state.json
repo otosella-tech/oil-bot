@@ -4,8 +4,6 @@
   "Brent": 87.75
  },
  "seen": [
-  "96daef13a7ea9b65",
-  "outlook2027crudeoilpricecollapsecommoditycl1com",
   "6de0091d50a30915",
   "oilrangeboundasuscrushesoneofiransfewremainingeconomiclifeli",
   "091def64ee4f007b",
@@ -603,7 +601,9 @@
   "01d78dae79872872",
   "irancantstoptheoilwithoutalloutwaritdoesntwant",
   "852facc9ae9cfef0",
-  "anoilmarketwithoutopecwouldsufferextremevolatility"
+  "anoilmarketwithoutopecwouldsufferextremevolatility",
+  "712af2e2204db755",
+  "currentpriceofoilasofdecember72026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-09",
@@ -615,7 +615,7 @@
   "date": "2026-12-10",
   "count": 12
  },
- "last_run": "2026-12-10T07:18:18.317792+02:00",
+ "last_run": "2026-12-10T07:20:19.589861+02:00",
  "sent_stories": [
   {
    "d": "2026-12-07",
