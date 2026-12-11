@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "8bee7f15c80b7a16",
-  "cheaperfuellikelypulledusinflationdown01innovember",
   "83f1c689e91b88c9",
   "oilpricesriseasmiddleeastsupplyconcernsoffsetdemandfears",
   "22b8a2df4aec47fe",
@@ -603,7 +601,9 @@
   "6794efad9ca724bd",
   "usrigcountincreasedby1isat608",
   "777827e8912364a2",
-  "oilpricedropsbelow78erictrumpcitespoliticaltiming"
+  "oilpricedropsbelow78erictrumpcitespoliticaltiming",
+  "b5cd5b27010cab9b",
+  "gadieisenkotsrisetopowerinisraelsendsoilpricestumblingastrad"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T20:40:20.138443+02:00",
+ "last_run": "2026-12-11T20:45:18.057978+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1395,6 +1395,10 @@
   {
    "d": "2026-12-11",
    "t": "Airline stocks surge as oil prices fall to lowest point since August - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war - MarketWatch"
   }
  ]
 }
