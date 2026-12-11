@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "3f7f3377544db970",
-  "oiltickshigherastankerattackworriesoffsetsupplypressure",
   "c3f79ba1a56b78e5",
   "airlinesfaceacostlybattletodecarbonizeby2050",
   "073442ec80818a7a",
@@ -603,7 +601,9 @@
   "a9973560ef9d1d42",
   "goldreclaims3700silverrecoversasfallingoilpricestemperinflat",
   "788be713109d0f12",
-  "oilfallsonushousevotetocurbiranwarnetanyahudeparture"
+  "oilfallsonushousevotetocurbiranwarnetanyahudeparture",
+  "2b0035ee7302f273",
+  "bullishsentimentinoilbenchmarksrecedeasfocusreturnstosurplus"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 3
  },
- "last_run": "2026-12-12T00:20:18.076512+02:00",
+ "last_run": "2026-12-12T00:25:16.102847+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
