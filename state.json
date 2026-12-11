@@ -4,8 +4,6 @@
   "Brent": 88.02
  },
  "seen": [
-  "70c8b33e954fb825",
-  "ustotalweeklyeiacrudeoilstocksfallby10millionbarrelsafterpri",
   "0a1f8f4affbe43b6",
   "usoilinventoriesclimbagain",
   "b84c2a7ac00807c8",
@@ -603,7 +601,9 @@
   "5fa1f57550db0f84",
   "wticrudeoilfindsafloorusdjpycouldextendgains",
   "c1498a4febed9ade",
-  "oildipsasushousevotesagaintocurbiranwarbutthesenateisthereal"
+  "oildipsasushousevotesagaintocurbiranwarbutthesenateisthereal",
+  "96cd3a5b60b5d1c4",
+  "venezuelanoillosesgroundingulfrefineries"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 36
  },
- "last_run": "2026-12-11T08:40:20.731996+02:00",
+ "last_run": "2026-12-11T08:45:19.361481+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
