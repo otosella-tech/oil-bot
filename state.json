@@ -4,10 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "f9d3a05aa5cbfafc",
-  "exclusiverussianoilreachedeuafterbanearning500mnstudysays",
-  "f8769da315bf4338",
-  "dieselpricesfallagainascrudeoildropsbelow90amidiranwar",
   "e26e80a5daf91698",
   "commentarychinascrudeoilimportsroarinnovemberbutmaywhimperby",
   "b3e8a73c7a1d8f64",
@@ -603,7 +599,11 @@
   "51d7f267cd56aeb6",
   "oildeclinesrobustsupplyexpectationslikelyoffsetmideastconfli",
   "5bfdc92a5030e544",
-  "crudeoilimportsbyoriginforjapansouthkoreaandchina2025"
+  "crudeoilimportsbyoriginforjapansouthkoreaandchina2025",
+  "19228ee6d2aa1598",
+  "crudeoilfuturesplungeasushouseresolutionrestrictingiranwaran",
+  "031f15bd433ecc5d",
+  "crudeoilslidesasushousemovestocurbiranwarnetanyahulosespower"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 14
+  "count": 16
  },
- "last_run": "2026-12-11T05:00:31.338872+02:00",
+ "last_run": "2026-12-11T05:05:20.741400+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1180,6 +1180,14 @@
   {
    "d": "2026-12-11",
    "t": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel - The Times of India"
   }
  ]
 }
