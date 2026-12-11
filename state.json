@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "6b301722f8d1b279",
-  "oilpricesstayhighaboostforconocophillipsoperations",
-  "f4b4c08273a0ea8e",
-  "usdcadliftedbypolicygapsofteroilweighsoncad",
   "5b39cab02de6bc70",
   "canadacommoditiescrudeoilpricesedgehighermidmorningthursday",
   "3473a05d787dc54e",
@@ -603,7 +599,11 @@
   "cf74422b7c36e0eb",
   "oilfallsasushousevoteoniranwarandnetanyahuoustereasesupplyco",
   "bfcec84e127e0651",
-  "stocksaremixeddespitecrudeoilscollapsestockmarkettoday"
+  "stocksaremixeddespitecrudeoilscollapsestockmarkettoday",
+  "3eba14c6f9e3dbdc",
+  "oilexportsrevisitedafreshlookattradeflowsposttmxandvenezuela",
+  "5e3113f528d3cafb",
+  "usequitymarketsmixedamiddropincrudeoilprices"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T23:25:16.009551+02:00",
+ "last_run": "2026-12-11T23:30:24.984444+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
