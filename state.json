@@ -4,8 +4,6 @@
   "Brent": 86.19
  },
  "seen": [
-  "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026",
   "6d3b4e430e0ae7bf",
   "newmexicostatelandofficeenablespueblostoenforceoilandgasproh",
   "d4f6755a9e13a51a",
@@ -603,7 +601,9 @@
   "2c118de3d8477901",
   "russiaslargestlngproducerturnstochinaaheadofeuimportban",
   "3cfd19f4db998497",
-  "crudeoilpricesfallonusinventorybuild11dec2026"
+  "crudeoilpricesfallonusinventorybuild11dec2026",
+  "c99a35690201a441",
+  "sharpdeclineinchinasoilconsumptioncementslastyearasdemandpea"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 41
  },
- "last_run": "2026-12-11T10:30:23.778530+02:00",
+ "last_run": "2026-12-11T10:35:23.551831+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
