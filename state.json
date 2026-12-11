@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "9d278cf895ac0b47",
-  "oilfallsonlargerthanexpectedbuildinuscrudestockpiles",
   "cbfcc175ffbe1fcc",
   "oilfuturescrudedriftslowerastankerattacksdownplayed",
   "bc882b4b296b2283",
@@ -603,7 +601,9 @@
   "547d8121144862b9",
   "caspianpipelineconsortiumhandlesmorethan80ofkazakhstansoilex",
   "69f5b8ce98fabac9",
-  "oilpricesdroptolowestlevelsinceaugustamidhopesofdeescalation"
+  "oilpricesdroptolowestlevelsinceaugustamidhopesofdeescalation",
+  "65b284b514d7d1fb",
+  "ieacutsestimatesforglobaloilsupplyonmideastrussiawars"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T12:20:21.148184+02:00",
+ "last_run": "2026-12-11T12:25:19.170157+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1272,6 +1272,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars - Bloomberg.com"
   }
  ]
 }
