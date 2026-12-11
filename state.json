@@ -4,12 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "25a3cc9eec82683f",
-  "sp500edgesloweruscrudeoilinventoriesincrease",
-  "875f6422421ed54f",
-  "eveningupdateforcrudeoil09122026",
-  "67306a0d5ace66e1",
-  "thearchitectofirans220billionshadowoilnetworkisbackinbusines",
   "9f3e1c2d2afd1e9c",
   "exclusiveshellintalkswithbuyerslookingtorestartidledlouisian",
   "48814d178ac2ddc7",
@@ -603,7 +597,13 @@
   "8a38b42e641ab8ba",
   "top3britishoilandgasstockstowatchindecember2026",
   "3cece8f43eecc599",
-  "cardinalenergysanctionscrudeoilpipeline"
+  "cardinalenergysanctionscrudeoilpipeline",
+  "c80e2c90ec5519d4",
+  "russiasoiloutputplungesalmost9innovemberonukrainianst",
+  "daf6a5128c2b4bb9",
+  "ascrudeoilfacespressuresoybeanoilpricesarefeelingpaintoo",
+  "69e0ce72294ef504",
+  "ieaukrainianattackscutrussianrefiningtopostsovietlows"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-11T11:55:16.247062+02:00",
+ "last_run": "2026-12-11T12:00:30.595882+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1256,6 +1256,14 @@
   {
    "d": "2026-12-11",
    "t": "Cardinal Energy sanctions crude oil pipeline - World Pipelines"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Russia's oil output plunges almost 9% in November on Ukrainian st - Global Banking & Finance Review"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "IEA: Ukrainian attacks cut Russian refining to post-Soviet lows - Crypto Briefing"
   }
  ]
 }
