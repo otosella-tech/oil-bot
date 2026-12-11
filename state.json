@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "8ab90ffeb65e1150",
-  "oilslipsasuscrudeandfuelstocksbuildmorethanexpected",
   "f1f31fa9708f14fc",
   "chinasnovembercrudeimportsrecovertoprewarlevelsonshorestocks",
   "daa18b278e3c867d",
@@ -603,7 +601,9 @@
   "15c018810544950e",
   "brentcrudeheadsfor4weeklyfalldespitemiddleeasttankerattacksw",
   "d99b271d9624785f",
-  "gulfoilexportstorisedespitetankerattacksgoldmansays"
+  "gulfoilexportstorisedespitetankerattacksgoldmansays",
+  "42c0ec3353fb9196",
+  "areiranscrudeexportsnearingzeroal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 11
  },
- "last_run": "2026-12-11T03:50:19.241376+02:00",
+ "last_run": "2026-12-11T03:55:16.306416+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
