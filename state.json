@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "525f9d3921c852f6",
-  "whatwouldiranloseifiraqtookcontrolofitsoilandgasasharqal",
-  "63f8a7aa606a3680",
-  "iranshutsdownpublicinstitutionsasenergycrisisdeepens",
   "6b301722f8d1b279",
   "oilpricesstayhighaboostforconocophillipsoperations",
   "f4b4c08273a0ea8e",
@@ -603,7 +599,11 @@
   "e6bf31d30b3339aa",
   "nasdaqsp500endhigherwithpauseintechsellingdeclineinoil",
   "7542a03decfec0bf",
-  "usaskedshipownerstosendmoretankersthroughhormuz"
+  "usaskedshipownerstosendmoretankersthroughhormuz",
+  "cf74422b7c36e0eb",
+  "oilfallsasushousevoteoniranwarandnetanyahuoustereasesupplyco",
+  "bfcec84e127e0651",
+  "stocksaremixeddespitecrudeoilscollapsestockmarkettoday"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T23:20:19.886706+02:00",
+ "last_run": "2026-12-11T23:25:16.009551+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1421,6 +1421,10 @@
   {
    "d": "2026-12-11",
    "t": "U.S. asked shipowners to send more tankers through Hormuz - Transport Topics"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns - Oil & Gas 360"
   }
  ]
 }
