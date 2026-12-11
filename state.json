@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "3f7f3377544db970",
   "oiltickshigherastankerattackworriesoffsetsupplypressure",
   "c3f79ba1a56b78e5",
@@ -603,7 +601,9 @@
   "df88c96bafc4d30c",
   "theoilbeneaththefalklands",
   "a9973560ef9d1d42",
-  "goldreclaims3700silverrecoversasfallingoilpricestemperinflat"
+  "goldreclaims3700silverrecoversasfallingoilpricestemperinflat",
+  "788be713109d0f12",
+  "oilfallsonushousevotetocurbiranwarnetanyahudeparture"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 2
+  "count": 3
  },
- "last_run": "2026-12-12T00:15:20.316791+02:00",
+ "last_run": "2026-12-12T00:20:18.076512+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
