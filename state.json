@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "b7ed1ae5bd432b44",
-  "deloittefivetrendscouldreshapeoilandgasin2027",
   "a9cd9c8ed133d880",
   "crudeoilpricesgainonescalationofattacksontankersinthepersian",
   "daf6a5128c2b4bb9",
@@ -603,7 +601,9 @@
   "1ce51c4ce488aace",
   "currentpriceofoilasofnovember302026",
   "2e40409f3a71915c",
-  "ieadimshopesfora2027oilsupplyreboundastankerattacksthreatenr"
+  "ieadimshopesfora2027oilsupplyreboundastankerattacksthreatenr",
+  "fb0c74da19e10483",
+  "oiltankershuttlingshiftstowardomanasfujairahrisksmount"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 51
+  "count": 53
  },
- "last_run": "2026-12-11T11:30:33.060252+02:00",
+ "last_run": "2026-12-11T11:35:16.252205+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1248,6 +1248,10 @@
   {
    "d": "2026-12-11",
    "t": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery - CNBC"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount - gCaptain"
   }
  ]
 }
