@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "be15ba0420871a3c",
-  "oilpricesdown091226",
   "01d78dae79872872",
   "irancantstoptheoilwithoutalloutwaritdoesntwant",
   "852facc9ae9cfef0",
@@ -603,7 +601,9 @@
   "36b35b1478212934",
   "stocksstabilizeasoilpricesplunge",
   "a2bf3271deddfcab",
-  "oilpricesfallasgeopoliticalrisksease"
+  "oilpricesfallasgeopoliticalrisksease",
+  "f5f9b9ceafce55b5",
+  "israelreplacesnetanyahuwhyoilpricesareslumping"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T17:20:19.077143+02:00",
+ "last_run": "2026-12-11T17:25:16.545163+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
