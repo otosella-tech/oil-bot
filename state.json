@@ -4,8 +4,6 @@
   "Brent": 88.02
  },
  "seen": [
-  "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026",
   "9b9c311c81512885",
   "ustightensthenooseoniransoilrevenues",
   "3545454adaa5cc81",
@@ -603,7 +601,9 @@
   "76d90ce4fd66c8c8",
   "oilpricestodaybrentfallsto884wtiat801",
   "1ff159c459504d66",
-  "cafandtheopecfundsignusd600millionagreementtodiversifyriskca"
+  "cafandtheopecfundsignusd600millionagreementtodiversifyriskca",
+  "a4fbcffd9075aff9",
+  "oilsettleshigherastankerattacksoutweighoversupplyconcerns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-12-11T07:35:15.890704+02:00",
+ "last_run": "2026-12-11T07:40:21.454407+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1200,6 +1200,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters"
   }
  ]
 }
