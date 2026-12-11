@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "88cb35f112461d06",
-  "chinascrudeoilimportsroarinnovemberbutmaywhimperbyjanuarythe",
   "2d14d36cfb2ff112",
   "forecastupdateforcrudeoil09122026",
   "8142512c140fcca5",
@@ -603,7 +601,9 @@
   "917f29c9fdad4da4",
   "meetbestwesterndowntowncaspersdirectorofcatering",
   "e26e80a5daf91698",
-  "commentarychinascrudeoilimportsroarinnovemberbutmaywhimperby"
+  "commentarychinascrudeoilimportsroarinnovemberbutmaywhimperby",
+  "e2ebe9b6a534f5d0",
+  "oilpricesfallasushousecurbsiranwareisenkotreplacesnetanyahu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-11T05:25:14.590451+02:00",
+ "last_run": "2026-12-11T05:30:24.853633+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1188,6 +1188,10 @@
   {
    "d": "2026-12-11",
    "t": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel - The Times of India"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil prices fall as US House curbs Iran war, Eisenkot replaces Netanyahu - Crypto Briefing"
   }
  ]
 }
