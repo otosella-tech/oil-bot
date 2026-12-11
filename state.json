@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "a6ed0499f25c6fb2",
-  "oildriftsdownonsupplyoutlookstrongerdollar",
   "84f07fdc82081c5d",
   "whattheoilfieldtaughtmethatyalecouldnt",
   "016a6b61ac72006a",
@@ -603,7 +601,9 @@
   "28e5ce20ef71f280",
   "usstocksholdsteadierasoilpriceseaseandaistocksstopsellingoff",
   "43d78d8be138734c",
-  "gadieisenkotsrisetopowerinisraelissendingoilpricestumblingas"
+  "gadieisenkotsrisetopowerinisraelissendingoilpricestumblingas",
+  "1375719623eaa4b4",
+  "oilpricesfall6onhopesforiranwardeescalation"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T16:50:18.589638+02:00",
+ "last_run": "2026-12-11T16:55:16.829833+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1344,6 +1344,10 @@
   {
    "d": "2026-12-11",
    "t": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war - MarketWatch"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil Prices Fall 6% On Hopes For Iran War De-Escalation - The Globe and Mail"
   }
  ]
 }
