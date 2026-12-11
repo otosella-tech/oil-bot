@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "25c8b25ab839ed32",
-  "oilremainsintightrangeasgrowingsupplyoutweighsescalatingmide",
   "e6d40ae8a7011de6",
   "northdakotaoilcontaminationposeschallengesthatcouldcascadere",
   "a8badc9be2ec0f25",
@@ -603,7 +601,9 @@
   "839b06f973f8166e",
   "icecanolaheavypressurefromcrudeoil",
   "95106bd52659250c",
-  "lngshipsgainanedgeasimosoftensnet"
+  "lngshipsgainanedgeasimosoftensnet",
+  "9021e670f63a5582",
+  "dollarfadesastnoteyieldsdroponoilplunge"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T19:00:33.376498+02:00",
+ "last_run": "2026-12-11T19:05:15.004147+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
