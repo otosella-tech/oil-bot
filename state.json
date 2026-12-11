@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "e5082e31db78d4af",
-  "us",
   "1749311e39fb34d9",
   "oilpricesholdsteadyasmiddleeastsupplythreatsoffsetlargerthan",
   "8ab90ffeb65e1150",
@@ -603,7 +601,9 @@
   "df7ae60da095ca1b",
   "articledrillerssuelosangeleschallengingcitysoilproductionban",
   "e6f5870ede6a288c",
-  "naturalgaswtioilbrentoilforecastsoilpullsbackastradersbetons"
+  "naturalgaswtioilbrentoilforecastsoilpullsbackastradersbetons",
+  "15c018810544950e",
+  "brentcrudeheadsfor4weeklyfalldespitemiddleeasttankerattacksw"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-11T03:10:19.436630+02:00",
+ "last_run": "2026-12-11T03:15:20.109896+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1168,6 +1168,10 @@
   {
    "d": "2026-12-11",
    "t": "Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit"
   }
  ]
 }
