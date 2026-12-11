@@ -4,8 +4,6 @@
   "Brent": 88.02
  },
  "seen": [
-  "0a1f8f4affbe43b6",
-  "usoilinventoriesclimbagain",
   "b84c2a7ac00807c8",
   "eiauscrudeoilinventoriesupby24mbarrels",
   "f21e4b255d2e4eeb",
@@ -603,7 +601,9 @@
   "c1498a4febed9ade",
   "oildipsasushousevotesagaintocurbiranwarbutthesenateisthereal",
   "96cd3a5b60b5d1c4",
-  "venezuelanoillosesgroundingulfrefineries"
+  "venezuelanoillosesgroundingulfrefineries",
+  "3e05e76d8c043d6a",
+  "oilpricestodaydecember112026brentfalls2to884asiranwarriskpre"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-12-11T08:50:19.787847+02:00",
+ "last_run": "2026-12-11T08:55:16.091491+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1220,6 +1220,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil dips as US House votes again to curb Iran war, but the Senate is the real test - investingLive"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil Prices Today, December 11, 2026: Brent Falls 2% To $88.4 As Iran War Risk Premium Eases - HDFC Sky"
   }
  ]
 }
