@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "21d3da8f48e7a775",
-  "brentcrudeoilpriceondec102026at500pmest",
   "0bd213e3ef08b8ba",
   "oilpriceslittlechangedamiduscrudestocksriseshippingrisksbyre",
   "2455a872653d79d2",
@@ -603,7 +601,9 @@
   "d20bf84f8e6a0849",
   "iranfacesitstoughestbudgetindecadeswithoutoilincome",
   "215cfd92aaae484a",
-  "usgaspipelineboomfuelsbillionsinnewinvestment"
+  "usgaspipelineboomfuelsbillionsinnewinvestment",
+  "95f3a31298ce0c31",
+  "brentcruderises05ondecember10aftertankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 5
+  "count": 7
  },
- "last_run": "2026-12-11T02:15:21.401782+02:00",
+ "last_run": "2026-12-11T02:20:21.940208+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1164,6 +1164,10 @@
   {
    "d": "2026-12-11",
    "t": "U.S. Gas Pipeline Boom Fuels Billions in New Investment"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand"
   }
  ]
 }
