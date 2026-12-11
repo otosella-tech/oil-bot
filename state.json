@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "32359bdccf7bcd82",
-  "dollarstrengthandweakstocksweighoncrudeoilprices",
   "e5b253cc388be40d",
   "sinopecchinasoildemandtopostrecorddeclinein2026",
   "85cb36415e11291e",
@@ -603,7 +601,9 @@
   "bbfa63480ec09403",
   "crudeoilcloseslowerasrigcounttrendsaboveaverage",
   "1742dd9ca65292ec",
-  "canadianstocksslideamiddelayincanadaustalkscrudeoilnosedive"
+  "canadianstocksslideamiddelayincanadaustalkscrudeoilnosedive",
+  "e6971ba1a468a6d5",
+  "currentpriceofoilasofdecember102026"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 2
  },
- "last_run": "2026-12-12T00:00:27.794137+02:00",
+ "last_run": "2026-12-12T00:05:14.469703+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
