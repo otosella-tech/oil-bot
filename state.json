@@ -4,16 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "476a2854179aea9a",
-  "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted",
-  "9b7759fdf6b5ad58",
-  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
-  "a2cbf60779fbe52a",
-  "cushinghubcontinuesdeclineinoilinventory",
-  "9663ae47d3e903d2",
-  "chinafiresupmoltensaltstorageatahebeicoalplant",
-  "67dd0d9e6ebc22bd",
-  "theresmoretotheoilstoryoildiscoveriesarentkeepingpacewithcon",
   "e8f881414e1328ee",
   "crudeoilsettleslowerfollowingeiareport",
   "38ad9aef93b3c86c",
@@ -603,7 +593,17 @@
   "bd31f22e29d15c35",
   "governmentlowersmaximumoilpricesforfirsttimeinsixmonths",
   "84632c6b124df6c8",
-  "indiatomaintaindiversifiedcrudeoilsourcingin2027oildemandpro"
+  "indiatomaintaindiversifiedcrudeoilsourcingin2027oildemandpro",
+  "437e7b0cc7b7309b",
+  "oilpricesslideasrecoveringgulfexportseasesupplyfears",
+  "acd6087413677765",
+  "europesgaspricesslideaslngimportsnearrecordhighs",
+  "1ad8ed5fce2005c6",
+  "currentpriceofoilasofdecember82026",
+  "6d4762b2117fccde",
+  "oilgaspricesseecontrastingmoves",
+  "46537fc031f9e765",
+  "oilpricesplungeaspotentialmiddleeastdeescalationeasesglobals"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T14:25:14.884689+02:00",
+ "last_run": "2026-12-11T14:30:26.068217+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
