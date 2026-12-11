@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "1c8f8cf27b739d8a",
-  "usturnstooiltraderstokeepmiddleeastcrudeflowing",
-  "3cd5deade191a091",
-  "bmopickscanadianoilwinnersascrudepricesfacetougheroutlookin2",
   "740a1f5d30df88aa",
   "oilsettles1loweronheftyuscrudestockbuild",
   "3505f728c3fdf7fc",
@@ -603,7 +599,11 @@
   "476a2854179aea9a",
   "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted",
   "e04f69aa4184ca06",
-  "crudeoilpricesfallingulfregion11dec2026"
+  "crudeoilpricesfallingulfregion11dec2026",
+  "440d67357334fffc",
+  "crudeoiltumblesasstockmarketroutfuelsgrowthfearsandeisenkotv",
+  "47a6399c62be2f34",
+  "techselloffhitsglobalstocksandoilplungestomultimonthlows"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T14:35:19.980746+02:00",
+ "last_run": "2026-12-11T14:40:20.235783+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1316,6 +1316,10 @@
   {
    "d": "2026-12-11",
    "t": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC"
   }
  ]
 }
