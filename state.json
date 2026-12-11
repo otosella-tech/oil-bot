@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "c1c298d28d0df960",
-  "oilpricesslipasglutfearsovershadowmiddleeasttensions",
   "38a4ba46c17a52d3",
   "naturalgasandoilforecastwtirejectedbelow8312asdistillatesjum",
   "4d181c602edb6dab",
@@ -603,7 +601,9 @@
   "16dd4e5baf224a85",
   "3midstreamstocksthatcouldbenefitfromtighteroilsupply",
   "712af2e2204db755",
-  "currentpriceofoilasofdecember72026"
+  "currentpriceofoilasofdecember72026",
+  "e682364ce8a18d49",
+  "oilpricesdrop7aspeacehopesoutweighgulfconflictfears"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T17:45:19.418949+02:00",
+ "last_run": "2026-12-11T17:50:19.646030+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
