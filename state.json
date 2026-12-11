@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "ab8d9b20c491a2e2",
-  "exxonmobilweighscepublockexitaspertaminaeyesitsstake",
-  "47deccaba40b57d4",
-  "oilpricesreboundastradersweighmiddleeastshippingriskssupplyo",
   "1ad8ed5fce2005c6",
   "currentpriceofoilasofdecember82026",
   "476a2854179aea9a",
@@ -603,7 +599,11 @@
   "4bc4c61f960e04fd",
   "iranwarconflictingstrategiesriskfracturingsaudirussiaoilpact",
   "d6610b713c79a304",
-  "russiaoiloutputplungesasrefineryproductionhitspostsovietlows"
+  "russiaoiloutputplungesasrefineryproductionhitspostsovietlows",
+  "2c8b7cb1c389ea77",
+  "stocksplungebondsrallyasaiconcernsmountmarketswrap",
+  "bd31f22e29d15c35",
+  "governmentlowersmaximumoilpricesforfirsttimeinsixmonths"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T14:15:18.610986+02:00",
+ "last_run": "2026-12-11T14:20:19.514921+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1312,6 +1312,10 @@
   {
    "d": "2026-12-11",
    "t": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg"
   }
  ]
 }
