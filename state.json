@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "694d9ae593999dab",
-  "bakkencrudecontaminationcutsnorthdakotaoilproductionkfyr",
-  "ac63bac9153eb1b1",
-  "epasaysnearlyhalfamilliongallonsofoilwatermixcollectedfromot",
   "5539544427388a96",
   "theuseconomyschangingvulnerabilitytooilshocks",
   "6c430034c9d6974b",
@@ -603,7 +599,11 @@
   "41374117b9a047a1",
   "usmarketspointhigherasoilpricestumbleafterpowershiftinisrael",
   "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020"
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
+  "d5641ebf5751bcde",
+  "investingliveeuropeansessionwrapusfuturesfightbackasoilprice",
+  "bc6b318203e4b2d4",
+  "russiaforcedtocutoilproductionfollowingattacksonrefineriesre"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T15:45:17.854935+02:00",
+ "last_run": "2026-12-11T15:50:18.645042+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1328,6 +1328,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil Just Erased 78% of the Iran War Premium - FinanceFeeds"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Russia forced to cut oil production following attacks on refineries – Reuters - Українська правда"
   }
  ]
 }
