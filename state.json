@@ -4,14 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "6ed1211c25d4cf65",
-  "theofficeofstrategiccapitalisunderminingitselfinvenezuela",
-  "8bda6de924319102",
-  "scottbessentsaysiranisoutofoilmoneyheresyourgasbill",
-  "808fd785c0040008",
-  "oilpricessteadyassupplyoutlookusinventorybuildweigh",
-  "b3b0f36e2faed5e9",
-  "wtifallstonear8100duetosupplysurplusforecastssurgingusinvent",
   "226f54a6eb3c05c3",
   "brentbreaksbelow90asthe2027demandoutlookdarkens",
   "60d09874c34a1620",
@@ -603,7 +595,15 @@
   "57691a3c70c7fc54",
   "energystocksfallairlinesriseasoilpricesdropongrowthconcerns",
   "c9f8c09db587b632",
-  "ieacutsglobaloilsupplyestimatesamidmiddleeastrussiaconflicts"
+  "ieacutsglobaloilsupplyestimatesamidmiddleeastrussiaconflicts",
+  "a6ca451bb967244b",
+  "chemicalsfeedstockstounderpinglobaloildemandrecoveryin2027ie",
+  "6092fdcf17352ee5",
+  "oilpricesfalltofourmonthlowsonisraelirannewsinventoryrebound",
+  "c0fda9c212869c04",
+  "oilloadingresumesatkeymediterraneanportforsaudicrude",
+  "a29b3897bd808d75",
+  "yourfridaydec11guidefivethingstodointheoilcity"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T16:00:32.496245+02:00",
+ "last_run": "2026-12-11T16:05:15.304578+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1332,6 +1332,10 @@
   {
    "d": "2026-12-11",
    "t": "Russia forced to cut oil production following attacks on refineries – Reuters - Українська правда"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude - Bloomberg"
   }
  ]
 }
