@@ -4,12 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "c358cbf5a8f4a2b3",
-  "currentpriceofoilasofdec32026",
-  "d7ffc0038cddd634",
-  "ussanctionsgreekshippingfirmandglobalnetworkoveriranianoiltr",
-  "7fedd809d619311f",
-  "hormuzcrisisdrivesshadowfleettankersintomainstreamoiltrade",
   "ce6f6a8c2daa3e1d",
   "molreachesagreementonacquisitionofserbianoilcompanynis",
   "106317b09ecd4c3b",
@@ -603,7 +597,13 @@
   "82448bc2ce846afd",
   "israelreplacesnetanyahuwhyoilpricesexxonandchevronstocksares",
   "5022883deb7662c3",
-  "worldoilmarkettoseesmallersurplusin2027"
+  "worldoilmarkettoseesmallersurplusin2027",
+  "327435600872e0f2",
+  "usoildrillinginchesupjustaspricescrash",
+  "f9fb743cc8302abe",
+  "energybriefsiranslostoilrevenuewhilegulfexportsincrease",
+  "842aa786eeaf5f28",
+  "energystocksslideairlinesrallyasoilpricesdip"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T20:10:21.545400+02:00",
+ "last_run": "2026-12-11T20:15:18.427173+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1383,6 +1383,10 @@
   {
    "d": "2026-12-11",
    "t": "Russian state firm in talks over South Sudan oil fields stake: minister - S&P Global"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "U.S. Oil Drilling Inches Up Just as Prices Crash"
   }
  ]
 }
