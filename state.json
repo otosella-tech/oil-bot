@@ -4,10 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "2d14d36cfb2ff112",
-  "forecastupdateforcrudeoil09122026",
-  "8142512c140fcca5",
-  "chinasoilimportssurgeaboveprewarlevels",
   "7023ea831a5d654d",
   "instaterefineriessupplymostofthetransportationfuelsconsumedi",
   "68a265febf8d5c1d",
@@ -603,7 +599,11 @@
   "e26e80a5daf91698",
   "commentarychinascrudeoilimportsroarinnovemberbutmaywhimperby",
   "e2ebe9b6a534f5d0",
-  "oilpricesfallasushousecurbsiranwareisenkotreplacesnetanyahu"
+  "oilpricesfallasushousecurbsiranwareisenkotreplacesnetanyahu",
+  "f594d9c3d169f4a8",
+  "russianvostokoilcargoesswitchfromarcticroutetosuezvoyagetoas",
+  "a29b34a21ed641c5",
+  "fivebuildsandcountingtherealtestcomesinmarch"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 18
  },
- "last_run": "2026-12-11T05:35:15.490928+02:00",
+ "last_run": "2026-12-11T05:40:18.568573+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
