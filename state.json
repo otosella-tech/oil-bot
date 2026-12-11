@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "85cb36415e11291e",
-  "commodities2027indiatobroadencrudesupplyoptionsashormuzrisks",
   "58796cf9e8edfe15",
   "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "3f7f3377544db970",
@@ -603,7 +601,9 @@
   "e6971ba1a468a6d5",
   "currentpriceofoilasofdecember102026",
   "df88c96bafc4d30c",
-  "theoilbeneaththefalklands"
+  "theoilbeneaththefalklands",
+  "a9973560ef9d1d42",
+  "goldreclaims3700silverrecoversasfallingoilpricestemperinflat"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 2
  },
- "last_run": "2026-12-12T00:10:20.431578+02:00",
+ "last_run": "2026-12-12T00:15:20.316791+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
