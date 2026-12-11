@@ -4,12 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "b7a0efd8a55e40d3",
-  "bkvstexasbuyamongworstoildealseveranalystsankeysays",
-  "cf15f2393bf99d87",
-  "unconventionaloilproductionnowalmosttripleconventionaloutput",
-  "c59bfd8f448356d8",
-  "indiaallowsrefinerstousechineseshipsforgulfoilgasimports",
   "5cdb5ca6c51a04ce",
   "oilsteadiesinlighttrading",
   "ab8d9b20c491a2e2",
@@ -603,7 +597,13 @@
   "4434befbec60532c",
   "iealowers2027globaloilsupplyforecastamidrisingsecurityrisks",
   "efaa16184c89cbca",
-  "indiatodiversifycrudeoilimportsin2027asdemandsettorisespglob"
+  "indiatodiversifycrudeoilimportsin2027asdemandsettorisespglob",
+  "d6bfb4cc6b0e6a6b",
+  "oilisgettingcheaperdieselisnt",
+  "96e0244a21be9381",
+  "eubought84morerussianlnginnovemberamonthbeforebanasfrancespa",
+  "4bc4c61f960e04fd",
+  "iranwarconflictingstrategiesriskfracturingsaudirussiaoilpact"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T13:55:14.506539+02:00",
+ "last_run": "2026-12-11T14:00:33.928425+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1304,6 +1304,10 @@
   {
    "d": "2026-12-11",
    "t": "Russia's Crude Oil Output Drops Sharply Under Ukrainian Strikes, IEA Says - energynews.pro"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Iran war, conflicting strategies risk fracturing Saudi-Russia oil pact - The Arab Weekly"
   }
  ]
 }
