@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "0c7751b862f41a61",
-  "crudeoilpricetodaybrentfallsbelow90asgulfshipmentsrecover",
-  "8a15b15dc9ce8853",
-  "oilpricessteadyonrobustsupplyoutlookstrongerdollar",
   "fd60b1616e362923",
   "yourthursdaydec10guidefivethingstodointheoilcity",
   "58913baa8194f559",
@@ -603,7 +599,11 @@
   "2d139ec452647aba",
   "datacenterboomcouldtripletexaselectricitydemand",
   "c0c32eb0034ca41e",
-  "wallstbouncesbackwithpauseinaisellingdeclineinoil"
+  "wallstbouncesbackwithpauseinaisellingdeclineinoil",
+  "6eb03ce8ec79e20e",
+  "oilfalls6aspoliticalshiftsintheusandisraelraisehopesofiranwa",
+  "7e47daf7a2539ddf",
+  "afterthebellfallingcrudeoilpricesweighongraincomplex"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -619,7 +619,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T22:00:32.099552+02:00",
+ "last_run": "2026-12-11T22:05:16.100830+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1408,6 +1408,10 @@
   {
    "d": "2026-12-11",
    "t": "Crude Oil Prices Fall on Iran Hormuz Ban, 11 Dec 2026 - CMB News"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
   }
  ]
 }
