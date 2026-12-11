@@ -4,8 +4,6 @@
   "Brent": 88.02
  },
  "seen": [
-  "55002e2226a26252",
-  "crudeoilinventoriesrisemorethanexpectedimpactingprices",
   "70c8b33e954fb825",
   "ustotalweeklyeiacrudeoilstocksfallby10millionbarrelsafterpri",
   "0a1f8f4affbe43b6",
@@ -603,7 +601,9 @@
   "1992952a7bc8e7c3",
   "repsolrelianceongcclosetosigningvenezuelanoildeal",
   "5fa1f57550db0f84",
-  "wticrudeoilfindsafloorusdjpycouldextendgains"
+  "wticrudeoilfindsafloorusdjpycouldextendgains",
+  "c1498a4febed9ade",
+  "oildipsasushousevotesagaintocurbiranwarbutthesenateisthereal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 34
+  "count": 36
  },
- "last_run": "2026-12-11T08:35:24.137476+02:00",
+ "last_run": "2026-12-11T08:40:20.731996+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1216,6 +1216,10 @@
   {
    "d": "2026-12-11",
    "t": "Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil dips as US House votes again to curb Iran war, but the Senate is the real test - investingLive"
   }
  ]
 }
