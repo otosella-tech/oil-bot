@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "4ae9cf1381542f38",
-  "oiledgesdownonexcesssupplyexpectations",
-  "23aae407bd415100",
-  "shouldyouinvestintheisharesusoilgasexplorationproductionetfi",
   "36fe3337c2e9519e",
   "crudeoilremainsrangeboundastrumprenewsthreatsagainstiranwhil",
   "f1c0449d3182527f",
@@ -603,7 +599,11 @@
   "a1f86c5f31ae398a",
   "wallstbouncesbackasoilpriceslumppowersairecovery",
   "c358cbf5a8f4a2b3",
-  "currentpriceofoilasofdec32026"
+  "currentpriceofoilasofdec32026",
+  "1a167daa770747ee",
+  "theusstrategicpetroleumreserveisatitslowestlevelsince1982",
+  "ccf751b2968f7b1e",
+  "airlinestockssurgeasoilpricesfalltolowestpointsinceaugust"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T20:30:24.601263+02:00",
+ "last_run": "2026-12-11T20:35:17.385443+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1391,6 +1391,10 @@
   {
    "d": "2026-12-11",
    "t": "U.S. Oil Rig Count Inches Up Just as Prices Crash"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Airline stocks surge as oil prices fall to lowest point since August - Yahoo Finance"
   }
  ]
 }
