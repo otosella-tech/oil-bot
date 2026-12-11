@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "83f1c689e91b88c9",
-  "oilpricesriseasmiddleeastsupplyconcernsoffsetdemandfears",
   "22b8a2df4aec47fe",
   "howpemexmanagestolosemoneyineraofboomingoilprofits",
   "760505face6df580",
@@ -603,7 +601,9 @@
   "777827e8912364a2",
   "oilpricedropsbelow78erictrumpcitespoliticaltiming",
   "b5cd5b27010cab9b",
-  "gadieisenkotsrisetopowerinisraelsendsoilpricestumblingastrad"
+  "gadieisenkotsrisetopowerinisraelsendsoilpricestumblingastrad",
+  "bdf608f99dd2c837",
+  "crudepricesplungeto4monthlowwithafocuson2027surplus"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T20:45:18.057978+02:00",
+ "last_run": "2026-12-11T20:50:19.095238+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
