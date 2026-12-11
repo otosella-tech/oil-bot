@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "061d09566bfc1949",
-  "insiderussiasshadowfleetonetankersfulltrail",
-  "b0b0fcd1991f4f5f",
-  "centcomusblockadecostiranover35billioninoilrevenue",
   "89cb8ddf665e3cac",
   "usblockadehascostiran35billioninoilrevenuecentcomchief",
   "a41dc01d2eb2b133",
@@ -603,7 +599,11 @@
   "7ee2b34325a83cb6",
   "canadarigcountupusnumbersflat",
   "c0b8dbcabca9ae33",
-  "360energypulsewhatmatteredthisweekinenergy"
+  "360energypulsewhatmatteredthisweekinenergy",
+  "ada2d46ba01ed383",
+  "theharsheconomicsbehindvenezuelasoilcomeback",
+  "77fe121a331a7e9a",
+  "seekingtheflowofoilfundsusdemocratsseekkpmgrecordsontrumpadm"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 3
+  "count": 5
  },
- "last_run": "2026-12-12T00:55:14.380217+02:00",
+ "last_run": "2026-12-12T01:00:30.370894+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
@@ -1193,6 +1193,10 @@
   {
    "d": "2026-12-12",
    "t": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "The Harsh Economics Behind Venezuela’s Oil Comeback"
   }
  ]
 }
