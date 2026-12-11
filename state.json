@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "48814d178ac2ddc7",
-  "twotankersexplodeduringcrudeoiltransfereastofhormuz",
   "f5117cb254ca87f8",
   "oilpricesfallasuscrudeinventoriesrisemorethanexpectedstraito",
   "9d278cf895ac0b47",
@@ -603,7 +601,9 @@
   "69e0ce72294ef504",
   "ieaukrainianattackscutrussianrefiningtopostsovietlows",
   "fd2f0ee17e49f9b1",
-  "gulfattackswipeoutoilsupplyrecoveryassaudianduaeoutputslumps"
+  "gulfattackswipeoutoilsupplyrecoveryassaudianduaeoutputslumps",
+  "547d8121144862b9",
+  "caspianpipelineconsortiumhandlesmorethan80ofkazakhstansoilex"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 59
  },
- "last_run": "2026-12-11T12:05:23.455037+02:00",
+ "last_run": "2026-12-11T12:10:20.503469+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
