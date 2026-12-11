@@ -4,12 +4,6 @@
   "Brent": 88.02
  },
  "seen": [
-  "9b9c311c81512885",
-  "ustightensthenooseoniransoilrevenues",
-  "3545454adaa5cc81",
-  "shafaqnewsmineignitedoiltankernearhormuz",
-  "f62d438f787d98a4",
-  "oiltankerattacksforceusoxleetfstofacecriticaltestunitedstate",
   "510cdfad536fedcc",
   "vadinaremergesaskeycrudeoiltransferhubforsouthkorea",
   "1cd77a2fed2bac2a",
@@ -603,7 +597,13 @@
   "1ff159c459504d66",
   "cafandtheopecfundsignusd600millionagreementtodiversifyriskca",
   "a4fbcffd9075aff9",
-  "oilsettleshigherastankerattacksoutweighoversupplyconcerns"
+  "oilsettleshigherastankerattacksoutweighoversupplyconcerns",
+  "7c5d32f6e305b33e",
+  "highestcrudeoilpricewtihistoricalchartnominalinflationadjust",
+  "ff15ec7ddc7903f1",
+  "oilpricesdown101226",
+  "935a8965d358dd8e",
+  "dangotesdiggersidlewithlandclaimsensnaringkenyarefinery"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 24
+  "count": 26
  },
- "last_run": "2026-12-11T07:40:21.454407+02:00",
+ "last_run": "2026-12-11T07:45:19.280339+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1204,6 +1204,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Dangote’s Diggers Idle With Land Claims Ensnaring Kenya Refinery - Bloomberg.com"
   }
  ]
 }
