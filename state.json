@@ -4,8 +4,6 @@
   "Brent": 88.02
  },
  "seen": [
-  "12ea7986e8b85034",
-  "ustotalcrudeoilstocksfallinweekendeddec4",
   "dd9dbc72d30a12d8",
   "usjapanrowover550billionjapaneseinvestmentescalates",
   "2b7c44ebf14f5c2c",
@@ -603,7 +601,9 @@
   "fe725ca2ae094518",
   "usoilinventoriesclimbagain",
   "0765fbf8ed8354cc",
-  "november2026monthlyanalysisofrussianfossilfuelexportsandsanc"
+  "november2026monthlyanalysisofrussianfossilfuelexportsandsanc",
+  "7ac4bf3c90ffd155",
+  "wtislumpsbelow7950asushouseadvancesresolutiontohaltiranwarta"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 38
+  "count": 40
  },
- "last_run": "2026-12-11T09:50:18.404995+02:00",
+ "last_run": "2026-12-11T09:55:14.999801+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1224,6 +1224,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil Prices Today, December 11, 2026: Brent Falls 2% To $88.4 As Iran War Risk Premium Eases - HDFC Sky"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "WTI Slumps Below $79.50 As US House Advances Resolution To Halt Iran War - TalkMarkets - Howl.Link"
   }
  ]
 }
