@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "cbfcc175ffbe1fcc",
-  "oilfuturescrudedriftslowerastankerattacksdownplayed",
-  "bc882b4b296b2283",
-  "washingtonsg20guestlistrevealsitsgrowinginterestineurasia",
   "824ec566823a52dd",
   "eiaweeklyuscrudeoilinventories2361kvs1313kexpected",
   "323cc608078a23d3",
@@ -603,7 +599,11 @@
   "69f5b8ce98fabac9",
   "oilpricesdroptolowestlevelsinceaugustamidhopesofdeescalation",
   "65b284b514d7d1fb",
-  "ieacutsestimatesforglobaloilsupplyonmideastrussiawars"
+  "ieacutsestimatesforglobaloilsupplyonmideastrussiawars",
+  "246c7dcce7244291",
+  "goldmansachsseesgulfoilexportsrisingdespiteattacks",
+  "a8679b193e5c2ef6",
+  "oilfallsalmost5afterushousevotetocurbiranwarnetanyahuouster"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T12:25:19.170157+02:00",
+ "last_run": "2026-12-11T12:30:25.487260+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1276,6 +1276,14 @@
   {
    "d": "2026-12-11",
    "t": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil falls almost 5% after U.S. House vote to curb Iran war, Netanyahu ouster - The Globe and Mail"
   }
  ]
 }
