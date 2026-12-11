@@ -4,14 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "e6636120cfe93b42",
-  "oilpricestodaybrentcrudenear90despitepersiangulfattackswhyar",
-  "9260413b0420b3e4",
-  "crudeoilpricesuccumbstonegativepressureanalysis10122026",
-  "86108086038dfd98",
-  "sinopecseesrecorddropinchineseoildemandafteriranwar",
-  "f7fae1548221d433",
-  "oilpricestodaycrudeslipsasusstockpilesrisestrongerdollarweig",
   "d3bdf51eff02fcc9",
   "sinopecseesrecorddropinchineseoildemandafteriranwardisruptio",
   "092e3ef52a49652a",
@@ -603,7 +595,15 @@
   "2442cbf70b72c24f",
   "theoilpricesavestheday",
   "817ca5b470b6fa84",
-  "chinahaspasseditspeakinoilconsumptionsinopecsays"
+  "chinahaspasseditspeakinoilconsumptionsinopecsays",
+  "84f07fdc82081c5d",
+  "whattheoilfieldtaughtmethatyalecouldnt",
+  "c7d76273988fab8f",
+  "americanairlinesstockclimbs5ascrudeoilslumpcutsfuelcosts",
+  "60d4adb6ca97a14a",
+  "israelreplacesnetanyahuwhyoilpricesexxonchevronstocksareslum",
+  "fbe33f89144c6ce8",
+  "breakingviewscommentarysaudiarabiasopecproblemisgettingprici"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T17:00:34.579077+02:00",
+ "last_run": "2026-12-11T17:05:19.633682+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1352,6 +1352,10 @@
   {
    "d": "2026-12-11",
    "t": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Breakingviews - COMMENTARY: Saudi Arabia's OPEC problem is getting pricier - Reuters"
   }
  ]
 }
