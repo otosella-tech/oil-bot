@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "1a784b876bfa330e",
-  "rubiodefendstrumpsvenezuelaoildeals",
-  "25b09c3ad1045f8d",
-  "oilclimbsonhormuzshippingrisks",
   "1b916ff2913b4114",
   "chinaexpandsitsaiandenergyfootprintacrosscentralasia",
   "b1eeef26cd1487fd",
@@ -603,7 +599,11 @@
   "f5ec07729dc3c0be",
   "brentcrudeoilpriceondec142026at500pmest",
   "4ffecce68dfdb079",
-  "oilpricesfallnearly5asuscongressionalvoteandisraelileadershi"
+  "oilpricesfallnearly5asuscongressionalvoteandisraelileadershi",
+  "76f13f2c394f95f0",
+  "oilpricesfall4aspoliticalshiftsintheusandisraelraisehopesofi",
+  "05e0bd4191507f7c",
+  "brentandwtifalltolowestlevelssinceaugustaspoliticaldevelopme"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T12:51:34.054248+02:00",
+ "last_run": "2026-12-11T12:55:19.538044+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1288,6 +1288,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil falls 5 pct after US House vote to curb Iran war, Netanyahu ouster - Newswav"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
   }
  ]
 }
