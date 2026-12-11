@@ -1,19 +1,9 @@
 {
  "price_base": {
-  "WTI": 82.31,
+  "WTI": 80.51,
   "Brent": 89.82
  },
  "seen": [
-  "daa18b278e3c867d",
-  "vitolintalkswithskinnovationoverbuyingoilrefinerystake",
-  "7c5d32f6e305b33e",
-  "highestcrudeoilpricewtihistoricalchartnominalinflationadjust",
-  "936098cfce3f10ad",
-  "oilpriceseaseonuscrudefuelinventoryrisebyreuters",
-  "549c789ec4064594",
-  "climategroupstosueequinoroveroilandgasexpansion",
-  "d18643fcd593748f",
-  "currentpriceofoilasofdec92026",
   "6debe794d8744450",
   "oillittlechangedasusstockbuildsoffsethormuzshippingrisks",
   "95d539aa6a299b5d",
@@ -603,7 +593,17 @@
   "42c0ec3353fb9196",
   "areiranscrudeexportsnearingzeroal",
   "02eb9ed91aa1b15c",
-  "usclaimsiranleftwithnooilatseaashormuzproposalstillontable"
+  "usclaimsiranleftwithnooilatseaashormuzproposalstillontable",
+  "0987fb6895d3fede",
+  "oily3xcrudeoiletfstockpriceandquote",
+  "218f62a642b2087d",
+  "uwturex3xlongcrudeoilnok1etnsstockpriceandquote",
+  "31043b894b19c3f0",
+  "oily3xcrudeoiletfoptions",
+  "e7b2320c359b5733",
+  "uwturex3xlongcrudeoilnok1etnsoptions",
+  "a8e5d492f2092d38",
+  "dwtsrex3xinversecrudeoilnok1etnsoptions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 12
  },
- "last_run": "2026-12-11T04:10:19.949417+02:00",
+ "last_run": "2026-12-11T04:15:22.057971+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
