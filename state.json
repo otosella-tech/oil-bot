@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "32a9ca0524f887fb",
-  "uscrudeoilinventoriesdipasproductinventoriesincrease",
   "d3b97b9d06988f14",
   "kenyastartspumpingcrudeoilafternear15yearwait",
   "0cf1876e00151427",
@@ -603,7 +601,9 @@
   "b45151477fb253bd",
   "chinaispastpeakoildemandtoprefinersinopecsays",
   "a3c771cd83f1e1da",
-  "russianstatefirmintalksoversouthsudanoilfieldsstakeminister"
+  "russianstatefirmintalksoversouthsudanoilfieldsstakeminister",
+  "db30ce5771f1b0db",
+  "energystockssucklifeoutofftse100asoilpriceplummets"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T19:45:18.871912+02:00",
+ "last_run": "2026-12-11T19:50:19.345737+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
