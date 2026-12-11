@@ -4,8 +4,6 @@
   "Brent": 89.82
  },
  "seen": [
-  "6debe794d8744450",
-  "oillittlechangedasusstockbuildsoffsethormuzshippingrisks",
   "95d539aa6a299b5d",
   "oilremainsrangeboundamidlackofnewmajordevelopmentsthefomcdec",
   "fc47696c4f08363a",
@@ -603,7 +601,9 @@
   "e7b2320c359b5733",
   "uwturex3xlongcrudeoilnok1etnsoptions",
   "a8e5d492f2092d38",
-  "dwtsrex3xinversecrudeoilnok1etnsoptions"
+  "dwtsrex3xinversecrudeoilnok1etnsoptions",
+  "bc6339189e0025fc",
+  "oilfallsafterushousevotetocurbiranwarnetanyahuouster"
  ],
  "releases_done": {},
  "last_digest": "2026-12-10",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 12
+  "count": 14
  },
- "last_run": "2026-12-11T04:20:19.152358+02:00",
+ "last_run": "2026-12-11T04:25:16.315387+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1176,6 +1176,10 @@
   {
    "d": "2026-12-11",
    "t": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says - Bloomberg"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters"
   }
  ]
 }
