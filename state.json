@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "f8ab6c85159fb294",
-  "sullivanfourpowerrelatedstockstoplaythenextstageoftheaibuild",
   "5863e746e1523252",
   "repsolrelianceongcclosetosigningvenoildeal",
   "2fe216c98180e512",
@@ -603,7 +601,9 @@
   "07b124d4c1daab03",
   "alaskacrudeoilproductionpoisedforlargestgainsindecadesnation",
   "1ce680fb0eb21631",
-  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz"
+  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz",
+  "58796cf9e8edfe15",
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-12T01:40:18.838782+02:00",
+ "last_run": "2026-12-12T01:45:26.804582+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
@@ -1201,6 +1201,10 @@
   {
    "d": "2026-12-12",
    "t": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
   }
  ]
 }
