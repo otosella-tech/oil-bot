@@ -4,12 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "0673bdbd8b96083b",
-  "eiauscrudeoilinventoriesup24millionbbl",
-  "d6ef013ce067fa42",
-  "usgovernmentwatchdogcallsforupdateofoffshoreoilspillregulati",
-  "7d7bedc569dad04d",
-  "crudeoilextendstrendhigher",
   "297dd78a78e1159a",
   "oilpricessteadyassurplusconcernoutweighshormuzshippingrisk",
   "7a4b6dea10b11c15",
@@ -603,7 +597,13 @@
   "108ce8c680876399",
   "brentcrudefuturesfall5to8557abarrel",
   "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea"
+  "oilmarketreportdecember2026iea",
+  "36241144a0f85e47",
+  "datacenterboomcouldtripletexaselectricitydemandby2032",
+  "29d0c0f50a7ab0a4",
+  "russiasoiloutputplungesalmost9innovemberonukrainianstrikesie",
+  "c6ca2ad7e113e13a",
+  "ieaseessmalleroilglutin2027assupplyrisksmount"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-11",
-  "count": 45
+  "count": 47
  },
- "last_run": "2026-12-11T11:10:18.451106+02:00",
+ "last_run": "2026-12-11T11:15:18.096968+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1236,6 +1236,10 @@
   {
    "d": "2026-12-11",
    "t": "Quality Problems Cut U.S. Demand for Venezuelan Oil - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Russia's oil output plunges almost 9% in November on Ukrainian strikes, IEA says - Reuters"
   }
  ]
 }
