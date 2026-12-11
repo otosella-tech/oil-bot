@@ -4,12 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "cfebf9365fd5432b",
-  "onepersondeadafterdeputyinvolvedshootingonoilwellrdingoldeng",
-  "8b33d9404a75f056",
-  "currentpriceofoilasofdecember32026",
-  "d23c01b27e5b13a9",
-  "uscrudeoilinventoriesincreaseby24millionbarrels",
   "694d9ae593999dab",
   "bakkencrudecontaminationcutsnorthdakotaoilproductionkfyr",
   "ac63bac9153eb1b1",
@@ -603,7 +597,13 @@
   "5c3a1ff6cc5155df",
   "oiljusterased78oftheiranwarpremium",
   "75d1bafa390f70a4",
-  "usshippedmorethanhalfabillionincashtovenezuelaaftermadurosei"
+  "usshippedmorethanhalfabillionincashtovenezuelaaftermadurosei",
+  "d31f08d44d64cb8f",
+  "oilpriceforecastwtibreaksbelow80asbrenttests85support",
+  "41374117b9a047a1",
+  "usmarketspointhigherasoilpricestumbleafterpowershiftinisrael",
+  "5b9a7e51d1fe2653",
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T15:40:20.559054+02:00",
+ "last_run": "2026-12-11T15:45:17.854935+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
