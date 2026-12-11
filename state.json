@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "740a1f5d30df88aa",
-  "oilsettles1loweronheftyuscrudestockbuild",
   "3505f728c3fdf7fc",
   "crudeoilspillatphillips66baywayrefinerycleanedup",
   "a19ba3655a3b7f69",
@@ -603,7 +601,9 @@
   "440d67357334fffc",
   "crudeoiltumblesasstockmarketroutfuelsgrowthfearsandeisenkotv",
   "47a6399c62be2f34",
-  "techselloffhitsglobalstocksandoilplungestomultimonthlows"
+  "techselloffhitsglobalstocksandoilplungestomultimonthlows",
+  "34c7b9495ebee3ff",
+  "oilfallsover5afterushousevotetocurbiranwarnetanyahuouster"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T14:40:20.235783+02:00",
+ "last_run": "2026-12-11T14:45:18.719991+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1320,6 +1320,10 @@
   {
    "d": "2026-12-11",
    "t": "Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters"
   }
  ]
 }
