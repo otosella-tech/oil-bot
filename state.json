@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "0cf1876e00151427",
-  "wtipriceforecastcrudeoiltestscriticaltrendsupport",
   "021949c6e08240d7",
   "oilpricesedgelowerasrisingusinventoriesandglobalsupplysurplu",
   "c358cbf5a8f4a2b3",
@@ -603,7 +601,9 @@
   "db30ce5771f1b0db",
   "energystockssucklifeoutofftse100asoilpriceplummets",
   "e25cf1f9ef211746",
-  "icecanolamiddayheavypressurefromcrudeoil"
+  "icecanolamiddayheavypressurefromcrudeoil",
+  "82448bc2ce846afd",
+  "israelreplacesnetanyahuwhyoilpricesexxonandchevronstocksares"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T20:00:30.931048+02:00",
+ "last_run": "2026-12-11T20:05:17.312601+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
