@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "7cf223283dde6707",
-  "crudeoilpricespressuredbydollarstrengthandriskoffsentiment",
-  "ffb063429c633c38",
-  "iranwartestssaudirussiaoilallianceasgeopoliticaldivisionsthr",
   "93cd6d74ab169f2c",
   "oilsteadyafterdropassupplyoutlookoutweighstankerattacks",
   "25c8b25ab839ed32",
@@ -603,7 +599,11 @@
   "90f8928ffe15e4ad",
   "electricitypricesarefallingbuthouseholdbillskeepclimbing",
   "71e922cc3f85153b",
-  "wallstreethaltsaglobalselloffafteroilpriceseaseandaistocksst"
+  "wallstreethaltsaglobalselloffafteroilpriceseaseandaistocksst",
+  "41539d880c85f715",
+  "stocksreboundhigherasoilpricesplunge",
+  "839b06f973f8166e",
+  "icecanolaheavypressurefromcrudeoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T18:50:18.586588+02:00",
+ "last_run": "2026-12-11T18:55:15.041592+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
