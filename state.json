@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "6f6609741bc10e9d",
-  "canadiandollarseemsvulnerablevsusdamidbocfeddivergenceandwea",
-  "77372959f3a016d6",
-  "oilpricessliponoversupplyconcernsandstrongusdollar",
   "a6ed0499f25c6fb2",
   "oildriftsdownonsupplyoutlookstrongerdollar",
   "84f07fdc82081c5d",
@@ -603,7 +599,11 @@
   "06623ecf0e2a895d",
   "futureswaveraftermarketselloffwhattodonow",
   "c1ad76bda9ffb383",
-  "southafricapitcheslngandmineraldealstothawusrelations"
+  "southafricapitcheslngandmineraldealstothawusrelations",
+  "28e5ce20ef71f280",
+  "usstocksholdsteadierasoilpriceseaseandaistocksstopsellingoff",
+  "43d78d8be138734c",
+  "gadieisenkotsrisetopowerinisraelissendingoilpricestumblingas"
  ],
  "releases_done": {},
  "last_digest": "2026-12-11",
@@ -615,7 +615,7 @@
   "date": "2026-12-11",
   "count": 60
  },
- "last_run": "2026-12-11T16:40:26.949348+02:00",
+ "last_run": "2026-12-11T16:45:18.229007+02:00",
  "sent_stories": [
   {
    "d": "2026-12-08",
@@ -1340,6 +1340,10 @@
   {
    "d": "2026-12-11",
    "t": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war - MarketWatch"
   }
  ]
 }
