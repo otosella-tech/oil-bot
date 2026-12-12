@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "843645c5880842b8",
-  "newriskassessmentwarnsagainstinvestmentinecuadorsplannedamaz",
   "15669c775ab0ce87",
   "currentpriceofoilasofnovember252026",
   "2513fda0d3dbd14e",
@@ -603,7 +601,9 @@
   "f19e57db7e5ce430",
   "thedropinoilpricesboostedairlinestocksandsentenergygiantstum",
   "350171945314e1f4",
-  "usclaimsiranhaslost35billioninoilrevenue"
+  "usclaimsiranhaslost35billioninoilrevenue",
+  "b6bd11c5c4f1d74b",
+  "usstockmarkettrendsdecember12crudeoilpricesplunge6thephilade"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 11
  },
- "last_run": "2026-12-12T03:35:17.011220+02:00",
+ "last_run": "2026-12-12T03:40:22.745600+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
