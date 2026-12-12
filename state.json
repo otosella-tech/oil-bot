@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "42c0ec3353fb9196",
-  "areiranscrudeexportsnearingzeroal",
   "02eb9ed91aa1b15c",
   "usclaimsiranleftwithnooilatseaashormuzproposalstillontable",
   "0987fb6895d3fede",
@@ -603,7 +601,9 @@
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "e84e79ac0a26461e",
-  "64ofbritonssaynewdatacenterswouldhurttheenvironment"
+  "64ofbritonssaynewdatacenterswouldhurttheenvironment",
+  "9236701193d96eac",
+  "warandusblockadebatteriranstradewithmajorpartners"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 37
+  "count": 38
  },
- "last_run": "2026-12-12T20:35:13.967185+02:00",
+ "last_run": "2026-12-12T20:40:19.984208+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
