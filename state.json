@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "15669c775ab0ce87",
-  "currentpriceofoilasofnovember252026",
   "2513fda0d3dbd14e",
   "forgetexxonandchevronthisgroupofenergystocksiscrushingthem",
   "a003780827077913",
@@ -603,7 +601,9 @@
   "350171945314e1f4",
   "usclaimsiranhaslost35billioninoilrevenue",
   "b6bd11c5c4f1d74b",
-  "usstockmarkettrendsdecember12crudeoilpricesplunge6thephilade"
+  "usstockmarkettrendsdecember12crudeoilpricesplunge6thephilade",
+  "9cbd76d3cab43546",
+  "oilfallsonushousevotetocurbiranwarnetanyahudepartureeuronext"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 11
+  "count": 13
  },
- "last_run": "2026-12-12T03:45:19.572831+02:00",
+ "last_run": "2026-12-12T03:50:25.615386+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
@@ -1205,6 +1205,10 @@
   {
    "d": "2026-12-12",
    "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Euronext Markets: Real-time Stock Market Data | live"
   }
  ]
 }
