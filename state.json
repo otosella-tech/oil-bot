@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "0f57ca06e5a975f0",
-  "energyshifttodrivesharpdropinoiluse",
   "d20bf84f8e6a0849",
   "iranfacesitstoughestbudgetindecadeswithoutoilincome",
   "215cfd92aaae484a",
@@ -603,7 +601,9 @@
   "7908d1ce1de19399",
   "venezuelancrudefacesqualityconcernsascompetinggradesstrength",
   "32a9ca0524f887fb",
-  "uscrudeoilinventoriesdipasproductinventoriesincrease"
+  "uscrudeoilinventoriesdipasproductinventoriesincrease",
+  "bbd91db1240ccc06",
+  "oilsetforweeklylossassupplyoutlookoutweighsshipattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 33
  },
- "last_run": "2026-12-12T17:30:21.588525+02:00",
+ "last_run": "2026-12-12T17:35:15.533979+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
