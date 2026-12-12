@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "0987fb6895d3fede",
-  "oily3xcrudeoiletfstockpriceandquote",
   "218f62a642b2087d",
   "uwturex3xlongcrudeoilnok1etnsstockpriceandquote",
   "31043b894b19c3f0",
@@ -603,7 +601,9 @@
   "9236701193d96eac",
   "warandusblockadebatteriranstradewithmajorpartners",
   "7a1663975ad2b8a3",
-  "gulfoilexportstorisedespitetankerattacksgoldmansays"
+  "gulfoilexportstorisedespitetankerattacksgoldmansays",
+  "e7523af06d970f16",
+  "chinaandeuropeleadaglobalpushforelectrification"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 40
  },
- "last_run": "2026-12-12T21:55:19.419727+02:00",
+ "last_run": "2026-12-12T22:00:34.040386+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
