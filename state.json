@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "3ba38325cb435d8b",
-  "europesjetfuelmarketissuddenlylookingoversupplied",
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "6b73d17eacddffa8",
@@ -603,7 +601,9 @@
   "d9e79887c9bdfda3",
   "deltastockandotherairlinestowatchasoilpricesease",
   "15669c775ab0ce87",
-  "currentpriceofoilasofnovember252026"
+  "currentpriceofoilasofnovember252026",
+  "36ce77fd1ca60cee",
+  "whynigeristargetingchinascnpcwithsanctionsinus5boilstandoff"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 25
  },
- "last_run": "2026-12-12T10:05:16.359811+02:00",
+ "last_run": "2026-12-12T10:10:17.810585+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
