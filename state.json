@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "337a3662d13c2ffe",
-  "trumpisbettinghecanstarveiranintosubmission",
   "e39f1e1e5a7b4bcc",
   "canmacronsnuclearpushkeepfranceaheadofchina",
   "3709ef2917ca4eeb",
@@ -603,7 +601,9 @@
   "779d892eecfe4765",
   "wticrudeoilfuturesfallto77asglobalsupplystabilizes",
   "880b9eaf1d536b51",
-  "treasurydepartmenttargetsiransoilnetwork"
+  "treasurydepartmenttargetsiransoilnetwork",
+  "69e746b5ec284cc2",
+  "currentpriceofoilasofnovember242026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 25
  },
- "last_run": "2026-12-12T11:20:25.449359+02:00",
+ "last_run": "2026-12-12T11:25:13.464660+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
