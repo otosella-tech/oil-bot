@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "fd798d4d9a140bb2",
-  "crudepricespressuredbydollarstrengthandweakstocks",
   "9b08dddd5a5b4e11",
   "guyanascrudeexportstop15billioninfirsthalf2026asoutputjumps4",
   "e18716390a236b83",
@@ -603,7 +601,9 @@
   "01d78dae79872872",
   "irancantstoptheoilwithoutalloutwaritdoesntwant",
   "0e007ac4c4052073",
-  "oiltankerstruckbyunknownprojectilenearentrancetostraitofhorm"
+  "oiltankerstruckbyunknownprojectilenearentrancetostraitofhorm",
+  "4e4b603d007ea952",
+  "supertankercatchesfireafterstrikingnavalmineinhormuziransirg"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 29
+  "count": 31
  },
- "last_run": "2026-12-12T12:55:14.553753+02:00",
+ "last_run": "2026-12-12T13:00:29.030355+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
@@ -1224,6 +1224,10 @@
   {
    "d": "2026-12-12",
    "t": "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says - The Jerusalem Post"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC - Anadolu Ajansı"
   }
  ]
 }
