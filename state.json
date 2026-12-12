@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "2fe216c98180e512",
-  "larimercountytobeginpluggingoilgaswellsinnorthfortcollins",
   "6ccbe85d88d9346a",
   "uspressesformorehormuztransitsbutoffersnoadditionalmilitarys",
   "af9c1ff03c4470a8",
@@ -603,7 +601,9 @@
   "58796cf9e8edfe15",
   "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "c93a0f5198c3cc3b",
-  "usstocksendmostlyhigherandbondsgainasoildrops"
+  "usstocksendmostlyhigherandbondsgainasoildrops",
+  "5ba1b6cb4932dade",
+  "robottradersturnbearishonoilasmarketinfluencegrows"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 9
  },
- "last_run": "2026-12-12T02:25:15.418606+02:00",
+ "last_run": "2026-12-12T02:30:24.442516+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
