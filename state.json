@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "0fc5ebe664068d9e",
-  "azerbaijanlooksbeyondoilinitsbidtobecomeaeurasianmiddlepower",
   "6de2e7de3957fca5",
   "areiranscrudeexportsnearingzerowhatweknowal",
   "da97959e0a6aa032",
@@ -603,7 +601,9 @@
   "46c2493f9fadb9b5",
   "crudeoilpricesfallglobally12dec2026",
   "a4c96b986d62b9ae",
-  "santabarbaracountysbanonoilgaswellschallengedincourt"
+  "santabarbaracountysbanonoilgaswellschallengedincourt",
+  "8b33d9404a75f056",
+  "currentpriceofoilasofdecember32026"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 13
  },
- "last_run": "2026-12-12T04:40:25.980585+02:00",
+ "last_run": "2026-12-12T04:45:25.232763+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
