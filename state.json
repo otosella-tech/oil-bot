@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "15c018810544950e",
-  "brentcrudeheadsfor4weeklyfalldespitemiddleeasttankerattacksw",
   "d99b271d9624785f",
   "gulfoilexportstorisedespitetankerattacksgoldmansays",
   "42c0ec3353fb9196",
@@ -603,7 +601,9 @@
   "e857786a20698e78",
   "standardcharteredstrategicstockpilingputtingafloorunderoilin",
   "bc62458f7b8b16a7",
-  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption"
+  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
+  "72e9db92f9620e2c",
+  "crudeoilfutures"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 37
  },
- "last_run": "2026-12-12T19:10:21.892795+02:00",
+ "last_run": "2026-12-12T19:15:25.153937+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
