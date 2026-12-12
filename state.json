@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "24346e67f43ffab2",
-  "jpmorganseesbiggeraiopportunityinpowerthandatacenters",
   "614e09d3ae04f308",
   "oilandgasindustryreaps1trillionwindfallfromiranwarwoodmacken",
   "0c56de10ecba14cc",
@@ -603,7 +601,9 @@
   "842702e8a1888baf",
   "consolidatedoilmarketbreaksoutonpossiblepeace",
   "aa404bc693fe927e",
-  "naturalgaswtioilbrentoilforecastsoildives5astradersfocusonri"
+  "naturalgaswtioilbrentoilforecastsoildives5astradersfocusonri",
+  "84020d42e30f63ad",
+  "dstreboundsascrudeoilpricesslump5"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 13
  },
- "last_run": "2026-12-12T06:20:23.260517+02:00",
+ "last_run": "2026-12-12T06:25:20.877582+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
