@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "a21a54342c69ac47",
-  "energybriefsgrowingimpactofblockadeoniranandoilprices",
   "54b10462aef406cd",
   "howrussiasoiloutpostinindiaissendingfuelbackhome",
   "3ba38325cb435d8b",
@@ -603,7 +601,9 @@
   "f8afb90a2a592332",
   "oilpricesdown111226",
   "3857d67db976df8f",
-  "uscrudeoilstockpilesextendbuildtofourweeks"
+  "uscrudeoilstockpilesextendbuildtofourweeks",
+  "d9e79887c9bdfda3",
+  "deltastockandotherairlinestowatchasoilpricesease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 25
  },
- "last_run": "2026-12-12T09:45:17.061351+02:00",
+ "last_run": "2026-12-12T09:50:17.947863+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
