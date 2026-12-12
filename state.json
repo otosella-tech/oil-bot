@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "5863e746e1523252",
-  "repsolrelianceongcclosetosigningvenoildeal",
   "2fe216c98180e512",
   "larimercountytobeginpluggingoilgaswellsinnorthfortcollins",
   "6ccbe85d88d9346a",
@@ -603,7 +601,9 @@
   "1ce680fb0eb21631",
   "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz",
   "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf"
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
+  "c93a0f5198c3cc3b",
+  "usstocksendmostlyhigherandbondsgainasoildrops"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-12",
   "count": 9
  },
- "last_run": "2026-12-12T02:00:36.739371+02:00",
+ "last_run": "2026-12-12T02:05:15.392481+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
