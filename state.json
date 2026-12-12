@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "22f2c508108a1030",
-  "howamudbacteriumuseselectronpathwaystobreakdownoilpollutants",
   "b2a303494cb84ab8",
   "oildriftsinthintrading",
   "337a3662d13c2ffe",
@@ -603,7 +601,9 @@
   "eb3b20796e608bcb",
   "wallstreethaltsglobalselloffafteroilpricesdropandaistockssta",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "779d892eecfe4765",
+  "wticrudeoilfuturesfallto77asglobalsupplystabilizes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 25
  },
- "last_run": "2026-12-12T10:25:15.178237+02:00",
+ "last_run": "2026-12-12T10:30:31.146506+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
