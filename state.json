@@ -4,10 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "0404fba1830a67bc",
-  "ieamapswhereextremeweathermeetsthebottlenecksofglobaloilandg",
-  "ac8382b42b0000fc",
-  "courtargumentsoveroilandgaspermittingandpollutioninnewmexico",
   "f70b166bcd3dd6ee",
   "morganstanleycutsoilpriceforecastas2027supplyglutlooms",
   "a21a54342c69ac47",
@@ -603,7 +599,11 @@
   "614e09d3ae04f308",
   "oilandgasindustryreaps1trillionwindfallfromiranwarwoodmacken",
   "94b087187d7254d2",
-  "crudeoilpricesdip6hitlowestlevelssinceaugustonhopesofdeescal"
+  "crudeoilpricesdip6hitlowestlevelssinceaugustonhopesofdeescal",
+  "f5173772b136ec1e",
+  "oilpricesfallasnewisraeligovernmenteasesriskofunilateraliran",
+  "f8afb90a2a592332",
+  "oilpricesdown111226"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 23
+  "count": 25
  },
- "last_run": "2026-12-12T09:00:34.245896+02:00",
+ "last_run": "2026-12-12T09:05:15.088325+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
@@ -1212,6 +1212,10 @@
   {
    "d": "2026-12-12",
    "t": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz"
   }
  ]
 }
