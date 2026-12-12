@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "b2a303494cb84ab8",
-  "oildriftsinthintrading",
   "337a3662d13c2ffe",
   "trumpisbettinghecanstarveiranintosubmission",
   "e39f1e1e5a7b4bcc",
@@ -603,7 +601,9 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "779d892eecfe4765",
-  "wticrudeoilfuturesfallto77asglobalsupplystabilizes"
+  "wticrudeoilfuturesfallto77asglobalsupplystabilizes",
+  "880b9eaf1d536b51",
+  "treasurydepartmenttargetsiransoilnetwork"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 25
  },
- "last_run": "2026-12-12T10:35:16.508268+02:00",
+ "last_run": "2026-12-12T10:40:19.977091+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
