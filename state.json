@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "31043b894b19c3f0",
-  "oily3xcrudeoiletfoptions",
   "e7b2320c359b5733",
   "uwturex3xlongcrudeoilnok1etnsoptions",
   "a8e5d492f2092d38",
@@ -603,7 +601,9 @@
   "e7523af06d970f16",
   "chinaandeuropeleadaglobalpushforelectrification",
   "94556fafaab2eed5",
-  "currentpriceofoilasofnovember202026"
+  "currentpriceofoilasofnovember202026",
+  "208d5460de850591",
+  "2airlinestocksaretakingoffasoilkeepsfalling"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-12",
   "count": 40
  },
- "last_run": "2026-12-12T23:25:14.362511+02:00",
+ "last_run": "2026-12-12T23:30:29.179444+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
