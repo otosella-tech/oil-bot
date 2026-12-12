@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "6ccbe85d88d9346a",
-  "uspressesformorehormuztransitsbutoffersnoadditionalmilitarys",
   "af9c1ff03c4470a8",
   "usclaimsiranhaslost35billioninoilrevenue",
   "df2f39cd187b29c0",
@@ -603,7 +601,9 @@
   "c93a0f5198c3cc3b",
   "usstocksendmostlyhigherandbondsgainasoildrops",
   "5ba1b6cb4932dade",
-  "robottradersturnbearishonoilasmarketinfluencegrows"
+  "robottradersturnbearishonoilasmarketinfluencegrows",
+  "d72d0663ca082d86",
+  "brentfalls6ondec11afterushousevotestocurbusinvolvementiniran"
  ],
  "releases_done": {
   "2026-12-11|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-12",
-  "count": 9
+  "count": 10
  },
- "last_run": "2026-12-12T02:40:17.807858+02:00",
+ "last_run": "2026-12-12T02:45:17.949721+02:00",
  "sent_stories": [
   {
    "d": "2026-12-09",
