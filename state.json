@@ -606,16 +606,16 @@
   "chinashaleoiloutputtotop10milliontonssooncctvsays"
  ],
  "releases_done": {},
- "last_digest": "2026-12-12",
+ "last_digest": "2026-12-13",
  "digest_prices": {
   "WTI": 77.2,
   "Brent": 83.04
  },
  "llm": {
   "date": "2026-12-13",
-  "count": 8
+  "count": 14
  },
- "last_run": "2026-12-13T07:55:13.192949+02:00",
+ "last_run": "2026-12-13T08:00:27.525007+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
