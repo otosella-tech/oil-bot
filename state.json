@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "6098b1400d7daee3",
-  "qualityproblemscutusdemandforvenezuelanoil",
   "108ce8c680876399",
   "brentcrudefuturesfall5to8557abarrel",
   "0e142fbb188a62d8",
@@ -603,7 +601,9 @@
   "c7951ce5101986ea",
   "crudeoilpricesbearishamidsupplysurplusgeopoliticalrisks",
   "35c254143258791e",
-  "dollarstrengthandweakstocksweighoncrudeoilprices"
+  "dollarstrengthandweakstocksweighoncrudeoilprices",
+  "54674f3ca98bdbdc",
+  "oiltumblesamidbroaderriskoffmoodsupplyoutlook"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-13",
   "count": 18
  },
- "last_run": "2026-12-13T14:30:31.284039+02:00",
+ "last_run": "2026-12-13T14:35:14.651960+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
