@@ -4,12 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "c80e2c90ec5519d4",
-  "russiasoiloutputplungesalmost9innovemberonukrainianst",
-  "daf6a5128c2b4bb9",
-  "ascrudeoilfacespressuresoybeanoilpricesarefeelingpaintoo",
-  "69e0ce72294ef504",
-  "ieaukrainianattackscutrussianrefiningtopostsovietlows",
   "fd2f0ee17e49f9b1",
   "gulfattackswipeoutoilsupplyrecoveryassaudianduaeoutputslumps",
   "547d8121144862b9",
@@ -603,7 +597,13 @@
   "69be89461ab22036",
   "fromrs97tors92howforeigninflowsandcrudeoilssliderescuedtheru",
   "bf1cb193d281b272",
-  "chinasoildemandslowdowncouldreshapeglobalcrudepricessupplyan"
+  "chinasoildemandslowdowncouldreshapeglobalcrudepricessupplyan",
+  "7ec7c7dcbb75e1df",
+  "iranclaimsthreeoiltankershitminesandcaughtfireinthestraitofh",
+  "033fa9007ea55376",
+  "domesticoiloutputsettorisefurtherin2027",
+  "3cece8f43eecc599",
+  "cardinalenergysanctionscrudeoilpipeline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-13",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-12-13T15:40:16.557611+02:00",
+ "last_run": "2026-12-13T15:45:16.577123+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
@@ -1072,6 +1072,14 @@
   {
    "d": "2026-12-13",
    "t": "Shafaq News..IRGC: Three oil tankers hit naval mines in Strait of Hormuz - شفق نيوز"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "Cardinal Energy sanctions crude oil pipeline - World Pipelines"
   }
  ]
 }
