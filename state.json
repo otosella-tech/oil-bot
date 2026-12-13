@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "e04f69aa4184ca06",
-  "crudeoilpricesfallingulfregion11dec2026",
   "440d67357334fffc",
   "crudeoiltumblesasstockmarketroutfuelsgrowthfearsandeisenkotv",
   "47a6399c62be2f34",
@@ -603,7 +601,9 @@
   "bb9514787d80035e",
   "oilcrashesupto6aspeacehopesshiftingpoliticsshakeenergymarket",
   "9b7759fdf6b5ad58",
-  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear"
+  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
+  "476a2854179aea9a",
+  "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 5
  },
- "last_run": "2026-12-14T01:00:35.071135+02:00",
+ "last_run": "2026-12-14T01:05:20.580048+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
