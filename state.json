@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "576c954d8c8b588c",
-  "dwtsrex3xinversecrudeoilnok1etnsstockpriceandquote",
   "2d721348d7a62188",
   "oilpricessinktolowestlevelsinceaugust",
   "288b0cbc0a522640",
@@ -603,7 +601,9 @@
   "4b38f332f49a8b5a",
   "foreverwarsweighheavilyonpresidentialapprovalratingsandgaspr",
   "7a3e7fdb5ea9c337",
-  "oilpricesfacefurtherpressureasglobalsupplysurplusoutweighsge"
+  "oilpricesfacefurtherpressureasglobalsupplysurplusoutweighsge",
+  "7c6326b3b1193a02",
+  "northtexasrestaurantchainstexasrangersdealtangledincourtwith"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-13",
   "count": 36
  },
- "last_run": "2026-12-13T21:25:16.862168+02:00",
+ "last_run": "2026-12-13T21:30:24.176757+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
