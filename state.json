@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "f66338c4ea9d157c",
-  "indiansharesendchoppysessionhigherasoilpricesslump",
   "2b55f6590054347e",
   "oilpricessinksendingchevronandexxonstockslowerthereare2reaso",
   "b7f1ba538fec33a5",
@@ -603,7 +601,9 @@
   "1f4d048400cb8ddf",
   "goldsp500futurescrudeoil121326",
   "b849154640b43049",
-  "britainsenergystoragepushrisksdeepeningdependenceonchina"
+  "britainsenergystoragepushrisksdeepeningdependenceonchina",
+  "7ae349187b372d51",
+  "iraqsaysitwillremainopecmemberdespiteoilquotasdeadlock"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-13",
-  "count": 36
+  "count": 37
  },
- "last_run": "2026-12-13T22:15:18.233290+02:00",
+ "last_run": "2026-12-13T22:20:22.658238+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
