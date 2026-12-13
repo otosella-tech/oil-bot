@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "05e0bd4191507f7c",
-  "brentandwtifalltolowestlevelssinceaugustaspoliticaldevelopme",
   "44e71f54ec9b8bf9",
   "brentoildivesbelow85assurplusoutlookcompoundstechrout",
   "bda11011ecb57f03",
@@ -603,7 +601,9 @@
   "cbe828c007588852",
   "germanysrenewableenergyboomentersacriticalnewphase",
   "96ee3c3e1abd1d3a",
-  "fuelpricesunchangeddespiteglobaluncertainty"
+  "fuelpricesunchangeddespiteglobaluncertainty",
+  "dae284b19342227e",
+  "iraqrulesoutopecexitseekshigherproductionquota"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-13",
-  "count": 28
+  "count": 30
  },
- "last_run": "2026-12-13T18:15:19.653973+02:00",
+ "last_run": "2026-12-13T18:20:18.546526+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
@@ -1088,6 +1088,10 @@
   {
    "d": "2026-12-13",
    "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "Iraq Rules Out OPEC Exit, Seeks Higher Production Quota - Egypt Oil & Gas"
   }
  ]
 }
