@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "44e71f54ec9b8bf9",
-  "brentoildivesbelow85assurplusoutlookcompoundstechrout",
   "bda11011ecb57f03",
   "usstockindexfuturesdropasaiselloffextendsintofriday",
   "f33cc6f09b6b43a4",
@@ -603,7 +601,9 @@
   "96ee3c3e1abd1d3a",
   "fuelpricesunchangeddespiteglobaluncertainty",
   "dae284b19342227e",
-  "iraqrulesoutopecexitseekshigherproductionquota"
+  "iraqrulesoutopecexitseekshigherproductionquota",
+  "58742c00f32dce40",
+  "iraqintalkswithopectoincreaseoilproductionexportquotasminist"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-13",
-  "count": 30
+  "count": 32
  },
- "last_run": "2026-12-13T18:35:15.534923+02:00",
+ "last_run": "2026-12-13T18:40:19.042031+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
@@ -1092,6 +1092,10 @@
   {
    "d": "2026-12-13",
    "t": "Iraq Rules Out OPEC Exit, Seeks Higher Production Quota - Egypt Oil & Gas"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "Iraq in talks with OPEC to increase oil production, export quotas: Minister - The New Region"
   }
  ]
 }
