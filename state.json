@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "fb0c74da19e10483",
-  "oiltankershuttlingshiftstowardomanasfujairahrisksmount",
   "8a38b42e641ab8ba",
   "top3britishoilandgasstockstowatchindecember2026",
   "3cece8f43eecc599",
@@ -603,7 +601,9 @@
   "328f73ac7b84e560",
   "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
   "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026"
+  "currentpriceofoilasofnovember302026",
+  "2e40409f3a71915c",
+  "ieadimshopesfora2027oilsupplyreboundastankerattacksthreatenr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-13",
-  "count": 21
+  "count": 22
  },
- "last_run": "2026-12-13T15:20:24.955961+02:00",
+ "last_run": "2026-12-13T15:25:15.763407+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
