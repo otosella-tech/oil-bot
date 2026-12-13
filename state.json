@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "c45d6160be5e4490",
-  "forecastupdateforcrudeoil11122026",
   "84c222bb8e15f683",
   "dowjonesfutureswhattodoafternvidialeadsmarketselloffoilprice",
   "dce7d8ef84521fa0",
@@ -603,7 +601,9 @@
   "17f90473d7ae903e",
   "thegreatoilreversalwallstreetsnextdisinflationtradespx",
   "be4da7847816b05a",
-  "iranclaimsfivetankershithormuzminesusdeniesittwostoriesforoi"
+  "iranclaimsfivetankershithormuzminesusdeniesittwostoriesforoi",
+  "1f298c68be178347",
+  "sinopeccompletesunderwaterpipelinepullinoperationforugandaso"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 8
+  "count": 9
  },
- "last_run": "2026-12-14T01:30:22.783017+02:00",
+ "last_run": "2026-12-14T01:35:15.005622+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
