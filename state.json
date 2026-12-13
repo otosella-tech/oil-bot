@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "de1cbd2cc21a46c6",
-  "oilpricesdipasuslawmakersmoveagainstmiddleeastwar",
   "f66338c4ea9d157c",
   "indiansharesendchoppysessionhigherasoilpricesslump",
   "2b55f6590054347e",
@@ -603,7 +601,9 @@
   "3306d62c25a0f2bb",
   "jetbluestockisup147whatschangedloweroilprices",
   "1f4d048400cb8ddf",
-  "goldsp500futurescrudeoil121326"
+  "goldsp500futurescrudeoil121326",
+  "b849154640b43049",
+  "britainsenergystoragepushrisksdeepeningdependenceonchina"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-13",
   "count": 36
  },
- "last_run": "2026-12-13T21:55:21.829330+02:00",
+ "last_run": "2026-12-13T22:00:27.980125+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
