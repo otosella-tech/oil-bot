@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "288b0cbc0a522640",
-  "reliancetopay18billiontoenddecadelongindiangasdispute",
   "de1cbd2cc21a46c6",
   "oilpricesdipasuslawmakersmoveagainstmiddleeastwar",
   "f66338c4ea9d157c",
@@ -603,7 +601,9 @@
   "7c6326b3b1193a02",
   "northtexasrestaurantchainstexasrangersdealtangledincourtwith",
   "3306d62c25a0f2bb",
-  "jetbluestockisup147whatschangedloweroilprices"
+  "jetbluestockisup147whatschangedloweroilprices",
+  "1f4d048400cb8ddf",
+  "goldsp500futurescrudeoil121326"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-13",
   "count": 36
  },
- "last_run": "2026-12-13T21:45:17.650143+02:00",
+ "last_run": "2026-12-13T21:50:19.695521+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
