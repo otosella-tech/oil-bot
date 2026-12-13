@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "f2461bdfa25aa6d8",
-  "wtioilhitslowsnear7600onirandeescalationhopesandfedtightenin",
   "c45d6160be5e4490",
   "forecastupdateforcrudeoil11122026",
   "84c222bb8e15f683",
@@ -603,7 +601,9 @@
   "440d67357334fffc",
   "crudeoiltumblesasstockmarketroutfuelsgrowthfearsandeisenkotv",
   "17f90473d7ae903e",
-  "thegreatoilreversalwallstreetsnextdisinflationtradespx"
+  "thegreatoilreversalwallstreetsnextdisinflationtradespx",
+  "be4da7847816b05a",
+  "iranclaimsfivetankershithormuzminesusdeniesittwostoriesforoi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 6
+  "count": 8
  },
- "last_run": "2026-12-14T01:20:17.864508+02:00",
+ "last_run": "2026-12-14T01:25:14.679425+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1008,6 +1008,10 @@
   {
    "d": "2026-12-14",
    "t": "Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month - Nairametrics"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders - investingLive"
   }
  ]
 }
