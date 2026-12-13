@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "2e40409f3a71915c",
-  "ieadimshopesfora2027oilsupplyreboundastankerattacksthreatenr",
   "fb0c74da19e10483",
   "oiltankershuttlingshiftstowardomanasfujairahrisksmount",
   "8a38b42e641ab8ba",
@@ -603,7 +601,9 @@
   "2bc1368ad397d948",
   "oilproductionatgabarcontributed63btoturkisheconomyminister",
   "328f73ac7b84e560",
-  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports"
+  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
+  "1ce51c4ce488aace",
+  "currentpriceofoilasofnovember302026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-13",
   "count": 21
  },
- "last_run": "2026-12-13T15:15:17.445302+02:00",
+ "last_run": "2026-12-13T15:20:24.955961+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
