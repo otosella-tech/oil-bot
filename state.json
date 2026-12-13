@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "51d7f267cd56aeb6",
-  "oildeclinesrobustsupplyexpectationslikelyoffsetmideastconfli",
   "5bfdc92a5030e544",
   "crudeoilimportsbyoriginforjapansouthkoreaandchina2025",
   "19228ee6d2aa1598",
@@ -603,7 +601,9 @@
   "e547f3580329bd3b",
   "currentpriceofoilasofnovember232026",
   "7d89fae485ec0d1c",
-  "iraqordersclosureofunofficialroadsinkirkuktocurboilsmuggling"
+  "iraqordersclosureofunofficialroadsinkirkuktocurboilsmuggling",
+  "eef605ad85b2f62b",
+  "airlinesface18higherfuelspendingascheaphedgesexpire"
  ],
  "releases_done": {},
  "last_digest": "2026-12-12",
@@ -615,7 +615,7 @@
   "date": "2026-12-13",
   "count": 2
  },
- "last_run": "2026-12-13T01:55:20.374546+02:00",
+ "last_run": "2026-12-13T02:00:35.732398+02:00",
  "sent_stories": [
   {
    "d": "2026-12-10",
