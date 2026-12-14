@@ -4,12 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "e857786a20698e78",
-  "standardcharteredstrategicstockpilingputtingafloorunderoilin",
-  "bc62458f7b8b16a7",
-  "oilisestimatedtoeasein2027assuppliersadapttohormuzdisruption",
-  "72e9db92f9620e2c",
-  "crudeoilfutures",
   "e84e79ac0a26461e",
   "64ofbritonssaynewdatacenterswouldhurttheenvironment",
   "9236701193d96eac",
@@ -603,7 +597,13 @@
   "15669c775ab0ce87",
   "currentpriceofoilasofnovember252026",
   "32a9ca0524f887fb",
-  "uscrudeoilinventoriesdipasproductinventoriesincrease"
+  "uscrudeoilinventoriesdipasproductinventoriesincrease",
+  "55b84390af5cdaa0",
+  "wticrudeoilfaces80retestraisesshortrisk",
+  "49d628dd53dc161a",
+  "opeccrudeproductionrisesby447000bpdinnovember",
+  "3ba75abef8d3ebb1",
+  "yourmondaydec14guidefivethingstodointheoilcity"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T16:00:32.012629+02:00",
+ "last_run": "2026-12-14T16:05:14.483335+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
