@@ -4,10 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "ed99824572a1443c",
-  "sinopecsayschinaoilconsumptionlikelypeakedin2025forecasts8dr",
-  "d6610b713c79a304",
-  "russiaoiloutputplungesasrefineryproductionhitspostsovietlows",
   "d41034fa2711fdd5",
   "wticrudeoilbreakskeysupportassellingaccelerates",
   "ce417abc20885d17",
@@ -603,7 +599,11 @@
   "46ee82e942176064",
   "theieasquieterscenariooilstockskeepfallinginto2027ifthegulfr",
   "fde9fb0ebed2bef0",
-  "phillips66boosts2027spendingforpipelinerefiningworks"
+  "phillips66boosts2027spendingforpipelinerefiningworks",
+  "c16c8a87c012fa2d",
+  "exxonhits11millionbpdinguyanabutitsnewestblockisinlimbo",
+  "8174e2de65acdde1",
+  "willaglobaltankershortageeventuallyconstraincrudeoilproducti"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -612,279 +612,11 @@
   "Brent": 83.85
  },
  "llm": {
-  "date": "2026-12-14",
-  "count": 60
+  "date": "2026-12-15",
+  "count": 1
  },
- "last_run": "2026-12-15T00:25:15.831299+02:00",
+ "last_run": "2026-12-15T00:30:33.727085+02:00",
  "sent_stories": [
-  {
-   "d": "2026-12-11",
-   "t": "Venezuela Earmarks 41% More Spending in 2027 on Higher Oil Flow - Bloomberg"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "U.S. Gas Pipeline Boom Fuels Billions in New Investment"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says - Bloomberg"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Crude oil slides as US House moves to curb Iran war, Netanyahu loses power in Israel - The Times of India"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil prices fall as US House curbs Iran war, Eisenkot replaces Netanyahu - Crypto Briefing"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure - BusinessLine"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Dangote’s Diggers Idle With Land Claims Ensnaring Kenya Refinery - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "U.S. Tightens the Noose on Iran's Oil Revenues - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil dips as US House votes again to curb Iran war, but the Senate is the real test - investingLive"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil Prices Today, December 11, 2026: Brent Falls 2% To $88.4 As Iran War Risk Premium Eases - HDFC Sky"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "WTI Slumps Below $79.50 As US House Advances Resolution To Halt Iran War - TalkMarkets - Howl.Link"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Quality Problems Cut U.S. Demand for Venezuelan Oil - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russia's oil output plunges almost 9% in November on Ukrainian strikes, IEA says - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount - gCaptain"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Cardinal Energy sanctions crude oil pipeline - World Pipelines"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russia's oil output plunges almost 9% in November on Ukrainian st - Global Banking & Finance Review"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "IEA: Ukrainian attacks cut Russian refining to post-Soviet lows - Crypto Briefing"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Gulf attacks wipe out oil supply recovery as Saudi and UAE output slumps, IEA says - The National"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls almost 5% after U.S. House vote to curb Iran war, Netanyahu ouster - The Globe and Mail"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls 5 pct after US House vote to curb Iran war, Netanyahu ouster - Newswav"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Venezuela inflation reductions depend on oil sales, limits on business credit - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Shafaq News..IRGC Navy: Two oil tankers struck Hormuz mines - شفق نيوز"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russia's Crude Oil Output Drops Sharply Under Ukrainian Strikes, IEA Says - energynews.pro"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Iran war, conflicting strategies risk fracturing Saudi-Russia oil pact - The Arab Weekly"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil Just Erased 78% of the Iran War Premium - FinanceFeeds"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russia forced to cut oil production following attacks on refineries – Reuters - Українська правда"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude - Bloomberg"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war - MarketWatch"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil Prices Fall 6% On Hopes For Iran War De-Escalation - The Globe and Mail"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Breakingviews - COMMENTARY: Saudi Arabia's OPEC problem is getting pricier - Reuters"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "The Oil Lesson Warren Buffett Wrote in 1979 - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russian state firm in talks over South Sudan oil fields stake: minister - S&P Global"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "U.S. Oil Drilling Inches Up Just as Prices Crash"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "U.S. Oil Rig Count Inches Up Just as Prices Crash"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Airline stocks surge as oil prices fall to lowest point since August - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war - MarketWatch"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Euronext Markets: Real-time Stock Market Data | live"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Crude Oil Prices Fall on Iran Hormuz Ban, 11 Dec 2026 - CMB News"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted - Marine News Magazine"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "U.S. asked shipowners to send more tankers through Hormuz - Transport Topics"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns - Oil & Gas 360"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "Russia's Baltic Crude Oil Exports Rise 7.3% as Refining Slumps - Crude Oil Prices Today | OilPrice.com"
-  },
   {
    "d": "2026-12-12",
    "t": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com"
