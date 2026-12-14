@@ -606,16 +606,16 @@
   "oilgainsoniranwarworriesandshortcoveringaheadofthanksgivingh"
  ],
  "releases_done": {},
- "last_digest": "2026-12-13",
+ "last_digest": "2026-12-14",
  "digest_prices": {
-  "WTI": 77.2,
-  "Brent": 83.04
+  "WTI": 77.91,
+  "Brent": 83.85
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 32
+  "count": 38
  },
- "last_run": "2026-12-14T07:55:14.774098+02:00",
+ "last_run": "2026-12-14T08:00:28.050859+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
