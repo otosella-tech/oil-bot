@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "b2bcaec58201e1be",
-  "whattomakeofthedipinglobaloilprices",
-  "a8badc9be2ec0f25",
-  "theoillessonwarrenbuffettwrotein1979",
   "7b0c1d1400ab2590",
   "oilandgasmarketswhyinfrastructurematters",
   "b45151477fb253bd",
@@ -603,7 +599,11 @@
   "de1d436845a96ac2",
   "indiansharessubduedasinvestorsawaitkeyinflationdata",
   "1f3e566d6aa71993",
-  "bpagreestoselluknorthseabusinessforupto36billion"
+  "bpagreestoselluknorthseabusinessforupto36billion",
+  "760b01f815bdd3ed",
+  "wtirecoversabove7700amidfearofmorehouthiattacks",
+  "6b5bd25b83a49859",
+  "supertankercarryingtwomillionbarrelsofoilcatchesfireinstrait"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 40
+  "count": 42
  },
- "last_run": "2026-12-14T08:35:15.061689+02:00",
+ "last_run": "2026-12-14T08:40:26.009181+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1060,6 +1060,10 @@
   {
    "d": "2026-12-14",
    "t": "Crude Oil Prices Fall After US House Vote Seeking To Curb The Conflict With Iran By Kedia Advisory - Investing.com India"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Supertanker carrying two million barrels of oil catches fire in Strait of Hormuz - UkrMedia News"
   }
  ]
 }
