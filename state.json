@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "ce9808d2f7d4c001",
-  "iransauthoritiesdefiantasuseyessqueezedchineseoilexports",
   "cbe828c007588852",
   "germanysrenewableenergyboomentersacriticalnewphase",
   "96ee3c3e1abd1d3a",
@@ -603,7 +601,9 @@
   "bd603903e7c8e963",
   "trumpsaysusworkingondealtosendoiltochina",
   "3e12665dc9632fd2",
-  "wtiandbrentpushupwardextendingyeartodategains"
+  "wtiandbrentpushupwardextendingyeartodategains",
+  "afd744960b5da33d",
+  "iraqskirkuk"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T21:25:16.851370+02:00",
+ "last_run": "2026-12-14T21:30:26.137581+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1272,6 +1272,10 @@
   {
    "d": "2026-12-14",
    "t": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds As Tankers Hit Mines In Hormuz - FXEmpire"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption"
   }
  ]
 }
