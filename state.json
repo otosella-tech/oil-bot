@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "d9e79887c9bdfda3",
-  "deltastockandotherairlinestowatchasoilpricesease",
   "15669c775ab0ce87",
   "currentpriceofoilasofnovember252026",
   "36ce77fd1ca60cee",
@@ -603,7 +601,9 @@
   "468de5f0c955685e",
   "indianrupeegainsduetobroaderweaknessinoilprices",
   "a739c52bea5af500",
-  "dowjonestopenergyheadlinesat7ametoilreboundsafterfridaysloss"
+  "dowjonestopenergyheadlinesat7ametoilreboundsafterfridaysloss",
+  "d4ee83568fdc7431",
+  "brentcrudeoilpriceondec152026at500pmest"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T14:40:30.572654+02:00",
+ "last_run": "2026-12-14T14:45:19.295867+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
