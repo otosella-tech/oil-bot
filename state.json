@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "69f5b8ce98fabac9",
-  "oilpricesdroptolowestlevelsinceaugustamidhopesofdeescalation",
   "63a9a3f7e16b4644",
   "fromdestinationtoloadingporthowwarandnavalblockadewillchange",
   "1aff72a9ea582b90",
@@ -603,7 +601,9 @@
   "2c20bc11a89baee0",
   "trumpwantsanewoilpartnershipwithchinathistimeitsamericascrud",
   "bb3a095ac443dfd0",
-  "exxonmobilfinednearly340mforfailingtocleanupdesotoparishoils"
+  "exxonmobilfinednearly340mforfailingtocleanupdesotoparishoils",
+  "20b8bc693152cf76",
+  "iraqhaltscrudeflowsthroughkirkukceyhanpipelineafterleak"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T21:05:15.710264+02:00",
+ "last_run": "2026-12-14T21:10:19.504576+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1264,6 +1264,10 @@
   {
    "d": "2026-12-14",
    "t": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais - Al Jazeera"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iraq halts crude flows through Kirkuk-Ceyhan pipeline after leak - Crypto Briefing"
   }
  ]
 }
