@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "7e47daf7a2539ddf",
-  "afterthebellfallingcrudeoilpricesweighongraincomplex",
   "70839d662eb6b17a",
   "sugarpricesclosehigherdespitetheplungeincrudeoilprices",
   "56361a11ec8fa7a1",
@@ -603,7 +601,9 @@
   "cc83bfce25a9f3f8",
   "crudeoilpricesfallglobally14dec2026",
   "5e44e33c25b10b9a",
-  "canyouguesshowoilgoldandthedollarmovedin2026"
+  "canyouguesshowoilgoldandthedollarmovedin2026",
+  "dfa0c1b26c5c10d8",
+  "columnthetwelvedaysofchristmas2026ninedollarsofftheoilpriceq"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T10:55:15.524706+02:00",
+ "last_run": "2026-12-14T11:00:28.296724+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
