@@ -4,12 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "9cbd76d3cab43546",
-  "oilfallsonushousevotetocurbiranwarnetanyahudepartureeuronext",
-  "46c2493f9fadb9b5",
-  "crudeoilpricesfallglobally12dec2026",
-  "a4c96b986d62b9ae",
-  "santabarbaracountysbanonoilgaswellschallengedincourt",
   "8b33d9404a75f056",
   "currentpriceofoilasofdecember32026",
   "842702e8a1888baf",
@@ -603,7 +597,13 @@
   "58796cf9e8edfe15",
   "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "47ed4799641d55e4",
-  "irantargetsuscenteratkuwaitbaseforaidingoilsmuggling"
+  "irantargetsuscenteratkuwaitbaseforaidingoilsmuggling",
+  "cf28fda7969dcbda",
+  "iraqtoremainwithopec",
+  "8b651baac6eea15f",
+  "iea2027globaloildemandtoremainbelow2025levels",
+  "59a652484c880d02",
+  "chartofthedayoilatitslowestlevelsinceaugustwhatsnext"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T13:45:19.964065+02:00",
+ "last_run": "2026-12-14T13:50:18.176106+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1152,6 +1152,10 @@
   {
    "d": "2026-12-14",
    "t": "Iran Targets US Center at Kuwait Base for Aiding ‘Oil Smuggling’ - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iraq to Remain with OPEC - Rigzone"
   }
  ]
 }
