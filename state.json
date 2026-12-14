@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "bf1cb193d281b272",
-  "chinasoildemandslowdowncouldreshapeglobalcrudepricessupplyan",
   "7ec7c7dcbb75e1df",
   "iranclaimsthreeoiltankershitminesandcaughtfireinthestraitofh",
   "033fa9007ea55376",
@@ -603,7 +601,9 @@
   "4fa1f1882fd81f11",
   "saudiarabiacutsoilproductionbyover10innovember",
   "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea"
+  "oilmarketreportdecember2026iea",
+  "4bc563a66b5ed93b",
+  "iraqhaltscrudeoilflowthroughthekirkukceyhanpipelinetoturkeya"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T20:40:23.800728+02:00",
+ "last_run": "2026-12-14T20:45:21.573844+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1252,6 +1252,10 @@
   {
    "d": "2026-12-14",
    "t": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says - Bloomberg"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iraq halts crude oil flow through the Kirkuk-Ceyhan pipeline to Turkey after a leakage, according to two oil officials cited by Reuters - www.marketscreener.com"
   }
  ]
 }
