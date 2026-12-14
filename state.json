@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "a1cb84ae681e7f65",
-  "sciencethroughcoversbacteriaenzymebreakstoxiccrudeoilcompoun",
   "899059930f88fd25",
   "near5crudeoilcollapsesendswallstreetsharplyhigherafterdaysof",
   "f41b2d9602b9bb68",
@@ -603,7 +601,9 @@
   "30241eec3b25e7ca",
   "qatarenergycutsindiasbiggestlngcontractbyathirdfor2027",
   "2b396d2d1a9f95fe",
-  "shafaqnewsninevehfoilscrudeoilsmugglingattempt"
+  "shafaqnewsninevehfoilscrudeoilsmugglingattempt",
+  "9cbaf6d863a46687",
+  "oilpricesreboundfrom4monthlowsonrenewedattacksinthemiddleeas"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T17:30:33.514677+02:00",
+ "last_run": "2026-12-14T17:35:21.871371+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1196,6 +1196,10 @@
   {
    "d": "2026-12-14",
    "t": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Oil prices rebound from 4-month lows on renewed attacks in the Middle East region - Yahoo Finance"
   }
  ]
 }
