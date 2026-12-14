@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "bfcec84e127e0651",
-  "stocksaremixeddespitecrudeoilscollapsestockmarkettoday",
   "3eba14c6f9e3dbdc",
   "oilexportsrevisitedafreshlookattradeflowsposttmxandvenezuela",
   "5e3113f528d3cafb",
@@ -603,7 +601,9 @@
   "f3d09be338b09cca",
   "iraqtoremaininopecwhileseekinghigherquotaoilprice",
   "3607417e532c92d9",
-  "gulfoilexportsstallasiranexpandstankerstrikerange"
+  "gulfoilexportsstallasiranexpandstankerstrikerange",
+  "a355d665b8582017",
+  "bpagrees36bndealtoexitnorthseaafter60years"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T12:05:16.750047+02:00",
+ "last_run": "2026-12-14T12:10:18.521778+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
