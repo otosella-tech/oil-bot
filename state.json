@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "03969e0193531894",
-  "fromnursestooilrigcrewsthemoststressfuljobsandthe10mostoverw",
-  "c9895efe06590b2d",
-  "currentpriceofoilasofdecember112026",
   "73fd96d9d5b5b5c5",
   "exxonmobilstockslidesascrudeoilselloffweighsonenergysector",
   "482861404f2a2fb5",
@@ -603,7 +599,11 @@
   "7fc2687db71121f8",
   "asiastockssetfortightrangeasaifearslingermarketswrap",
   "25173b309f9f127c",
-  "iransoiltradefacesafreshwaveofussanctions"
+  "iransoiltradefacesafreshwaveofussanctions",
+  "14ed2301f01ebad9",
+  "commentaryasiasfuelimportsremainsoftisweakdemandreplacingsup",
+  "278d6f269302f198",
+  "crudeoilpricesriseasreportsofattacksonsaudienergytargetsemer"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 28
+  "count": 29
  },
- "last_run": "2026-12-14T07:15:18.465529+02:00",
+ "last_run": "2026-12-14T07:20:17.468582+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
