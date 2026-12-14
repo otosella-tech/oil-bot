@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "a9973560ef9d1d42",
-  "goldreclaims3700silverrecoversasfallingoilpricestemperinflat",
   "788be713109d0f12",
   "oilfallsonushousevotetocurbiranwarnetanyahudeparture",
   "2b0035ee7302f273",
@@ -603,7 +601,9 @@
   "5919534b9d031142",
   "indiasgoodstradedeficitwidenstorecordonoilgoldimports",
   "a8ca04c15675afcf",
-  "tsxfuturesmutedasmetalslossesoffsetoilgainsfedconcernslinger"
+  "tsxfuturesmutedasmetalslossesoffsetoilgainsfedconcernslinger",
+  "e6971ba1a468a6d5",
+  "currentpriceofoilasofdecember102026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T12:58:52.169373+02:00",
+ "last_run": "2026-12-14T13:00:31.487822+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
