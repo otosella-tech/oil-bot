@@ -4,12 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "3e04c0755dd2086e",
-  "iranwarcouldusherinanewenergyworldorder",
-  "e37b1b1c1f57b888",
-  "ieaglobaloilsupplyfellby23millionbpdinnovember",
-  "8be962f101838dc3",
-  "marketralliesasoiltechwoeseasethearkansasdemocrat",
   "b28a9aaf1a83ca3b",
   "thesuccessfulblockadehaseffectivelycutoffiransoilexportstoch",
   "88b19185efffa5a0",
@@ -603,7 +597,13 @@
   "57e93da9806a1a23",
   "howcheapercrudeoilliftedtsxaconthesptsxcompositefallingfuelc",
   "aaeaebd69d1a607f",
-  "opeccuts2026oildemandgrowthforecastasproductionrises"
+  "opeccuts2026oildemandgrowthforecastasproductionrises",
+  "955331d966f3c6a5",
+  "russiancrudeoiloutputresumeddeclineinnovemberopecsays",
+  "966bf66dbc37a79a",
+  "crudeoils87seasonalbuypatternwhatsbehinditsremarkableconsist",
+  "5b306a717f984a03",
+  "soilandrootendophyticbacteriaapplicationinoilpalmseedlingimp"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T15:10:18.905260+02:00",
+ "last_run": "2026-12-14T15:15:28.863410+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1172,6 +1172,10 @@
   {
    "d": "2026-12-14",
    "t": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Russian Crude Oil Output Resumed Decline in November, OPEC Says - Bloomberg"
   }
  ]
 }
