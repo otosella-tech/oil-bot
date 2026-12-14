@@ -4,8 +4,6 @@
   "Brent": 82.27
  },
  "seen": [
-  "9949a5f73d5130ec",
-  "energystocksslideairlinesrallyasgrowthconcernshitoil",
   "553791b22321b727",
   "currentpriceofoilasofdec112026",
   "57691a3c70c7fc54",
@@ -603,7 +601,9 @@
   "5b9a7e51d1fe2653",
   "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "9b1af86db2a00b14",
-  "crudeoilpricesandrefinerymarginsgenerallyincreasedthroughout"
+  "crudeoilpricesandrefinerymarginsgenerallyincreasedthroughout",
+  "d7c075018cec3bdd",
+  "crossgulfsmugglingcontinuesdespitethewar"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 11
  },
- "last_run": "2026-12-14T02:35:14.628794+02:00",
+ "last_run": "2026-12-14T02:40:18.570998+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
