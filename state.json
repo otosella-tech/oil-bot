@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "f75dff38b3636d4c",
-  "iraqrulesoutquittingopecseekshigheroiloutputamidwarhitexport",
   "4b38f332f49a8b5a",
   "foreverwarsweighheavilyonpresidentialapprovalratingsandgaspr",
   "7a3e7fdb5ea9c337",
@@ -603,7 +601,9 @@
   "5ae6ee9658a0fecc",
   "crudeoilslidesasararechartpatternsignalsapossibledropbelow50",
   "03b16a11bdd380b3",
-  "theiraqiministryofoildeniesthesuspensionofoilflowsthroughthe"
+  "theiraqiministryofoildeniesthesuspensionofoilflowsthroughthe",
+  "cf0dd37d632abec2",
+  "venezuelaoiloutputclimbsto7yearhighaftersanctionseased"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T22:05:14.826922+02:00",
+ "last_run": "2026-12-14T22:10:21.662422+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1288,6 +1288,10 @@
   {
    "d": "2026-12-14",
    "t": "The Iraqi Ministry of Oil denies the suspension of oil flows through the pipeline to Türkiye and confirms that operations are continuing - شبكة تواصل الإخبارية"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Venezuela oil output climbs to 7-year high after sanctions eased - Ticker News"
   }
  ]
 }
