@@ -4,10 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "94a4f0daa918de2d",
-  "shafaqnewsirgcthreeoiltankershitnavalminesinstraitofhormuz",
-  "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea",
   "c4386bdef7cbf458",
   "iraqscrudeoilexportsrecordabove38mbpdinnovember2026",
   "8ab8f66ad98fdd69",
@@ -603,7 +599,11 @@
   "29285c2d56705476",
   "trumpsaysusisintalkstoshipoiltochinaforrefining",
   "18d089bb94a71e46",
-  "maradtightenstankersecurityrulesbarsnewentriesbuiltinarmsemb"
+  "maradtightenstankersecurityrulesbarsnewentriesbuiltinarmsemb",
+  "d25c67705563a30a",
+  "hastheusreallystoppediranianoilorisitjustrepeating2018",
+  "5a4baa1117bab4ae",
+  "trumpeyesuscruderefiningdealwithchina"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T19:55:14.735232+02:00",
+ "last_run": "2026-12-14T20:00:31.322302+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1244,6 +1244,10 @@
   {
    "d": "2026-12-14",
    "t": "MARAD Tightens Tanker Security Rules, Bars New Entries Built in Arms-Embargoed Countries - gCaptain"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?"
   }
  ]
 }
