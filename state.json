@@ -4,12 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "aa307b2e346669db",
-  "technologypowersusequityindexesreboundwhilecrudeoilplunges",
-  "893c3e113d15d912",
-  "crudeoilpricesfalloniranhormuzban11dec2026",
-  "0e5fd7770257c6ed",
-  "coloradowyomingoilandgasleasesalerevenuefalls57",
   "2d139ec452647aba",
   "datacenterboomcouldtripletexaselectricitydemand",
   "c0c32eb0034ca41e",
@@ -603,7 +597,13 @@
   "934f1d93934d381f",
   "indonesiaussign34bnagreementscoveringenergyandoilandgas",
   "beb4d1c9cdc9ebcb",
-  "bpinvestorssetoutwishlistsbeforeoilmajorsstrategyday"
+  "bpinvestorssetoutwishlistsbeforeoilmajorsstrategyday",
+  "600cc2cb65fbf120",
+  "insidethenewlawdesignedtounlockamericasenergypotential",
+  "f1324aef99da13e9",
+  "usnavalblockadeagainstirancouldtriggerescalationastehranruns",
+  "15791ee205a752ad",
+  "oiltankercatchesfireoffomanashormuzshippingrisksmount"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 56
+  "count": 58
  },
- "last_run": "2026-12-14T10:15:25.125441+02:00",
+ "last_run": "2026-12-14T10:20:19.016928+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1092,6 +1092,10 @@
   {
    "d": "2026-12-14",
    "t": "Oil rebounds from 4-month lows on fear of more Houthi attacks - Reuters"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Oil tanker catches fire off Oman as Hormuz shipping risks mount - سانا"
   }
  ]
 }
