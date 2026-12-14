@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "ddd00aedb4ccaba8",
-  "oilpricesplungetofourmonthlowsasinvestorsbetoniranwardeescal",
   "4707bca740641cf5",
   "saudiarabiareportedlyresumesoilshipmentsfromegyptssidikerirp",
   "16dd4e5baf224a85",
@@ -603,7 +601,9 @@
   "b02c7832aedb96f7",
   "newsbycnbctv18ontradingview20261214cnbctv8897f44e8094b0",
   "17fdc21bf9ecdebb",
-  "oilpricesslide7aspeacehopesoutrungulfrisks"
+  "oilpricesslide7aspeacehopesoutrungulfrisks",
+  "d659f0b6b3d6ef3a",
+  "crudeoilpriceforecastwtiandbrentplungeaswarpremiumfades"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 22
  },
- "last_run": "2026-12-14T06:40:16.925018+02:00",
+ "last_run": "2026-12-14T06:45:20.384469+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
