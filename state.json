@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "a1bce3a3b28b63a8",
-  "treasuriesshowstrongmovetotheupsideascrudeoilplummets",
   "c0a8282c29727279",
   "oilpricestumbleasusmovestocurbiranwarnetanyahuousted",
   "e6bf31d30b3339aa",
@@ -603,7 +601,9 @@
   "18bc9cb43e1529e3",
   "iraqvowstostayinopecasitpushesforhigheroilproduction",
   "59bc62af4e76f4f0",
-  "sugarpricesclosehigherdespitetheplungeincrudeoilprices"
+  "sugarpricesclosehigherdespitetheplungeincrudeoilprices",
+  "46c89a66f7829a6c",
+  "oilreboundsfrom4monthlowsoncontinuedattacksinmiddleeast"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T11:25:15.623011+02:00",
+ "last_run": "2026-12-14T11:30:26.750647+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1112,6 +1112,10 @@
   {
    "d": "2026-12-14",
    "t": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters"
   }
  ]
 }
