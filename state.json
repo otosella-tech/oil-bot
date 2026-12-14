@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "dae284b19342227e",
-  "iraqrulesoutopecexitseekshigherproductionquota",
   "58742c00f32dce40",
   "iraqintalkswithopectoincreaseoilproductionexportquotasminist",
   "5ae6ee9658a0fecc",
@@ -603,7 +601,9 @@
   "3e6e22354636b21b",
   "oilpricesnear4monthlowasglutconcernsoutweighhormuz",
   "e64d0be848bd4498",
-  "iraqskirkukceyhanpipelinefacesfreshdisruption"
+  "iraqskirkukceyhanpipelinefacesfreshdisruption",
+  "af5f4f35f95b003c",
+  "januarywticrudeoilcontractclosesup032or04settlesat7752perbar"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T21:40:19.726236+02:00",
+ "last_run": "2026-12-14T21:45:19.248664+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
