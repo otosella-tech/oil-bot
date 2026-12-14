@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "e84e79ac0a26461e",
-  "64ofbritonssaynewdatacenterswouldhurttheenvironment",
   "9236701193d96eac",
   "warandusblockadebatteriranstradewithmajorpartners",
   "7a1663975ad2b8a3",
@@ -603,7 +601,9 @@
   "49d628dd53dc161a",
   "opeccrudeproductionrisesby447000bpdinnovember",
   "3ba75abef8d3ebb1",
-  "yourmondaydec14guidefivethingstodointheoilcity"
+  "yourmondaydec14guidefivethingstodointheoilcity",
+  "e41e997fe9c10c5d",
+  "saudicrudeoilproductiondropsinnovemberopecreportsays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T16:05:14.483335+02:00",
+ "last_run": "2026-12-14T16:10:21.762442+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1184,6 +1184,10 @@
   {
    "d": "2026-12-14",
    "t": "Can The Russia-Ukraine War End In 2027? Watch Oil At $101, Not The Talks - Trefis"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Saudi crude oil production drops in November, OPEC report says - Investing.com"
   }
  ]
 }
