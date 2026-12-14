@@ -4,10 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "aa404bc693fe927e",
-  "naturalgaswtioilbrentoilforecastsoildives5astradersfocusonri",
-  "84020d42e30f63ad",
-  "dstreboundsascrudeoilpricesslump5",
   "5d7137ce7b525f17",
   "hehelpedtopplemaduroagiantoildealwashisreward",
   "8f204883fe9dc617",
@@ -603,7 +599,11 @@
   "8da92cf1be54f5d4",
   "euroretreatsvscadasoilreboundsontensions",
   "2265cfa478dc11f3",
-  "currentpriceofoilasofdec142026"
+  "currentpriceofoilasofdec142026",
+  "c0616a7e9248a7ff",
+  "oilpricesarenowinabearmarketdown25sinceoctober",
+  "170b7ed05516ca6b",
+  "howsaudiarabiasredseapipelinekeptoilflowingthroughthehormuzc"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T14:05:16.228734+02:00",
+ "last_run": "2026-12-14T14:10:17.522278+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1156,6 +1156,10 @@
   {
    "d": "2026-12-14",
    "t": "Iraq to Remain with OPEC - Rigzone"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - Arab News"
   }
  ]
 }
