@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "c76e288937204ac1",
-  "oilpricesfalltolowestlevelinmonthsonmiddleeastoptimism",
   "6bb512d1fbeeea4a",
   "globaloilpricestumbleover5draggingdownoilstocks",
   "2442cbf70b72c24f",
@@ -603,7 +601,9 @@
   "8cbedf6da04f50b7",
   "bpsellsuknorthseabusinesstosericaforupto36billionendingasixd",
   "f7e025babc949c65",
-  "crudeoilpricesdrop5easinginflationfears"
+  "crudeoilpricesdrop5easinginflationfears",
+  "b7b3563c2d522492",
+  "centcomsaysnovesselsstruckseamineswhilepassinginternationall"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 17
+  "count": 19
  },
- "last_run": "2026-12-14T05:05:14.374767+02:00",
+ "last_run": "2026-12-14T05:10:19.202129+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1028,6 +1028,10 @@
   {
    "d": "2026-12-14",
    "t": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "CENTCOM says no vessels struck sea mines while passing internationally through Strait of Hormuz - www.tmgm.com"
   }
  ]
 }
