@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "842702e8a1888baf",
-  "consolidatedoilmarketbreaksoutonpossiblepeace",
   "aa404bc693fe927e",
   "naturalgaswtioilbrentoilforecastsoildives5astradersfocusonri",
   "84020d42e30f63ad",
@@ -603,7 +601,9 @@
   "59a652484c880d02",
   "chartofthedayoilatitslowestlevelsinceaugustwhatsnext",
   "8da92cf1be54f5d4",
-  "euroretreatsvscadasoilreboundsontensions"
+  "euroretreatsvscadasoilreboundsontensions",
+  "2265cfa478dc11f3",
+  "currentpriceofoilasofdec142026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T14:00:32.086874+02:00",
+ "last_run": "2026-12-14T14:05:16.228734+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
