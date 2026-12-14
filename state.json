@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "6bb512d1fbeeea4a",
-  "globaloilpricestumbleover5draggingdownoilstocks",
   "2442cbf70b72c24f",
   "theoilpricesavestheday",
   "817ca5b470b6fa84",
@@ -603,7 +601,9 @@
   "f7e025babc949c65",
   "crudeoilpricesdrop5easinginflationfears",
   "b7b3563c2d522492",
-  "centcomsaysnovesselsstruckseamineswhilepassinginternationall"
+  "centcomsaysnovesselsstruckseamineswhilepassinginternationall",
+  "a502279d55260623",
+  "indiansharessetforpositivestartfocusoncrudeoilpricesinflatio"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 19
  },
- "last_run": "2026-12-14T05:15:19.259250+02:00",
+ "last_run": "2026-12-14T05:20:20.572554+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
