@@ -1,13 +1,9 @@
 {
  "price_base": {
   "WTI": 77.08,
-  "Brent": 84.01
+  "Brent": 85.97
  },
  "seen": [
-  "016cb70992d51950",
-  "russiasbalticcrudeoilexportsrise73asrefiningslumps",
-  "5b162670aa9a85aa",
-  "stocksreboundasoilpricesplunge",
   "7a13b7118227b606",
   "willamericasnewpermittinglawactuallyloweryourpowerbill",
   "5da00d9da62bd061",
@@ -603,7 +599,11 @@
   "d43d1d9a8baea234",
   "analystlooksbeyondheadlinecrudeprices",
   "303c3e6a61feafdb",
-  "belorusneftproduces2milliontonnesofoilsofarthisyear"
+  "belorusneftproduces2milliontonnesofoilsofarthisyear",
+  "4d7a9a8a156ef0e6",
+  "oilpricesrecoverfromfourmonthlowsasmiddleeasttensionssustain",
+  "b8159768c699664b",
+  "aicrudeoildebtandwareightrisksfortheglobaleconomyin2027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T12:40:24.024156+02:00",
+ "last_run": "2026-12-14T12:45:18.145799+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
