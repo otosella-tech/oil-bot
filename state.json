@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "555c38bb5351c804",
-  "chineserefinersaysoildemandhaspeakedwhatitmeansforgulfothers",
   "0765fbf8ed8354cc",
   "november2026monthlyanalysisofrussianfossilfuelexportsandsanc",
   "cc7334fc190bbc82",
@@ -603,7 +601,9 @@
   "c8d4b9ba5e8e679c",
   "indiasmidwestenergytoboostdomesticrareearthoutput",
   "68299edc65d8e207",
-  "oilmarketsfacefragilesurplusin2027amidpersistentgulfsupplyri"
+  "oilmarketsfacefragilesurplusin2027amidpersistentgulfsupplyri",
+  "513229f8d85d248d",
+  "energybriefsiranslatestattackeuropefacestoughgasdecision"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T19:30:25.069160+02:00",
+ "last_run": "2026-12-14T19:35:16.639503+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1236,6 +1236,10 @@
   {
    "d": "2026-12-14",
    "t": "Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Energy briefs, Iran’s latest attack, Europe faces tough gas decision - Oklahoma Energy Today"
   }
  ]
 }
