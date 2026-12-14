@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "329d8becb04b8738",
-  "oilpricesslideasrecoveringgulfexportseasesupplyfears",
   "db6c327c09141f6c",
   "iransaysmineshitfivetankersinhormuzandisraelsnewprimeministe",
   "e7b39ad701a33d1e",
@@ -603,7 +601,9 @@
   "88dac3553d093b54",
   "importpricesfallsharplyinnovonloweroilprices",
   "e8c601187f0da910",
-  "trumpseeksoildealwithchina"
+  "trumpseeksoildealwithchina",
+  "cd21f469622e8d32",
+  "chinasshaleoilbetpaysoff"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 1
  },
- "last_run": "2026-12-15T00:55:16.553694+02:00",
+ "last_run": "2026-12-15T01:00:29.667316+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
