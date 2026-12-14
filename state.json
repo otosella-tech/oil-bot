@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "06623ecf0e2a895d",
-  "futureswaveraftermarketselloffwhattodonow",
   "c1ad76bda9ffb383",
   "southafricapitcheslngandmineraldealstothawusrelations",
   "28e5ce20ef71f280",
@@ -603,7 +601,9 @@
   "2d52499e2281948d",
   "goldandsilverreboundascrudeoilusdollarandtreasuryyieldsretre",
   "98d5dce4755d3206",
-  "crudeoilpricetodaybrenttradesnear85perbarrelwhatstheoutlook"
+  "crudeoilpricetodaybrenttradesnear85perbarrelwhatstheoutlook",
+  "826e48e8ebf7abc6",
+  "oilpricefallstolowestsinceaugustonusiranwarpeacehopes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-13",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 13
+  "count": 15
  },
- "last_run": "2026-12-14T03:55:24.047844+02:00",
+ "last_run": "2026-12-14T04:00:30.206969+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1020,6 +1020,10 @@
   {
    "d": "2026-12-14",
    "t": "Nikkei jumps 2% on Tankan and chip rebound as oil shrugs off rival Hormuz mine claims - investingLive"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC"
   }
  ]
 }
