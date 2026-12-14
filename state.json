@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "82448bc2ce846afd",
-  "israelreplacesnetanyahuwhyoilpricesexxonandchevronstocksares",
-  "5022883deb7662c3",
-  "worldoilmarkettoseesmallersurplusin2027",
   "327435600872e0f2",
   "usoildrillinginchesupjustaspricescrash",
   "f9fb743cc8302abe",
@@ -603,7 +599,11 @@
   "814cd4fe8664b849",
   "naturalgasandoilforecasthouthistrikesliftwticanitclear7957",
   "395aa4926acdc891",
-  "eveningwrapasx200dipsasfallingcrudeoilsinksenergystockstecha"
+  "eveningwrapasx200dipsasfallingcrudeoilsinksenergystockstecha",
+  "df08f3f7b5269dad",
+  "gaspricesnearbottomdieselpriceshaveroomtodrop",
+  "2515f3322c9556c3",
+  "crudeoilpricesfallbelow90abarrelasvanceblamesgopelectiondefe"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-14",
-  "count": 46
+  "count": 48
  },
- "last_run": "2026-12-14T09:05:18.059177+02:00",
+ "last_run": "2026-12-14T09:10:19.883212+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1072,6 +1072,10 @@
   {
    "d": "2026-12-14",
    "t": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war - CNBC"
   }
  ]
 }
