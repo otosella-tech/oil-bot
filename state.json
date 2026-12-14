@@ -4,10 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "37d82f0ead667eb4",
-  "crudepricesplungeto4monthlowastradersassess2027oilsurplus",
-  "db82e388c1265eb3",
-  "usrigcountclimbsto608asoildrillingexpandsdespitecrudepricese",
   "a1bce3a3b28b63a8",
   "treasuriesshowstrongmovetotheupsideascrudeoilplummets",
   "c0a8282c29727279",
@@ -603,7 +599,11 @@
   "22e5b2c4b2ff9d08",
   "nigeriameetsopeccrudeoilquotaforseventhconsecutivemonthasnov",
   "cfffdefc55bb6ef7",
-  "oilpricesrisefromfourmonthlowoversupplyconcernsamidescalatin"
+  "oilpricesrisefromfourmonthlowoversupplyconcernsamidescalatin",
+  "18bc9cb43e1529e3",
+  "iraqvowstostayinopecasitpushesforhigheroilproduction",
+  "59bc62af4e76f4f0",
+  "sugarpricesclosehigherdespitetheplungeincrudeoilprices"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T11:10:18.788124+02:00",
+ "last_run": "2026-12-14T11:15:18.468348+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1108,6 +1108,10 @@
   {
    "d": "2026-12-14",
    "t": "Oil prices rise from four-month low over supply concerns amid escalating Hormuz attacks - The National"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production"
   }
  ]
 }
