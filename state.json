@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "37d2f5cf7d33e412",
-  "chinafuelssurgeinrussianoilpricetofundputinswarmachine",
   "516ce0fa924194f5",
   "keydevelopmentsintheoilsectorin2026",
   "b00b6224906cc0b2",
@@ -603,7 +601,9 @@
   "69ee859a60941ace",
   "ukfuelretailersunderfireoverwartimepumpprices",
   "522d86f2c92c4c37",
-  "saudioilproductionsharplydropsinnovemberashormuzattacksconti"
+  "saudioilproductionsharplydropsinnovemberashormuzattacksconti",
+  "e6b1b0444cf7596f",
+  "crudepricesmovehigherassaudioilproductiondeclines"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T19:00:39.985717+02:00",
+ "last_run": "2026-12-14T19:05:26.042530+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
