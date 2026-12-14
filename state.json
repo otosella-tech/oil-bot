@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "b7140abc6d5b970b",
-  "riskoffsentimentandglobalglutfearspressurecrudeoilprices",
   "5fe8ff8bca632ad4",
   "yoursaturdaydec12guidefivethingstodointheoilcity",
   "614e09d3ae04f308",
@@ -603,7 +601,9 @@
   "5919e018a1e9b6a6",
   "shafaqnewsoilrisesamidhouthiattackfears",
   "e49fe0cdf7bfa7d8",
-  "saudicompaniessignoilandgasservicecontractsinsyria"
+  "saudicompaniessignoilandgasservicecontractsinsyria",
+  "5d7137ce7b525f17",
+  "hehelpedtopplemaduroagiantoildealwashisreward"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T14:15:29.489715+02:00",
+ "last_run": "2026-12-14T14:20:24.951379+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-14",
    "t": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis - Arab News"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward. - The New York Times"
   }
  ]
 }
