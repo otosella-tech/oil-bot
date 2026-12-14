@@ -4,8 +4,6 @@
   "Brent": 84.01
  },
  "seen": [
-  "1a167daa770747ee",
-  "theusstrategicpetroleumreserveisatitslowestlevelsince1982",
   "ccf751b2968f7b1e",
   "airlinestockssurgeasoilpricesfalltolowestpointsinceaugust",
   "6794efad9ca724bd",
@@ -603,7 +601,9 @@
   "fc1520c4755d167b",
   "usoilrigcountinchesupjustaspricescrash",
   "b3f2c76309b2f7fa",
-  "trkiyeslpgimportsrise2781percentyearonyearinoctober"
+  "trkiyeslpgimportsrise2781percentyearonyearinoctober",
+  "cd9c526bf1e81172",
+  "usextendsserbiasnisoperatinglicenceownershiptalksdeadline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 54
  },
- "last_run": "2026-12-14T09:45:19.980335+02:00",
+ "last_run": "2026-12-14T09:50:18.936770+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
