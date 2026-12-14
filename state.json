@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "7c6326b3b1193a02",
-  "northtexasrestaurantchainstexasrangersdealtangledincourtwith",
   "3306d62c25a0f2bb",
   "jetbluestockisup147whatschangedloweroilprices",
   "1f4d048400cb8ddf",
@@ -603,7 +601,9 @@
   "b380351dd16cc8b7",
   "iraqrejectsopecwithdrawalreportsseekshigherproductionquota",
   "938192e500dce890",
-  "willnewincentivesfinallyforceoilandgasproducerstoplugmethane"
+  "willnewincentivesfinallyforceoilandgasproducerstoplugmethane",
+  "211183b1dd85993a",
+  "theiranwarathreattomiddleeastoildominance"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T22:50:20.136103+02:00",
+ "last_run": "2026-12-14T22:55:22.290871+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1296,6 +1296,10 @@
   {
    "d": "2026-12-14",
    "t": "Iraq rejects OPEC withdrawal reports, seeks higher production quota - Muslim Network TV"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "The Iran war a threat to Middle East oil dominance - Troy Media"
   }
  ]
 }
