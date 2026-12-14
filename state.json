@@ -4,8 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "f41b2d9602b9bb68",
-  "supertankerwith2mbarreloilexplodesinhormuz",
   "5539544427388a96",
   "theuseconomyschangingvulnerabilitytooilshocks",
   "593b7195ea565a2b",
@@ -603,7 +601,9 @@
   "9cbaf6d863a46687",
   "oilpricesreboundfrom4monthlowsonrenewedattacksinthemiddleeas",
   "e106e6946169e76c",
-  "saudiarabiacutsoilproductionsharplyinnovember"
+  "saudiarabiacutsoilproductionsharplyinnovember",
+  "fe6c5be763865144",
+  "saudicrudeoutputfallsto930millionbpdinnovemberopecreportshow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T17:45:19.084594+02:00",
+ "last_run": "2026-12-14T17:50:19.886797+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1200,6 +1200,10 @@
   {
    "d": "2026-12-14",
    "t": "Oil prices rebound from 4-month lows on renewed attacks in the Middle East region - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Saudi crude output falls to 9.30 million bpd in November, OPEC report shows - PrimeXBT"
   }
  ]
 }
