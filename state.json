@@ -4,12 +4,6 @@
   "Brent": 85.97
  },
  "seen": [
-  "17c256712b21a04f",
-  "tankerhitinhormuzhad19indiansailorsaboardministrysays",
-  "7c5d32f6e305b33e",
-  "highestcrudeoilpricewtihistoricalchartnominalinflationadjust",
-  "860d7c8e773a2c11",
-  "majorshaleoilbaseinchinasxinjiangreportscumulativeoutputexce",
   "336682b2a52b5f71",
   "venezuelasoilpushstirschangethearkansasdemocrat",
   "2f59f89427ecc2b3",
@@ -603,7 +597,13 @@
   "5de6ffd4efc5d4a9",
   "saudioilsupplyrecoversto94ofprewarlevelsopec",
   "02ed0aa9825ba8f6",
-  "opecsaudiarabiadrivesgulfoiloutputincreaseasrussianproductio"
+  "opecsaudiarabiadrivesgulfoiloutputincreaseasrussianproductio",
+  "b795aae83890f2c2",
+  "iraqreachesmaximumoilexportcapacityamidongoingopectalkstoinc",
+  "8170b9b019c714ff",
+  "nocreports56millionlossatalhamadaoilfield",
+  "382d4215a5abb4dd",
+  "trumpsaysushopesfordealtosendoiltochinaforrefining"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-14",
   "count": 60
  },
- "last_run": "2026-12-14T18:40:20.021351+02:00",
+ "last_run": "2026-12-14T18:45:18.872255+02:00",
  "sent_stories": [
   {
    "d": "2026-12-11",
@@ -1224,6 +1224,10 @@
   {
    "d": "2026-12-14",
    "t": "OPEC: Saudi Arabia Drives Gulf Oil Output Increase as Russian Production Falls - Egypt Oil & Gas"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Iraq reaches ‘maximum’ oil export capacity amid ongoing OPEC talks to increase quota: Minister - The New Region"
   }
  ]
 }
