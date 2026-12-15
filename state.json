@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "df1a2b1a01218390",
-  "oilpricestodaybrentcrudesteadiesafterslumpingto85abarrelasov",
   "2cb1611be1eae1ae",
   "oilfuturescrudesteadiesjustabovefourmonthlows",
   "3cb47daba6446f9b",
@@ -603,7 +601,9 @@
   "48ccddefebd164f4",
   "hundredsofoilcoveredbirdsfoundalongcaliforniascoastline",
   "c24ec8a9c0a3b64a",
-  "organicoilrecoveryimproveseasttexaswaterfloodsweep"
+  "organicoilrecoveryimproveseasttexaswaterfloodsweep",
+  "8b69b45926f4c7de",
+  "3usoilstocksinvestorsarewatchingaftermiddleeastsupplyshocks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 5
  },
- "last_run": "2026-12-15T04:35:15.618894+02:00",
+ "last_run": "2026-12-15T04:40:18.028447+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
