@@ -1,11 +1,9 @@
 {
  "price_base": {
   "WTI": 77.08,
-  "Brent": 84.09
+  "Brent": 82.35
  },
  "seen": [
-  "600cc2cb65fbf120",
-  "insidethenewlawdesignedtounlockamericasenergypotential",
   "f1324aef99da13e9",
   "usnavalblockadeagainstirancouldtriggerescalationastehranruns",
   "15791ee205a752ad",
@@ -603,7 +601,9 @@
   "2ff0f99021920d83",
   "ibex35opensat19000pointsawaitingcpiandcrudeoilrises",
   "5ad541b1502de269",
-  "brentcrudeoilpriceondec162026at500pmest"
+  "brentcrudeoilpriceondec162026at500pmest",
+  "80341240941ec146",
+  "chinascrudeoilstoragesurgedinnovemberbutmayeaserussell"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 39
  },
- "last_run": "2026-12-15T12:25:14.167264+02:00",
+ "last_run": "2026-12-15T12:30:24.359063+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
