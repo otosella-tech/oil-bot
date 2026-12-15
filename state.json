@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "7a13b7118227b606",
-  "willamericasnewpermittinglawactuallyloweryourpowerbill",
-  "bbfa63480ec09403",
-  "crudeoilcloseslowerasrigcounttrendsaboveaverage",
   "5919534b9d031142",
   "indiasgoodstradedeficitwidenstorecordonoilgoldimports",
   "a8ca04c15675afcf",
@@ -603,7 +599,11 @@
   "1d002cb51dc6bf7a",
   "oilpriceswillpeakin2027andthencrash",
   "167363aa106dd97c",
-  "whyahormuzshockcouldtriggerafutureglobaloilsupplyshortage"
+  "whyahormuzshockcouldtriggerafutureglobaloilsupplyshortage",
+  "b230fcc82ce965e1",
+  "oilpricesedgelowerasglobalsupplysurplusconcernsoutweighsaudi",
+  "2605f8d63f6df486",
+  "currentpriceofoilasofdecember152026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-15T15:05:15.693063+02:00",
+ "last_run": "2026-12-15T15:10:18.826644+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1124,6 +1124,10 @@
   {
    "d": "2026-12-15",
    "t": "Sinopec Completes Underwater Pipeline Pull-In for Uganda’s Tilenga Oil Project - Pipeline Technology Journal"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow.com"
   }
  ]
 }
