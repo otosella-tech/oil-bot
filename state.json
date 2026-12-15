@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "8b7a520791336fdd",
-  "2026theyearthatrewardedoilandgasinterests",
-  "e7523af06d970f16",
-  "chinaandeuropeleadaglobalpushforelectrification",
   "66e97b0a836a78fd",
   "opecsaudiarabiamonthlycrudeoilproductiondowninnovember",
   "863a9cc666bd757e",
@@ -603,7 +599,11 @@
   "c5b4cb9f52426307",
   "beyonddirtyfuelsayearoffightingfossilfuelexpansionandholding",
   "d8f3f90133fc267d",
-  "analystsseeuscrudeoilstockpilesextendingbuild"
+  "analystsseeuscrudeoilstockpilesextendingbuild",
+  "bb2aac8db4a4f3aa",
+  "opiniontheremedytovenezuelasemptyoilfortune",
+  "e41e997fe9c10c5d",
+  "saudicrudeoilproductiondropsinnovemberopecreportsays"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T20:30:26.086644+02:00",
+ "last_run": "2026-12-15T20:35:24.779722+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1180,6 +1180,10 @@
   {
    "d": "2026-12-15",
    "t": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Saudi crude oil production drops in November, OPEC report says - Investing.com"
   }
  ]
 }
