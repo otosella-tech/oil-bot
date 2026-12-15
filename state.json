@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "a355d665b8582017",
-  "bpagrees36bndealtoexitnorthseaafter60years",
-  "7bfe75fd78dabd72",
-  "japancouldmorethandoublegulfoilstorageto52millionbarrels",
   "9c82ff6186a4bbea",
   "bpsellsukoilandgasfieldstosericaforupto36billion",
   "0733479fc883f19d",
@@ -603,7 +599,11 @@
   "59bc62af4e76f4f0",
   "sugarpricesclosehigherdespitetheplungeincrudeoilprices",
   "6eed079fbf6ae7b3",
-  "brentandwtiretreatas2027oilsurplusforecastslimitimpactofsaud"
+  "brentandwtiretreatas2027oilsurplusforecastslimitimpactofsaud",
+  "176081119bf16f53",
+  "articletrumpseeksoilrefiningdealwithchinaatg20",
+  "d550e46cb5ac17e6",
+  "the12hoursofterroraboardatankerattackedtwicebyiran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-15T13:35:15.069615+02:00",
+ "last_run": "2026-12-15T13:45:24.638440+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1112,6 +1112,10 @@
   {
    "d": "2026-12-15",
    "t": "Brent and WTI Retreat as 2027 Oil Surplus Forecasts Limit Impact of Saudi Output Cuts - Yahoo Finance UK"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ"
   }
  ]
 }
