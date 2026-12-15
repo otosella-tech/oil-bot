@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "ba5ef1670dcedfba",
-  "visualizedtotalreturnsofwtivsbrentsince2020",
   "f901aea9b0b12eec",
   "trumpsaysheisworkingonoildealwithchina",
   "c8d4b9ba5e8e679c",
@@ -603,7 +601,9 @@
   "06c6810749819de2",
   "oilslidesasglutfearseclipsetankerattacks",
   "16e06756b7c7208b",
-  "crudepricesmovehigherassaudioilproductiondeclines"
+  "crudepricesmovehigherassaudioilproductiondeclines",
+  "418eaca105c5dcff",
+  "oilcostdeclinescausematerialspricestofallinnovemberengineeri"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T23:05:17.391616+02:00",
+ "last_run": "2026-12-15T23:10:19.526066+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
