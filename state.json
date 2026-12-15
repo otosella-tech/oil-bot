@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "64689a724c80921d",
-  "oecdoilstockskeepdrainingasusemergencyreservefalls",
   "da12b49d848ed8c7",
   "3fundswithoilandgasexposureassaudiattackreportsliftcrude",
   "2d3a6ba5f7e77a00",
@@ -603,7 +601,9 @@
   "ccacfa12f751235a",
   "saudiarabiacutsoilproductionsharplyinnovember",
   "14a313a34f6790b0",
-  "crudeoilslumpsasexcessinventoryconcernsovershadowsupplydisru"
+  "crudeoilslumpsasexcessinventoryconcernsovershadowsupplydisru",
+  "98314c19ea0787ee",
+  "insidesaudiarabiasplantomakethestraitofhormuzobsolete"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T22:00:31.715642+02:00",
+ "last_run": "2026-12-15T22:05:18.797514+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1192,6 +1192,10 @@
   {
    "d": "2026-12-15",
    "t": "Saudi Arabia cuts oil production sharply in November - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete"
   }
  ]
 }
