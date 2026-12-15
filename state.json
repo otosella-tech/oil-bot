@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "f3d09be338b09cca",
-  "iraqtoremaininopecwhileseekinghigherquotaoilprice",
   "3607417e532c92d9",
   "gulfoilexportsstallasiranexpandstankerstrikerange",
   "a355d665b8582017",
@@ -603,7 +601,9 @@
   "48fcd00cb0a34ba4",
   "iraqvowstostayinopecasitpushesforhigheroilproduction",
   "af13596d7c6ecac0",
-  "deepoildrillingisshalescriticalpushtodefendusenergydominance"
+  "deepoildrillingisshalescriticalpushtodefendusenergydominance",
+  "59bc62af4e76f4f0",
+  "sugarpricesclosehigherdespitetheplungeincrudeoilprices"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 47
  },
- "last_run": "2026-12-15T13:10:17.839403+02:00",
+ "last_run": "2026-12-15T13:15:18.665720+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
