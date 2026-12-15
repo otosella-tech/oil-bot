@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "b77930457e69689d",
-  "brentcrudeoilpricehasformedararepatternpointingtoacrashto23i",
   "55ec25f7cf7e83ef",
   "globaloilpricesstabilizeafterplungeasoverproductionfearsover",
   "214fc4ebf60aa5cc",
@@ -603,7 +601,9 @@
   "24a4a33dd7631538",
   "chinasnovemberrefinerythroughputfalls31ascrudeimportsliftimp",
   "7710cf3acce933e7",
-  "opecmaintainsforecastforglobaloildemandgrowthin2027unchanged"
+  "opecmaintainsforecastforglobaloildemandgrowthin2027unchanged",
+  "fbc0b281250a2ecb",
+  "saudioiloutputfell12innovemberthekingdomsaysmarketsupplyrose"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 26
  },
- "last_run": "2026-12-15T08:50:26.059052+02:00",
+ "last_run": "2026-12-15T08:55:21.193717+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
