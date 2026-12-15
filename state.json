@@ -4,16 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "473caf2449b08c77",
-  "crudeoilreboundsaftertrumpchallengesdeescalationhopesandcons",
-  "4b040612fc0ad44c",
-  "oilfuturescrudeofflowsasmideasttensionscontinue",
-  "191c26256ee71fa1",
-  "crudeoilreboundsassaudisupplyrisksoffsethopesofwestasiadeesc",
-  "a77eabf908993b98",
-  "bpagrees36billiondealtoendmorethan60yearsofnorthseaproductio",
-  "b022bc73a21c911f",
-  "crudeoilpricesriseonhormuzminerisk14dec2026",
   "af68516fd49f93b8",
   "exxonmobileyes45billionexpansioninbidtobecomeagloballnggiant",
   "75d676449567bfd8",
@@ -603,7 +593,17 @@
   "bbfa63480ec09403",
   "crudeoilcloseslowerasrigcounttrendsaboveaverage",
   "dbfa0d1bfd2b7f02",
-  "trumpsoilforfuelsswapwithchinawouldbeawinwinanalystssay"
+  "trumpsoilforfuelsswapwithchinawouldbeawinwinanalystssay",
+  "53aa978fe9a08232",
+  "russiabanslpgexportsasfuelcrisisdeepens",
+  "c413d3037a96852e",
+  "howlongittakescrudeoiltogetfromnorthdakotatothegulf",
+  "e6971ba1a468a6d5",
+  "currentpriceofoilasofdecember102026",
+  "525e87237a922983",
+  "energyministrylegalizes45000informaloilwellstoboostdomesticc",
+  "d588a2259f15f91d",
+  "forecastupdateforcrudeoil15122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-15T15:25:14.215025+02:00",
+ "last_run": "2026-12-15T15:30:33.636657+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1128,6 +1128,10 @@
   {
    "d": "2026-12-15",
    "t": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow.com"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Russia Bans LPG Exports as Fuel Crisis Deepens"
   }
  ]
 }
