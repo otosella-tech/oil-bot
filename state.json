@@ -4,12 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "5bb3337abd8d41b7",
-  "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90",
-  "d0933534f8bce4b2",
-  "crudeoil",
-  "8b583a3aaf319f15",
-  "decliningriskpremiumhitsoil",
   "5b9a7e51d1fe2653",
   "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "9b1af86db2a00b14",
@@ -603,7 +597,13 @@
   "c3d599f07cb04e72",
   "brentholdsatus8478ondec14on2027surplusoutlook",
   "96e725174978eea5",
-  "hundredsofoilcoveredbirdswashupalongcaliforniascoastline"
+  "hundredsofoilcoveredbirdswashupalongcaliforniascoastline",
+  "2f49ecf0ad02df9d",
+  "oilslipsonsurplusconcernsevenassaudiarabiacutsoutput",
+  "d3b97b9d06988f14",
+  "kenyastartspumpingcrudeoilafternear15yearwait",
+  "83f1c689e91b88c9",
+  "oilpricesriseasmiddleeastsupplyconcernsoffsetdemandfears"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 3
+  "count": 5
  },
- "last_run": "2026-12-15T03:40:17.304416+02:00",
+ "last_run": "2026-12-15T03:45:18.951057+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1036,6 +1036,10 @@
   {
    "d": "2026-12-14",
    "t": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output - Reuters"
   }
  ]
 }
