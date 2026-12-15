@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "75d676449567bfd8",
-  "oklahomareportingprojectlocatesoilandgaswellsatriskofpolluti",
-  "ada2d46ba01ed383",
-  "theharsheconomicsbehindvenezuelasoilcomeback",
   "a6a9c922385787b1",
   "chinacompletesconstructionofanunderwaterpipelinetofacilitate",
   "3f91c52f264b90ff",
@@ -603,7 +599,11 @@
   "d588a2259f15f91d",
   "forecastupdateforcrudeoil15122026",
   "473caf2449b08c77",
-  "crudeoilreboundsaftertrumpchallengesdeescalationhopesandcons"
+  "crudeoilreboundsaftertrumpchallengesdeescalationhopesandcons",
+  "3606be336136c4fb",
+  "wholesalepricesfallinnovemberduetocheaperoilbutinflationisnt",
+  "49cf45c670866732",
+  "ukrainestrikesoilfacilityinrussiastambovoblastothermilitaryt"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 59
+  "count": 60
  },
- "last_run": "2026-12-15T15:45:18.766054+02:00",
+ "last_run": "2026-12-15T15:50:21.535945+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1132,6 +1132,10 @@
   {
    "d": "2026-12-15",
    "t": "Russia Bans LPG Exports as Fuel Crisis Deepens"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says - The Kyiv Independent"
   }
  ]
 }
