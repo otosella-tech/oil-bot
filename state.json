@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "847ed5bbd48f3172",
-  "venezuelaoilproductionhitsamultiyearhighrodrguezsays",
   "c895be479a9b2952",
   "venezuelaoiloutputhits7yearhighafteruscapturesmaduro",
   "4fa1f1882fd81f11",
@@ -603,7 +601,9 @@
   "2fa7b9104f048977",
   "gallerytankerargomerchantgroundsandspillsoiloffnantucketin19",
   "015b614dadbedad4",
-  "canadasimperialoilforecastshigher2027outputdespiteweakercrud"
+  "canadasimperialoilforecastshigher2027outputdespiteweakercrud",
+  "5f2af1d55b826b8f",
+  "potentialgasdataerrorcouldmakeusnaturalgasmarketlooktighter"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-16T00:55:15.598419+02:00",
+ "last_run": "2026-12-16T01:00:30.909280+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
