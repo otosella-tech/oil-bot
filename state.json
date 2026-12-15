@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "a0d0b20273010c3f",
-  "treasuriesriseasgainsfadeforusstocksandoilprices",
   "29285c2d56705476",
   "trumpsaysusisintalkstoshipoiltochinaforrefining",
   "18d089bb94a71e46",
@@ -603,7 +601,9 @@
   "81c7870df6111e39",
   "uscrudeoilinventoriesdropdespiteexpectedbuild",
   "88453ac946e0c3a6",
-  "boereportdailywrapstudyexamineseconomicbenefitsofdoublingcan"
+  "boereportdailywrapstudyexamineseconomicbenefitsofdoublingcan",
+  "293f63403d32e9ea",
+  "canadasimperialoilforecastshighercrudeproductionin2027"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-16T00:00:28.923266+02:00",
+ "last_run": "2026-12-16T00:05:16.589082+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
