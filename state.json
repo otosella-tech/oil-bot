@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "b45151477fb253bd",
-  "chinaispastpeakoildemandtoprefinersinopecsays",
   "814cd4fe8664b849",
   "naturalgasandoilforecasthouthistrikesliftwticanitclear7957",
   "395aa4926acdc891",
@@ -603,7 +601,9 @@
   "436c5dc8809f4cba",
   "thecommoditiesfeedoilandcopperslidewhilealuminiumsqueezepers",
   "25cdfcb817dfc537",
-  "opinionwhyfuelcostssomuchmorethancrudeoilheadlinessuggest"
+  "opinionwhyfuelcostssomuchmorethancrudeoilheadlinessuggest",
+  "ffcd0c0700256799",
+  "chinascoaloutputhitssix"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 29
+  "count": 31
  },
- "last_run": "2026-12-15T10:28:52.704907+02:00",
+ "last_run": "2026-12-15T10:30:27.175210+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1068,6 +1068,10 @@
   {
    "d": "2026-12-15",
    "t": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock? - The Guardian"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "China’s Coal Output Hits Six-Month High as Winter Demand Surges"
   }
  ]
 }
