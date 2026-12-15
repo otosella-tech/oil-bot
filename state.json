@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "15669c775ab0ce87",
-  "currentpriceofoilasofnovember252026",
-  "32a9ca0524f887fb",
-  "uscrudeoilinventoriesdipasproductinventoriesincrease",
   "55b84390af5cdaa0",
   "wticrudeoilfaces80retestraisesshortrisk",
   "49d628dd53dc161a",
@@ -603,7 +599,11 @@
   "9f22677d26617658",
   "oilpricesfalltofourmonthlowasdemandworriesoutweighthreats",
   "75170182c3230a64",
-  "dronehitstankerneariraqsbasraoilportofficialssay"
+  "dronehitstankerneariraqsbasraoilportofficialssay",
+  "73fb720a9f12db40",
+  "usgasolinepricesfalltolowestsinceearlymarchascrudeoilslides2",
+  "5baa95959ae34df9",
+  "gcmsshowshowpressureshapesoilfromoilshale"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T19:35:14.592059+02:00",
+ "last_run": "2026-12-15T19:40:19.405458+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
