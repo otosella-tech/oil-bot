@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "c21b929112d6c852",
-  "oilpricerollbackeffectivetuesdaydecember152026oilcompanieswi",
   "86b670e70dc58425",
   "goldmansaysoilwontrunoutoftankers2028couldbringtoomany",
   "dcde14aa0d47e49e",
@@ -603,7 +601,9 @@
   "d806e56676a7efa4",
   "wtiholdssteadyabove7650asoilsurplusforecastsandmiddleeastten",
   "047ea4c312ac0be2",
-  "indiasrushtoavertedibleoilshortageleavesshipsstranded"
+  "indiasrushtoavertedibleoilshortageleavesshipsstranded",
+  "0f1fe0d5e5413fa0",
+  "crudereboundsascontinuedattacksrenewsupplyconcerns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 24
  },
- "last_run": "2026-12-15T08:05:19.004404+02:00",
+ "last_run": "2026-12-15T08:10:19.345286+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
