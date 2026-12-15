@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "b8159768c699664b",
-  "aicrudeoildebtandwareightrisksfortheglobaleconomyin2027",
   "d87a73c5f95c6ea7",
   "brentcrudeoilpriceondec152026at500pmestcommoditiesprediction",
   "50be82e8a138d8b7",
@@ -603,7 +601,9 @@
   "08929118d8018a4f",
   "chinabuildsoilstocksagainasrefiningratesslide",
   "f9dc4a8c9e7e5d11",
-  "ispent30yearsintheoilbusinesstexasshouldsuspendthegastax"
+  "ispent30yearsintheoilbusinesstexasshouldsuspendthegastax",
+  "859591f3a6e45573",
+  "sinopeccompletesunderwaterpipelinepullinforugandastilengaoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 53
+  "count": 55
  },
- "last_run": "2026-12-15T14:50:23.612428+02:00",
+ "last_run": "2026-12-15T14:55:14.652925+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1120,6 +1120,10 @@
   {
    "d": "2026-12-15",
    "t": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Sinopec Completes Underwater Pipeline Pull-In for Uganda’s Tilenga Oil Project - Pipeline Technology Journal"
   }
  ]
 }
