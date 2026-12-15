@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "3607417e532c92d9",
-  "gulfoilexportsstallasiranexpandstankerstrikerange",
   "a355d665b8582017",
   "bpagrees36bndealtoexitnorthseaafter60years",
   "7bfe75fd78dabd72",
@@ -603,7 +601,9 @@
   "af13596d7c6ecac0",
   "deepoildrillingisshalescriticalpushtodefendusenergydominance",
   "59bc62af4e76f4f0",
-  "sugarpricesclosehigherdespitetheplungeincrudeoilprices"
+  "sugarpricesclosehigherdespitetheplungeincrudeoilprices",
+  "6eed079fbf6ae7b3",
+  "brentandwtiretreatas2027oilsurplusforecastslimitimpactofsaud"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 47
+  "count": 49
  },
- "last_run": "2026-12-15T13:15:18.665720+02:00",
+ "last_run": "2026-12-15T13:20:17.925766+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1108,6 +1108,10 @@
   {
    "d": "2026-12-15",
    "t": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Brent and WTI Retreat as 2027 Oil Surplus Forecasts Limit Impact of Saudi Output Cuts - Yahoo Finance UK"
   }
  ]
 }
