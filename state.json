@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "7bece7a9a1961258",
-  "usoildrillinginchesupjustaspricescrash",
   "29bdce36145e1d3c",
   "oilescalationrisksremainunderpricedrabobank",
   "fc1520c4755d167b",
@@ -603,7 +601,9 @@
   "ddbe0d5b1ab89fcb",
   "hormuzcrisishowchinaweatheredthebiggestoildisruptioninhistor",
   "f497a451b31ef22c",
-  "oilsteadynear4monthlowsonforecastsofoilsurpluseuronextmarket"
+  "oilsteadynear4monthlowsonforecastsofoilsurpluseuronextmarket",
+  "f78e6321f0558646",
+  "usdcadholdsnear21monthhighsdespiteoilbounce"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 35
  },
- "last_run": "2026-12-15T11:20:19.547746+02:00",
+ "last_run": "2026-12-15T11:25:14.350508+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
