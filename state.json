@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "18bc9cb43e1529e3",
-  "iraqvowstostayinopecasitpushesforhigheroilproduction",
   "59bc62af4e76f4f0",
   "sugarpricesclosehigherdespitetheplungeincrudeoilprices",
   "46c89a66f7829a6c",
@@ -603,7 +601,9 @@
   "9fe70cd23439548d",
   "goldreboundsasloweroilpriceseaseinflationconcernswhilestrong",
   "5e44e33c25b10b9a",
-  "canyouguesshowoilgoldandthedollarmovedin2026"
+  "canyouguesshowoilgoldandthedollarmovedin2026",
+  "c50a5a8460b471bf",
+  "secondqatarilngtankerattackedinaweekasgulfshippingrisksmount"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 43
+  "count": 45
  },
- "last_run": "2026-12-15T12:55:21.956867+02:00",
+ "last_run": "2026-12-15T13:00:32.376731+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1100,6 +1100,10 @@
   {
    "d": "2026-12-15",
    "t": "Breakingviews - COMMENTARY: Oil prices will peak in 2027 – and then crash - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount"
   }
  ]
 }
