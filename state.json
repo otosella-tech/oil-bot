@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "e2f956f8a9cfd102",
-  "shellintalkstoexpandusrefiningcapacity",
   "ce8145bc0a965609",
   "nikkeijumps2ontankanandchipreboundasoilshrugsoffrivalhormuzm",
   "250c996adcf5cf24",
@@ -603,7 +601,9 @@
   "b65099585568b712",
   "importpricesfallsharplyinnovemberonloweroilprices",
   "ed67a79e230fde96",
-  "japanwantstoturnemptyoilstoragefacilitiesintoanenergyreserve"
+  "japanwantstoturnemptyoilstoragefacilitiesintoanenergyreserve",
+  "07253107c82ad23f",
+  "oilnearsa4monthlowdespitenewattacksontankersinthestraitofhor"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 5
+  "count": 6
  },
- "last_run": "2026-12-15T05:00:30.831135+02:00",
+ "last_run": "2026-12-15T05:05:14.614625+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
