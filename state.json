@@ -4,12 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "aaeaebd69d1a607f",
-  "opeccuts2026oildemandgrowthforecastasproductionrises",
-  "955331d966f3c6a5",
-  "russiancrudeoiloutputresumeddeclineinnovemberopecsays",
-  "966bf66dbc37a79a",
-  "crudeoils87seasonalbuypatternwhatsbehinditsremarkableconsist",
   "5b306a717f984a03",
   "soilandrootendophyticbacteriaapplicationinoilpalmseedlingimp",
   "6f87ea6b76320997",
@@ -603,7 +597,13 @@
   "2368b8b7fcbeb460",
   "oilfallsfurtherasglobalsurplusprospectsoutweighhormuzrisks",
   "020aa5141f9cf4ab",
-  "ericadownsandmichalmeidanonwhychinaisntthenewopec"
+  "ericadownsandmichalmeidanonwhychinaisntthenewopec",
+  "138929b9dfbcc41c",
+  "ukhitsrussiawithnewsanctionsoverenergycyberattack",
+  "1abb48ebee53894c",
+  "gaspricesfalltothelowestsinceearlymarchbutarestubbornlyhighf",
+  "a061307efb40dc65",
+  "crudepricespressuredasoilflowsstillleavingthemiddleeast"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T18:55:14.803180+02:00",
+ "last_run": "2026-12-15T19:00:31.858098+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1164,6 +1164,10 @@
   {
    "d": "2026-12-15",
    "t": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "UK Hits Russia With New Sanctions Over Energy Cyberattack"
   }
  ]
 }
