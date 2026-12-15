@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "5725d8352642c54a",
-  "saudistellopecthatcrudeproductionretreated12lastmonth",
-  "19a27dfa8b7dad5e",
-  "globaloilsurplustonarrowby34in2027ieareportshows",
   "57e93da9806a1a23",
   "howcheapercrudeoilliftedtsxaconthesptsxcompositefallingfuelc",
   "aaeaebd69d1a607f",
@@ -603,7 +599,11 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "1c89fca91d7ba734",
-  "currentpriceofoilasofdecember142026"
+  "currentpriceofoilasofdecember142026",
+  "67b119c1b285838e",
+  "oilfuturesbackintheredonoversupplyconcerns",
+  "2368b8b7fcbeb460",
+  "oilfallsfurtherasglobalsurplusprospectsoutweighhormuzrisks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T18:40:19.019325+02:00",
+ "last_run": "2026-12-15T18:45:17.769077+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-15",
    "t": "Saudi Arabia says OPEC+ quotas on hold until export threats ease - Al-Monitor"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ"
   }
  ]
 }
