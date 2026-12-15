@@ -4,12 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "b7b3563c2d522492",
-  "centcomsaysnovesselsstruckseamineswhilepassinginternationall",
-  "a502279d55260623",
-  "indiansharessetforpositivestartfocusoncrudeoilpricesinflatio",
-  "64d8fe3322277ef1",
-  "oiltosupportrupeesunderlyingtrenddollarstrengthaheadwind",
   "dda1c9a7f1a58985",
   "indiansharesseenhigherasoilpricesslumponeasinggeopoliticalte",
   "436444e51d669d89",
@@ -603,7 +597,13 @@
   "320213eb165b5aed",
   "commentarychinascrudeoilstoragesurgedinnovemberbutmayease",
   "57c286e7289a0844",
-  "crudeoilpricetodaybrentedgeslowerdespiteopecshigherdemandout"
+  "crudeoilpricetodaybrentedgeslowerdespiteopecshigherdemandout",
+  "23a01507a99fcd1c",
+  "iraqsdeepoildiscountscreateonceinagenerationtrade",
+  "46dc31f0e94633b9",
+  "oilpricesup141226",
+  "0b2bd2bfa6215b9d",
+  "trumphopestosendusoiltochinaforrefinementunitedstatesbrentoi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 11
+  "count": 13
  },
- "last_run": "2026-12-15T06:55:14.308293+02:00",
+ "last_run": "2026-12-15T07:00:47.355142+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1048,6 +1048,10 @@
   {
    "d": "2026-12-15",
    "t": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg"
   }
  ]
 }
