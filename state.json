@@ -4,12 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "5b306a717f984a03",
-  "soilandrootendophyticbacteriaapplicationinoilpalmseedlingimp",
-  "6f87ea6b76320997",
-  "volkswagenloses12",
-  "f3fb7f23fd688cff",
-  "saudiarabiascrudeoutputdrops12amidiraniantankerattacks",
   "ee3a124d928058c2",
   "cantherussiaukrainewarendin2027watchoilat101notthetalks",
   "f1bfd7f3bf14b4be",
@@ -603,7 +597,13 @@
   "1abb48ebee53894c",
   "gaspricesfalltothelowestsinceearlymarchbutarestubbornlyhighf",
   "a061307efb40dc65",
-  "crudepricespressuredasoilflowsstillleavingthemiddleeast"
+  "crudepricespressuredasoilflowsstillleavingthemiddleeast",
+  "966bf66dbc37a79a",
+  "crudeoils87seasonalbuypatternwhatsbehinditsremarkableconsist",
+  "266aa8e16c0995d6",
+  "russiancrudeoiloutputresumeddeclineinnovemberopecsays",
+  "919acbb5d6c0c3c7",
+  "eveningupdateforcrudeoil15122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T19:00:31.858098+02:00",
+ "last_run": "2026-12-15T19:05:14.918354+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1168,6 +1168,10 @@
   {
    "d": "2026-12-15",
    "t": "UK Hits Russia With New Sanctions Over Energy Cyberattack"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Russian Crude Oil Output Resumed Decline in November, OPEC Says - Bloomberg.com"
   }
  ]
 }
