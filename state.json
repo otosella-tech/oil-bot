@@ -4,16 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "ea52827ffcf6cf89",
-  "crudeoilpricestodaybrentrises08to855",
-  "20bed6dc24499eb3",
-  "iraqstaysinopecandseekshigheroutputdespitetheregionalwarener",
-  "62863d26a05285c3",
-  "oilpricesreboundafterreportsofhouthiattacksonsaudiarabia",
-  "6e456198b707a379",
-  "oilgainsoniranwarworriesandshortcoveringaheadofthanksgivingh",
-  "12207bef373e8231",
-  "pipelinepoliticscanadasoilandtrumpstradewarftfilm",
   "81cb35bf9c482a63",
   "crudeoilpricesfallafterushousevoteseekingtocurbtheconflictwi",
   "de1d436845a96ac2",
@@ -603,7 +593,17 @@
   "d0933534f8bce4b2",
   "crudeoil",
   "ce9808d2f7d4c001",
-  "iransauthoritiesdefiantasuseyessqueezedchineseoilexports"
+  "iransauthoritiesdefiantasuseyessqueezedchineseoilexports",
+  "c9895efe06590b2d",
+  "currentpriceofoilasofdecember112026",
+  "96a92dcb5f9cea5a",
+  "todayscookingoilcouldbecometomorrowssoap",
+  "764d0eb76ddf3b63",
+  "crudeoilpricesfallglobally15dec2026",
+  "3857d67db976df8f",
+  "uscrudeoilstockpilesextendbuildtofourweeks",
+  "e09c323afc9c6a40",
+  "crudeoilsettlesloweronsupplyview"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 28
  },
- "last_run": "2026-12-15T10:00:29.742081+02:00",
+ "last_run": "2026-12-15T10:05:14.922908+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
