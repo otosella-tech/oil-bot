@@ -4,10 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "96bd7ff0e0fef06d",
-  "monopolyroundupthecollapseofnetanyahuandthegopbroughtdownoil",
-  "b6e26714963d827a",
-  "oiltickshigherafterhitting4mthlowsasoversupplyconcernsdomina",
   "8cbedf6da04f50b7",
   "bpsellsuknorthseabusinesstosericaforupto36billionendingasixd",
   "f7e025babc949c65",
@@ -603,7 +599,11 @@
   "073442ec80818a7a",
   "currentpriceofoilasofdec12026",
   "68ed09f0b363bf71",
-  "oilfallsdespitesaudioutputcutsamidglobalsurplusconcerns"
+  "oilfallsdespitesaudioutputcutsamidglobalsurplusconcerns",
+  "e849d89af935f4f1",
+  "oiltradesnearaugustlowasglutconcernsoutweighhormuz",
+  "c829762529745f2e",
+  "roichinascrudeoilstoragesurgedinnovemberbutmayeaserussell"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-15T06:45:18.340971+02:00",
+ "last_run": "2026-12-15T06:50:25.166991+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1040,6 +1040,10 @@
   {
    "d": "2026-12-15",
    "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg"
   }
  ]
 }
