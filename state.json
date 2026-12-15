@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "90b7de2ac6647f13",
-  "indiansharesopenhigherasinvestorsassesscrudeoilpricesawaitin",
   "c21b929112d6c852",
   "oilpricerollbackeffectivetuesdaydecember152026oilcompanieswi",
   "86b670e70dc58425",
@@ -603,7 +601,9 @@
   "271b5a48afc05761",
   "oilpricesslideastradersbetonasupplyglutdespitemiddleeastatta",
   "d806e56676a7efa4",
-  "wtiholdssteadyabove7650asoilsurplusforecastsandmiddleeastten"
+  "wtiholdssteadyabove7650asoilsurplusforecastsandmiddleeastten",
+  "047ea4c312ac0be2",
+  "indiasrushtoavertedibleoilshortageleavesshipsstranded"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 24
  },
- "last_run": "2026-12-15T08:00:36.575192+02:00",
+ "last_run": "2026-12-15T08:05:19.004404+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
