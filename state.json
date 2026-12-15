@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "529b3f74513994d1",
-  "thedifferencebetweenthepaperpriceofbrentcrudeandwhatrefiners",
   "56f761ac37252fa6",
   "giftniftyasianmarketsandcrudeoilinfocustoday",
   "90b7de2ac6647f13",
@@ -603,7 +601,9 @@
   "9b7759fdf6b5ad58",
   "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
   "55e9efbef7afc49f",
-  "trumpseeksdealtosenduscrudeoiltochinaforrefining"
+  "trumpseeksdealtosenduscrudeoiltochinaforrefining",
+  "271b5a48afc05761",
+  "oilpricesslideastradersbetonasupplyglutdespitemiddleeastatta"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-15T07:40:18.615346+02:00",
+ "last_run": "2026-12-15T07:45:19.117182+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1056,6 +1056,10 @@
   {
    "d": "2026-12-15",
    "t": "Iran crude output as reported by OPEC (November update) (Report) - IranOilGas"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks"
   }
  ]
 }
