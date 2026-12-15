@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "beb4d1c9cdc9ebcb",
-  "bpinvestorssetoutwishlistsbeforeoilmajorsstrategyday",
   "600cc2cb65fbf120",
   "insidethenewlawdesignedtounlockamericasenergypotential",
   "f1324aef99da13e9",
@@ -603,7 +601,9 @@
   "14430a28a274c311",
   "goldreboundsasyieldsfallacrossthecurve",
   "2ff0f99021920d83",
-  "ibex35opensat19000pointsawaitingcpiandcrudeoilrises"
+  "ibex35opensat19000pointsawaitingcpiandcrudeoilrises",
+  "5ad541b1502de269",
+  "brentcrudeoilpriceondec162026at500pmest"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 39
  },
- "last_run": "2026-12-15T12:10:18.631872+02:00",
+ "last_run": "2026-12-15T12:15:20.564807+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
