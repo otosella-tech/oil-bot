@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "3e354d17d7f23523",
-  "oilcollapsesairlinessoarualandchipsbouncebackavgobutwallstre",
   "64689a724c80921d",
   "oecdoilstockskeepdrainingasusemergencyreservefalls",
   "da12b49d848ed8c7",
@@ -603,7 +601,9 @@
   "73424bdb174ee8a4",
   "neuqunopensbiddingfor10vacamuertadrygasblocks",
   "ccacfa12f751235a",
-  "saudiarabiacutsoilproductionsharplyinnovember"
+  "saudiarabiacutsoilproductionsharplyinnovember",
+  "14a313a34f6790b0",
+  "crudeoilslumpsasexcessinventoryconcernsovershadowsupplydisru"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T21:45:22.557390+02:00",
+ "last_run": "2026-12-15T21:50:19.421744+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
