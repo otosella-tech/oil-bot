@@ -4,12 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "a3cab0b2bc647514",
-  "oilpricesreboundfromfourmonthlowsonfearofmorehouthiattack",
-  "7a5038a33dbf874b",
-  "brentcrudeoilrisesafterreachingourpricetargetanalysis1412202",
-  "712af2e2204db755",
-  "currentpriceofoilasofdecember72026",
   "2de69777630910b4",
   "update9oilfallsonushousevotetocurbiranwarnetanyahudeparture",
   "7fc2687db71121f8",
@@ -603,7 +597,13 @@
   "91c0ee4aa2aea817",
   "goldholdsdroponbuoyantdollarandbetsformoreratehikes",
   "b91880754fdf5058",
-  "opeckeeps2027oildemandgrowthforecaststeady"
+  "opeckeeps2027oildemandgrowthforecaststeady",
+  "0fd2ea0f5848d427",
+  "qatarenergysignalslngsupplyrecoveryin2027",
+  "2ed04f2f80486fca",
+  "embargobyphilipdelvesbroughtonwhatcanwelearnfromthe70soilsho",
+  "e58b2e613c4c94fc",
+  "brentcrudeoilpricehasformedararepatternpointingtoacrashto23i"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 26
+  "count": 28
  },
- "last_run": "2026-12-15T09:25:15.056004+02:00",
+ "last_run": "2026-12-15T09:30:23.847333+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1064,6 +1064,10 @@
   {
    "d": "2026-12-15",
    "t": "China's November refinery throughput falls 3.1% as crude imports lift implied stockbuild - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock? - The Guardian"
   }
  ]
 }
