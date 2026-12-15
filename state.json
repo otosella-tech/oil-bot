@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "b7fc4c4a99f0e232",
-  "sunfloweroilpricesedgelowerglobally14dec2026",
   "b45151477fb253bd",
   "chinaispastpeakoildemandtoprefinersinopecsays",
   "814cd4fe8664b849",
@@ -603,7 +601,9 @@
   "052e2cee86e051e2",
   "chinascrudeoilstoragesurgedinnovemberbutmayease",
   "436c5dc8809f4cba",
-  "thecommoditiesfeedoilandcopperslidewhilealuminiumsqueezepers"
+  "thecommoditiesfeedoilandcopperslidewhilealuminiumsqueezepers",
+  "25cdfcb817dfc537",
+  "opinionwhyfuelcostssomuchmorethancrudeoilheadlinessuggest"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 29
  },
- "last_run": "2026-12-15T10:20:26.807896+02:00",
+ "last_run": "2026-12-15T10:25:14.851618+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
