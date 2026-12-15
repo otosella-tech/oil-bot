@@ -4,8 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "84f07fdc82081c5d",
-  "whattheoilfieldtaughtmethatyalecouldnt",
   "c809186f3e8edbf3",
   "overview",
   "ebee094ddef0f7ec",
@@ -603,7 +601,9 @@
   "1db9db306088c4c8",
   "oilholdsnear4mthlowsassupplyglutfearsoutweighmiddleeastrisks",
   "b16097bb4f5e425b",
-  "tankersheadbacktooiltransferhubsnearhormuzdespiterisks"
+  "tankersheadbacktooiltransferhubsnearhormuzdespiterisks",
+  "4919de2acbe2d0ec",
+  "irancrudeoutputasreportedbyopecnovemberupdatereport"
  ],
  "releases_done": {},
  "last_digest": "2026-12-14",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 14
+  "count": 16
  },
- "last_run": "2026-12-15T07:15:26.635030+02:00",
+ "last_run": "2026-12-15T07:20:18.029907+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1052,6 +1052,10 @@
   {
    "d": "2026-12-15",
    "t": "Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Iran crude output as reported by OPEC (November update) (Report) - IranOilGas"
   }
  ]
 }
