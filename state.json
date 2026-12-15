@@ -4,12 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "cd9c526bf1e81172",
-  "usextendsserbiasnisoperatinglicenceownershiptalksdeadline",
-  "0395f88079331259",
-  "rapeseedpricesfallineurope14dec2026eur0535kgfob",
-  "6da5a584ebee9b18",
-  "sunflowerpricesmixedinblackseaandsafex14dec2026eur0391kgfob",
   "0ac066a77cff47e3",
   "thisisbpschancetosetthetoneforbigoil",
   "fd8283ac21f92d6d",
@@ -603,7 +597,13 @@
   "b4a7baf710b52b4f",
   "wtioilremainsstallednear7700withoversupplyconcernsholdingral",
   "1d420bc448e6a0d6",
-  "palmoilpricesriseinmalaysia15dec2026highstocks"
+  "palmoilpricesriseinmalaysia15dec2026highstocks",
+  "ebdeeb2743012dd8",
+  "oiltankersreturntohormuztransferhubsdespitemountingrisks",
+  "6c709b1429122213",
+  "oilpriceshovernearfourmonthlowsonsurplusconcerns",
+  "d4295a4bb3e140e1",
+  "commentarygulfoilexportsstallasiranexpandstankerstrikerange"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 35
+  "count": 37
  },
- "last_run": "2026-12-15T11:40:18.146253+02:00",
+ "last_run": "2026-12-15T11:45:18.682529+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1080,6 +1080,14 @@
   {
    "d": "2026-12-15",
    "t": "Oil Slips as Global Surplus Prospects Outweigh Hormuz Risks - WSJ"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters"
   }
  ]
 }
