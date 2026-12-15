@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "513229f8d85d248d",
-  "energybriefsiranslatestattackeuropefacestoughgasdecision",
-  "72e9db92f9620e2c",
-  "crudeoilfutures",
   "555c38bb5351c804",
   "chineserefinersaysoildemandhaspeakedwhatitmeansforgulfothers",
   "377aece90661ee12",
@@ -603,7 +599,11 @@
   "595317dba0a64748",
   "oraclejumpsbutusstocksclosedownasenergysharesweigh",
   "14cf8e74488d58a3",
-  "qatarrestartsallundamagedlngproductionunitsassupplyrecoverya"
+  "qatarrestartsallundamagedlngproductionunitsassupplyrecoverya",
+  "68299edc65d8e207",
+  "oilmarketsfacefragilesurplusin2027amidpersistentgulfsupplyri",
+  "fb63f512cee5f99e",
+  "oilpricesfalltofourmonthlowasdemandworriesoutweighthreatseur"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T23:35:15.621239+02:00",
+ "last_run": "2026-12-15T23:40:17.660222+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
