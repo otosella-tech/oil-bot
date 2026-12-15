@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "2265cfa478dc11f3",
-  "currentpriceofoilasofdec142026",
   "c0616a7e9248a7ff",
   "oilpricesarenowinabearmarketdown25sinceoctober",
   "170b7ed05516ca6b",
@@ -603,7 +601,9 @@
   "9eb6d3bc8c1829c0",
   "crudeoilforecastwtithreatenstrendbreakamid2027surplusfearste",
   "32d59a6685a5c5c5",
-  "energyandtechdealsdriveeurasianinvestmentpushatmiamig20"
+  "energyandtechdealsdriveeurasianinvestmentpushatmiamig20",
+  "6278981891752f0b",
+  "opectodelayproductionquotasuntilexportdisruptionsease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T17:00:33.761789+02:00",
+ "last_run": "2026-12-15T17:05:24.186907+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1148,6 +1148,10 @@
   {
    "d": "2026-12-15",
    "t": "China’s Sinopec Says Global Oil Demand Could Peak by 2030"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "OPEC+ to Delay Production Quotas Until Export Disruptions Ease - Egypt Oil & Gas"
   }
  ]
 }
