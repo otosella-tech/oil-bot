@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "7357f3b4d1fe6c70",
-  "oilpricesreboundfromfourmonthlowsasrenewedmiddleeastattacksr",
   "beee2e5cec84876b",
   "ecopetrolpdvsatarget10venezuelanoilfieldsinmajorenergypush",
   "ea1d21556a2a537f",
@@ -603,7 +601,9 @@
   "e42181c21f09e306",
   "usatotakebiggersliceofcrudeoiloutputpiein2026",
   "e967856e1b84ad76",
-  "constructionmaterialspricesedgedowninnovemberamidfallingoilp"
+  "constructionmaterialspricesedgedowninnovemberamidfallingoilp",
+  "916a4b7eff01257b",
+  "saudiarabiasaysopecquotasonholduntilexportthreatseaseal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T17:40:19.098354+02:00",
+ "last_run": "2026-12-15T17:45:25.447190+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1156,6 +1156,10 @@
   {
    "d": "2026-12-15",
    "t": "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Saudi Arabia says OPEC+ quotas on hold until export threats ease - Al-Monitor"
   }
  ]
 }
