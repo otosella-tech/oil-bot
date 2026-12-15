@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "69ee859a60941ace",
-  "ukfuelretailersunderfireoverwartimepumpprices",
   "522d86f2c92c4c37",
   "saudioilproductionsharplydropsinnovemberashormuzattacksconti",
   "e6b1b0444cf7596f",
@@ -603,7 +601,9 @@
   "696f0fd41a26a537",
   "decliningoilcostscausematerialspricestofallinnovemberenginee",
   "6e0ce9f63be7dfde",
-  "bullishlistsphysicallybackedwticrudeoiltokenblsh"
+  "bullishlistsphysicallybackedwticrudeoiltokenblsh",
+  "aaaf83d0a54cbbb0",
+  "bullishlistsphysicallybackedwticrudeoiltoken"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T22:45:26.435300+02:00",
+ "last_run": "2026-12-15T22:50:17.998379+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
