@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "8b651baac6eea15f",
-  "iea2027globaloildemandtoremainbelow2025levels",
   "59a652484c880d02",
   "chartofthedayoilatitslowestlevelsinceaugustwhatsnext",
   "8da92cf1be54f5d4",
@@ -603,7 +601,9 @@
   "07b124d4c1daab03",
   "alaskacrudeoilproductionpoisedforlargestgainsindecadesnation",
   "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf"
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
+  "1909c4f8af7a93b3",
+  "chinassinopecsaysglobaloildemandcouldpeakby2030"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T16:25:15.686604+02:00",
+ "last_run": "2026-12-15T16:30:24.161720+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1144,6 +1144,10 @@
   {
    "d": "2026-12-15",
    "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "China’s Sinopec Says Global Oil Demand Could Peak by 2030"
   }
  ]
 }
