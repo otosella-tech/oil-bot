@@ -4,10 +4,6 @@
   "Brent": 84.09
  },
  "seen": [
-  "814cd4fe8664b849",
-  "naturalgasandoilforecasthouthistrikesliftwticanitclear7957",
-  "395aa4926acdc891",
-  "eveningwrapasx200dipsasfallingcrudeoilsinksenergystockstecha",
   "df08f3f7b5269dad",
   "gaspricesnearbottomdieselpriceshaveroomtodrop",
   "2515f3322c9556c3",
@@ -603,7 +599,11 @@
   "25cdfcb817dfc537",
   "opinionwhyfuelcostssomuchmorethancrudeoilheadlinessuggest",
   "ffcd0c0700256799",
-  "chinascoaloutputhitssix"
+  "chinascoaloutputhitssix",
+  "71b973c0960c2576",
+  "oilpricesreboundafterreportsofhouthiattacksonsaudiarabia",
+  "8c806f1d6943ad2b",
+  "crudeoilrisesashouthiattackfearsovershadowmiddleeastpeacehop"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-15",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-15T10:40:26.781913+02:00",
+ "last_run": "2026-12-15T10:45:19.414978+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1072,6 +1072,10 @@
   {
    "d": "2026-12-15",
    "t": "China’s Coal Output Hits Six-Month High as Winter Demand Surges"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
