@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "fe6c5be763865144",
-  "saudicrudeoutputfallsto930millionbpdinnovemberopecreportshow",
-  "5f673fbb208a60f5",
-  "oiltankerhitforsecondtimeinweeksinlatestiraniansalvo",
   "3e354d17d7f23523",
   "oilcollapsesairlinessoarualandchipsbouncebackavgobutwallstre",
   "64689a724c80921d",
@@ -603,7 +599,11 @@
   "dac1a50be925c367",
   "oilandgascompanydirectory",
   "f7dd7a3432fb0eeb",
-  "oilpricesfalltofourmonthlowasdemandworriesoutweighshippingth"
+  "oilpricesfalltofourmonthlowasdemandworriesoutweighshippingth",
+  "73424bdb174ee8a4",
+  "neuqunopensbiddingfor10vacamuertadrygasblocks",
+  "ccacfa12f751235a",
+  "saudiarabiacutsoilproductionsharplyinnovember"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-15",
   "count": 60
  },
- "last_run": "2026-12-15T21:35:14.345627+02:00",
+ "last_run": "2026-12-15T21:40:22.368288+02:00",
  "sent_stories": [
   {
    "d": "2026-12-12",
@@ -1188,6 +1188,10 @@
   {
    "d": "2026-12-15",
    "t": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack"
+  },
+  {
+   "d": "2026-12-15",
+   "t": "Saudi Arabia cuts oil production sharply in November - Reuters"
   }
  ]
 }
