@@ -605,10 +605,7 @@
   "8751c096304a6145",
   "oilpriceforecast2027howfarcouldbrentcrudefall"
  ],
- "releases_done": {
-  "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
-  "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|post": 1
- },
+ "releases_done": {},
  "last_digest": "2026-12-15",
  "digest_prices": {
   "WTI": 77.91,
@@ -618,7 +615,7 @@
   "date": "2026-12-16",
   "count": 12
  },
- "last_run": "2026-12-16T06:55:14.623965+02:00",
+ "last_run": "2026-12-16T07:00:32.123587+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
