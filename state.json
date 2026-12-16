@@ -4,10 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "11da2eac788ec33f",
-  "crudeoilpricetodaybrentedgesupasopecprojectshigherdemandoutl",
-  "1a59f102930b5d28",
-  "regionalhundredsofcoastalbirdscoveredinoilfrom1950sshipwreck",
   "d0933534f8bce4b2",
   "crudeoil",
   "ce9808d2f7d4c001",
@@ -603,7 +599,11 @@
   "46428abad504a983",
   "highlngpriceskeepasiahookedoncoal",
   "2457e684d9ef2886",
-  "reboundinggulfexportskeepoilpricesnear4"
+  "reboundinggulfexportskeepoilpricesnear4",
+  "9c1a0aa20060f837",
+  "currentpriceofoilasofdecember162026",
+  "a9379dbc80fda0a2",
+  "reboundinggulfexportskeepoilpricesnear4monthlow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 45
  },
- "last_run": "2026-12-16T15:30:28.133899+02:00",
+ "last_run": "2026-12-16T15:35:15.911625+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
