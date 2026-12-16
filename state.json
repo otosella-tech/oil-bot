@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "88dac3553d093b54",
-  "importpricesfallsharplyinnovonloweroilprices",
-  "e8c601187f0da910",
-  "trumpseeksoildealwithchina",
   "cd21f469622e8d32",
   "chinasshaleoilbetpaysoff",
   "e4299bfcb1357e21",
@@ -603,7 +599,11 @@
   "da885b5e6064ac27",
   "oilpricesrecoveraftersurpriseuscrudeinventorydraw",
   "8042abe32dda9c53",
-  "financialsitstocksleadindianshareslowerinearlytrade"
+  "financialsitstocksleadindianshareslowerinearlytrade",
+  "8511c561c3d96ef0",
+  "midweekoilwrapbrenttumblesbelow85onsupplyconcernsusstrategic",
+  "d1272f971af70a3f",
+  "oilpricesrecoverafteruscrudeinventorydrawsurprisesanalysts"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 21
+  "count": 23
  },
- "last_run": "2026-12-16T08:10:17.483061+02:00",
+ "last_run": "2026-12-16T08:15:23.456259+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1176,6 +1176,10 @@
   {
    "d": "2026-12-16",
    "t": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies - Yahoo Finance"
   }
  ]
 }
