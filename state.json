@@ -4,12 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "ed67a79e230fde96",
-  "japanwantstoturnemptyoilstoragefacilitiesintoanenergyreserve",
-  "07253107c82ad23f",
-  "oilnearsa4monthlowdespitenewattacksontankersinthestraitofhor",
-  "1b0eef392a68d1e7",
-  "sunflowerpricesmixedinblackseaandmoldova15dec2026",
   "c358cbf5a8f4a2b3",
   "currentpriceofoilasofdec32026",
   "ee2c9e27e488531f",
@@ -603,7 +597,13 @@
   "4a315cdbbd821e80",
   "oilpricesriseasgulfcountriescrudesupplyrisklingers",
   "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020"
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
+  "7aec261c1b303c2a",
+  "1goldmansachspredictsglobalenergyinvestmentboomafterhormuzcr",
+  "9371c086869e24d9",
+  "oilhoversnearfourmonthlow",
+  "2360d532f13e2759",
+  "the2027marketsurprisesthatcouldcatchinvestorsoffguard50oilsu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-16T12:15:18.732274+02:00",
+ "last_run": "2026-12-16T12:20:18.238156+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1196,6 +1196,10 @@
   {
    "d": "2026-12-16",
    "t": "Russia Finds New Buyers for Diesel Rejected by the U.S."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis"
   }
  ]
 }
