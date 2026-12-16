@@ -4,12 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "2f49ecf0ad02df9d",
-  "oilslipsonsurplusconcernsevenassaudiarabiacutsoutput",
-  "d3b97b9d06988f14",
-  "kenyastartspumpingcrudeoilafternear15yearwait",
-  "83f1c689e91b88c9",
-  "oilpricesriseasmiddleeastsupplyconcernsoffsetdemandfears",
   "5bb3337abd8d41b7",
   "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90",
   "18a7cecdcac322ae",
@@ -603,7 +597,13 @@
   "d309231d7e00393d",
   "goldmansachsforecastssurgeinhormuzbypasscapacity",
   "1b60feb33a459d5b",
-  "indiasnovembercrudeoilimportsfalltolowestsinceaugust"
+  "indiasnovembercrudeoilimportsfalltolowestsinceaugust",
+  "615d4f5232f7587b",
+  "oilreboundsslightlybutremainsnearfourmonthlows",
+  "adea3be174ed8b81",
+  "commodities2027russianoiloutputfacesfurtherdeclinesanctionss",
+  "af0a9346b07def03",
+  "oilreboundsonusinventorydrawandshippingtensions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 27
+  "count": 29
  },
- "last_run": "2026-12-16T10:50:19.399768+02:00",
+ "last_run": "2026-12-16T10:55:16.008143+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1188,6 +1188,10 @@
   {
    "d": "2026-12-16",
    "t": "Japan’s Crude Oil Import Prices Soar 82% to Record High"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global"
   }
  ]
 }
