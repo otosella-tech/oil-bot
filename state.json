@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "68ed09f0b363bf71",
-  "oilfallsdespitesaudioutputcutsamidglobalsurplusconcerns",
   "e849d89af935f4f1",
   "oiltradesnearaugustlowasglutconcernsoutweighhormuz",
   "c829762529745f2e",
@@ -603,7 +601,9 @@
   "ea613fe40d32efe7",
   "oilpricedropwhystocksarentrallyingthistime",
   "12125e5f62bf8598",
-  "usandmideastoilstatesdiscussunlockingsanctionedtankers"
+  "usandmideastoilstatesdiscussunlockingsanctionedtankers",
+  "8b33d9404a75f056",
+  "currentpriceofoilasofdecember32026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 35
  },
- "last_run": "2026-12-16T13:00:34.431720+02:00",
+ "last_run": "2026-12-16T13:05:25.720469+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
