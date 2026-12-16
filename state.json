@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "03b16a11bdd380b3",
-  "theiraqiministryofoildeniesthesuspensionofoilflowsthroughthe",
-  "cf0dd37d632abec2",
-  "venezuelaoiloutputclimbsto7yearhighaftersanctionseased",
   "b380351dd16cc8b7",
   "iraqrejectsopecwithdrawalreportsseekshigherproductionquota",
   "938192e500dce890",
@@ -603,7 +599,11 @@
   "ebb1357b1e8f8e5d",
   "ventureglobalsigns20yearlngsupplyagreementwithpetrochina",
   "89e0146b4f39b700",
-  "indianshareslikelytoopensubduedlowercrudeoilpricestosupport"
+  "indianshareslikelytoopensubduedlowercrudeoilpricestosupport",
+  "9f55cad9f9159062",
+  "oilhitsfourmonthlowevenasiranordersforcestotargetuswarships",
+  "83ac13fb5346da01",
+  "oilpricesgainasusoilinventoriesfalldemandconcernslinger"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 8
+  "count": 10
  },
- "last_run": "2026-12-16T04:40:23.414772+02:00",
+ "last_run": "2026-12-16T04:45:18.076730+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1167,6 +1167,10 @@
   {
    "d": "2026-12-16",
    "t": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Oil hits four-month low even as Iran orders forces to target US warships - investingLive"
   }
  ]
 }
