@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "46ee82e942176064",
-  "theieasquieterscenariooilstockskeepfallinginto2027ifthegulfr",
   "fde9fb0ebed2bef0",
   "phillips66boosts2027spendingforpipelinerefiningworks",
   "c16c8a87c012fa2d",
@@ -603,7 +601,9 @@
   "ad04be234d942754",
   "dowsp500nasdaqfuturesclimbovernightaftersteepmarketlossonoil",
   "a29f26a97184e721",
-  "oilreboundsonusinventorydrawshippingtensions"
+  "oilreboundsonusinventorydrawshippingtensions",
+  "b17afd4d874247c1",
+  "brentcrudeoilpricesteadiesnear83aswestasiasuppliesrecoverdes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 14
+  "count": 15
  },
- "last_run": "2026-12-16T07:30:23.719045+02:00",
+ "last_run": "2026-12-16T07:35:13.801683+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
