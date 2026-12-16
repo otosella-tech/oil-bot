@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "e99e2a69c6a12f82",
-  "trumpusseekstosupplycrudeoiltochina",
   "a7cce8e396bcfbfa",
   "crudeoilextendsitsbearishdeclinewithroomtoward70",
   "6c9ae0fc5915123b",
@@ -603,7 +601,9 @@
   "6c03509894b8d197",
   "oilpricesedgehigheronusinventorydraw",
   "43745bcdc8ecfa54",
-  "morningmarketnotescrudeoilpricesalreadydiscountingourexpecta"
+  "morningmarketnotescrudeoilpricesalreadydiscountingourexpecta",
+  "b3b30165a94d513f",
+  "indiansharesslipatopenasfinancialsitdrop"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-16",
   "count": 10
  },
- "last_run": "2026-12-16T06:15:19.560714+02:00",
+ "last_run": "2026-12-16T06:20:18.072958+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
