@@ -4,12 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "1d420bc448e6a0d6",
-  "palmoilpricesriseinmalaysia15dec2026highstocks",
-  "ebdeeb2743012dd8",
-  "oiltankersreturntohormuztransferhubsdespitemountingrisks",
-  "6c709b1429122213",
-  "oilpriceshovernearfourmonthlowsonsurplusconcerns",
   "d4295a4bb3e140e1",
   "commentarygulfoilexportsstallasiranexpandstankerstrikerange",
   "1ae555184c1fcfb4",
@@ -603,7 +597,13 @@
   "179c22b0e40943cb",
   "thorjackupwellstrikesoilatsutudostructureincuulongbasin",
   "5e60a97bcf579173",
-  "twooiltankershitbydronesneariraqsbasraportthirdtargetedfurth"
+  "twooiltankershitbydronesneariraqsbasraportthirdtargetedfurth",
+  "81a7bd5fa9891bae",
+  "indiascrudeoilimportsslump16tothreemonthlow",
+  "3ffd366f46b560bf",
+  "crudeoilbouncesofffourmonthlowsonescalatingmiddleeasttankera",
+  "b4dd4e4568d217b8",
+  "eiauscrudeoilinventoriesdownby21mbarrels"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-16T17:30:24.692117+02:00",
+ "last_run": "2026-12-16T17:35:25.165635+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1259,6 +1259,10 @@
   {
    "d": "2026-12-16",
    "t": "Two oil tankers hit by drones near Iraq’s Basra port, third targeted further offshore - Arab News"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks (USO:NYSEARCA) - Seeking Alpha"
   }
  ]
 }
