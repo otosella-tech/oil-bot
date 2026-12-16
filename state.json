@@ -4,8 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "8c806f1d6943ad2b",
-  "crudeoilrisesashouthiattackfearsovershadowmiddleeastpeacehop",
   "e218f43855d6877e",
   "oilpricesedgehigheronmiddleeastsupplydisruptionfears",
   "9fedc2a62e191b7b",
@@ -603,7 +601,9 @@
   "6f3bd257d4617318",
   "argentinasypfmullsrestartingoilimportsafternineyearpause",
   "e4a1a5288e22b14c",
-  "bpsharessinkasnewceounveilsmajorstrategicoverhaul"
+  "bpsharessinkasnewceounveilsmajorstrategicoverhaul",
+  "9b7759fdf6b5ad58",
+  "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-16",
   "count": 51
  },
- "last_run": "2026-12-16T17:10:22.001737+02:00",
+ "last_run": "2026-12-16T17:15:23.774494+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
