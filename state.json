@@ -4,10 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "167363aa106dd97c",
-  "whyahormuzshockcouldtriggerafutureglobaloilsupplyshortage",
-  "b230fcc82ce965e1",
-  "oilpricesedgelowerasglobalsupplysurplusconcernsoutweighsaudi",
   "2605f8d63f6df486",
   "currentpriceofoilasofdecember152026",
   "f03fc2943ccab87c",
@@ -603,7 +599,11 @@
   "286dee7d3d26b44e",
   "oilreboundsaftertuesdayslossesamidgulfshippingthreats",
   "eee9bb515b1613b0",
-  "crudepricesjumponfreshattacksonpersiangulfshipping"
+  "crudepricesjumponfreshattacksonpersiangulfshipping",
+  "5e77f1d749923561",
+  "alaskaprojectsenormousbudgetsurplusduetoiranwarshighpetroleu",
+  "4d99f72c665c877c",
+  "crudeoilsurges3annexonsharesplunge"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-16",
   "count": 60
  },
- "last_run": "2026-12-16T20:20:17.547053+02:00",
+ "last_run": "2026-12-16T20:25:19.568779+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1291,6 +1291,14 @@
   {
    "d": "2026-12-16",
    "t": "Oil prices rise more than 2% on Middle East tanker attacks - CNBC"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga"
   }
  ]
 }
