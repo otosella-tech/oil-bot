@@ -4,8 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "8da51c71c9a235f0",
-  "nonopecplusnovemberfeaturesstringofnewrecords",
   "bdfeb763ab628dd9",
   "demandrestockingexpectedtobuoycrudepurchasesin2027",
   "0da923f768c2c15b",
@@ -603,7 +601,9 @@
   "57f494d21cdaaa6e",
   "ecopetrolshiftsbacktooilandgasingrowthplanthrough2030",
   "dbdb416d993cd7f1",
-  "oilsettlescirca3higherastankerattacksandausstockdrawtrumpsur"
+  "oilsettlescirca3higherastankerattacksandausstockdrawtrumpsur",
+  "e87caee9516182e0",
+  "uscrudeoilinventoriesdecreaseby21millionbarrels"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-17",
   "count": 6
  },
- "last_run": "2026-12-17T01:40:39.159036+02:00",
+ "last_run": "2026-12-17T01:45:17.614353+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
