@@ -4,10 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "436c5dc8809f4cba",
-  "thecommoditiesfeedoilandcopperslidewhilealuminiumsqueezepers",
-  "25cdfcb817dfc537",
-  "opinionwhyfuelcostssomuchmorethancrudeoilheadlinessuggest",
   "ffcd0c0700256799",
   "chinascoaloutputhitssix",
   "71b973c0960c2576",
@@ -603,7 +599,11 @@
   "a30bf8a66a1a790b",
   "europesgaspricedropsbelow70forfirsttimesinceseptember",
   "0b916160e71a457e",
-  "nigeriaoffersoilrefineriesstaketochineseconsortium"
+  "nigeriaoffersoilrefineriesstaketochineseconsortium",
+  "eb8c8a9ee3ce750c",
+  "cheaperoilwassupposedtoliftstocksinsteadbotharesinking",
+  "0948bb07b6c371d5",
+  "report2oiltankershitbydronesneariraqsbasraportthirdtargetedf"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-16T16:40:19.564716+02:00",
+ "last_run": "2026-12-16T16:45:27.412262+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1236,6 +1236,10 @@
   {
    "d": "2026-12-16",
    "t": "Oil prices rise almost 3% on Middle East tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Report: 2 Oil Tankers Hit by Drones Near Iraq’s Basra Port, Third Targeted Further Offshore - ASHARQ AL-AWSAT English"
   }
  ]
 }
