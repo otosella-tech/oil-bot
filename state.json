@@ -4,10 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "8174e2de65acdde1",
-  "willaglobaltankershortageeventuallyconstraincrudeoilproducti",
-  "b0925720f43cd372",
-  "depcomplaintinspectionofjkboilgasconventionaloilwellfindsrel",
   "88dac3553d093b54",
   "importpricesfallsharplyinnovonloweroilprices",
   "e8c601187f0da910",
@@ -603,7 +599,11 @@
   "c4a248b940904bc0",
   "oilpricesdown151226",
   "ac0fd0a745f77e6c",
-  "trumpsaysiransseabornecrudeoilexportsdowntozero"
+  "trumpsaysiransseabornecrudeoilexportsdowntozero",
+  "da885b5e6064ac27",
+  "oilpricesrecoveraftersurpriseuscrudeinventorydraw",
+  "8042abe32dda9c53",
+  "financialsitstocksleadindianshareslowerinearlytrade"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 15
  },
- "last_run": "2026-12-16T07:45:17.012469+02:00",
+ "last_run": "2026-12-16T07:50:22.917877+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
