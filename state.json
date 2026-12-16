@@ -4,8 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "3e6fae8ae428a83a",
-  "brentbucklesundertheweightof2027oversupplyfears",
   "5c51177e1b5897ab",
   "petrobrasleadscamposbasinrecoveryplanstoinvestus16bnthrough2",
   "ecd62a56bd137a69",
@@ -603,7 +601,9 @@
   "2098828ca1628b46",
   "oilandgasactivitygrowtheasesascostsrisedeliverytimeslengthen",
   "4e2df752bdc6109e",
-  "goldmansachsseesenergysecuritydrivingnewinvestmentcycle"
+  "goldmansachsseesenergysecuritydrivingnewinvestmentcycle",
+  "0ac07d3c2c54deb0",
+  "outlookturnsdownindallasfedquarterlysurvey"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-17",
   "count": 2
  },
- "last_run": "2026-12-17T00:40:18.983261+02:00",
+ "last_run": "2026-12-17T00:45:17.776720+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
