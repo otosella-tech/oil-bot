@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "149722c0be532dd2",
-  "5energystockstowatchasholidaytradingthinsandgulfriskslinger",
   "b57d9363c4c7413a",
   "thecrudestalematewhygeopoliticscantliftoilandwhymacrowontcra",
   "46ee82e942176064",
@@ -603,7 +601,9 @@
   "fd9a819804d5089b",
   "imperialoillimitedprovided2027corporateguidanceoutlook",
   "8751c096304a6145",
-  "oilpriceforecast2027howfarcouldbrentcrudefall"
+  "oilpriceforecast2027howfarcouldbrentcrudefall",
+  "ad04be234d942754",
+  "dowsp500nasdaqfuturesclimbovernightaftersteepmarketlossonoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-15",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 12
+  "count": 14
  },
- "last_run": "2026-12-16T07:00:32.123587+02:00",
+ "last_run": "2026-12-16T07:05:15.824914+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1172,6 +1172,10 @@
   {
    "d": "2026-12-16",
    "t": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance"
   }
  ]
 }
