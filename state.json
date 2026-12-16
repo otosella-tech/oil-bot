@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "4919de2acbe2d0ec",
-  "irancrudeoutputasreportedbyopecnovemberupdatereport",
   "7a7eeb74e2ecbd4e",
   "currentpriceofoilasofdecember42026",
   "9b7759fdf6b5ad58",
@@ -603,7 +601,9 @@
   "7c0fc46b262f7715",
   "crudeoilremainsunderpressureasstockmarketroutweighsondemando",
   "7b68bf55b801a744",
-  "iraqsdeepoildiscountscreateonceinagenerationtrade"
+  "iraqsdeepoildiscountscreateonceinagenerationtrade",
+  "e85739cf58de3e9e",
+  "financialsitstocksleadindianshareslower"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 41
  },
- "last_run": "2026-12-16T13:45:19.216383+02:00",
+ "last_run": "2026-12-16T13:50:24.815854+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
