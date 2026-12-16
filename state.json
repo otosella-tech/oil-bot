@@ -4,10 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "4fae484ba1bda315",
-  "breakingviewscommentaryoilpriceswillpeakin2027andthencrash",
-  "9fe70cd23439548d",
-  "goldreboundsasloweroilpriceseaseinflationconcernswhilestrong",
   "5e44e33c25b10b9a",
   "canyouguesshowoilgoldandthedollarmovedin2026",
   "c50a5a8460b471bf",
@@ -603,7 +599,11 @@
   "0a5707b0b63b476c",
   "uscrudeoilstockpilespostweeklydecline",
   "99bee3fc51b7625c",
-  "eveningupdateforcrudeoil16122026"
+  "eveningupdateforcrudeoil16122026",
+  "0c2ca97d880ddfd7",
+  "oilpricesrisemorethan2onuscrudestockdrawmiddleeasttankeratta",
+  "3921375fe681fa93",
+  "opecchiefrejectswidespreadforecastsforglobaloilsurplus"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-16T18:50:17.865387+02:00",
+ "last_run": "2026-12-16T18:55:15.716068+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1263,6 +1263,14 @@
   {
    "d": "2026-12-16",
    "t": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks (USO:NYSEARCA) - Seeking Alpha"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com"
   }
  ]
 }
