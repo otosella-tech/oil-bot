@@ -4,8 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "bfbc722e7ced2a02",
-  "oillittlechangedonsurplusconcernsevenassaudiarabiacutsoutput",
   "052e2cee86e051e2",
   "chinascrudeoilstoragesurgedinnovemberbutmayease",
   "436c5dc8809f4cba",
@@ -603,7 +601,9 @@
   "cdf2ed2983668aac",
   "supremecourtofohioclarifiespleadingstandardinoilandgascase",
   "eef80fc80926fb26",
-  "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc"
+  "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc",
+  "a30bf8a66a1a790b",
+  "europesgaspricedropsbelow70forfirsttimesinceseptember"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 49
  },
- "last_run": "2026-12-16T16:25:16.895422+02:00",
+ "last_run": "2026-12-16T16:30:29.650140+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
