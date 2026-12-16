@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "e17a196d959ecb00",
-  "mexicospemexsetsjanuarycrudeoilpricesforinternationalbuyers",
   "ca899ff31f768546",
   "trumpeyesrestartofusoilshipmentstochinaashightankerratespose",
   "5ae6ee9658a0fecc",
@@ -603,7 +601,9 @@
   "7cdeaa86d64e2bbe",
   "japantradedeficitwidensasenergyimportsoffsetexports",
   "84908c6b1329786f",
-  "goldsteadiesasmarketweighsloweroilandstickyusinflation"
+  "goldsteadiesasmarketweighsloweroilandstickyusinflation",
+  "fc9b44ab2a01c1d5",
+  "loweroilcostssetthestageforvaleroenergysrefininggains"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-16",
   "count": 8
  },
- "last_run": "2026-12-16T04:00:28.313644+02:00",
+ "last_run": "2026-12-16T04:05:13.729035+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
