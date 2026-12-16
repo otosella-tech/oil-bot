@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "b91880754fdf5058",
-  "opeckeeps2027oildemandgrowthforecaststeady",
   "0fd2ea0f5848d427",
   "qatarenergysignalslngsupplyrecoveryin2027",
   "2ed04f2f80486fca",
@@ -603,7 +601,9 @@
   "73bf6411f629b8d2",
   "oilpricesrisemorethan1butremainnearfourmonthlows",
   "ec2d06e1814e06b1",
-  "questionsremainoncontaminationinbakkenoil"
+  "questionsremainoncontaminationinbakkenoil",
+  "f2dbc07dc4f31c05",
+  "iransaysithasbeguntobreaktheusnavalblockadewhatareitsoptions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 45
  },
- "last_run": "2026-12-16T15:05:17.888031+02:00",
+ "last_run": "2026-12-16T15:10:24.959934+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
