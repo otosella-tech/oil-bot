@@ -4,14 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
-  "48ccddefebd164f4",
-  "hundredsofoilcoveredbirdsfoundalongcaliforniascoastline",
-  "c24ec8a9c0a3b64a",
-  "organicoilrecoveryimproveseasttexaswaterfloodsweep",
-  "8b69b45926f4c7de",
-  "3usoilstocksinvestorsarewatchingaftermiddleeastsupplyshocks",
   "b65099585568b712",
   "importpricesfallsharplyinnovemberonloweroilprices",
   "ed67a79e230fde96",
@@ -603,7 +595,15 @@
   "b6025c01b7f13c59",
   "americascrudeoilmarketinsightsnov2026",
   "f5d1b5cbb4d5c25f",
-  "egyptexpandstechnologypartnershipstoboostoilandgasproduction"
+  "egyptexpandstechnologypartnershipstoboostoilandgasproduction",
+  "8c003777a74e6098",
+  "russiafindsnewbuyersfordieselrejectedbytheus",
+  "cc964f25d30877af",
+  "oilreboundsonusinventorydrawshippingtensionsmercedsun",
+  "5bb3337abd8d41b7",
+  "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90",
+  "4a315cdbbd821e80",
+  "oilpricesriseasgulfcountriescrudesupplyrisklingers"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 29
+  "count": 31
  },
- "last_run": "2026-12-16T11:20:19.049963+02:00",
+ "last_run": "2026-12-16T11:25:15.119741+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1192,6 +1192,10 @@
   {
    "d": "2026-12-16",
    "t": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Russia Finds New Buyers for Diesel Rejected by the U.S."
   }
  ]
 }
