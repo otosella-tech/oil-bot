@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "cd21f469622e8d32",
-  "chinasshaleoilbetpaysoff",
   "e4299bfcb1357e21",
   "globaloilsupplyrisemayleadtosurplusin2027pricesfall",
   "0bdacc53ee59ef8c",
@@ -603,7 +601,9 @@
   "8511c561c3d96ef0",
   "midweekoilwrapbrenttumblesbelow85onsupplyconcernsusstrategic",
   "d1272f971af70a3f",
-  "oilpricesrecoverafteruscrudeinventorydrawsurprisesanalysts"
+  "oilpricesrecoverafteruscrudeinventorydrawsurprisesanalysts",
+  "4a20ed32bdb3d810",
+  "oilpricesreboundfromfourmonthlowsasuscrudeinventoriesfall"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 23
  },
- "last_run": "2026-12-16T08:15:23.456259+02:00",
+ "last_run": "2026-12-16T08:20:18.698111+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
