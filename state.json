@@ -4,12 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "23a01507a99fcd1c",
-  "iraqsdeepoildiscountscreateonceinagenerationtrade",
-  "46dc31f0e94633b9",
-  "oilpricesup141226",
-  "0b2bd2bfa6215b9d",
-  "trumphopestosendusoiltochinaforrefinementunitedstatesbrentoi",
   "1db9db306088c4c8",
   "oilholdsnear4mthlowsassupplyglutfearsoutweighmiddleeastrisks",
   "b16097bb4f5e425b",
@@ -603,7 +597,13 @@
   "1952def09372754d",
   "indiascrudeoilimportsdecline16innovemberhitthreemonthlow",
   "320213eb165b5aed",
-  "commentarychinascrudeoilstoragesurgedinnovemberbutmayease"
+  "commentarychinascrudeoilstoragesurgedinnovemberbutmayease",
+  "ff00f218f21a4c35",
+  "asiancoalpriceshitthree",
+  "9738efcf625aaf40",
+  "oilpricesrecovermodestlyasuscrudeinventoriesfallbutsupplysur",
+  "f78c6b0642254c09",
+  "brentandwtiedgehigherfollowingusinventorydrawasoversupplyexp"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 39
  },
- "last_run": "2026-12-16T13:25:23.577617+02:00",
+ "last_run": "2026-12-16T13:30:24.254793+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
