@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "91c0ee4aa2aea817",
-  "goldholdsdroponbuoyantdollarandbetsformoreratehikes",
   "b91880754fdf5058",
   "opeckeeps2027oildemandgrowthforecaststeady",
   "0fd2ea0f5848d427",
@@ -603,7 +601,9 @@
   "cf75788d46fcc933",
   "russiaresumescrudeoildeliveriestosyriaevenasitsoverallexport",
   "73bf6411f629b8d2",
-  "oilpricesrisemorethan1butremainnearfourmonthlows"
+  "oilpricesrisemorethan1butremainnearfourmonthlows",
+  "ec2d06e1814e06b1",
+  "questionsremainoncontaminationinbakkenoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 45
  },
- "last_run": "2026-12-16T15:00:31.675946+02:00",
+ "last_run": "2026-12-16T15:05:17.888031+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
