@@ -4,8 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "e70c302067c4a7e1",
-  "oilpricesfallas2027supplysurplusconcernsweigh",
   "11da2eac788ec33f",
   "crudeoilpricetodaybrentedgesupasopecprojectshigherdemandoutl",
   "1a59f102930b5d28",
@@ -603,7 +601,9 @@
   "7a7eeb74e2ecbd4e",
   "currentpriceofoilasofdecember42026",
   "46428abad504a983",
-  "highlngpriceskeepasiahookedoncoal"
+  "highlngpriceskeepasiahookedoncoal",
+  "2457e684d9ef2886",
+  "reboundinggulfexportskeepoilpricesnear4"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-16",
   "count": 45
  },
- "last_run": "2026-12-16T15:25:18.197917+02:00",
+ "last_run": "2026-12-16T15:30:28.133899+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
