@@ -4,8 +4,6 @@
   "Brent": 82.35
  },
  "seen": [
-  "4f09945d0127d66c",
-  "opeccandealwithinstabilityfromconflictiniranandyemenalghais",
   "2c20bc11a89baee0",
   "trumpwantsanewoilpartnershipwithchinathistimeitsamericascrud",
   "bb3a095ac443dfd0",
@@ -603,7 +601,9 @@
   "e3d2bf8903dda11f",
   "bpsrecordearningsexposethecostofitsenergytransitiongamble",
   "e4f33164a0c07fee",
-  "trumpwantschinatorefineamericanoil"
+  "trumpwantschinatorefineamericanoil",
+  "c28a4b01a6c71dca",
+  "crudeoilslidestofourmonthlowsasglobaloversupplyconcernsoutwe"
  ],
  "releases_done": {
   "2026-12-15|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-16",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-16T02:15:19.334828+02:00",
+ "last_run": "2026-12-16T02:20:25.699404+02:00",
  "sent_stories": [
   {
    "d": "2026-12-13",
@@ -1159,6 +1159,10 @@
   {
    "d": "2026-12-16",
    "t": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018 - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha"
   }
  ]
 }
