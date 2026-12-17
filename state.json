@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f2dbc07dc4f31c05",
-  "iransaysithasbeguntobreaktheusnavalblockadewhatareitsoptions",
-  "451caa19e90319b3",
-  "energysubstantiationswticlistsonbullishopeningglobalinstitut",
   "b95ad7a6a97a2818",
   "oilpricesreboundfromfourmonthlowsasunexpecteduscrudeinventor",
   "8d8f571f900836c0",
@@ -603,7 +599,11 @@
   "95e4cf982d00afbc",
   "crudeoilpricesriseonhormuzrisk17dec2026",
   "b36b9cda534c772e",
-  "bloombergseightrisksfor2027include50oilbutstuturleysaysreser"
+  "bloombergseightrisksfor2027include50oilbutstuturleysaysreser",
+  "dec68336311b2816",
+  "uscrudeoilinventoriesdown05inweekendingdec11",
+  "e13bc949ae9c377a",
+  "euexpandssanctionsonrussianenergysectorshadowfleet"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T20:30:24.968077+02:00",
+ "last_run": "2026-12-17T20:35:16.254111+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1516,6 +1516,10 @@
   {
    "d": "2026-12-17",
    "t": "Crude Oil Prices Rise on Hormuz Risk, 17 Dec 2026 - CMB News"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "EU expands sanctions on Russian energy sector, shadow fleet - Oil & Gas Journal"
   }
  ]
 }
