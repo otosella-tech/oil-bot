@@ -1,11 +1,9 @@
 {
  "price_base": {
   "WTI": 80.37,
-  "Brent": 86.0
+  "Brent": 87.79
  },
  "seen": [
-  "dec6a0e5cdc08759",
-  "goldmansachspredictsglobalenergyinvestmentboomafterhormuzcri",
   "131f537ec4431033",
   "canadianoilandgasmasurgesin2026boostedbyhighcrudepricespolic",
   "1952def09372754d",
@@ -603,7 +601,9 @@
   "c387d5b375d0d34a",
   "crudepricessoarasiranianattacksthreatenmiddleeasternoilexpor",
   "a1b067f4bc770343",
-  "russianoilrefininghitspostsovietlowamidmountingindustrypress"
+  "russianoilrefininghitspostsovietlowamidmountingindustrypress",
+  "2bb32363768ba655",
+  "iraqoilmarketingchiefleaves"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T18:45:25.041521+02:00",
+ "last_run": "2026-12-17T18:50:18.146688+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
