@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "c28a4b01a6c71dca",
-  "crudeoilslidestofourmonthlowsasglobaloversupplyconcernsoutwe",
   "ccf1733709ad7df1",
   "japannovimportyyriseledbycrudeoilliquefiednaturalgascomputer",
   "f6595b4e9da48863",
@@ -603,7 +601,9 @@
   "c22ed23d3a7b8b55",
   "oilpricesextendgainsasmiddleeasttankerattacksraisesupplydisr",
   "413ae26d9ab361ef",
-  "iraqinkspreliminarytermsformajorfieldswithchevronexxonmobil"
+  "iraqinkspreliminarytermsformajorfieldswithchevronexxonmobil",
+  "02ef341eae9b2977",
+  "iransays2oiltankersexplodecatchfireeastofhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T13:20:37.910334+02:00",
+ "last_run": "2026-12-17T13:25:13.802698+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1404,6 +1404,10 @@
   {
    "d": "2026-12-17",
    "t": "Oil Prices Extend Gains as Middle East Tanker Attacks Raise Supply Disruption Concerns - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Iran says 2 oil tankers explode, catch fire east of Hormuz - Anadolu Ajansı"
   }
  ]
 }
