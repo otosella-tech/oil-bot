@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "b95ad7a6a97a2818",
-  "oilpricesreboundfromfourmonthlowsasunexpecteduscrudeinventor",
-  "8d8f571f900836c0",
-  "oilslidessevenweeksstraightonsupplysurplusfears",
-  "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026",
   "46428abad504a983",
   "highlngpriceskeepasiahookedoncoal",
   "2457e684d9ef2886",
@@ -603,7 +597,13 @@
   "dec68336311b2816",
   "uscrudeoilinventoriesdown05inweekendingdec11",
   "e13bc949ae9c377a",
-  "euexpandssanctionsonrussianenergysectorshadowfleet"
+  "euexpandssanctionsonrussianenergysectorshadowfleet",
+  "6e9804a16ef45056",
+  "oilpricesriseonrenewedtankerattacks",
+  "03798d867b079aca",
+  "usinearlytalkstosendoiltochinaforrefiningenergysecretarysays",
+  "c10ffacb0c047e3f",
+  "isthemarkettoobearishonoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T20:40:22.284791+02:00",
+ "last_run": "2026-12-17T20:45:18.021609+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1520,6 +1520,10 @@
   {
    "d": "2026-12-17",
    "t": "EU expands sanctions on Russian energy sector, shadow fleet - Oil & Gas Journal"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Oil prices rise on renewed tanker attacks - Oil & Gas Journal"
   }
  ]
 }
