@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "83ac13fb5346da01",
-  "oilpricesgainasusoilinventoriesfalldemandconcernslinger",
   "312e1c82a35c2e34",
   "oilpricestodaybrentcrudefallsbelow84despitemiddleeastshippin",
   "a48aeef7ce85f439",
@@ -603,7 +601,9 @@
   "cf1e491fe33a3df0",
   "ukrainianforcesstrikeryazanoilrefinerytwocrudedistillationun",
   "3176be127b6890b1",
-  "oilpricesextendgainsasmiddleeasttankerattacksanduscrudeinven"
+  "oilpricesextendgainsasmiddleeasttankerattacksanduscrudeinven",
+  "fec84af2cc6431df",
+  "waslandmanrightaboutperfectoilprice"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T15:05:15.547622+02:00",
+ "last_run": "2026-12-17T15:10:18.493212+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
