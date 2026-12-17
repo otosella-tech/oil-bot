@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "89e0146b4f39b700",
-  "indianshareslikelytoopensubduedlowercrudeoilpricestosupport",
   "9f55cad9f9159062",
   "oilhitsfourmonthlowevenasiranordersforcestotargetuswarships",
   "83ac13fb5346da01",
@@ -603,7 +601,9 @@
   "0650dc16de0f34c0",
   "shiftingaitaskscouldhelpchinaeasepowerconstraints",
   "23f278754779f89b",
-  "trumpaimstocementlaxmethanerulesforoilandgas"
+  "trumpaimstocementlaxmethanerulesforoilandgas",
+  "cf1e491fe33a3df0",
+  "ukrainianforcesstrikeryazanoilrefinerytwocrudedistillationun"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T14:40:18.568187+02:00",
+ "last_run": "2026-12-17T14:45:24.104909+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1412,6 +1412,10 @@
   {
    "d": "2026-12-17",
    "t": "Iran Says Two Tankers Hit Mines during Oil Transfers as Part of New Hormuz Management Phase - ASHARQ AL-AWSAT English"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Ukrainian forces strike Ryazan oil refinery: two crude distillation units catch fire - Українська правда"
   }
  ]
 }
