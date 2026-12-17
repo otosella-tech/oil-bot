@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "99bee3fc51b7625c",
-  "eveningupdateforcrudeoil16122026",
   "0c2ca97d880ddfd7",
   "oilpricesrisemorethan2onuscrudestockdrawmiddleeasttankeratta",
   "3921375fe681fa93",
@@ -603,7 +601,9 @@
   "7cfea84a57e6d679",
   "marathonpipelinetopay7moverillinoisindianaoilspills",
   "bfc258f8b53dfce7",
-  "oilpipelinecompaniespushtooverhaulcontractingrules"
+  "oilpipelinecompaniespushtooverhaulcontractingrules",
+  "0a5707b0b63b476c",
+  "uscrudeoilstockpilespostweeklydecline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 4
  },
- "last_run": "2026-12-18T01:29:49.248943+02:00",
+ "last_run": "2026-12-18T01:30:25.085980+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
