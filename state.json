@@ -4,10 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "8042abe32dda9c53",
-  "financialsitstocksleadindianshareslowerinearlytrade",
-  "8511c561c3d96ef0",
-  "midweekoilwrapbrenttumblesbelow85onsupplyconcernsusstrategic",
   "d1272f971af70a3f",
   "oilpricesrecoverafteruscrudeinventorydrawsurprisesanalysts",
   "4a20ed32bdb3d810",
@@ -603,7 +599,11 @@
   "9843acb502207950",
   "deadlyrussianmissilestrikesovershadowrecordukraineprisonerex",
   "50758afd002d4eea",
-  "ukrainestrikesmajoroilrefineryinrussiasryazanoblastdamaging2"
+  "ukrainestrikesmajoroilrefineryinrussiasryazanoblastdamaging2",
+  "f3253228204495ff",
+  "whysomeindigenouspeoplevotedtokeepoilflowinginecuadorsyasun",
+  "90faef0b4c9dc8eb",
+  "oilpricesrecoveraftersurpriseuscrudeinventorydraw"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T17:05:20.394709+02:00",
+ "last_run": "2026-12-17T17:10:27.353923+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
