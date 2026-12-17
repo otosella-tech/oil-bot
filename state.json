@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "d1272f971af70a3f",
-  "oilpricesrecoverafteruscrudeinventorydrawsurprisesanalysts",
   "4a20ed32bdb3d810",
   "oilpricesreboundfromfourmonthlowsasuscrudeinventoriesfall",
   "765f1f8d95e23710",
@@ -603,7 +601,9 @@
   "f3253228204495ff",
   "whysomeindigenouspeoplevotedtokeepoilflowinginecuadorsyasun",
   "90faef0b4c9dc8eb",
-  "oilpricesrecoveraftersurpriseuscrudeinventorydraw"
+  "oilpricesrecoveraftersurpriseuscrudeinventorydraw",
+  "43180d5f9836f175",
+  "crudeoilfuturesfebruaryaretradinghigherandtakingbabystepstot"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T17:10:27.353923+02:00",
+ "last_run": "2026-12-17T17:15:22.699489+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
