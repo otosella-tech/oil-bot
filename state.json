@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "b17afd4d874247c1",
-  "brentcrudeoilpricesteadiesnear83aswestasiasuppliesrecoverdes",
   "c4a248b940904bc0",
   "oilpricesdown151226",
   "ac0fd0a745f77e6c",
@@ -603,7 +601,9 @@
   "4665d62ff7a3cbf2",
   "carsobuysfieldwoodpemexdebtandcapextheweekinoilgas",
   "88f04ed9572828df",
-  "manaccusedofillegallydumping10gallonsofengineoilintopitatpun"
+  "manaccusedofillegallydumping10gallonsofengineoilintopitatpun",
+  "9aaf9f4c9f735f18",
+  "indiawidensoilsupplierbasetoover40countriesashormuzcrisisexp"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T16:40:18.045826+02:00",
+ "last_run": "2026-12-17T16:45:18.176930+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1428,6 +1428,10 @@
   {
    "d": "2026-12-17",
    "t": "Tanker Attacks Lift Oil Prices But These 3 Funds Diverge - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "India widens oil supplier base to over 40 countries as Hormuz crisis exposes energy vulnerability - DW.com"
   }
  ]
 }
