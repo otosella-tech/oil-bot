@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "fc9b44ab2a01c1d5",
-  "loweroilcostssetthestageforvaleroenergysrefininggains",
   "ebb1357b1e8f8e5d",
   "ventureglobalsigns20yearlngsupplyagreementwithpetrochina",
   "89e0146b4f39b700",
@@ -603,7 +601,9 @@
   "3183ecc694db6f31",
   "relianceusedtobuyoilfromvenezuelawhydoesitnowwanttoextractit",
   "df990651b809bf94",
-  "currentpriceofoilasofdecember172026"
+  "currentpriceofoilasofdecember172026",
+  "0650dc16de0f34c0",
+  "shiftingaitaskscouldhelpchinaeasepowerconstraints"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T14:25:22.127361+02:00",
+ "last_run": "2026-12-17T14:30:29.084907+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
