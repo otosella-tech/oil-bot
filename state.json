@@ -4,14 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "b6025c01b7f13c59",
-  "americascrudeoilmarketinsightsnov2026",
-  "f5d1b5cbb4d5c25f",
-  "egyptexpandstechnologypartnershipstoboostoilandgasproduction",
-  "8c003777a74e6098",
-  "russiafindsnewbuyersfordieselrejectedbytheus",
-  "cc964f25d30877af",
-  "oilreboundsonusinventorydrawshippingtensionsmercedsun",
   "5bb3337abd8d41b7",
   "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90",
   "4a315cdbbd821e80",
@@ -603,7 +595,15 @@
   "9dbf4fff3370b1d1",
   "bankofenglandholdsat4butsaysafebruaryhikeispossible",
   "17c4bd9104faf8d7",
-  "spglobalandtheieasayrussiacouldpump160millionfewerbarrelsofo"
+  "spglobalandtheieasayrussiacouldpump160millionfewerbarrelsofo",
+  "b639b95017fed35a",
+  "wedrillitexportitandimportwhatweneed",
+  "8239cbc9ca5d3127",
+  "whatsinagallonofgas",
+  "6770d7080c331547",
+  "why3canadianepstocksstandoutamidindustryheadwinds",
+  "7f2ccb81ee8ef262",
+  "goldmansachsseestwistinoilsupplyamidhormuzcrisis"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T18:05:15.574186+02:00",
+ "last_run": "2026-12-17T18:10:25.230712+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1472,6 +1472,10 @@
   {
    "d": "2026-12-17",
    "t": "Japan's Crude Oil Import Prices Soar 82% to Record High - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Goldman Sachs sees twist in oil supply amid Hormuz crisis - TheStreet"
   }
  ]
 }
