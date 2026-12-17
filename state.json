@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "6c03509894b8d197",
-  "oilpricesedgehigheronusinventorydraw",
   "43745bcdc8ecfa54",
   "morningmarketnotescrudeoilpricesalreadydiscountingourexpecta",
   "b3b30165a94d513f",
@@ -603,7 +601,9 @@
   "6387aaca4beece6b",
   "southbowbridgerpipelinefacesusregulatorydelaysascanadiancrud",
   "70081bc2a51ce2b4",
-  "climaticidelawsuitagainsttotalenergiesruledinadmissible"
+  "climaticidelawsuitagainsttotalenergiesruledinadmissible",
+  "853c1be32556af87",
+  "tradingcrudeoilinaproptradingchallengethesearethepricelevels"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T15:45:17.831174+02:00",
+ "last_run": "2026-12-17T15:50:24.117724+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
