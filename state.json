@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5ace570b0a926b5d",
-  "dieselpricesdropnationwidebutoilmarketuncertaintyclouds2027o",
   "662822c278d2682f",
   "nigeriaoffersnnpcoilrefineriesstaketoachineseconsortium",
   "3380f89c788422aa",
@@ -603,7 +601,9 @@
   "f13980408167e2af",
   "oilpricessurgenearly4asiranescalatesattacksonmiddleeasttanke",
   "0933b0592b2750e6",
-  "perusecures2billionlifelineforitsstrugglingstateoilgiant"
+  "perusecures2billionlifelineforitsstrugglingstateoilgiant",
+  "9c1a0aa20060f837",
+  "currentpriceofoilasofdecember162026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T21:30:22.521953+02:00",
+ "last_run": "2026-12-17T21:35:14.570649+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
