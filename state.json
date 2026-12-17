@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "2ffbcaed12fb0dc2",
-  "uclastudyupendsanassumptionaboutlithium",
   "06c6810749819de2",
   "oilslidesasglutfearseclipsetankerattacks",
   "16e06756b7c7208b",
@@ -603,7 +601,9 @@
   "82c351653a004bdc",
   "oilcoalitionseekssolutiontowidespreadbakkencontamination",
   "22d0a1f98f8d68d9",
-  "indiasreliancejoins75billionoilprojectinvenezuela"
+  "indiasreliancejoins75billionoilprojectinvenezuela",
+  "fb6f805829876e82",
+  "oilextendsgainasirantankerattacksdampensupplyoptimism"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-17",
-  "count": 44
+  "count": 46
  },
- "last_run": "2026-12-17T09:30:23.665203+02:00",
+ "last_run": "2026-12-17T09:35:19.168703+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1360,6 +1360,10 @@
   {
    "d": "2026-12-17",
    "t": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg"
   }
  ]
 }
