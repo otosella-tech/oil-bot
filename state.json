@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3380f89c788422aa",
-  "oilfuturescrudeofflowsastankerstrikesfuelescalationfears",
   "5f5b17b8b6cd5368",
   "roichinascrudeoilstoragesurgedinnovemberbutmayeaserussell",
   "53d8241d27d9f4b9",
@@ -603,7 +601,9 @@
   "9c1a0aa20060f837",
   "currentpriceofoilasofdecember162026",
   "6008176a9cef89ee",
-  "januarywticrudeoilcontractclosesup317or41settlesat8151perbar"
+  "januarywticrudeoilcontractclosesup317or41settlesat8151perbar",
+  "331291f93deffa80",
+  "iranattacksmosttankersinsingledaysincestartofwar"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T21:45:23.356921+02:00",
+ "last_run": "2026-12-17T21:50:22.993334+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1532,6 +1532,10 @@
   {
    "d": "2026-12-17",
    "t": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers - CNBC"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Iran attacks most tankers in single day since start of war - Al Jazeera"
   }
  ]
 }
