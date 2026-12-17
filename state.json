@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "cc817f260e9ec78b",
-  "oilholdsnearfourmonthlowashormuzflowsremainresilient",
   "88590229445449fe",
   "goldreclaims3700silvergainsnearly2asfallingoilpricesoffsetpe",
   "e1a17f8f097b95cd",
@@ -603,7 +601,9 @@
   "98e6855b375100a0",
   "istheiranwaracceleratingtheendoftheoilage",
   "090a4c73f6ea0955",
-  "sanctionedoiltankerexitshormuzwithtranspondersswitchedon"
+  "sanctionedoiltankerexitshormuzwithtranspondersswitchedon",
+  "5c482e23579c31f3",
+  "crudeoilreboundsamidsupplydisruptionconcernsasiranintensifie"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-17",
-  "count": 54
+  "count": 56
  },
- "last_run": "2026-12-17T12:45:19.023918+02:00",
+ "last_run": "2026-12-17T12:50:17.892847+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1392,6 +1392,10 @@
   {
    "d": "2026-12-17",
    "t": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz - investingLive"
   }
  ]
 }
