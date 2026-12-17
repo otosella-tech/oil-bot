@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "14cf8e74488d58a3",
-  "qatarrestartsallundamagedlngproductionunitsassupplyrecoverya",
   "68299edc65d8e207",
   "oilmarketsfacefragilesurplusin2027amidpersistentgulfsupplyri",
   "fb63f512cee5f99e",
@@ -603,7 +601,9 @@
   "6348ce2cada89b5e",
   "risinghormuzattacksdriveupoilshippingcostsreshapetankertrade",
   "b765755c65a9de13",
-  "hastheoilindustrycrackedthehormuzchokepoint"
+  "hastheoilindustrycrackedthehormuzchokepoint",
+  "1ee1e76e3cdd1d1f",
+  "crudeoilpricesincreasebrentnearsus88perbarrel"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 48
  },
- "last_run": "2026-12-17T10:35:22.583188+02:00",
+ "last_run": "2026-12-17T10:40:21.470305+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
