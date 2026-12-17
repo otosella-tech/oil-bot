@@ -4,16 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "83e25d6411fb3abe",
-  "japanscrudeoilimportpricessoar82torecordhigh",
-  "7dec6eb928958076",
-  "oilfuturescrudesteadiesatlowerlevels",
-  "3c5dc71f1ce1c4d3",
-  "oilpricesriseonuscrudestockdrawmiddleeastsupplyrisks",
-  "f4631d5fd0fd4a64",
-  "royaltyownerssuesantabarbaracountyoverphaseoutofoilgasoperat",
-  "ca55cc1e45e30a91",
-  "analystsskepticalastrumpseeksdealtoshipuscrudeoiltochinaforr",
   "051b37cbae9a311b",
   "chinasoildemandhaspeakedbutitscrudeimportshavent",
   "d309231d7e00393d",
@@ -603,7 +593,17 @@
   "fbee64bd1bc2fcd7",
   "fallingusoilstockpilesopenareratingcasefordomesticproducers",
   "e989f9820991f61c",
-  "iranstrikeseightoiltankersinasingledayraisingfearsforglobals"
+  "iranstrikeseightoiltankersinasingledayraisingfearsforglobals",
+  "10221fbb181cb8d9",
+  "oilpricesfallonsurplusconcernsevenassaudiarabiacutsoutput",
+  "48fcd00cb0a34ba4",
+  "iraqvowstostayinopecasitpushesforhigheroilproduction",
+  "e9b2f43edac82244",
+  "globalseabornedieselexportsrecoveredinoctober",
+  "3e19e735185cd2e9",
+  "wticrudeoilfutureshitaugustlowsdespitesaudicuts",
+  "288da9a9f1ed72d1",
+  "iraqdismissesheadofstateoilmarketeramidcrackdownonsmuggling"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T17:40:37.842095+02:00",
+ "last_run": "2026-12-17T17:45:33.745734+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1456,6 +1456,14 @@
   {
    "d": "2026-12-17",
    "t": "Iran Strikes Eight Oil Tankers in a Single Day, Raising Fears for Global Shipping - Modern Diplomacy"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - CNBC"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
