@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "a48aeef7ce85f439",
-  "notakersinhistoricoilandgasleasesaleinarizona",
   "1e325debfc0a2997",
   "americaproducesmoreoilthananyothercountrywhydoestrumpwantchi",
   "5ed31bae47bc4955",
@@ -603,7 +601,9 @@
   "fec84af2cc6431df",
   "waslandmanrightaboutperfectoilprice",
   "6a2a4e54833f449c",
-  "europeangaspricesreboundasstoragelevelsdipto56"
+  "europeangaspricesreboundasstoragelevelsdipto56",
+  "b971ed54074c29b4",
+  "euremovesgeorgiaskulevirefineryfromsanctionslistsaysoperator"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T15:30:25.409033+02:00",
+ "last_run": "2026-12-17T15:35:20.542023+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1420,6 +1420,10 @@
   {
    "d": "2026-12-17",
    "t": "Oil Prices Extend Gains as Middle East Tanker Attacks and U.S. Crude Inventory Decline Renew Supply Concerns - EnergyNow.com"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "EU removes Georgia’s Kulevi refinery from sanctions list, says operator stopped using Russian oil - OC Media"
   }
  ]
 }
