@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "0c2ca97d880ddfd7",
-  "oilpricesrisemorethan2onuscrudestockdrawmiddleeasttankeratta",
-  "3921375fe681fa93",
-  "opecchiefrejectswidespreadforecastsforglobaloilsurplus",
   "15609af071673bf3",
   "g20summitexposesdeepdivisionsbetweentrumpandeuropeoverrussia",
   "459341c0e72b2f6a",
@@ -603,7 +599,11 @@
   "bfc258f8b53dfce7",
   "oilpipelinecompaniespushtooverhaulcontractingrules",
   "0a5707b0b63b476c",
-  "uscrudeoilstockpilespostweeklydecline"
+  "uscrudeoilstockpilespostweeklydecline",
+  "91914b09d6d3ed62",
+  "worldimportedrecordcrudelastmonthasgulfoilgushed",
+  "afa1056d171afaba",
+  "oilrecapcrudejumpscirca4afteratleast8tankerattacksin24hours"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-18T01:30:25.085980+02:00",
+ "last_run": "2026-12-18T01:35:14.725750+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1268,6 +1268,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours - investingLive"
   }
  ]
 }
