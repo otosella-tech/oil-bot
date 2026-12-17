@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "6e0ce9f63be7dfde",
-  "bullishlistsphysicallybackedwticrudeoiltokenblsh",
   "aaaf83d0a54cbbb0",
   "bullishlistsphysicallybackedwticrudeoiltoken",
   "2ffbcaed12fb0dc2",
@@ -603,7 +601,9 @@
   "9b714865024a79e7",
   "oilfuturescrudeextendsreboundafterlatesttankerstrikes",
   "ab71a8d96b0fb8ca",
-  "whyisthecanadiandollarrisingdespitesoftcpiinflationdata"
+  "whyisthecanadiandollarrisingdespitesoftcpiinflationdata",
+  "82c351653a004bdc",
+  "oilcoalitionseekssolutiontowidespreadbakkencontamination"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 42
  },
- "last_run": "2026-12-17T09:20:23.278451+02:00",
+ "last_run": "2026-12-17T09:25:14.596430+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
