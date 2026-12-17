@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "ff00f218f21a4c35",
-  "asiancoalpriceshitthree",
   "9738efcf625aaf40",
   "oilpricesrecovermodestlyasuscrudeinventoriesfallbutsupplysur",
   "f78c6b0642254c09",
@@ -603,7 +601,9 @@
   "739f2461a54f47a3",
   "oilandgasexecutivesexpecttospendmorein2027despiteslowinggrow",
   "28eb101e589ed9c3",
-  "exclusiverussianoilrefiningremainsatpostsovietlowssourcessay"
+  "exclusiverussianoilrefiningremainsatpostsovietlowssourcessay",
+  "320213eb165b5aed",
+  "commentarychinascrudeoilstoragesurgedinnovemberbutmayease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T19:10:18.554549+02:00",
+ "last_run": "2026-12-17T19:15:18.969541+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1496,6 +1496,10 @@
   {
    "d": "2026-12-17",
    "t": "EXCLUSIVE: Russian oil refining remains at post-Soviet lows, sources say - Reuters"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters"
   }
  ]
 }
