@@ -4,10 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "adea3be174ed8b81",
-  "commodities2027russianoiloutputfacesfurtherdeclinesanctionss",
-  "af0a9346b07def03",
-  "oilreboundsonusinventorydrawandshippingtensions",
   "b6025c01b7f13c59",
   "americascrudeoilmarketinsightsnov2026",
   "f5d1b5cbb4d5c25f",
@@ -603,7 +599,11 @@
   "6ab00d484ae1e07f",
   "japanscrudeoilimportpricessoar82torecordhigh",
   "1b60feb33a459d5b",
-  "indiasnovembercrudeoilimportsfalltolowestsinceaugust"
+  "indiasnovembercrudeoilimportsfalltolowestsinceaugust",
+  "9dbf4fff3370b1d1",
+  "bankofenglandholdsat4butsaysafebruaryhikeispossible",
+  "17c4bd9104faf8d7",
+  "spglobalandtheieasayrussiacouldpump160millionfewerbarrelsofo"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T17:55:18.480970+02:00",
+ "last_run": "2026-12-17T18:00:33.891363+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
