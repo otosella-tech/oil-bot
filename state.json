@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3d7db65d057e560f",
-  "useiacrudeoilstockschangedec112074mvsexp09mprev2360m",
   "0409af7e31eb26b9",
   "uscrudeoilinventoriesunexpectedlyfallby21millionbarrels",
   "ad5b366dd4b1d615",
@@ -603,7 +601,9 @@
   "93c6c23e13d6d77a",
   "shipwrecklinkedtohundredsofoilcoveredbirdsoncaliforniacoast",
   "5a756ae0deb4daff",
-  "ussanctionediranlinkedoiltankerexitsstraitofhormuz"
+  "ussanctionediranlinkedoiltankerexitsstraitofhormuz",
+  "5616d054e41e4185",
+  "americanenergysnapshotchapstickcrudeohiosoilboomandalaskasco"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 2
  },
- "last_run": "2026-12-18T01:00:49.702743+02:00",
+ "last_run": "2026-12-18T01:05:36.240588+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
