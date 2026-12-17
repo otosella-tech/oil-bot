@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "7aec261c1b303c2a",
-  "1goldmansachspredictsglobalenergyinvestmentboomafterhormuzcr",
   "9371c086869e24d9",
   "oilhoversnearfourmonthlow",
   "2360d532f13e2759",
@@ -603,7 +601,9 @@
   "b50bb89ddc9f30fe",
   "energybriefspricesofoilriseonnewestattacksonoiltankers",
   "4fcee6a44973884c",
-  "oilinventorydropsmoreatoklahomascushinghub"
+  "oilinventorydropsmoreatoklahomascushinghub",
+  "5bb3337abd8d41b7",
+  "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T18:15:18.614074+02:00",
+ "last_run": "2026-12-17T18:20:20.182126+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
