@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "1209c124424bdd26",
-  "coscoshippingnamesworldsfirstmethanoldualfuelaframaxcrudeoil",
   "83e25d6411fb3abe",
   "japanscrudeoilimportpricessoar82torecordhigh",
   "7dec6eb928958076",
@@ -603,7 +601,9 @@
   "b5bee6a8b25109db",
   "iranhitsatleasteightoiltankersinadaysourcessay",
   "fbee64bd1bc2fcd7",
-  "fallingusoilstockpilesopenareratingcasefordomesticproducers"
+  "fallingusoilstockpilesopenareratingcasefordomesticproducers",
+  "e989f9820991f61c",
+  "iranstrikeseightoiltankersinasingledayraisingfearsforglobals"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T17:39:28.863810+02:00",
+ "last_run": "2026-12-17T17:40:37.842095+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1452,6 +1452,10 @@
   {
    "d": "2026-12-17",
    "t": "Iran hits at least eight oil tankers in a day, sources say - Reuters"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Iran Strikes Eight Oil Tankers in a Single Day, Raising Fears for Global Shipping - Modern Diplomacy"
   }
  ]
 }
