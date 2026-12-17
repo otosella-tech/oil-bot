@@ -4,10 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "8e70ecb68b0bfd45",
-  "brentandwtifuturesfalltofourmonthlows",
-  "7cdeaa86d64e2bbe",
-  "japantradedeficitwidensasenergyimportsoffsetexports",
   "84908c6b1329786f",
   "goldsteadiesasmarketweighsloweroilandstickyusinflation",
   "fc9b44ab2a01c1d5",
@@ -603,7 +599,11 @@
   "0ca684aa7656f7b9",
   "currentpriceofoilasofdec172026",
   "390693a7b81d6e9d",
-  "brentcrudeapproaches88asgulfshippingdisruptionsandfallingusi"
+  "brentcrudeapproaches88asgulfshippingdisruptionsandfallingusi",
+  "365ba4d55d398720",
+  "prodata",
+  "3183ecc694db6f31",
+  "relianceusedtobuyoilfromvenezuelawhydoesitnowwanttoextractit"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T14:15:24.001525+02:00",
+ "last_run": "2026-12-17T14:20:23.422761+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
