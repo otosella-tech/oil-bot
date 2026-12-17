@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f78c6b0642254c09",
-  "brentandwtiedgehigherfollowingusinventorydrawasoversupplyexp",
-  "7c0fc46b262f7715",
-  "crudeoilremainsunderpressureasstockmarketroutweighsondemando",
-  "7b68bf55b801a744",
-  "iraqsdeepoildiscountscreateonceinagenerationtrade",
   "e85739cf58de3e9e",
   "financialsitstocksleadindianshareslower",
   "9e7b542e4e42fad6",
@@ -603,7 +597,13 @@
   "320213eb165b5aed",
   "commentarychinascrudeoilstoragesurgedinnovemberbutmayease",
   "fe4a9909279e99e8",
-  "oilprojectinvenezuelaaddsrelianceandongc"
+  "oilprojectinvenezuelaaddsrelianceandongc",
+  "5fc06e3bcdb3a556",
+  "eutargets735shadowfleetvesselsinnewrussiasanctionspackage",
+  "d23bbfe23b553700",
+  "oilextendsgainsonsupplyconcerns",
+  "be19eb973d25c19b",
+  "euliftssanctionsongeorgianoilrefineryafterithaltedrussianimp"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T19:25:21.010624+02:00",
+ "last_run": "2026-12-17T19:30:24.442852+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1500,6 +1500,14 @@
   {
    "d": "2026-12-17",
    "t": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports - Arab News"
   }
  ]
 }
