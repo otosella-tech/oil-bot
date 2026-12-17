@@ -4,10 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "1e325debfc0a2997",
-  "americaproducesmoreoilthananyothercountrywhydoestrumpwantchi",
-  "5ed31bae47bc4955",
-  "palmoilpausedafterfivestraightgains",
   "e76d6855e0c6511c",
   "oilpricetodaydecember16brentcruderisesto83butnear4monthlowsa",
   "6c03509894b8d197",
@@ -603,7 +599,11 @@
   "6a2a4e54833f449c",
   "europeangaspricesreboundasstoragelevelsdipto56",
   "b971ed54074c29b4",
-  "euremovesgeorgiaskulevirefineryfromsanctionslistsaysoperator"
+  "euremovesgeorgiaskulevirefineryfromsanctionslistsaysoperator",
+  "06cf881ec9b3beee",
+  "tankerattacksliftoilpricesbutthese3fundsdiverge",
+  "6387aaca4beece6b",
+  "southbowbridgerpipelinefacesusregulatorydelaysascanadiancrud"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T15:35:20.542023+02:00",
+ "last_run": "2026-12-17T15:40:18.909001+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1424,6 +1424,10 @@
   {
    "d": "2026-12-17",
    "t": "EU removes Georgia’s Kulevi refinery from sanctions list, says operator stopped using Russian oil - OC Media"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Tanker Attacks Lift Oil Prices But These 3 Funds Diverge - Yahoo Finance"
   }
  ]
 }
