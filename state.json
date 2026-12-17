@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "46428abad504a983",
-  "highlngpriceskeepasiahookedoncoal",
-  "2457e684d9ef2886",
-  "reboundinggulfexportskeepoilpricesnear4",
   "9c1a0aa20060f837",
   "currentpriceofoilasofdecember162026",
   "a9379dbc80fda0a2",
@@ -603,7 +599,11 @@
   "03798d867b079aca",
   "usinearlytalkstosendoiltochinaforrefiningenergysecretarysays",
   "c10ffacb0c047e3f",
-  "isthemarkettoobearishonoil"
+  "isthemarkettoobearishonoil",
+  "4146d6ccdb709d7a",
+  "usnucleartechnologygainsgroundincentralasia",
+  "64177bf71cc93636",
+  "oilextendsrallyasiranstepsupattacksonshipping"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T20:55:15.938178+02:00",
+ "last_run": "2026-12-17T21:00:52.401153+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1524,6 +1524,10 @@
   {
    "d": "2026-12-17",
    "t": "Oil prices rise on renewed tanker attacks - Oil & Gas Journal"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Oil Extends Rally as Iran Steps Up Attacks on Shipping - WSJ"
   }
  ]
 }
