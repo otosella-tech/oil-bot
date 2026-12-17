@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "293f63403d32e9ea",
-  "canadasimperialoilforecastshighercrudeproductionin2027",
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "5b531edc00e62ef2",
@@ -603,7 +601,9 @@
   "af5b12dcf3ab7f29",
   "crudeoilpricesriseonfuturescurvecontango17dec2026",
   "bfa20508990f012a",
-  "uscrudeoilinventoriesdropdespiteexpectedbuild"
+  "uscrudeoilinventoriesdropdespiteexpectedbuild",
+  "3dcbd25955cfcb5d",
+  "asiaspragmaticapproachtoenergytransitionposthormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-17",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-12-17T11:05:15.812156+02:00",
+ "last_run": "2026-12-17T11:10:21.809403+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1372,6 +1372,10 @@
   {
    "d": "2026-12-17",
    "t": "Has the oil industry cracked the Hormuz chokepoint? - The Economic Times"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Asia’s pragmatic approach to energy transition post-Hormuz - East Asia Forum"
   }
  ]
 }
