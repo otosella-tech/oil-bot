@@ -4,16 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "dfdcc3b1eaa1ed93",
-  "bprefocusesonoilandgasproductionwith2030growthtarget",
-  "e175dbd6c2ae682a",
-  "wtipriceforecastbreakdownexposesdeeperdownsidetargets",
-  "2fa7b9104f048977",
-  "gallerytankerargomerchantgroundsandspillsoiloffnantucketin19",
-  "015b614dadbedad4",
-  "canadasimperialoilforecastshigher2027outputdespiteweakercrud",
-  "5f2af1d55b826b8f",
-  "potentialgasdataerrorcouldmakeusnaturalgasmarketlooktighter",
   "cc817f260e9ec78b",
   "oilholdsnearfourmonthlowashormuzflowsremainresilient",
   "88590229445449fe",
@@ -603,7 +593,17 @@
   "aae7385d42bf9a9a",
   "skinnovationtosell50stakeinrefiningsubsidiarytovitolfor680mi",
   "1232820aa71b2e70",
-  "saskatchewanbacksnew60millionoilpipelineinkindersleyarea"
+  "saskatchewanbacksnew60millionoilpipelineinkindersleyarea",
+  "78c5f11dc1866577",
+  "oilpricestotrendlowerassuppliesgrow",
+  "322b97aa13eb74d8",
+  "oilpricesclimbforseconddayastankerattacksfuelsupplyfears",
+  "f9113420fbf81b70",
+  "bpswimminginoilprofitsistryingtoclawbackunemploymentfromlock",
+  "98e6855b375100a0",
+  "istheiranwaracceleratingtheendoftheoilage",
+  "090a4c73f6ea0955",
+  "sanctionedoiltankerexitshormuzwithtranspondersswitchedon"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-17",
-  "count": 52
+  "count": 54
  },
- "last_run": "2026-12-17T12:30:30.701452+02:00",
+ "last_run": "2026-12-17T12:35:17.239677+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1380,6 +1380,18 @@
   {
    "d": "2026-12-17",
    "t": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Oil prices climb for second day as tanker attacks fuel supply fears - Euronews.com"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Is the Iran war accelerating the end of the oil age? - Middle East Monitor"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg.com"
   }
  ]
 }
