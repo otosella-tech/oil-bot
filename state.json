@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "aaaf83d0a54cbbb0",
-  "bullishlistsphysicallybackedwticrudeoiltoken",
   "2ffbcaed12fb0dc2",
   "uclastudyupendsanassumptionaboutlithium",
   "06c6810749819de2",
@@ -603,7 +601,9 @@
   "ab71a8d96b0fb8ca",
   "whyisthecanadiandollarrisingdespitesoftcpiinflationdata",
   "82c351653a004bdc",
-  "oilcoalitionseekssolutiontowidespreadbakkencontamination"
+  "oilcoalitionseekssolutiontowidespreadbakkencontamination",
+  "22d0a1f98f8d68d9",
+  "indiasreliancejoins75billionoilprojectinvenezuela"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-17",
-  "count": 42
+  "count": 44
  },
- "last_run": "2026-12-17T09:25:14.596430+02:00",
+ "last_run": "2026-12-17T09:30:23.665203+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1356,6 +1356,10 @@
   {
    "d": "2026-12-17",
    "t": "Oil futures: Crude extends rebound after latest tanker strikes - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela"
   }
  ]
 }
