@@ -4,8 +4,6 @@
   "Brent": 84.17
  },
  "seen": [
-  "67b119c1b285838e",
-  "oilfuturesbackintheredonoversupplyconcerns",
   "2368b8b7fcbeb460",
   "oilfallsfurtherasglobalsurplusprospectsoutweighhormuzrisks",
   "020aa5141f9cf4ab",
@@ -603,7 +601,9 @@
   "27f2e36e523ae360",
   "whychinas4bnpushintotheworldslargestgasfieldisntpayingoff",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "1c89fca91d7ba734",
+  "currentpriceofoilasofdecember142026"
  ],
  "releases_done": {
   "2026-12-16|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-17",
   "count": 6
  },
- "last_run": "2026-12-17T02:05:27.060509+02:00",
+ "last_run": "2026-12-17T02:10:26.439595+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
