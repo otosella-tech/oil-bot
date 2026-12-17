@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "88453ac946e0c3a6",
-  "boereportdailywrapstudyexamineseconomicbenefitsofdoublingcan",
   "293f63403d32e9ea",
   "canadasimperialoilforecastshighercrudeproductionin2027",
   "72e9db92f9620e2c",
@@ -603,7 +601,9 @@
   "a2b378b69bd88a06",
   "nigeriaofferstohelpusdiversifyenergysuppliesawayfromgulfstat",
   "af5b12dcf3ab7f29",
-  "crudeoilpricesriseonfuturescurvecontango17dec2026"
+  "crudeoilpricesriseonfuturescurvecontango17dec2026",
+  "bfa20508990f012a",
+  "uscrudeoilinventoriesdropdespiteexpectedbuild"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 48
  },
- "last_run": "2026-12-17T11:00:29.293619+02:00",
+ "last_run": "2026-12-17T11:05:15.812156+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
