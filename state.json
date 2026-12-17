@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "217e027ab6e861d3",
-  "useiacrudeoilinventories21mlnbarrelsinlatestweekfromprevious",
   "d9cab417db91f264",
   "exxontoldsenatorsaproposedoilwindfalltaxwouldraisefuelcosts",
   "003c49fd1adac606",
@@ -603,7 +601,9 @@
   "ea835649eb6fddd5",
   "dollarralliesoneuroandpoundweaknessandcrudeoilstrength",
   "c0dcc35889c1325a",
-  "wtipriceforecast8197breakouteyes20dayaverage"
+  "wtipriceforecast8197breakouteyes20dayaverage",
+  "0cd322dd9f85dfe1",
+  "cbotsoybeansclimbassurgeincrudeoilliftssoyoildollareases"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-18T00:45:18.291322+02:00",
+ "last_run": "2026-12-18T00:50:23.220378+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
