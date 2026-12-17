@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "81c7870df6111e39",
-  "uscrudeoilinventoriesdropdespiteexpectedbuild",
   "88453ac946e0c3a6",
   "boereportdailywrapstudyexamineseconomicbenefitsofdoublingcan",
   "293f63403d32e9ea",
@@ -603,7 +601,9 @@
   "60d52d54fb4ecc47",
   "skinnovationsells50stakeinskincheonpetrochemicaltovitol",
   "a2b378b69bd88a06",
-  "nigeriaofferstohelpusdiversifyenergysuppliesawayfromgulfstat"
+  "nigeriaofferstohelpusdiversifyenergysuppliesawayfromgulfstat",
+  "af5b12dcf3ab7f29",
+  "crudeoilpricesriseonfuturescurvecontango17dec2026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 48
  },
- "last_run": "2026-12-17T10:55:58.670704+02:00",
+ "last_run": "2026-12-17T11:00:29.293619+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
