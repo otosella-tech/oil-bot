@@ -4,8 +4,6 @@
   "Brent": 86.0
  },
  "seen": [
-  "14a313a34f6790b0",
-  "crudeoilslumpsasexcessinventoryconcernsovershadowsupplydisru",
   "98314c19ea0787ee",
   "insidesaudiarabiasplantomakethestraitofhormuzobsolete",
   "33230c8b99cd1c8a",
@@ -603,7 +601,9 @@
   "f7dd7a3432fb0eeb",
   "oilpricesfalltofourmonthlowasdemandworriesoutweighshippingth",
   "517809ef6010992b",
-  "oilpricesriseastankerattacksovershadowglutfears"
+  "oilpricesriseastankerattacksovershadowglutfears",
+  "68fbeb59f0dc28d4",
+  "indianshareshitthreeweeklowasrisingcrudepricesweigh"
  ],
  "releases_done": {},
  "last_digest": "2026-12-16",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 28
  },
- "last_run": "2026-12-17T07:50:16.778648+02:00",
+ "last_run": "2026-12-17T07:55:15.668789+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
