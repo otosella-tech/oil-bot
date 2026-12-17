@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "c4bd4adcef577760",
-  "recap2026theyearincrudeoil",
   "e2bff924c226b38c",
   "oilclimbsasuscrudestocksfallunexpectedlyfananews",
   "cf75788d46fcc933",
@@ -603,7 +601,9 @@
   "270d18100885879d",
   "canadiandollaredgesoff21monthlowasoilandstocksrally",
   "692194d1601c4672",
-  "weeklygasstorageinventoriesdecreaseby55bcf"
+  "weeklygasstorageinventoriesdecreaseby55bcf",
+  "ac7383d452cc9836",
+  "crudeoilrisessharplyaccenturesharesfallafterq1results"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T20:15:18.047863+02:00",
+ "last_run": "2026-12-17T20:20:18.730264+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
