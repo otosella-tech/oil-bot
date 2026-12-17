@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "498b6da950eb672b",
-  "yourwednesdaydec16guidefivethingstodointheoilcity",
   "a31cbb82d65192c2",
   "oilpricesrisealmost3onmiddleeasttankerattacks",
   "cdf2ed2983668aac",
@@ -603,7 +601,9 @@
   "8dd81b7e19985993",
   "oilpricessurge4asiranescalatesattacksonmiddleeasttankers",
   "402c050c7cabd80c",
-  "wouldacyberattackraisegasandheatingoilprices"
+  "wouldacyberattackraisegasandheatingoilprices",
+  "fc15f25bb0139986",
+  "russiasrefineriesrunathalfcapacityasfuelshortagesdeepen"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-17",
   "count": 60
  },
- "last_run": "2026-12-17T22:05:16.676925+02:00",
+ "last_run": "2026-12-17T22:10:18.475115+02:00",
  "sent_stories": [
   {
    "d": "2026-12-14",
@@ -1540,6 +1540,10 @@
   {
    "d": "2026-12-17",
    "t": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen"
   }
  ]
 }
