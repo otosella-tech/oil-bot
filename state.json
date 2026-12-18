@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "c22ed23d3a7b8b55",
-  "oilpricesextendgainsasmiddleeasttankerattacksraisesupplydisr",
   "413ae26d9ab361ef",
   "iraqinkspreliminarytermsformajorfieldswithchevronexxonmobil",
   "02ef341eae9b2977",
@@ -603,7 +601,9 @@
   "9902f71a26a403b7",
   "angolasoilproductiondipsbelowgovernmenttarget",
   "0b5f9fd812dc1d83",
-  "oilfuturescrudeextendsfirmweeklygainsamidtankerstrikes"
+  "oilfuturescrudeextendsfirmweeklygainsamidtankerstrikes",
+  "2873e844d93ac2a0",
+  "oilsetforweeklygainaftertankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T17:40:35.667377+02:00",
+ "last_run": "2026-12-18T17:45:23.010678+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1472,6 +1472,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil futures: Crude extends firm weekly gains amid tanker strikes - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil Set For Weekly Gain After Tanker Attacks - Nasdaq"
   }
  ]
 }
