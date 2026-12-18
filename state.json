@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "d0933534f8bce4b2",
-  "crudeoil",
   "f50c63731dcad066",
   "oilpricesriseasmiddleeasttankerattacksrevivesupplyconcerns",
   "6237c04ee9d09983",
@@ -603,7 +601,9 @@
   "b4abc578ef29fe2a",
   "russiasfuelsubsidiesheadforyearlyrecordhighmayforcegovernmen",
   "6fc120ef64a55e86",
-  "theworldcannolongerrelyontheoldeconomicsofoil"
+  "theworldcannolongerrelyontheoldeconomicsofoil",
+  "657d339c065cb1d3",
+  "southkoreaapprovesanother76billionformassivetexasgaspowerpla"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T11:55:19.351487+02:00",
+ "last_run": "2026-12-18T12:00:49.281537+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
