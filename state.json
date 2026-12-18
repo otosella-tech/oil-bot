@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027",
   "1c89fca91d7ba734",
   "currentpriceofoilasofdecember142026",
   "712af2e2204db755",
@@ -603,7 +601,9 @@
   "3e12665dc9632fd2",
   "wtiandbrentpushupwardextendingyeartodategains",
   "d39b3297d4f3c02c",
-  "sixweeksthatwilldecidenamibiasoilfuture"
+  "sixweeksthatwilldecidenamibiasoilfuture",
+  "357117d22331b2d3",
+  "ukrainedronestrikesleaverussianoilrefiningatpostsovietlows"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 53
+  "count": 55
  },
- "last_run": "2026-12-18T10:50:22.126588+02:00",
+ "last_run": "2026-12-18T10:55:18.784886+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1348,6 +1348,10 @@
   {
    "d": "2026-12-18",
    "t": "India's Reliance partners with OVL, Repsol to boost output at Venezuela oil block - S&P Global"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Ukraine drone strikes leave Russian oil refining at post-Soviet lows - TVP World"
   }
  ]
 }
