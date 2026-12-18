@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "11f140618022127a",
-  "goldslumpsasusdadvancesfollowingasurgeincrudeoilprices",
   "06f64b4a4f9e0001",
   "oilpricesjumpedasuscrudeinventoriesfell",
   "9d0b12b940110c5f",
@@ -603,7 +601,9 @@
   "d2941006995f1988",
   "oilpricesclimbasiranstankerattacksfuelmarketuncertainty",
   "58023a2041073d56",
-  "iranhitsatleast8oiltankersin24hoursacrossgulfhighestdailytol"
+  "iranhitsatleast8oiltankersin24hoursacrossgulfhighestdailytol",
+  "9fd7cd45e8e979e0",
+  "japancrudeimportsreboundasstockpilingdemandlooms"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 24
  },
- "last_run": "2026-12-18T06:10:16.856087+02:00",
+ "last_run": "2026-12-18T06:15:17.638272+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
