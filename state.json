@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "40c20e7aeac0dee7",
-  "iransays2oiltankersexplodecatchfireeastofstraitofhormuz",
   "c22ed23d3a7b8b55",
   "oilpricesextendgainsasmiddleeasttankerattacksraisesupplydisr",
   "413ae26d9ab361ef",
@@ -603,7 +601,9 @@
   "08577884d77911d3",
   "oilsetforweeklygainonmiddleeasttankerattacks",
   "9902f71a26a403b7",
-  "angolasoilproductiondipsbelowgovernmenttarget"
+  "angolasoilproductiondipsbelowgovernmenttarget",
+  "0b5f9fd812dc1d83",
+  "oilfuturescrudeextendsfirmweeklygainsamidtankerstrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T17:30:26.820197+02:00",
+ "last_run": "2026-12-18T17:35:41.448973+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1468,6 +1468,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil Set for Weekly Gain on Middle East Tanker Attacks - GV Wire"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil futures: Crude extends firm weekly gains amid tanker strikes - Quantum Commodity Intelligence"
   }
  ]
 }
