@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "fbee64bd1bc2fcd7",
-  "fallingusoilstockpilesopenareratingcasefordomesticproducers",
-  "e989f9820991f61c",
-  "iranstrikeseightoiltankersinasingledayraisingfearsforglobals",
   "10221fbb181cb8d9",
   "oilpricesfallonsurplusconcernsevenassaudiarabiacutsoutput",
   "48fcd00cb0a34ba4",
@@ -603,7 +599,11 @@
   "760cb217fe4e441c",
   "northdakotaoilproductionstillrisingdespitecontaminationaffec",
   "4f57a2c1e7bffa34",
-  "oilsteadynear4monthlowsonforecastsofoilsurplus"
+  "oilsteadynear4monthlowsonforecastsofoilsurplus",
+  "b5bee6a8b25109db",
+  "iranhitsatleasteightoiltankersinadaysourcessay",
+  "61071f0e61e896be",
+  "healthofvenezuelanoilandenvironmentmatter"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-19T00:30:44.026394+02:00",
+ "last_run": "2026-12-19T00:35:20.173075+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
@@ -1365,6 +1365,10 @@
   {
    "d": "2026-12-19",
    "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Iran hits at least eight oil tankers in a day, sources say - Reuters"
   }
  ]
 }
