@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "7613ca31df77d015",
-  "oilpricesrisemorethan2asuscrudeinventoriesdeclineandmiddleea",
   "159fe8a214c0590c",
   "fouroiltankersonfireinstraitofhormuziransirgcsays",
   "2605f8d63f6df486",
@@ -603,7 +601,9 @@
   "14f47b221cad69b0",
   "oilslipsbutmiddleeasttankerattacksrebootriskpremium",
   "af345859f6ee6d6f",
-  "oilsurgeaitraderallycloudrupeeoutlook"
+  "oilsurgeaitraderallycloudrupeeoutlook",
+  "905bc7099973d7f5",
+  "usinearlytalksoncrudeoilexportstochinaenergysecretarystresse"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 20
  },
- "last_run": "2026-12-18T04:45:22.656838+02:00",
+ "last_run": "2026-12-18T04:50:20.692263+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
