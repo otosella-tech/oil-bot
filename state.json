@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "b43ec9375d4481ac",
-  "argentinecrudeoilexportssurpasssoybeanmealinvalueforfirsttim",
   "e78a4287d7006c53",
   "brentcrudejumpsnearly4asreportedtankerincidentsfuelsupplycon",
   "c996eebe0874443f",
@@ -603,7 +601,9 @@
   "8849cfe71ac7d786",
   "grandrapidspipelinebuyoutagreed",
   "c91a634bb37abab3",
-  "crudeoiloversoldsignalstriggerrecoverydespitebearishfundamen"
+  "crudeoiloversoldsignalstriggerrecoverydespitebearishfundamen",
+  "febc09847faf4ac7",
+  "oilpricessetfor5weeklygainasiranescalatestankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-18T07:45:22.372883+02:00",
+ "last_run": "2026-12-18T07:50:21.243811+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1320,6 +1320,10 @@
   {
    "d": "2026-12-18",
    "t": "Crude oil price today: Futures fall despite attacks on tankers - BusinessLine"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks"
   }
  ]
 }
