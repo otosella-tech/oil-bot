@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "43eeafb7440e3acc",
-  "iranattackedatleasteightoiltankersinadaymedia",
   "17f1b91f332e5de9",
   "oilpriceforecast2027couldrisingglobalinventoriesendtheoilral",
   "4f57a2c1e7bffa34",
@@ -603,7 +601,9 @@
   "1e3cad62bf90e961",
   "eiauscrudeoilinventoriesdown21millionbbl",
   "1439f975c021f8d8",
-  "ukrainestrikesrussianrefinerysupplyingfueltoforcesintemporar"
+  "ukrainestrikesrussianrefinerysupplyingfueltoforcesintemporar",
+  "045e6ad518f846ee",
+  "albertasquestionableclaimsof62methanereductionsarenosubstitu"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-19",
   "count": 2
  },
- "last_run": "2026-12-19T00:05:18.058611+02:00",
+ "last_run": "2026-12-19T00:10:21.749609+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
