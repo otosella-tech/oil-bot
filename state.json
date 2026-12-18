@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1a4182541a98eafd",
-  "texascashesinonvenezuelasoilrevival",
   "b440ae0913e189eb",
   "forecastupdateforcrudeoil17122026",
   "3ea9ef80fb74d5c2",
@@ -603,7 +601,9 @@
   "33d9035e4e187f12",
   "crudeoil2027outlookwilloversupplyrisksreturn",
   "26f0e288fba0b773",
-  "worldimportedrecordcrudeinnovemberasgulfoilgushed"
+  "worldimportedrecordcrudeinnovemberasgulfoilgushed",
+  "1904473d2c17171a",
+  "januarywticrudeoilcontractclosesdown026or03settlesat8125perb"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T21:40:24.671604+02:00",
+ "last_run": "2026-12-18T21:45:22.838453+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
