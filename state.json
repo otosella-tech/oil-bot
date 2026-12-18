@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "b40d07e2268daa65",
-  "thestraitofhormuzcarriesafifthofworldoilandmovesprices",
   "43eeafb7440e3acc",
   "iranattackedatleasteightoiltankersinadaymedia",
   "17f1b91f332e5de9",
@@ -603,7 +601,9 @@
   "e2f7b07615790ea0",
   "houthisclaimattacksontwosaudioilrefineries",
   "1e3cad62bf90e961",
-  "eiauscrudeoilinventoriesdown21millionbbl"
+  "eiauscrudeoilinventoriesdown21millionbbl",
+  "1439f975c021f8d8",
+  "ukrainestrikesrussianrefinerysupplyingfueltoforcesintemporar"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -617,179 +617,11 @@
   "Brent": 87.49
  },
  "llm": {
-  "date": "2026-12-18",
-  "count": 60
+  "date": "2026-12-19",
+  "count": 2
  },
- "last_run": "2026-12-19T00:00:31.366232+02:00",
+ "last_run": "2026-12-19T00:05:18.058611+02:00",
  "sent_stories": [
-  {
-   "d": "2026-12-15",
-   "t": "Oil slips on surplus concerns, even as Saudi Arabia cuts output - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Iran crude output as reported by OPEC (November update) (Report) - IranOilGas"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "China's November refinery throughput falls 3.1% as crude imports lift implied stockbuild - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock? - The Guardian"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "China’s Coal Output Hits Six-Month High as Winter Demand Surges"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Slips as Global Surplus Prospects Outweigh Hormuz Risks - WSJ"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil News: Surplus Fears Weigh on Crude Despite Saudi Cuts and Tanker Fires - FXEmpire"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Prices Decline as Global Supply Surplus Expectations Offset Saudi Production Cuts - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Breakingviews - COMMENTARY: Oil prices will peak in 2027 – and then crash - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Brent and WTI Retreat as 2027 Oil Surplus Forecasts Limit Impact of Saudi Output Cuts - Yahoo Finance UK"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Sinopec Completes Underwater Pipeline Pull-In for Uganda’s Tilenga Oil Project - Pipeline Technology Journal"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow.com"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Russia Bans LPG Exports as Fuel Crisis Deepens"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says - The Kyiv Independent"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Russia Resumes Crude Shipments to Syria Even as Total Flows Fall - Bloomberg"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "China’s Sinopec Says Global Oil Demand Could Peak by 2030"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "OPEC+ to Delay Production Quotas Until Export Disruptions Ease - Egypt Oil & Gas"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Saudi Arabia says OPEC+ quotas on hold until export threats ease - Al-Monitor"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "UK Hits Russia With New Sanctions Over Energy Cyberattack"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Russian Crude Oil Output Resumed Decline in November, OPEC Says - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Drone hits tanker near Iraq’s Basra oil port, officials say - Arab News"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Saudi crude oil production drops in November, OPEC report says - Investing.com"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Saudi Arabia cuts oil production sharply in November - Reuters"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Russian Crude at Sea Hits Record 155 Million Barrels"
-  },
-  {
-   "d": "2026-12-15",
-   "t": "Oil Slides as Glut Fears Eclipse Tanker Attacks - Rigzone"
-  },
   {
    "d": "2026-12-16",
    "t": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg"
@@ -1525,6 +1357,10 @@
   {
    "d": "2026-12-18",
    "t": "Houthis Claim Attacks on Two Saudi Oil Refineries"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Ukraine Strikes Russian Refinery Supplying Fuel to Forces in Temporarily Occupied Crimea - UNITED24 Media"
   }
  ]
 }
