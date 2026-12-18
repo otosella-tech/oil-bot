@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "23f278754779f89b",
-  "trumpaimstocementlaxmethanerulesforoilandgas",
   "cf1e491fe33a3df0",
   "ukrainianforcesstrikeryazanoilrefinerytwocrudedistillationun",
   "3176be127b6890b1",
@@ -603,7 +601,9 @@
   "e106eb840397ec03",
   "eveningupdateforcrudeoil18122026",
   "df990651b809bf94",
-  "currentpriceofoilasofdecember172026"
+  "currentpriceofoilasofdecember172026",
+  "52e6a72e0316f6aa",
+  "iransfactorieslosepowerasgasshortagesworsen"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T19:30:28.405390+02:00",
+ "last_run": "2026-12-18T19:35:18.164382+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1494,6 +1494,10 @@
   {
    "d": "2026-12-18",
    "t": "Crude Oil holds above $80 as tanker attacks feed a recovery - FXStreet"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Iran's Factories Lose Power as Gas Shortages Worsen"
   }
  ]
 }
