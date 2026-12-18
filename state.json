@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "517809ef6010992b",
-  "oilpricesriseastankerattacksovershadowglutfears",
-  "68fbeb59f0dc28d4",
-  "indianshareshitthreeweeklowasrisingcrudepricesweigh",
   "39372180b655b3d7",
   "indigosharesfall2toemergeastopniftyloserascrudeoilpricesexte",
   "b47073189b6597d5",
@@ -603,7 +599,11 @@
   "c9895efe06590b2d",
   "currentpriceofoilasofdecember112026",
   "09c6e9debedfec7f",
-  "currentpriceofoilasofdec182026"
+  "currentpriceofoilasofdec182026",
+  "e7f7eacab8d802d2",
+  "brentcrudeoilpriceondec212026at500pmest",
+  "f818e296f4833f7d",
+  "oilpricespullbackaftertwodayrallybutremainontrackforweeklyga"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T14:05:20.650256+02:00",
+ "last_run": "2026-12-18T14:10:36.719465+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
