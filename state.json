@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3ea9ef80fb74d5c2",
-  "eugasbillscouldhitarecordhighin2027ieefasays",
   "fdd9152216f6498e",
   "goldandsilverrecoverasbargainhuntersreturncrudeoilandequityf",
   "ddd7d5943d370fa8",
@@ -603,7 +601,9 @@
   "1904473d2c17171a",
   "januarywticrudeoilcontractclosesdown026or03settlesat8125perb",
   "f9113420fbf81b70",
-  "bpswimminginoilprofitsistryingtoclawbackunemploymentfromlock"
+  "bpswimminginoilprofitsistryingtoclawbackunemploymentfromlock",
+  "5a28e69710c99c99",
+  "crudeoilholdsabove80astankerattacksfeedarecoverytalkmarkets"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -619,7 +619,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T22:00:33.431742+02:00",
+ "last_run": "2026-12-18T22:05:55.226358+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1512,6 +1512,10 @@
   {
    "d": "2026-12-18",
    "t": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Crude Oil Holds Above $80 As Tanker Attacks Feed A Recovery - TalkMarkets - Howl.link"
   }
  ]
 }
