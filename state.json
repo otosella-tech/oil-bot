@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "4f57a2c1e7bffa34",
-  "oilsteadynear4monthlowsonforecastsofoilsurplus",
-  "0cb3598f966e17b1",
-  "china",
   "b5bee6a8b25109db",
   "iranhitsatleasteightoiltankersinadaysourcessay",
   "fbee64bd1bc2fcd7",
@@ -603,7 +599,11 @@
   "045e6ad518f846ee",
   "albertasquestionableclaimsof62methanereductionsarenosubstitu",
   "037bb34f93274530",
-  "southbowtotakeovergrandrapidspipelinein640mmdealendinglegalf"
+  "southbowtotakeovergrandrapidspipelinein640mmdealendinglegalf",
+  "c532babbb058ed87",
+  "oilgainsmorethan5thisweekasiraniantankerattacksspreadbeyonds",
+  "760cb217fe4e441c",
+  "northdakotaoilproductionstillrisingdespitecontaminationaffec"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-19T00:20:22.717042+02:00",
+ "last_run": "2026-12-19T00:25:38.214694+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
@@ -1361,6 +1361,10 @@
   {
    "d": "2026-12-19",
    "t": "Ukraine Strikes Russian Refinery Supplying Fuel to Forces in Temporarily Occupied Crimea - UNITED24 Media"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC"
   }
  ]
 }
