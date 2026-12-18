@@ -4,22 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "d302d0f875d3dcbf",
-  "bigoilfacesspendingtightropeascashpilesgrow",
-  "90d95a885dc32cda",
-  "crudeoilfuturesriseonpositiveglobaltrends",
-  "96dd25eb01856d89",
-  "iranwidensstrikestohitvesselscarryingeverythingfromgastogoat",
-  "3462314ce70222a7",
-  "brentcruderises48assupplyconcernspushpriceshigherondecember1",
-  "4f75e549bd2ad527",
-  "eiareportsadeclineinuscrudeoilstocks",
-  "5e5345ebc8f98ae8",
-  "commentaryhastheoilindustrycrackedthehormuzchokepoint",
-  "9b714865024a79e7",
-  "oilfuturescrudeextendsreboundafterlatesttankerstrikes",
-  "ab71a8d96b0fb8ca",
-  "whyisthecanadiandollarrisingdespitesoftcpiinflationdata",
   "82c351653a004bdc",
   "oilcoalitionseekssolutiontowidespreadbakkencontamination",
   "22d0a1f98f8d68d9",
@@ -603,7 +587,23 @@
   "963d13ac6c213a90",
   "oilpricesriseastankerattacksovershadowglutfears",
   "015880739945ad7f",
-  "crudeoilgetsadoubleboostasgrowthconcernseaseandgeopoliticalt"
+  "crudeoilgetsadoubleboostasgrowthconcernseaseandgeopoliticalt",
+  "f618532574769319",
+  "tankerattacksputiraqsoillifelineinthecrosshairs",
+  "8dcee11428165976",
+  "theredseacouldbecomethenextstraitofhormuz",
+  "b41e5727acb5dab9",
+  "oilpricessurgeabove80asiranstrikeseighttankers",
+  "14d10e122dd0ea07",
+  "totalenergiesbetsonuslngexportswithriograndeexpansion",
+  "335ea529c2a3c162",
+  "crudeoilfuturesandoptions",
+  "96c6d5052485c373",
+  "analystslookatoilgaspricedivergence",
+  "ca9772bf3d5f6bcd",
+  "forecastupdateforcrudeoil18122026",
+  "dbbe98052224426e",
+  "oilpricesonpacefor5percentweeklygainasiranescalateshormuzatt"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T14:25:19.770324+02:00",
+ "last_run": "2026-12-18T14:30:28.534367+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1416,6 +1416,22 @@
   {
    "d": "2026-12-18",
    "t": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "The Red Sea Could Become the Next Strait of Hormuz"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks - The National"
   }
  ]
 }
