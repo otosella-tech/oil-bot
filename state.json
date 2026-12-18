@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "384386217fc60901",
-  "oilpricesrisebutremainatrecordlows",
   "936346a56b83fd04",
   "ironorehitsafour",
   "f99fcd0cccd0874e",
@@ -603,7 +601,9 @@
   "79dfd23d1b321436",
   "wheatcornrisesoyclimbsasdollareasesandcrudeoilsurges",
   "fd10a32e0b508abd",
-  "techstockssurgeandoilgainsmarketspmfordec17"
+  "techstockssurgeandoilgainsmarketspmfordec17",
+  "7073c70a8516eab4",
+  "iranhitsrecordeightoiltankersinthestraitofhormuzaspartofnewp"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-18T02:15:43.357998+02:00",
+ "last_run": "2026-12-18T02:20:22.490670+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1272,6 +1272,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours - investingLive"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post"
   }
  ]
 }
