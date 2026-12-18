@@ -4,14 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1e4f1b176662e330",
-  "relianceledconsortiumtodevelopvenezuelaoilblocktotarget30fol",
-  "cbd8ae2cea65f299",
-  "sensexfalls600ptsniftynear25450riseincrudeoilpricesamongkeyf",
-  "79d56cf80f3390f5",
-  "indiaredrawsitsenergymapbeyondhormuzthediplomatasia",
-  "806514c85ebe9f3c",
-  "oilpricesup161226",
   "f7dd7a3432fb0eeb",
   "oilpricesfalltofourmonthlowasdemandworriesoutweighshippingth",
   "517809ef6010992b",
@@ -603,7 +595,15 @@
   "1a9f53af981c5c69",
   "oilpriceseasebrentdropsto89perbarrel",
   "6ab8252a93d22064",
-  "futurescrudeoilwtichartdaily"
+  "futurescrudeoilwtichartdaily",
+  "e6971ba1a468a6d5",
+  "currentpriceofoilasofdecember102026",
+  "58796cf9e8edfe15",
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
+  "788be713109d0f12",
+  "oilfallsonushousevotetocurbiranwarnetanyahudeparture",
+  "c9895efe06590b2d",
+  "currentpriceofoilasofdecember112026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T13:55:18.091027+02:00",
+ "last_run": "2026-12-18T14:00:32.486109+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1404,6 +1404,14 @@
   {
    "d": "2026-12-18",
    "t": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters"
   }
  ]
 }
