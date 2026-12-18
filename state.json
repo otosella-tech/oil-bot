@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "9aaf9f4c9f735f18",
-  "indiawidensoilsupplierbasetoover40countriesashormuzcrisisexp",
   "ff3c0d4c9166c0e0",
   "oilclimbs3asshippingattacksthreatenresilientgulfflows",
   "9843acb502207950",
@@ -603,7 +601,9 @@
   "fdd9152216f6498e",
   "goldandsilverrecoverasbargainhuntersreturncrudeoilandequityf",
   "9cc09e3bcf8e3aa8",
-  "crudepricesslipasmiddleeastoilflowsremainresilient"
+  "crudepricesslipasmiddleeastoilflowsremainresilient",
+  "3b6d9f047bf7e312",
+  "dollarsoarsoncrudeoilstrengthandhighertnoteyields"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T22:35:40.247883+02:00",
+ "last_run": "2026-12-18T22:40:22.385759+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
