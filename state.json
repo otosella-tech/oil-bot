@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "df990651b809bf94",
-  "currentpriceofoilasofdecember172026",
   "0650dc16de0f34c0",
   "shiftingaitaskscouldhelpchinaeasepowerconstraints",
   "23f278754779f89b",
@@ -603,7 +601,9 @@
   "a4ce7a177b4d55d2",
   "thekremlins7billiondisinformationempireisgrowing",
   "19ea2a967457f3e8",
-  "crudefuturesmixedinchoppytradeafterrally"
+  "crudefuturesmixedinchoppytradeafterrally",
+  "e106eb840397ec03",
+  "eveningupdateforcrudeoil18122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T19:15:34.729989+02:00",
+ "last_run": "2026-12-18T19:20:37.570139+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
