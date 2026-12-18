@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "a4c957343adcdd4e",
-  "wheredoesthemoneygo",
   "f5763476732a1bf2",
   "oilisaglobalcommodity",
   "b40d07e2268daa65",
@@ -603,7 +601,9 @@
   "ba36f9e59f81dae8",
   "oilpricesreboundmorethan5thisweekasmiddleeasttankerattacksre",
   "e6f48d2f613a0ca2",
-  "maineheatingoilpricesdropbelow5forfirsttimeinmonths"
+  "maineheatingoilpricesdropbelow5forfirsttimeinmonths",
+  "e2f7b07615790ea0",
+  "houthisclaimattacksontwosaudioilrefineries"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T23:30:38.433816+02:00",
+ "last_run": "2026-12-18T23:35:18.297746+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1521,6 +1521,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Houthis Claim Attacks on Two Saudi Oil Refineries"
   }
  ]
 }
