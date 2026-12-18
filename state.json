@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3176be127b6890b1",
-  "oilpricesextendgainsasmiddleeasttankerattacksanduscrudeinven",
   "fec84af2cc6431df",
   "waslandmanrightaboutperfectoilprice",
   "6a2a4e54833f449c",
@@ -603,7 +601,9 @@
   "52e6a72e0316f6aa",
   "iransfactorieslosepowerasgasshortagesworsen",
   "a157591de8aa566d",
-  "iranhitseightoiltankersinbiggestsingledayassaultonshippingsi"
+  "iranhitseightoiltankersinbiggestsingledayassaultonshippingsi",
+  "4b5a4a4a69f7ba6c",
+  "commodities2027wafcrudefacesuphillfighttoreviveasiandemand"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T19:50:20.589904+02:00",
+ "last_run": "2026-12-18T19:55:19.187572+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
