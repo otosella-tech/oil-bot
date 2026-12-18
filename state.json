@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f99fcd0cccd0874e",
-  "argentinasshaleboomleavesitsrefineriesshortofheavycrude",
-  "43d4ff74149d185c",
-  "dallasfedamericasoilpatchisnolongerchasinghigherprices",
   "1cfdac0518c7729b",
   "iransays4oiltankershitbyexplosionscatchfirenearstraitofhormu",
   "59bc62af4e76f4f0",
@@ -603,7 +599,11 @@
   "7073c70a8516eab4",
   "iranhitsrecordeightoiltankersinthestraitofhormuzaspartofnewp",
   "b2f5b87cab70dfed",
-  "wtirisesabove8000asiranstepsupattacksonshippingcrudeoilinven"
+  "wtirisesabove8000asiranstepsupattacksonshippingcrudeoilinven",
+  "e8c63171dc670bec",
+  "fouroiltankershitminesnearstraitofhormuzinsingledayiran",
+  "76e1dca4da7aa9a7",
+  "oilclimbs4ondec17aftermiddleeasttankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-18T02:30:23.696222+02:00",
+ "last_run": "2026-12-18T02:35:36.069861+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1276,6 +1276,14 @@
   {
    "d": "2026-12-18",
    "t": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Four oil tankers hit mines near Strait of Hormuz in single day — Iran - TRT World"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil climbs 4% on Dec 17 after Middle East tanker attacks - Nation Thailand"
   }
  ]
 }
