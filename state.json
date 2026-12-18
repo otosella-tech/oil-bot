@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "c6c0aab564b9bda2",
-  "bayareawildliferescuersrushingtosavehundredsofoilcoveredbird",
   "fbdfe5c1e88aadb2",
   "wticrudeoilfuturesbounceoff4monthlowsaftereiadraw",
   "bbde7a49de01e715",
@@ -603,7 +601,9 @@
   "9c41ff7b0e8a0776",
   "3fundswithoilandgasexposureasoilclimbs3",
   "2ca014ba173e2c85",
-  "currentpriceofoilasofdecember182026"
+  "currentpriceofoilasofdecember182026",
+  "7c71e8f0c6d32656",
+  "russiancybercriminalwhofundedscadaattacksonoilandgassitesget"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T14:45:20.997052+02:00",
+ "last_run": "2026-12-18T14:50:22.270254+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1432,6 +1432,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks - The National"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars - Help Net Security"
   }
  ]
 }
