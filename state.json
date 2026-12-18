@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "90394316d98ba4d2",
-  "thenewimbalancesintheoilmarketchristmasspecial",
   "51aaec5126cf8e24",
   "ukvowstokeepsmyrtosdetainedtoraisecostofrussianoiltrade",
   "4224166886a6616d",
@@ -603,7 +601,9 @@
   "1af2a9d0682bcd64",
   "iranstrikeseighttankersinonedayhittingiraqanduaeoiltransferh",
   "11f140618022127a",
-  "goldslumpsasusdadvancesfollowingasurgeincrudeoilprices"
+  "goldslumpsasusdadvancesfollowingasurgeincrudeoilprices",
+  "763de7f9bf28a0a4",
+  "oilpricestodaybrentnear89asiranianattacksontankersraisestrai"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 26
+  "count": 28
  },
- "last_run": "2026-12-18T06:55:34.999277+02:00",
+ "last_run": "2026-12-18T07:00:44.666545+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1312,6 +1312,10 @@
   {
    "d": "2026-12-18",
    "t": "Iran Strikes Eight Tankers in One Day, Hitting Iraq and UAE Oil Transfer Hubs - The SOFX Report"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil Prices Today: Brent Near $89 As Iranian Attacks On Tankers Raise Strait Of Hormuz Supply Fears - NDTV Profit"
   }
  ]
 }
