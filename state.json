@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "53b0a2ab8c460154",
-  "crudeoilforecastwtithreatenstrendbreakamid2027surplusfearste",
   "1e3cad62bf90e961",
   "eiauscrudeoilinventoriesdown21millionbbl",
   "493b34c705793fda",
@@ -603,7 +601,9 @@
   "f3c1678d97a7d82c",
   "iranvowsheightenedsurveillanceofshiptoshipoiltransfersinhorm",
   "1ce680fb0eb21631",
-  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz"
+  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz",
+  "50aac8594feded85",
+  "chinaboundtankerswithvenezuelanoilpivottosoutheastasia"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 44
+  "count": 45
  },
- "last_run": "2026-12-18T08:35:20.435865+02:00",
+ "last_run": "2026-12-18T08:40:21.912533+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
