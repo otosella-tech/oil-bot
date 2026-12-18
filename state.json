@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "7eed0856b6684f53",
-  "indiansharesendflatashighercrudefedratehikeworriesweigh",
   "9f31df3085b8fbf5",
   "iransaystwotankershitminesduringoiltransfersaspartofnewhormu",
   "efc9838bf8672d89",
@@ -603,7 +601,9 @@
   "b6279a8d0ffa9995",
   "iransescalationthreatenstosendoilpricesevenhigher",
   "5821bf8614b0f262",
-  "theagenticaiplaybookthreepressuresshapingaistrategyinoilandg"
+  "theagenticaiplaybookthreepressuresshapingaistrategyinoilandg",
+  "72e9db92f9620e2c",
+  "crudeoilfutures"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T18:35:36.910763+02:00",
+ "last_run": "2026-12-18T18:40:27.753848+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
