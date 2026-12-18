@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "e6971ba1a468a6d5",
-  "currentpriceofoilasofdecember102026",
   "f7e7f919366e341f",
   "oilpricesjumpmorethan3asuscrudeinventoriesfallandsupplyconce",
   "11f140618022127a",
@@ -603,7 +601,9 @@
   "0ffe48677e740e49",
   "naturalgasandoilforecasteighttankershitinadaycanbrentclear89",
   "345eb0dfb939abe2",
-  "shippingcoststostayelevateduntilmideastconflictendsgoldmansa"
+  "shippingcoststostayelevateduntilmideastconflictendsgoldmansa",
+  "d2941006995f1988",
+  "oilpricesclimbasiranstankerattacksfuelmarketuncertainty"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 20
+  "count": 22
  },
- "last_run": "2026-12-18T05:45:23.399314+02:00",
+ "last_run": "2026-12-18T05:50:21.946280+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1300,6 +1300,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil slips but Middle East tanker attacks reboot risk premium - Reuters"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty - Fox Business"
   }
  ]
 }
