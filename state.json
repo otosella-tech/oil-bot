@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "c485d4a252a6c0ad",
-  "oilpricesrisemorethan3aftersurpriseuscrudedrawtankerattacks",
-  "77206c9aae53b64d",
-  "asianstockssetforgainsasustechfirmsrallymarketswrap",
   "78e138a9f7c9cea3",
   "oilrisesrecentsellingappearsoverdone",
   "4f26acf6f93c8a6f",
@@ -603,7 +599,11 @@
   "f5fcbb206ba6a14c",
   "crudeoilfuturesclimbanother3asiranstrikesatleasteighttankers",
   "5a56eb8d499316ef",
-  "oilpriceseaseaftersharpgainsonmiddleeastsupplyfears"
+  "oilpriceseaseaftersharpgainsonmiddleeastsupplyfears",
+  "565357f852132942",
+  "crudeoilforecastisanewrallyaheadasstraitofhormuzrisksescalat",
+  "33b34f803b84643d",
+  "eightoiltankersattackedinasingledaybrentcrudenears90goldmans"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T12:25:21.104874+02:00",
+ "last_run": "2026-12-18T12:30:28.961726+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1376,6 +1376,14 @@
   {
    "d": "2026-12-18",
    "t": "Crude oil futures climb another 3% as Iran strikes at least eight tankers in 24 hours - Seeking Alpha"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Crude Oil Forecast: Is a New Rally Ahead as Strait of Hormuz Risks Escalate? - Investing.com"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Eight oil tankers attacked in a single day, Brent crude nears $90! Goldman Sachs warns of renewed right-tail risks for oil prices - 富途牛牛"
   }
  ]
 }
