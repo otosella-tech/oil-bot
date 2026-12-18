@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "292c7a5c7629a4a0",
-  "relianceongcrepsolinkpactforvenezuelancrudeoil",
-  "1cdfc8dd20d58905",
-  "relianceongcrepsolinkpactforvenezuelancrudeoilproduction",
-  "fa42ff75d27f4b19",
-  "mediareleaserelianceinpartnershipwithongcvideshandrepsolsign",
   "45c44b8f28f00110",
   "oilpricesextendgainsasmiddleeasttankerattacksfansupplyconcer",
   "7a64b3519ebb6959",
@@ -603,7 +597,13 @@
   "bbfa63480ec09403",
   "crudeoilcloseslowerasrigcounttrendsaboveaverage",
   "1edb53fbd0f0aef2",
-  "brentoilholdsnear90asiraniantankerattacksspreadbeyondstraito"
+  "brentoilholdsnear90asiraniantankerattacksspreadbeyondstraito",
+  "97fd75b1b6c25edc",
+  "marathonpipelinetopay7msettlementoveredwardsvilleoilspilland",
+  "0e3947e2ffeadb65",
+  "oilpricespullbackaftergainsonmiddleeasttankerattacks",
+  "a285e63b692d8f52",
+  "globalsupplyshocksofferjapanawinningstrategy"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T13:00:27.670554+02:00",
+ "last_run": "2026-12-18T13:05:19.288411+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1392,6 +1392,10 @@
   {
    "d": "2026-12-18",
    "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil prices pull back after gains on Middle East tanker attacks - Reuters"
   }
  ]
 }
