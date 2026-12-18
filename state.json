@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "82c351653a004bdc",
-  "oilcoalitionseekssolutiontowidespreadbakkencontamination",
   "22d0a1f98f8d68d9",
   "indiasreliancejoins75billionoilprojectinvenezuela",
   "fb6f805829876e82",
@@ -603,7 +601,9 @@
   "ca9772bf3d5f6bcd",
   "forecastupdateforcrudeoil18122026",
   "dbbe98052224426e",
-  "oilpricesonpacefor5percentweeklygainasiranescalateshormuzatt"
+  "oilpricesonpacefor5percentweeklygainasiranescalateshormuzatt",
+  "ea705c36f4f7ebc5",
+  "eiareportsadeclineinuscrudeoilstocks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T14:30:28.534367+02:00",
+ "last_run": "2026-12-18T14:35:18.932770+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
