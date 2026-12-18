@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5c482e23579c31f3",
-  "crudeoilreboundsamidsupplydisruptionconcernsasiranintensifie",
   "ce16ca9164ccbab2",
   "chinascarbonemissionssetforfirstdropinadecadeasoildemandslum",
   "92e9a9c827de445c",
@@ -603,7 +601,9 @@
   "3b78287dd992dbc0",
   "hormuzwarinsurancecostsriseafterlatestwaveofattacks",
   "4b8d8b13fb2eab86",
-  "usstandardadoptsmethodonearlypluggingofoilwells"
+  "usstandardadoptsmethodonearlypluggingofoilwells",
+  "0ddcd2b0d4ab5f87",
+  "tankercaptainssanctionedforinvolvementinhighriskshipments"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T17:10:22.462143+02:00",
+ "last_run": "2026-12-18T17:15:24.375116+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1460,6 +1460,10 @@
   {
    "d": "2026-12-18",
    "t": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Tanker captains sanctioned for involvement in high-risk Shipments - The Barents Observer"
   }
  ]
 }
