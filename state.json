@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "b178e2d6bf19cf7a",
-  "indiansharespoisedforquietstartrisingoilovershadowseutradepa",
   "c485d4a252a6c0ad",
   "oilpricesrisemorethan3aftersurpriseuscrudedrawtankerattacks",
   "77206c9aae53b64d",
@@ -603,7 +601,9 @@
   "2017ed9ea604df76",
   "oilpricesriseasmiddleeasttankerattacksrevivesupplyconcerns",
   "f5fcbb206ba6a14c",
-  "crudeoilfuturesclimbanother3asiranstrikesatleasteighttankers"
+  "crudeoilfuturesclimbanother3asiranstrikesatleasteighttankers",
+  "5a56eb8d499316ef",
+  "oilpriceseaseaftersharpgainsonmiddleeastsupplyfears"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T12:20:21.896696+02:00",
+ "last_run": "2026-12-18T12:25:21.104874+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
