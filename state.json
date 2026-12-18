@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "e78a4287d7006c53",
-  "brentcrudejumpsnearly4asreportedtankerincidentsfuelsupplycon",
-  "c996eebe0874443f",
-  "oiljumpsasdroneshittankersoffiraqforasecondday",
-  "75ec0613ed1fd6d5",
-  "howashadowfleetoftankersfakedtheirlocationandmovedsanctioned",
   "1e7dcde00c033b03",
   "oilsettles3higheronsurpriseuscrudedrawmiddleeasttankerattack",
   "eb7442bd1c4eac80",
@@ -603,7 +597,13 @@
   "c91a634bb37abab3",
   "crudeoiloversoldsignalstriggerrecoverydespitebearishfundamen",
   "febc09847faf4ac7",
-  "oilpricessetfor5weeklygainasiranescalatestankerattacks"
+  "oilpricessetfor5weeklygainasiranescalatestankerattacks",
+  "606d696ae2a6d636",
+  "dwnewsistheendofdollarbasedoiltradeimminentfordecadesthepetr",
+  "5e77f1d749923561",
+  "alaskaprojectsenormousbudgetsurplusduetoiranwarshighpetroleu",
+  "fd0f1cc0219bc6ba",
+  "wtiforecastflatlinesnear8050amidoversupplyfearsiranrisks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 39
+  "count": 40
  },
- "last_run": "2026-12-18T08:10:22.021599+02:00",
+ "last_run": "2026-12-18T08:15:23.463749+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
