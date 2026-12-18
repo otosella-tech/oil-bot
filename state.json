@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f3253228204495ff",
-  "whysomeindigenouspeoplevotedtokeepoilflowinginecuadorsyasun",
-  "90faef0b4c9dc8eb",
-  "oilpricesrecoveraftersurpriseuscrudeinventorydraw",
-  "43180d5f9836f175",
-  "crudeoilfuturesfebruaryaretradinghigherandtakingbabystepstot",
   "a4c957343adcdd4e",
   "wheredoesthemoneygo",
   "f5763476732a1bf2",
@@ -603,7 +597,13 @@
   "f84621ad39ce3eb7",
   "goldslumpsamidintensifyingfedratehikeexpectationsprofitbooki",
   "798b10cdac094ff3",
-  "oilfieldmicrobesmakemethanewithachemicalfingerprintoncethoug"
+  "oilfieldmicrobesmakemethanewithachemicalfingerprintoncethoug",
+  "6cf91ae2115b5171",
+  "weeklygraphicoilpricefluctuations",
+  "ba36f9e59f81dae8",
+  "oilpricesreboundmorethan5thisweekasmiddleeasttankerattacksre",
+  "e6f48d2f613a0ca2",
+  "maineheatingoilpricesdropbelow5forfirsttimeinmonths"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T23:10:20.719592+02:00",
+ "last_run": "2026-12-18T23:15:43.190307+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1517,6 +1517,10 @@
   {
    "d": "2026-12-18",
    "t": "Crude Oil Holds Above $80 As Tanker Attacks Feed A Recovery - TalkMarkets - Howl.link"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com"
   }
  ]
 }
