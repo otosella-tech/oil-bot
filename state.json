@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "02ef341eae9b2977",
-  "iransays2oiltankersexplodecatchfireeastofhormuz",
-  "8f87ad9183c1ca37",
-  "howtheoilcrisisisreshapingtheelectricvehicletransition",
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "7eed0856b6684f53",
@@ -603,7 +599,11 @@
   "2873e844d93ac2a0",
   "oilsetforweeklygainaftertankerattacks",
   "e27780781c8f1153",
-  "eightoiltankershavebeenhitasiranstepsupitsattacksacrossthemi"
+  "eightoiltankershavebeenhitasiranstepsupitsattacksacrossthemi",
+  "62905ff816562c70",
+  "russiassubsidiesforfuelproducersdoubletorecordhigh",
+  "b6279a8d0ffa9995",
+  "iransescalationthreatenstosendoilpricesevenhigher"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T18:25:19.543119+02:00",
+ "last_run": "2026-12-18T18:30:27.305633+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1480,6 +1480,14 @@
   {
    "d": "2026-12-18",
    "t": "Eight oil tankers have been hit as Iran steps up its attacks across the Middle East - The Independent"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Russia’s Subsidies for Fuel Producers Double to Record High"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Iran’s Escalation Threatens to Send Oil Prices Even Higher"
   }
  ]
 }
