@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f7e7f919366e341f",
-  "oilpricesjumpmorethan3asuscrudeinventoriesfallandsupplyconce",
   "11f140618022127a",
   "goldslumpsasusdadvancesfollowingasurgeincrudeoilprices",
   "06f64b4a4f9e0001",
@@ -603,7 +601,9 @@
   "345eb0dfb939abe2",
   "shippingcoststostayelevateduntilmideastconflictendsgoldmansa",
   "d2941006995f1988",
-  "oilpricesclimbasiranstankerattacksfuelmarketuncertainty"
+  "oilpricesclimbasiranstankerattacksfuelmarketuncertainty",
+  "58023a2041073d56",
+  "iranhitsatleast8oiltankersin24hoursacrossgulfhighestdailytol"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-12-18T06:05:13.566743+02:00",
+ "last_run": "2026-12-18T06:10:16.856087+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1304,6 +1304,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty - Fox Business"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Iran hits at least 8 oil tankers in 24 hours across Gulf, highest daily toll of war - The Business Standard"
   }
  ]
 }
