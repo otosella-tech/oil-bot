@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "bfa20508990f012a",
-  "uscrudeoilinventoriesdropdespiteexpectedbuild",
-  "3dcbd25955cfcb5d",
-  "asiaspragmaticapproachtoenergytransitionposthormuz",
   "d6267ceb8fca46f1",
   "soaringlngpricespushglobalcoaldemandtowardanotherrecordhigh",
   "aae7385d42bf9a9a",
@@ -603,7 +599,11 @@
   "17419bc9bc878ba5",
   "oilpricespullbackaftergainsonmiddleeasttankerattacksasharqal",
   "eee68ac9dc0c1b2d",
-  "yourfridaydec18guidefivethingstodointheoilcity"
+  "yourfridaydec18guidefivethingstodointheoilcity",
+  "9523bd2558cdfe56",
+  "victoryafteryearsofcommunityoppositionseaportoilterminalbite",
+  "b16a9ed9ed852e51",
+  "cyberattackonpolishoilgiantorlendisruptsoperationsinthreeeur"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T16:05:20.486673+02:00",
+ "last_run": "2026-12-18T16:10:23.598447+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1448,6 +1448,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil Prices Pull Back after Gains on Middle East Tanker Attacks - ASHARQ AL-AWSAT English"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries - Yahoo Finance Australia"
   }
  ]
 }
