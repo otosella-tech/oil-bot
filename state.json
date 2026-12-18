@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1abb48ebee53894c",
-  "gaspricesfalltothelowestsinceearlymarchbutarestubbornlyhighf",
   "b973f3033cf5d31f",
   "baghdadsbalancingactiraqtargetsarmedgroupscourtsusoilgiants",
   "966bf66dbc37a79a",
@@ -603,7 +601,9 @@
   "88c076bd28393af7",
   "goldmansachspredictsoilshippingcostswillremainhighamidusiran",
   "0419a86f3962b679",
-  "doublingoilexportscouldadd837000jobsandboostcanadasgdpby73"
+  "doublingoilexportscouldadd837000jobsandboostcanadasgdpby73",
+  "01a522bab296a173",
+  "ukrainesdronestrikeskeeprussiasoilrefiningatlowestlevelsince"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 59
+  "count": 60
  },
- "last_run": "2026-12-18T11:30:25.970609+02:00",
+ "last_run": "2026-12-18T11:35:21.753599+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1360,6 +1360,10 @@
   {
    "d": "2026-12-18",
    "t": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war - سانا"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Ukraine’s Drone Strikes Keep Russia’s Oil Refining at Lowest Level Since Soviet Collapse - UNITED24 Media"
   }
  ]
 }
