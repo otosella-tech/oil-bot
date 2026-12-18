@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "bbfa63480ec09403",
-  "crudeoilcloseslowerasrigcounttrendsaboveaverage",
   "3cb81ba5fdbed308",
   "oilclimbsover3onsurpriseuscrudedrawmiddleeasttankerattackseu",
   "fa7577698bcf0a87",
@@ -603,7 +601,9 @@
   "10bea2561cb2662c",
   "indianshareslikelytoopenhigherelevatedcrudepricestoweigh",
   "2605f8d63f6df486",
-  "currentpriceofoilasofdecember152026"
+  "currentpriceofoilasofdecember152026",
+  "413f66322568262f",
+  "palmoilheadsforitsbestweeksincenovember2024"
  ],
  "releases_done": {},
  "last_digest": "2026-12-17",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 20
  },
- "last_run": "2026-12-18T05:25:14.281296+02:00",
+ "last_run": "2026-12-18T05:30:27.932214+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
