@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "bf59208b0d096920",
-  "stockmarketsfallamidrisingcrudeoilpricesfedhikefears",
   "b2dc7f53ba2e7e2e",
   "morningbriefingcrudeoilbouncedbackamidshippingattacks",
   "1e4f1b176662e330",
@@ -603,7 +601,9 @@
   "1135c1a011cd6334",
   "chinaboundtankerscarrying13millionbarrelsofvenezuelanoilmake",
   "26555891aeaa4c97",
-  "middleeastandeuropeannationstodiscussshippingsecurityinberli"
+  "middleeastandeuropeannationstodiscussshippingsecurityinberli",
+  "1a9f53af981c5c69",
+  "oilpriceseasebrentdropsto89perbarrel"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T13:45:21.727719+02:00",
+ "last_run": "2026-12-18T13:50:18.631613+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
