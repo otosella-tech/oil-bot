@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "6d752ba6fa88decf",
-  "oilpricestodaybrentcrudeholdsabove86after3rallyastankerattac",
   "292c7a5c7629a4a0",
   "relianceongcrepsolinkpactforvenezuelancrudeoil",
   "1cdfc8dd20d58905",
@@ -603,7 +601,9 @@
   "1ff9f1d9c0aeafe1",
   "angolanoiloutputslipsundermillionbarreltargetinnovember",
   "bbfa63480ec09403",
-  "crudeoilcloseslowerasrigcounttrendsaboveaverage"
+  "crudeoilcloseslowerasrigcounttrendsaboveaverage",
+  "1edb53fbd0f0aef2",
+  "brentoilholdsnear90asiraniantankerattacksspreadbeyondstraito"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T12:55:20.306117+02:00",
+ "last_run": "2026-12-18T13:00:27.670554+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1388,6 +1388,10 @@
   {
    "d": "2026-12-18",
    "t": "Asian refiners rethink Middle East oil contracts after Iran war - The Arab Weekly"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC"
   }
  ]
 }
