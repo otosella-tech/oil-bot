@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "92e9a9c827de445c",
-  "howadisputeoverafakerussianoildealistiedtokentucky",
   "bf7a0916dfc868a5",
   "marketminutedontbetonfallingoilpricestobolsterstocks",
   "40c20e7aeac0dee7",
@@ -603,7 +601,9 @@
   "0ddcd2b0d4ab5f87",
   "tankercaptainssanctionedforinvolvementinhighriskshipments",
   "73a7846f936e54a8",
-  "usacrudeoilstocksdropover2mmbarrelsweekonweek"
+  "usacrudeoilstocksdropover2mmbarrelsweekonweek",
+  "08577884d77911d3",
+  "oilsetforweeklygainonmiddleeasttankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T17:20:39.679876+02:00",
+ "last_run": "2026-12-18T17:25:18.180716+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1464,6 +1464,10 @@
   {
    "d": "2026-12-18",
    "t": "Tanker captains sanctioned for involvement in high-risk Shipments - The Barents Observer"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Oil Set for Weekly Gain on Middle East Tanker Attacks - GV Wire"
   }
  ]
 }
