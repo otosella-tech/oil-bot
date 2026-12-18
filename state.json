@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "eb7442bd1c4eac80",
-  "dollarsoarsoncrudeoilstrengthandhighertnoteyields",
-  "f6201b4675b65d3b",
-  "cbotsoybeansclosemixedsurgeincrudeoilliftssoyoilfutures",
   "53b0a2ab8c460154",
   "crudeoilforecastwtithreatenstrendbreakamid2027surplusfearste",
   "1e3cad62bf90e961",
@@ -603,7 +599,11 @@
   "fd0f1cc0219bc6ba",
   "wtiforecastflatlinesnear8050amidoversupplyfearsiranrisks",
   "f4e4ce5cc4d9448e",
-  "oiljumpsasdroneshittankersoffiraqforasecondday"
+  "oiljumpsasdroneshittankersoffiraqforasecondday",
+  "f3c1678d97a7d82c",
+  "iranvowsheightenedsurveillanceofshiptoshipoiltransfersinhorm",
+  "1ce680fb0eb21631",
+  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 42
+  "count": 44
  },
- "last_run": "2026-12-18T08:30:24.377027+02:00",
+ "last_run": "2026-12-18T08:35:20.435865+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1328,6 +1328,10 @@
   {
    "d": "2026-12-18",
    "t": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Iran vows heightened surveillance of ship-to-ship oil transfers in Hormuz - The New Region"
   }
  ]
 }
