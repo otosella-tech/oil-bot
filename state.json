@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1e3cad62bf90e961",
-  "eiauscrudeoilinventoriesdown21millionbbl",
-  "493b34c705793fda",
-  "oilfuturesreboundamidgulfshippingthreats",
   "135f44096f384e73",
   "oilfuturespickupfromfourmonthlows",
   "972ee0b6eccf4fb8",
@@ -603,7 +599,11 @@
   "1ce680fb0eb21631",
   "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz",
   "50aac8594feded85",
-  "chinaboundtankerswithvenezuelanoilpivottosoutheastasia"
+  "chinaboundtankerswithvenezuelanoilpivottosoutheastasia",
+  "9c81eb4b9889892b",
+  "rupeesrecoverystallsasoilgainsyearendcautionkeeptradersonsid",
+  "6a6b5cd9f867ed99",
+  "3oilrefinerstockstowatchascrackspreadsstayelevated"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-18",
-  "count": 45
+  "count": 47
  },
- "last_run": "2026-12-18T08:40:21.912533+02:00",
+ "last_run": "2026-12-18T08:45:21.322606+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1332,6 +1332,10 @@
   {
    "d": "2026-12-18",
    "t": "Iran vows heightened surveillance of ship-to-ship oil transfers in Hormuz - The New Region"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "3 Oil Refiner Stocks To Watch As Crack Spreads Stay Elevated - Yahoo Finance"
   }
  ]
 }
