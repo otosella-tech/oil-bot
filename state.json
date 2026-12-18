@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "390693a7b81d6e9d",
-  "brentcrudeapproaches88asgulfshippingdisruptionsandfallingusi",
   "365ba4d55d398720",
   "prodata",
   "3183ecc694db6f31",
@@ -603,7 +601,9 @@
   "a53948acbb11c8f7",
   "usmilitaryplanningoncubafollowsayearofrisingpressure",
   "952b0d77a9aea9fa",
-  "the39kmnarrowstretchthatpunchedaboveitsweightinindiasoilstor"
+  "the39kmnarrowstretchthatpunchedaboveitsweightinindiasoilstor",
+  "9c60d4e0588bdf13",
+  "crudeoilholdsabove80astankerattacksfeedarecovery"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -615,7 +615,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T18:50:23.863689+02:00",
+ "last_run": "2026-12-18T18:55:17.111937+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1488,6 +1488,10 @@
   {
    "d": "2026-12-18",
    "t": "Iran’s Escalation Threatens to Send Oil Prices Even Higher"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Crude Oil holds above $80 as tanker attacks feed a recovery - FXStreet"
   }
  ]
 }
