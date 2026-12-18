@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f5763476732a1bf2",
-  "oilisaglobalcommodity",
   "b40d07e2268daa65",
   "thestraitofhormuzcarriesafifthofworldoilandmovesprices",
   "43eeafb7440e3acc",
@@ -603,7 +601,9 @@
   "e6f48d2f613a0ca2",
   "maineheatingoilpricesdropbelow5forfirsttimeinmonths",
   "e2f7b07615790ea0",
-  "houthisclaimattacksontwosaudioilrefineries"
+  "houthisclaimattacksontwosaudioilrefineries",
+  "1e3cad62bf90e961",
+  "eiauscrudeoilinventoriesdown21millionbbl"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T23:35:18.297746+02:00",
+ "last_run": "2026-12-18T23:40:22.909250+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
