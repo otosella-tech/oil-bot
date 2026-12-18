@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "fec84af2cc6431df",
-  "waslandmanrightaboutperfectoilprice",
-  "6a2a4e54833f449c",
-  "europeangaspricesreboundasstoragelevelsdipto56",
   "b971ed54074c29b4",
   "euremovesgeorgiaskulevirefineryfromsanctionslistsaysoperator",
   "06cf881ec9b3beee",
@@ -603,7 +599,11 @@
   "a157591de8aa566d",
   "iranhitseightoiltankersinbiggestsingledayassaultonshippingsi",
   "4b5a4a4a69f7ba6c",
-  "commodities2027wafcrudefacesuphillfighttoreviveasiandemand"
+  "commodities2027wafcrudefacesuphillfighttoreviveasiandemand",
+  "42d70ee460952bab",
+  "organicchloridecontaminationkeeps25ofnorthdakotaoilproductio",
+  "07eae8469f180eeb",
+  "canadianoilandgasmasurgesin2026boostedbyhighcrudepricespolic"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-18",
   "count": 60
  },
- "last_run": "2026-12-18T20:25:19.634608+02:00",
+ "last_run": "2026-12-18T20:30:26.598622+02:00",
  "sent_stories": [
   {
    "d": "2026-12-15",
@@ -1503,6 +1503,10 @@
   {
    "d": "2026-12-18",
    "t": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began - The Independent"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts By Reuters - Investing.com"
   }
  ]
 }
