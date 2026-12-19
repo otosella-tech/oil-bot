@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "b639b95017fed35a",
-  "wedrillitexportitandimportwhatweneed",
   "8239cbc9ca5d3127",
   "whatsinagallonofgas",
   "6770d7080c331547",
@@ -603,7 +601,9 @@
   "1b60feb33a459d5b",
   "indiasnovembercrudeoilimportsfalltolowestsinceaugust",
   "10ee34964d296c40",
-  "brentrises62inweektodec18aftertankerattacks"
+  "brentrises62inweektodec18aftertankerattacks",
+  "e325bdc80b06d39b",
+  "ongoingattacksresurrecttheriskpremiuminoilprices"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-19",
   "count": 8
  },
- "last_run": "2026-12-19T02:35:20.044605+02:00",
+ "last_run": "2026-12-19T02:40:38.177859+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
