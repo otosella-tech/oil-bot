@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "07cec4edfcfbd49a",
-  "trumpmachadoareoncompletelyoppositepathsonvenezuelanoilandde",
   "c387d5b375d0d34a",
   "crudepricessoarasiranianattacksthreatenmiddleeasternoilexpor",
   "a1b067f4bc770343",
@@ -603,7 +601,9 @@
   "5b9a7e51d1fe2653",
   "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "4e0918f918b49e2f",
-  "explainedussanctionstwoindianfirmsoveriranianoiltradehowcanw"
+  "explainedussanctionstwoindianfirmsoveriranianoiltradehowcanw",
+  "33fd0462e3dfabf2",
+  "iranexpandsattacksbeyondthestraitofhormuzthreateningtochokeo"
  ],
  "releases_done": {},
  "last_digest": "2026-12-18",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 13
+  "count": 15
  },
- "last_run": "2026-12-19T07:00:30.624180+02:00",
+ "last_run": "2026-12-19T07:05:19.422373+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
@@ -1376,6 +1376,10 @@
   {
    "d": "2026-12-19",
    "t": "EXPLAINED | US sanctions two Indian firms over Iranian oil trade. How can Washington punish businesses in India? - Open Magazine"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN"
   }
  ]
 }
