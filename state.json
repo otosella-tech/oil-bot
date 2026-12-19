@@ -606,16 +606,16 @@
   "yoursaturdaydec19guidefivethingstodointheoilcity"
  ],
  "releases_done": {},
- "last_digest": "2026-12-18",
+ "last_digest": "2026-12-19",
  "digest_prices": {
-  "WTI": 80.61,
-  "Brent": 87.49
+  "WTI": 80.69,
+  "Brent": 87.8
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 19
+  "count": 25
  },
- "last_run": "2026-12-19T07:55:19.538404+02:00",
+ "last_run": "2026-12-19T08:00:47.961815+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
