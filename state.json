@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "dec68336311b2816",
-  "uscrudeoilinventoriesdown05inweekendingdec11",
-  "e13bc949ae9c377a",
-  "euexpandssanctionsonrussianenergysectorshadowfleet",
   "6e9804a16ef45056",
   "oilpricesriseonrenewedtankerattacks",
   "03798d867b079aca",
@@ -603,7 +599,11 @@
   "9750db66f12c0f89",
   "contributorbigoilshouldbeonthehookforclimatecostsincaliforni",
   "f916d4ada625c87c",
-  "withlittleprogressmadeagainstusblockadeiranescalatesattacks"
+  "withlittleprogressmadeagainstusblockadeiranescalatesattacks",
+  "e609d7defb597373",
+  "trumpaimstocementlaxmethanerulesforoilandgas",
+  "5574dfdf07c13a5c",
+  "oilpricesclimbonsupplyriskbrentlogs48weeklygain"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 35
  },
- "last_run": "2026-12-19T16:45:23.408530+02:00",
+ "last_run": "2026-12-19T16:50:20.738812+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
