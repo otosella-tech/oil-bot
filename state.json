@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "cce5ac75ae5b196b",
-  "asiasettodrivecoalconsumptiontorecordhighin2027",
   "6b96c8ccd509801d",
   "openingthestraitofhormuzisnotenough",
   "7508716023ab7054",
@@ -603,7 +601,9 @@
   "5864c9b7e104f2dc",
   "defenseforcessoldiersonceagainstrikeilskyoilrefineryoneoflar",
   "272a05c407565137",
-  "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc"
+  "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc",
+  "89439f42c0acfe1e",
+  "generalstaffconfirmsstrikeonilskoilrefineryinkrasnodarregion"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 48
+  "count": 49
  },
- "last_run": "2026-12-19T20:45:38.433910+02:00",
+ "last_run": "2026-12-19T20:50:33.107260+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
