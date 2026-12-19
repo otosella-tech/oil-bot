@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "e7f5d7a6aa357186",
-  "crudepricesgain3asiransoilrevenuesscheduledtodryupbyendofdec",
   "95e4cf982d00afbc",
   "crudeoilpricesriseonhormuzrisk17dec2026",
   "b36b9cda534c772e",
@@ -603,7 +601,9 @@
   "862e23deb4464d81",
   "isvenezuelastillshippingoiltochinatankersdivert13mbarrelsaft",
   "2a6bfe0a43d629f7",
-  "oilpricesedgeupwardafterbiggest2daygainin3months"
+  "oilpricesedgeupwardafterbiggest2daygainin3months",
+  "bbec75a27a7c0922",
+  "stateregulatorssaynomoretoxicoilwasteleaksinthepecosriverthi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 33
  },
- "last_run": "2026-12-19T14:55:17.386657+02:00",
+ "last_run": "2026-12-19T15:00:34.474644+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
