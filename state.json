@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "331291f93deffa80",
-  "iranattacksmosttankersinsingledaysincestartofwar",
   "fea2b504d9568d3c",
   "frances84billionnuclearbetcomeswithacatch",
   "8dd81b7e19985993",
@@ -603,7 +601,9 @@
   "d388a6abc3e24d24",
   "2moreoiltankersrockedbyexplosionsineasternstraitofhormuziran",
   "59dfd4612807ab25",
-  "goldslumpsasusdollaradvancesfollowingasurgeincrudeoilprices"
+  "goldslumpsasusdollaradvancesfollowingasurgeincrudeoilprices",
+  "9c1a0aa20060f837",
+  "currentpriceofoilasofdecember162026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 41
  },
- "last_run": "2026-12-19T19:20:30.863579+02:00",
+ "last_run": "2026-12-19T19:25:19.531293+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
