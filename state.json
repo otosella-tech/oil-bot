@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5bb3337abd8d41b7",
-  "crudeoilforecastcouldrenewedstrikesinirantakewtibackto90",
   "bbe0c4f6d298493b",
   "ieaindiascoaldemandtotop16billiontonsby2031",
   "5b9a7e51d1fe2653",
@@ -603,7 +601,9 @@
   "43184c11aefa7673",
   "marathonpetroleum3keytakeawaysforlongterminvestors",
   "b50bb89ddc9f30fe",
-  "energybriefspricesofoilriseonnewestattacksonoiltankers"
+  "energybriefspricesofoilriseonnewestattacksonoiltankers",
+  "250ff806d47b6494",
+  "oilpostsbiggestweeklygainintwomonths"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-19",
   "count": 11
  },
- "last_run": "2026-12-19T04:35:19.554571+02:00",
+ "last_run": "2026-12-19T04:40:21.962603+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
