@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f13980408167e2af",
-  "oilpricessurgenearly4asiranescalatesattacksonmiddleeasttanke",
   "0933b0592b2750e6",
   "perusecures2billionlifelineforitsstrugglingstateoilgiant",
   "9c1a0aa20060f837",
@@ -603,7 +601,9 @@
   "32209a76743b9350",
   "incubasolarpowerdriveacceleratesinfaceofusoilblockade",
   "4bca555ebceefb78",
-  "australiaslargestuntappedgasresourcefacesafundingcrunch"
+  "australiaslargestuntappedgasresourcefacesafundingcrunch",
+  "9d14cc05e943a0ac",
+  "withlittleprogressbreakingusblockadeiranescalatesattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-19T18:00:30.956601+02:00",
+ "last_run": "2026-12-19T18:05:19.586455+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
@@ -1408,6 +1408,10 @@
   {
    "d": "2026-12-19",
    "t": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "With little progress breaking U.S. blockade, Iran escalates attacks - The Washington Post"
   }
  ]
 }
