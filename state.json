@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5fc06e3bcdb3a556",
-  "eutargets735shadowfleetvesselsinnewrussiasanctionspackage",
   "d23bbfe23b553700",
   "oilextendsgainsonsupplyconcerns",
   "be19eb973d25c19b",
@@ -603,7 +601,9 @@
   "72169938e5c24061",
   "oilprices181226",
   "320213eb165b5aed",
-  "commentarychinascrudeoilstoragesurgedinnovemberbutmayease"
+  "commentarychinascrudeoilstoragesurgedinnovemberbutmayease",
+  "282066ed286cc2b0",
+  "usoilrigcountupby4inweekendingdec18"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 29
  },
- "last_run": "2026-12-19T09:50:22.626513+02:00",
+ "last_run": "2026-12-19T09:55:33.108219+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
