@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "8239cbc9ca5d3127",
-  "whatsinagallonofgas",
   "6770d7080c331547",
   "why3canadianepstocksstandoutamidindustryheadwinds",
   "7f2ccb81ee8ef262",
@@ -603,7 +601,9 @@
   "10ee34964d296c40",
   "brentrises62inweektodec18aftertankerattacks",
   "e325bdc80b06d39b",
-  "ongoingattacksresurrecttheriskpremiuminoilprices"
+  "ongoingattacksresurrecttheriskpremiuminoilprices",
+  "6ab00d484ae1e07f",
+  "japanscrudeoilimportpricessoar82torecordhigh"
  ],
  "releases_done": {
   "2026-12-18|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 8
+  "count": 10
  },
- "last_run": "2026-12-19T02:40:38.177859+02:00",
+ "last_run": "2026-12-19T02:45:20.356432+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
@@ -1373,6 +1373,10 @@
   {
    "d": "2026-12-19",
    "t": "Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Japan's Crude Oil Import Prices Soar 82% to Record High - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
