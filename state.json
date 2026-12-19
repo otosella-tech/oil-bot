@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "fe4a9909279e99e8",
-  "oilprojectinvenezuelaaddsrelianceandongc",
   "5fc06e3bcdb3a556",
   "eutargets735shadowfleetvesselsinnewrussiasanctionspackage",
   "d23bbfe23b553700",
@@ -603,7 +601,9 @@
   "4062820dee622c5e",
   "computedesksbahougpucapacityisheadedforcrudeoilpricingandthe",
   "72169938e5c24061",
-  "oilprices181226"
+  "oilprices181226",
+  "320213eb165b5aed",
+  "commentarychinascrudeoilstoragesurgedinnovemberbutmayease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 27
+  "count": 29
  },
- "last_run": "2026-12-19T09:30:25.385249+02:00",
+ "last_run": "2026-12-19T09:35:17.839307+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
@@ -1392,6 +1392,10 @@
   {
    "d": "2026-12-19",
    "t": "Kuwait’s refining strategy faces the Strait of Hormuz test - Al Majalla"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters"
   }
  ]
 }
