@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "32c8c5a72c6a06c1",
-  "crudepricessharplyhigheronmiddleeastsupplyconcerns",
   "3fb21e1ffa5b2c78",
   "aicutsfusionplasmaanalysisfromhourstoseconds",
   "1e9e4a5fc8f736eb",
@@ -603,7 +601,9 @@
   "d0933534f8bce4b2",
   "crudeoil",
   "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026"
+  "currentpriceofoilasofnovember302026",
+  "e8fcf7d35b603c76",
+  "theaiboomisfuelinganewcopperrushinlatinamerica"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 50
  },
- "last_run": "2026-12-19T23:55:20.781867+02:00",
+ "last_run": "2026-12-20T00:00:31.526430+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
