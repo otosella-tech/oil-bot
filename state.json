@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "270d18100885879d",
-  "canadiandollaredgesoff21monthlowasoilandstocksrally",
   "692194d1601c4672",
   "weeklygasstorageinventoriesdecreaseby55bcf",
   "ac7383d452cc9836",
@@ -603,7 +601,9 @@
   "7a7eeb74e2ecbd4e",
   "currentpriceofoilasofdecember42026",
   "35663f29fd3e193c",
-  "dieselpricesrespondtofallingcrudeoilvalues"
+  "dieselpricesrespondtofallingcrudeoilvalues",
+  "7c5d32f6e305b33e",
+  "highestcrudeoilpricewtihistoricalchartnominalinflationadjust"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 32
  },
- "last_run": "2026-12-19T14:15:22.952829+02:00",
+ "last_run": "2026-12-19T14:20:20.917642+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
