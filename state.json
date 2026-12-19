@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3a3a7c22fdea5272",
-  "globaloilindustryadaptstopersistentstraitofhormuzdisruptions",
-  "a14523683a20cc78",
-  "iransays4oiltankersstruckminesnearstraitofhormuzinasingleday",
   "1a0f4104d61871c6",
   "russianinsuredoillngtankersfaceservicesbaninneweusanctionspa",
   "4e05f745dce69103",
@@ -603,7 +599,11 @@
   "07b124d4c1daab03",
   "alaskacrudeoilproductionpoisedforlargestgainsindecadesnation",
   "8dd81b7e19985993",
-  "oilpricessurge4asiranescalatesattacksonmiddleeasttankers"
+  "oilpricessurge4asiranescalatesattacksonmiddleeasttankers",
+  "2bd77dfe9a0bbc2c",
+  "oilpricessettleup4asmiddleeasttankerattacksfansupplyconcerns",
+  "d0369ce4a65a2b0c",
+  "pennsylvaniaweeklyoilgascompliancesnapshotdecember12to18"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-19",
-  "count": 44
+  "count": 45
  },
- "last_run": "2026-12-19T20:05:18.193999+02:00",
+ "last_run": "2026-12-19T20:10:24.551722+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
