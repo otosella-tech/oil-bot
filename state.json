@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "0933b0592b2750e6",
-  "perusecures2billionlifelineforitsstrugglingstateoilgiant",
   "9c1a0aa20060f837",
   "currentpriceofoilasofdecember162026",
   "6008176a9cef89ee",
@@ -603,7 +601,9 @@
   "4bca555ebceefb78",
   "australiaslargestuntappedgasresourcefacesafundingcrunch",
   "9d14cc05e943a0ac",
-  "withlittleprogressbreakingusblockadeiranescalatesattacks"
+  "withlittleprogressbreakingusblockadeiranescalatesattacks",
+  "bb8d6e19db4cb577",
+  "oilpricesslideasmarketsbetonamiddleeastsupplyrecovery"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-19",
   "count": 39
  },
- "last_run": "2026-12-19T18:35:19.374637+02:00",
+ "last_run": "2026-12-19T18:40:22.212291+02:00",
  "sent_stories": [
   {
    "d": "2026-12-16",
