@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "6a6b5cd9f867ed99",
-  "3oilrefinerstockstowatchascrackspreadsstayelevated",
-  "55117bd20d3001a3",
-  "dallasfeddetectsslowergrowthintexasoilandgassector",
   "f97dbeb36d98bd31",
   "iranseesnoserioususnegotiationsastankerstrikesintensify",
   "62e00778fe907241",
@@ -603,7 +599,11 @@
   "ca601ce222d9cc5d",
   "howthehormuzcrisisisredrawingindiasenergymap",
   "1ce680fb0eb21631",
-  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz"
+  "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz",
+  "8504eb476f9d8d22",
+  "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
+  "15669c775ab0ce87",
+  "currentpriceofoilasofnovember252026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-21T00:20:20.985683+02:00",
+ "last_run": "2026-12-21T00:25:17.559145+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1032,6 +1032,10 @@
   {
    "d": "2026-12-21",
    "t": "How the Hormuz Crisis Is Redrawing India’s Energy Map"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Crude Oil Prices Surge on Concerns Over Global Supply Disruptions - Yahoo Finance"
   }
  ]
 }
