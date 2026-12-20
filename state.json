@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "c91a634bb37abab3",
-  "crudeoiloversoldsignalstriggerrecoverydespitebearishfundamen",
   "febc09847faf4ac7",
   "oilpricessetfor5weeklygainasiranescalatestankerattacks",
   "606d696ae2a6d636",
@@ -603,7 +601,9 @@
   "ccb39b5d8b91b8f9",
   "dronehitsoiltankeroffiraqauthorities",
   "66e569a43c223bf5",
-  "moredrillinginoklahomaandacrosstheus"
+  "moredrillinginoklahomaandacrosstheus",
+  "c78a82885b8a4b97",
+  "whatoilmarketsgotwrongtwiceabouthormuzin2026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 38
+  "count": 40
  },
- "last_run": "2026-12-20T21:38:34.323656+02:00",
+ "last_run": "2026-12-20T21:40:21.676275+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
@@ -1292,6 +1292,10 @@
   {
    "d": "2026-12-20",
    "t": "Drone hits oil tanker off Iraq: authorities - Arab News"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "What Oil Markets Got Wrong Twice About Hormuz In 2026 - Forbes"
   }
  ]
 }
