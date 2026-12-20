@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "d2941006995f1988",
-  "oilpricesclimbasiranstankerattacksfuelmarketuncertainty",
   "58023a2041073d56",
   "iranhitsatleast8oiltankersin24hoursacrossgulfhighestdailytol",
   "9fd7cd45e8e979e0",
@@ -603,7 +601,9 @@
   "2605f8d63f6df486",
   "currentpriceofoilasofdecember152026",
   "c9198d6df0be80e8",
-  "nigeriaearns2793bnfromcrudeoilexportsinninemonthsof2026"
+  "nigeriaearns2793bnfromcrudeoilexportsinninemonthsof2026",
+  "23f34228c81aa9c3",
+  "oilnewswtiandbrentdivergeastankerattacksmeetsteadyexports"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-20T18:25:33.240033+02:00",
+ "last_run": "2026-12-20T18:30:38.155977+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
@@ -1280,6 +1280,10 @@
   {
    "d": "2026-12-20",
    "t": "Pakistan's Solar Boom Helps It Avoid an Estimated $12 Billion in Oil and Gas Imports During the Hormuz Crisis - PrimeXBT"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire"
   }
  ]
 }
