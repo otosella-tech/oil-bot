@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "79dfd23d1b321436",
-  "wheatcornrisesoyclimbsasdollareasesandcrudeoilsurges",
-  "fd10a32e0b508abd",
-  "techstockssurgeandoilgainsmarketspmfordec17",
   "7073c70a8516eab4",
   "iranhitsrecordeightoiltankersinthestraitofhormuzaspartofnewp",
   "b2f5b87cab70dfed",
@@ -603,7 +599,11 @@
   "18a8f0902e02ee29",
   "crudeoilpriceslikelytoremainvolatileamidwestasiatensionshorm",
   "5d3c88a88b866bd9",
-  "iransnewoilministerwinsparliamentaryconfidencevowstorestorel"
+  "iransnewoilministerwinsparliamentaryconfidencevowstorestorel",
+  "894b0f399bb8a960",
+  "middleeastoilpipelineexpansionswillreducedependenceonstraito",
+  "4c39329c12766995",
+  "westasiatensionsusinventorydatatokeepcrudeoilvolatilenextwee"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 17
+  "count": 19
  },
- "last_run": "2026-12-20T14:30:28.107662+02:00",
+ "last_run": "2026-12-20T14:35:17.230338+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
@@ -1252,6 +1252,10 @@
   {
    "d": "2026-12-20",
    "t": "Crude oil prices likely to remain volatile amid West Asia tensions, Hormuz risks - Firstpost"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC"
   }
  ]
 }
