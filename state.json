@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "657f36aff349c42b",
-  "empoweringpeopleinoilandgas",
   "e522b0c9cf24afa7",
   "oilswildesttradingdaysof2026",
   "da6a7d23c95d7bbe",
@@ -603,7 +601,9 @@
   "e9693630f764d819",
   "arizonaoilgassaledrawsnobidsonemanisstillinitexclusive",
   "41b5be5b8770bb5f",
-  "crudeoilcapsbiggesttwodaygaininthreemonthsasiranrampsupattac"
+  "crudeoilcapsbiggesttwodaygaininthreemonthsasiranrampsupattac",
+  "08d127f2891aacfe",
+  "iranwardrivesupusheatingoilbillsamidreducedfederalaid"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 23
+  "count": 24
  },
- "last_run": "2026-12-20T16:10:37.893496+02:00",
+ "last_run": "2026-12-20T16:15:21.929865+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
