@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f97dbeb36d98bd31",
-  "iranseesnoserioususnegotiationsastankerstrikesintensify",
   "62e00778fe907241",
   "hr702toadapttochangingcrudeoilmarketconditions",
   "8621c213d981ef27",
@@ -603,7 +601,9 @@
   "8504eb476f9d8d22",
   "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
   "15669c775ab0ce87",
-  "currentpriceofoilasofnovember252026"
+  "currentpriceofoilasofnovember252026",
+  "f081aa44f3d44bb7",
+  "twotankershitoffiraqasattacksonmideastshipsintensify"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-21T00:30:24.725065+02:00",
+ "last_run": "2026-12-21T00:35:18.006879+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1036,6 +1036,10 @@
   {
    "d": "2026-12-21",
    "t": "Crude Oil Prices Surge on Concerns Over Global Supply Disruptions - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify - Bloomberg.com"
   }
  ]
 }
