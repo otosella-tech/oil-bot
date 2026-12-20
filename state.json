@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "7fbbc67382ca1ba6",
-  "cmeaddsweekendmetals247oilplanstalls",
   "440221fa43de2489",
   "usoilinventoryrisefalters",
   "ea835649eb6fddd5",
@@ -603,7 +601,9 @@
   "81a7bd5fa9891bae",
   "indiascrudeoilimportsslump16tothreemonthlow",
   "d3b97b9d06988f14",
-  "kenyastartspumpingcrudeoilafternear15yearwait"
+  "kenyastartspumpingcrudeoilafternear15yearwait",
+  "4b3d6acef114d40c",
+  "oilpricessurgeafterreportsofiranianstrikeson8tankers"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-20T04:20:22.689953+02:00",
+ "last_run": "2026-12-20T04:25:25.689064+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
@@ -1236,6 +1236,10 @@
   {
    "d": "2026-12-20",
    "t": "Russia's Refineries Run at Half Capacity as Fuel Shortages Deepen - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Oil Prices Surge After Reports of Iranian Strikes on 8 Tankers - FXEmpire"
   }
  ]
 }
