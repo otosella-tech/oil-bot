@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "81a7bd5fa9891bae",
-  "indiascrudeoilimportsslump16tothreemonthlow",
   "78bb5982ab3c2ae8",
   "devondiamondbackleadlistofoilcompanydowngradesatcitiasmacroc",
   "400da4b32002148c",
@@ -603,7 +601,9 @@
   "6ee2b12f75edfc09",
   "germanymayneed50newpowerplantstokeepthelightson",
   "1e9e4a5fc8f736eb",
-  "wrightclaimsusintalkstosendcrudeoiltochinaforrefining"
+  "wrightclaimsusintalkstosendcrudeoiltochinaforrefining",
+  "38ffa291d2770950",
+  "russiasrefineriesrunathalfcapacityasfuelshortagesdeepen"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -612,203 +612,11 @@
   "Brent": 87.8
  },
  "llm": {
-  "date": "2026-12-19",
-  "count": 50
+  "date": "2026-12-20",
+  "count": 2
  },
- "last_run": "2026-12-20T03:00:36.746413+02:00",
+ "last_run": "2026-12-20T03:05:18.203836+02:00",
  "sent_stories": [
-  {
-   "d": "2026-12-16",
-   "t": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018 - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - Seeking Alpha"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil hits four-month low even as Iran orders forces to target US warships - investingLive"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Nigeria Meets OPEC Crude Oil Quota For Seventh Straight Month: 8 outlets compared - NewsCord"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Japan’s Crude Oil Import Prices Soar 82% to Record High"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "COMMODITIES 2027: Russian oil output faces further decline; sanctions squeeze producers - S&P Global"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Russia Finds New Buyers for Diesel Rejected by the U.S."
-  },
-  {
-   "d": "2026-12-16",
-   "t": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers - gCaptain"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Chevron Advances Talks With Iraq Oil Companies on Field Projects - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil futures: Crude off lows as tanker strikes fuel escalation fears - Quantum Commodity Intelligence"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil prices rise almost 3% on Middle East tanker attacks - Reuters"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Report: 2 Oil Tankers Hit by Drones Near Iraq’s Basra Port, Third Targeted Further Offshore - ASHARQ AL-AWSAT English"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Iraq Weighs Freezing OPEC Membership After Saudi Snub - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Iraq calls drone strikes on Basra tankers an attempt to disrupt oil exports - The Jerusalem Post"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Two oil tankers hit by drones near Iraq’s Basra port, third targeted further offshore - Arab News"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks (USO:NYSEARCA) - Seeking Alpha"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Hormuz crisis drives new investment in oil pipelines and LNG infrastructure - Inspenet"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz - Anadolu Ajansı"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil prices rise more than 2% on Middle East tanker attacks - CNBC"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns - Oil & Gas 360"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Ardian Said to Get Bids for 49.9% Stake in French Oil Pipeline - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks - The Lufkin Daily News"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oman Pitches AI Investors Cheap Power Outside Hormuz"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil prices rise more than 3% on Middle East tanker attacks - CNBC"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Crude Oil Soars As Concerns Of U.S.-Iran Re-escalation Increase - Nasdaq"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela - Organized Crime and Corruption Reporting Project | OCCRP"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - The Lufkin Daily News"
-  },
   {
    "d": "2026-12-17",
    "t": "Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping - Nasdaq"
@@ -1424,6 +1232,10 @@
   {
    "d": "2026-12-19",
    "t": "Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz - Iran International"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Russia's Refineries Run at Half Capacity as Fuel Shortages Deepen - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
