@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5616d054e41e4185",
-  "americanenergysnapshotchapstickcrudeohiosoilboomandalaskasco",
   "8c9d205a5c3b494b",
   "oilholdsgainasirantankerattacksdampensupplyoptimism",
   "bb4b601c446a556f",
@@ -603,7 +601,9 @@
   "efcb2e1c854b8445",
   "globalratedecisionscrudeoilusinflationdatalikelytosteermarke",
   "476a2854179aea9a",
-  "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted"
+  "oilrisesnearly5asdemandreboundsmiddleeastsupplydisrupted",
+  "54ce1e8fdf8572bb",
+  "iranissuesthreatovershiptoshipoiltransfersinstraitofhormuzes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 12
+  "count": 13
  },
- "last_run": "2026-12-20T10:00:31.884797+02:00",
+ "last_run": "2026-12-20T10:05:18.597093+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
