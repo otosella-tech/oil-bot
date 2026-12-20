@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "78bb5982ab3c2ae8",
-  "devondiamondbackleadlistofoilcompanydowngradesatcitiasmacroc",
   "400da4b32002148c",
   "usexploresoilsupplyagreementwithchinaforrefiningenergysecret",
   "7fbbc67382ca1ba6",
@@ -603,7 +601,9 @@
   "1e9e4a5fc8f736eb",
   "wrightclaimsusintalkstosendcrudeoiltochinaforrefining",
   "38ffa291d2770950",
-  "russiasrefineriesrunathalfcapacityasfuelshortagesdeepen"
+  "russiasrefineriesrunathalfcapacityasfuelshortagesdeepen",
+  "81a7bd5fa9891bae",
+  "indiascrudeoilimportsslump16tothreemonthlow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-20",
   "count": 2
  },
- "last_run": "2026-12-20T03:05:18.203836+02:00",
+ "last_run": "2026-12-20T03:10:20.931602+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
