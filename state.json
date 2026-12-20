@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1af2a9d0682bcd64",
-  "iranstrikeseighttankersinonedayhittingiraqanduaeoiltransferh",
   "11f140618022127a",
   "goldslumpsasusdadvancesfollowingasurgeincrudeoilprices",
   "763de7f9bf28a0a4",
@@ -603,7 +601,9 @@
   "4031c5a5b6f64f4f",
   "seniortechnologyspecialistanddriverassassinatedneartehranirg",
   "7508716023ab7054",
-  "surgingcrudeoilweakerdollarfuelagcommodityrebound"
+  "surgingcrudeoilweakerdollarfuelagcommodityrebound",
+  "cb11a97918b19428",
+  "crudeoiljumpsasiranwidensattacksbutgoldmanjpmorganandbofasee"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 33
+  "count": 34
  },
- "last_run": "2026-12-20T19:30:27.679886+02:00",
+ "last_run": "2026-12-20T19:35:19.287156+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
