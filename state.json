@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "2605f8d63f6df486",
-  "currentpriceofoilasofdecember152026",
-  "413f66322568262f",
-  "palmoilheadsforitsbestweeksincenovember2024",
   "0ffe48677e740e49",
   "naturalgasandoilforecasteighttankershitinadaycanbrentclear89",
   "345eb0dfb939abe2",
@@ -603,7 +599,11 @@
   "0409af7e31eb26b9",
   "uscrudeoilinventoriesunexpectedlyfallby21millionbarrels",
   "5cd5b74d6c472415",
-  "pakistanssolarboomisshieldingitfromthehormuzcrisis"
+  "pakistanssolarboomisshieldingitfromthehormuzcrisis",
+  "3537ba2b31250d87",
+  "fuelpricesunchangedfor14thconsecutiveweek",
+  "c2fa3189c2a980c1",
+  "pakistanssolarboomhelpsitavoidanestimated12billioninoilandga"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 29
+  "count": 31
  },
- "last_run": "2026-12-20T18:00:31.010157+02:00",
+ "last_run": "2026-12-20T18:05:19.616999+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
@@ -1276,6 +1276,10 @@
   {
    "d": "2026-12-20",
    "t": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Pakistan's Solar Boom Helps It Avoid an Estimated $12 Billion in Oil and Gas Imports During the Hormuz Crisis - PrimeXBT"
   }
  ]
 }
