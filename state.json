@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "400da4b32002148c",
-  "usexploresoilsupplyagreementwithchinaforrefiningenergysecret",
   "7fbbc67382ca1ba6",
   "cmeaddsweekendmetals247oilplanstalls",
   "440221fa43de2489",
@@ -603,7 +601,9 @@
   "38ffa291d2770950",
   "russiasrefineriesrunathalfcapacityasfuelshortagesdeepen",
   "81a7bd5fa9891bae",
-  "indiascrudeoilimportsslump16tothreemonthlow"
+  "indiascrudeoilimportsslump16tothreemonthlow",
+  "d3b97b9d06988f14",
+  "kenyastartspumpingcrudeoilafternear15yearwait"
  ],
  "releases_done": {},
  "last_digest": "2026-12-19",
@@ -615,7 +615,7 @@
   "date": "2026-12-20",
   "count": 2
  },
- "last_run": "2026-12-20T03:30:27.286303+02:00",
+ "last_run": "2026-12-20T03:35:31.599921+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
