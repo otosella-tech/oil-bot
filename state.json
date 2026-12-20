@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f3c1678d97a7d82c",
-  "iranvowsheightenedsurveillanceofshiptoshipoiltransfersinhorm",
   "1ce680fb0eb21631",
   "grainsendlowerfollowingcollapseincrudeoilmarketfadeschinabiz",
   "50aac8594feded85",
@@ -603,7 +601,9 @@
   "fbabbeea00a5ce59",
   "dronehitsoiltankeroffiraqasharqal",
   "398b41a5bad04fb3",
-  "oiltankertargetedbydroneiniraqiwatersinthearabiangulf"
+  "oiltankertargetedbydroneiniraqiwatersinthearabiangulf",
+  "647e8ee736547470",
+  "iranianarmysaysanotheroiltankercaughtfireafterstrikingnavalm"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-20",
-  "count": 45
+  "count": 47
  },
- "last_run": "2026-12-20T23:35:19.109679+02:00",
+ "last_run": "2026-12-20T23:40:29.826303+02:00",
  "sent_stories": [
   {
    "d": "2026-12-17",
@@ -1304,6 +1304,10 @@
   {
    "d": "2026-12-20",
    "t": "Drone Hits Oil Tanker off Iraq - ASHARQ AL-AWSAT English"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
