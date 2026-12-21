@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "0e3947e2ffeadb65",
-  "oilpricespullbackaftergainsonmiddleeasttankerattacks",
-  "a285e63b692d8f52",
-  "globalsupplyshocksofferjapanawinningstrategy",
   "ab62a2493b572926",
   "tankerattackshitonedayhighasirantargetsgulfoilroutesreport",
   "51927dd3a277d260",
@@ -603,7 +599,11 @@
   "120d74eac4244cc5",
   "crudeoilpricesgainamidrisingsecuritythreatinstraitofhormuz",
   "a295cd5db97f59c7",
-  "indiarupeerupeelikelytoweakenonreturnofoilriskstradingactivi"
+  "indiarupeerupeelikelytoweakenonreturnofoilriskstradingactivi",
+  "70b867910a647acd",
+  "oilpricerollbackeffectivetuesdaydecember222026oilcompanieswi",
+  "2343bf6d25b66516",
+  "africangovernmentsareurgedtorejectunitednationsunsurtaxonoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 28
  },
- "last_run": "2026-12-21T06:25:19.559559+02:00",
+ "last_run": "2026-12-21T06:30:26.149215+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
