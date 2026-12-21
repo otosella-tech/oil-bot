@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "0ef04030e1b12460",
-  "thequestionmansuncomfortabletruthsaboutthefutureofenergy",
   "fdd9152216f6498e",
   "goldandsilverrecoverasbargainhuntersreturncrudeoilandequityf",
   "9cc09e3bcf8e3aa8",
@@ -603,7 +601,9 @@
   "29113d293729f78a",
   "oilproducersinvenezuelafacemammoth2027taskofrepairinginfrast",
   "6a6f89ede07c33a8",
-  "oilpricesclimbasrenewedmiddleeastattacksreignitesupplyconcer"
+  "oilpricesclimbasrenewedmiddleeastattacksreignitesupplyconcer",
+  "1be8c025df60548b",
+  "refineryattacksforcerussiatocutoiloutputto23yearlow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T13:20:21.616674+02:00",
+ "last_run": "2026-12-21T13:25:18.702512+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1196,6 +1196,10 @@
   {
    "d": "2026-12-21",
    "t": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output - Reuters"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com"
   }
  ]
 }
