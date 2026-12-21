@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "335ea529c2a3c162",
-  "crudeoilfuturesandoptions",
   "96c6d5052485c373",
   "analystslookatoilgaspricedivergence",
   "ca9772bf3d5f6bcd",
@@ -603,7 +601,9 @@
   "5d66c95ccc92de66",
   "oilpricesriseashouthistargetsaudirefineriesagain",
   "eb157266a66fa3e4",
-  "rupeetradessteadyasflowspurreddollarsellingbluntsoilworries"
+  "rupeetradessteadyasflowspurreddollarsellingbluntsoilworries",
+  "fc913da6daa81aa1",
+  "canadiancrudetoindiafalls48"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 41
  },
- "last_run": "2026-12-21T07:50:22.647994+02:00",
+ "last_run": "2026-12-21T07:55:36.079276+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
