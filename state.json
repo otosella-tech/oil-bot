@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026",
   "e8fcf7d35b603c76",
   "theaiboomisfuelinganewcopperrushinlatinamerica",
   "38e01e9386706bb4",
@@ -603,7 +601,9 @@
   "28e1024514459559",
   "whatrisingindiaoildemandmeansfortheglobaloilbalance",
   "1ad8ed5fce2005c6",
-  "currentpriceofoilasofdecember82026"
+  "currentpriceofoilasofdecember82026",
+  "e09e7b904fef467b",
+  "caspersbridgerpipelinepauses645milecrudeoillinefrommontanato"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T22:35:18.195801+02:00",
+ "last_run": "2026-12-21T22:40:23.683799+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
