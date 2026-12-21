@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "88c076bd28393af7",
-  "goldmansachspredictsoilshippingcostswillremainhighamidusiran",
   "0419a86f3962b679",
   "doublingoilexportscouldadd837000jobsandboostcanadasgdpby73",
   "01a522bab296a173",
@@ -603,7 +601,9 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "1c89fca91d7ba734",
-  "currentpriceofoilasofdecember142026"
+  "currentpriceofoilasofdecember142026",
+  "f6d2de73af6de70f",
+  "crudeoilcontinuestorallyasattacksontankersraisesupplydisrupt"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 20
+  "count": 22
  },
- "last_run": "2026-12-21T03:55:17.107757+02:00",
+ "last_run": "2026-12-21T04:00:31.120780+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1076,6 +1076,10 @@
   {
    "d": "2026-12-21",
    "t": "Oil Prices Today: Brent Hovers Near $90 As Iranian Tanker Attacks Keep Supply Fears Alive - NDTV Profit"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India"
   }
  ]
 }
