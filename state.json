@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5b50f11361e02cae",
-  "uschinaoiltalkscouldreshapeglobalcrudetradeflows",
   "2017ed9ea604df76",
   "oilpricesriseasmiddleeasttankerattacksrevivesupplyconcerns",
   "f5fcbb206ba6a14c",
@@ -603,7 +601,9 @@
   "c235494b931f7378",
   "canadiandollarextendsrecoveryasoilclimbsandusdsoftens",
   "a61d6f4613c831f5",
-  "rupeelikelytoweakenonreturnofoilriskstradingactivitysettothi"
+  "rupeelikelytoweakenonreturnofoilriskstradingactivitysettothi",
+  "f8866fccb70fd7b8",
+  "shipshitinstraitofhormuziranseeksnewoilexportroutesamidusblo"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 24
+  "count": 26
  },
- "last_run": "2026-12-21T04:30:41.363763+02:00",
+ "last_run": "2026-12-21T04:35:32.115706+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1084,6 +1084,10 @@
   {
    "d": "2026-12-21",
    "t": "Running Hot – U.S. Refinery Runs Surged to Multi-Year Highs in 2026 on Strong Product Exports - RBN Energy"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Ships hit in Strait of Hormuz, Iran seeks new oil export routes amid US blockade - Iran International"
   }
  ]
 }
