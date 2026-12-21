@@ -606,16 +606,16 @@
   "canadiancrudetoindiafalls48"
  ],
  "releases_done": {},
- "last_digest": "2026-12-20",
+ "last_digest": "2026-12-21",
  "digest_prices": {
-  "WTI": 80.69,
-  "Brent": 87.8
+  "WTI": 80.92,
+  "Brent": 87.94
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 41
+  "count": 47
  },
- "last_run": "2026-12-21T07:55:36.079276+02:00",
+ "last_run": "2026-12-21T08:00:31.740888+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
