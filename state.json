@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "c532babbb058ed87",
-  "oilgainsmorethan5thisweekasiraniantankerattacksspreadbeyonds",
-  "760cb217fe4e441c",
-  "northdakotaoilproductionstillrisingdespitecontaminationaffec",
   "4f57a2c1e7bffa34",
   "oilsteadynear4monthlowsonforecastsofoilsurplus",
   "b5bee6a8b25109db",
@@ -603,7 +599,11 @@
   "66f22effac212a7d",
   "wtioilholdsgainsabove80ashormuzattacksrevivesupplyfears",
   "8be094ada21a7cd0",
-  "oilpricesholdsteadyasmiddleeastsupplyrisksoffsetglobaloversu"
+  "oilpricesholdsteadyasmiddleeastsupplyrisksoffsetglobaloversu",
+  "6f949133682f3b7d",
+  "currentpriceofoilasofdecember212026",
+  "861674340ed746d1",
+  "turninghighyieldfeedstockcropsintodomesticoilfactories"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T14:30:28.306092+02:00",
+ "last_run": "2026-12-21T14:35:19.650297+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
