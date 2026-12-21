@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "e14a706b8f3fe91f",
-  "oilfuturescrudeconsolidatesfirmweeklygainsamidtankerstrikes",
-  "712af2e2204db755",
-  "currentpriceofoilasofdecember72026",
   "88c076bd28393af7",
   "goldmansachspredictsoilshippingcostswillremainhighamidusiran",
   "0419a86f3962b679",
@@ -603,7 +599,11 @@
   "688e7464d346d161",
   "iranapprovesnewoilministerasusblockadechokesexports",
   "9419193b9eb5b097",
-  "stocksinasiamaysliponuschipexportcurbsmarketswrap"
+  "stocksinasiamaysliponuschipexportcurbsmarketswrap",
+  "e9c854405741750b",
+  "crudeoilpricesexpectedtoeasein2027",
+  "1c89fca91d7ba734",
+  "currentpriceofoilasofdecember142026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 20
  },
- "last_run": "2026-12-21T03:45:22.530367+02:00",
+ "last_run": "2026-12-21T03:50:20.933793+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
