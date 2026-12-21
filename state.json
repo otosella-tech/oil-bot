@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "9c60d4e0588bdf13",
-  "crudeoilholdsabove80astankerattacksfeedarecovery",
-  "a4ce7a177b4d55d2",
-  "thekremlins7billiondisinformationempireisgrowing",
-  "19ea2a967457f3e8",
-  "crudefuturesmixedinchoppytradeafterrally",
   "e106eb840397ec03",
   "eveningupdateforcrudeoil18122026",
   "df990651b809bf94",
@@ -603,7 +597,13 @@
   "36489c2764230b41",
   "onthisdaycarlosthejackalkills3takeshostagesatopecmeeting",
   "92d44ba3a710c7cf",
-  "crudeoilpricesholdnear90astankerattacksescalateinstraitofhor"
+  "crudeoilpricesholdnear90astankerattacksescalateinstraitofhor",
+  "45529ca8e1e94b6f",
+  "canadasaysnewoilpipelineiscriticaltonationalsecurity",
+  "5edbaa230d2e9f48",
+  "iranwarleavesopecweakerasoutputfallstorecordlowin2026",
+  "9daa51b003c24f58",
+  "cfiextendsaroundtheclocktradingtousindicesoilsilverandspacex"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T11:25:37.416399+02:00",
+ "last_run": "2026-12-21T11:30:29.533919+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1164,6 +1164,14 @@
   {
    "d": "2026-12-21",
    "t": "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Canada Says New Oil Pipeline Is Critical to National Security"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Iran war leaves OPEC weaker as output falls to record low in 2026 - Marine Link"
   }
  ]
 }
