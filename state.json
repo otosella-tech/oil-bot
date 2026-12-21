@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "8dcee11428165976",
-  "theredseacouldbecomethenextstraitofhormuz",
   "b41e5727acb5dab9",
   "oilpricessurgeabove80asiranstrikeseighttankers",
   "14d10e122dd0ea07",
@@ -603,7 +601,9 @@
   "213661d4f7d6245f",
   "morningbriefingcrudeoilremainsnearkeyresistance",
   "9bed04d735068364",
-  "premarket21december2026giftniftypointstopositivestartasgloba"
+  "premarket21december2026giftniftypointstopositivestartasgloba",
+  "d030422acb25d147",
+  "mappingeveryshiptocrossthestraitofhormuzsincetheiranwarbegan"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-21T07:40:21.600375+02:00",
+ "last_run": "2026-12-21T07:45:25.507483+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1112,6 +1112,10 @@
   {
    "d": "2026-12-21",
    "t": "Oil prices rise as attacks by Iran and Houthis fuel supply concerns - Iran International"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera"
   }
  ]
 }
