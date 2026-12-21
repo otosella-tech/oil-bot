@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "ea705c36f4f7ebc5",
-  "eiareportsadeclineinuscrudeoilstocks",
-  "9c41ff7b0e8a0776",
-  "3fundswithoilandgasexposureasoilclimbs3",
   "2ca014ba173e2c85",
   "currentpriceofoilasofdecember182026",
   "7c71e8f0c6d32656",
@@ -603,7 +599,11 @@
   "8e59191179e8e575",
   "weekaheadindianrupeemaystumbleonupbeatdollarbondsseenfalling",
   "8f656d99885d5301",
-  "iraqicrudeimportsbackat43kbpd"
+  "iraqicrudeimportsbackat43kbpd",
+  "d348ac0aa200aab5",
+  "moreshipshitinhormuzasiranseeksnewroutestoevadeusblockade",
+  "6986b3e99cd61d26",
+  "crudeoilfuturesfallonmuteddemand"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-21T08:25:20.380672+02:00",
+ "last_run": "2026-12-21T08:30:33.059951+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1124,6 +1124,10 @@
   {
    "d": "2026-12-21",
    "t": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge - Reuters"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "More ships hit in Hormuz as Iran seeks new routes to evade US blockade - Iran International"
   }
  ]
 }
