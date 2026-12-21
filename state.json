@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5a56eb8d499316ef",
-  "oilpriceseaseaftersharpgainsonmiddleeastsupplyfears",
   "565357f852132942",
   "crudeoilforecastisanewrallyaheadasstraitofhormuzrisksescalat",
   "33b34f803b84643d",
@@ -603,7 +601,9 @@
   "eebce375fdfa37f6",
   "oilpricetodaydecember21brentcruderisesto91asfreshstrikesrais",
   "1d31997b8a7a6848",
-  "iranianofficialurgescautionasprobecontinuesintosuspectedassa"
+  "iranianofficialurgescautionasprobecontinuesintosuspectedassa",
+  "6cc20eaeb057c81d",
+  "indianrefiningstocksgainingfromshiftingglobaloiltraderoutes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 26
  },
- "last_run": "2026-12-21T05:00:51.524631+02:00",
+ "last_run": "2026-12-21T05:05:20.280523+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
