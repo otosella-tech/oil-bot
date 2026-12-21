@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1cac09f5796d5a14",
-  "numberofoilcoveredbirdsfoundalongcaliforniacoastclimbstonear",
   "c9ea4291532b20d2",
   "360energypulsewhatmatteredthisweekinenergy",
   "a9882d7a147837b3",
@@ -603,7 +601,9 @@
   "f59e04933e3fc452",
   "analystsintroducenewmetrictoassessoilfundamentals",
   "2460f36a15805ab8",
-  "chinasoilstockpilesgasstoragecapacitysetrecordsin2026"
+  "chinasoilstockpilesgasstoragecapacitysetrecordsin2026",
+  "9758c913189cc8ce",
+  "europeangaspricescrash5onrecordlnginflux"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T14:55:19.821975+02:00",
+ "last_run": "2026-12-21T15:00:33.649490+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1216,6 +1216,10 @@
   {
    "d": "2026-12-21",
    "t": "3 Funds With Oil And Gas Exposure As Middle East Attacks Lift Oil - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "European Gas Prices Crash 5% On Record LNG Influx"
   }
  ]
 }
