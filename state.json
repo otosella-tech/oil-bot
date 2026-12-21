@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "41ee9f9304157869",
-  "supremecourtofohioclarifiespleadingstandardinoilandgascase",
   "d2ae539dae227268",
   "policesuspectscaughtwithgreasecoveredhandsinoiltheftinvestig",
   "8dc3b6cc53e7fde9",
@@ -603,7 +601,9 @@
   "fca039c11ea3f423",
   "iraqisecurityforcesfindoilpipelinebreachinjurfalsakhar",
   "1de1d8175d8f6b13",
-  "from1to21abarrelindiasoilcosmayseeasharpprofitrevivalinfy28"
+  "from1to21abarrelindiasoilcosmayseeasharpprofitrevivalinfy28",
+  "572cbb9efe72c3ff",
+  "satelliteimagesrevealdestructionoftwofueltanksatrussiasilsky"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T15:25:18.161575+02:00",
+ "last_run": "2026-12-21T15:30:29.712809+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1224,6 +1224,10 @@
   {
    "d": "2026-12-21",
    "t": "Iraqi security forces find oil pipeline breach in Jurf Al Sakhar - www.thenationalnews.com"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Satellite Images Reveal Destruction of Two Fuel Tanks at Russia’s Ilsky Oil Refinery Following Ukrainian Strike - UNITED24 Media"
   }
  ]
 }
