@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "d39b3297d4f3c02c",
-  "sixweeksthatwilldecidenamibiasoilfuture",
-  "357117d22331b2d3",
-  "ukrainedronestrikesleaverussianoilrefiningatpostsovietlows",
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "1c89fca91d7ba734",
@@ -603,7 +599,11 @@
   "c741068fe79773bc",
   "oilpricesriseonsupplyworriesstokedbymiddleeastattacks",
   "e553659c97934fc4",
-  "oilpricestodaybrenthoversnear90asiraniantankerattackskeepsup"
+  "oilpricestodaybrenthoversnear90asiraniantankerattackskeepsup",
+  "3e12665dc9632fd2",
+  "wtiandbrentpushupwardextendingyeartodategains",
+  "7632d3e51bfdc81d",
+  "crudeoilpricesriseabove90onsupplyworriesstokedbymiddleeastat"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 20
  },
- "last_run": "2026-12-21T03:30:27.719955+02:00",
+ "last_run": "2026-12-21T03:35:19.863822+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
