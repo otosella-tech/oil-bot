@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "b6279a8d0ffa9995",
-  "iransescalationthreatenstosendoilpricesevenhigher",
   "5821bf8614b0f262",
   "theagenticaiplaybookthreepressuresshapingaistrategyinoilandg",
   "72e9db92f9620e2c",
@@ -603,7 +601,9 @@
   "d481f555941d3ff5",
   "federalreservebankofdallasoutlookforoilandgasexplorati",
   "b0604fe662afb25a",
-  "wtiweakensbelow8050asoversupplyconcernsclashwithmideastrisks"
+  "wtiweakensbelow8050asoversupplyconcernsclashwithmideastrisks",
+  "38e5934691bf5067",
+  "twotankersstruckiniraqiwaters"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T11:00:31.583099+02:00",
+ "last_run": "2026-12-21T11:05:33.844901+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1156,6 +1156,10 @@
   {
    "d": "2026-12-21",
    "t": "Iran War Deepens China’s Dependence on U.S. Ethane"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Two Tankers Struck in Iraqi Waters - Rigzone"
   }
  ]
 }
