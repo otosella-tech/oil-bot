@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "bfa20508990f012a",
-  "uscrudeoilinventoriesdropdespiteexpectedbuild",
-  "9e8986675990e4ec",
-  "russianoilrefiningremainsatpostsovietlowssourcessay",
   "72a573620122da12",
   "cyberattackhitsorlensoperationsinthreeeuropeancountries",
   "ae4cdddc96b0e094",
@@ -603,7 +599,11 @@
   "9cd0bdaa7f9719a3",
   "chinassaudicrudeimportsjump60innovemberto1204milliontonnescu",
   "4e0e7872e1a749bc",
-  "power502026inreviewwheretheregionsupstreamleadersarenow"
+  "power502026inreviewwheretheregionsupstreamleadersarenow",
+  "2caab872ebeae231",
+  "twoshipsstruckbyunknownprojectilesinstraitofhormuzfiresrepor",
+  "16a4623b0d359273",
+  "africangovernmentsmustrejecttheunitednationsunsurtaxonoiland"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-21T09:35:21.340426+02:00",
+ "last_run": "2026-12-21T09:40:23.915616+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1144,6 +1144,10 @@
   {
    "d": "2026-12-21",
    "t": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - The Jerusalem Post"
   }
  ]
 }
