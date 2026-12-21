@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "2a6bfe0a43d629f7",
-  "oilpricesedgeupwardafterbiggest2daygainin3months",
-  "bbec75a27a7c0922",
-  "stateregulatorssaynomoretoxicoilwasteleaksinthepecosriverthi",
   "9750db66f12c0f89",
   "contributorbigoilshouldbeonthehookforclimatecostsincaliforni",
   "f916d4ada625c87c",
@@ -603,7 +599,11 @@
   "63e7c6ec4dc3933a",
   "crudeoilholdsitsgainsasthesprfallstoanotherrecordlow",
   "3eabb0dc1c375adb",
-  "oilcrisissuperchargingevadoptioneverywhereexcepttheus"
+  "oilcrisissuperchargingevadoptioneverywhereexcepttheus",
+  "9f399234686194da",
+  "refineryattackspushrussiasoiloutputto23yearlow",
+  "803330638862189d",
+  "the500billionusindiadealtargetingchinasrareearthdominance"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T19:05:21.435572+02:00",
+ "last_run": "2026-12-21T19:10:22.943547+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1300,6 +1300,10 @@
   {
    "d": "2026-12-21",
    "t": "Energy briefs–assassination in Iran, more drone attacks on tankers - Oklahoma Energy Today"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low - Bloomberg.com"
   }
  ]
 }
