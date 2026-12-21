@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "38e01e9386706bb4",
-  "theoildramalandmanisreturningforathirdseasonwhatweknowaboutt",
-  "6ee2b12f75edfc09",
-  "germanymayneed50newpowerplantstokeepthelightson",
   "1e9e4a5fc8f736eb",
   "wrightclaimsusintalkstosendcrudeoiltochinaforrefining",
   "38ffa291d2770950",
@@ -603,7 +599,11 @@
   "e09e7b904fef467b",
   "caspersbridgerpipelinepauses645milecrudeoillinefrommontanato",
   "b025d837a6b6614b",
-  "bigoilresistsspendingspreedespiterecord2026windfall"
+  "bigoilresistsspendingspreedespiterecord2026windfall",
+  "e31c9a23c7c830fa",
+  "cannabepsoilexpansionhelprevivevenezuela",
+  "d506bb6ea107e483",
+  "lospadresforestwatchsuesblmamidselloffofpubliclandsforoiland"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T23:00:44.564332+02:00",
+ "last_run": "2026-12-21T23:05:20.094702+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1316,6 +1316,10 @@
   {
    "d": "2026-12-21",
    "t": "Big Oil Resists Spending Spree Despite Record 2026 Windfall"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Can NABEP’s Oil Expansion Help Revive Venezuela?"
   }
  ]
 }
