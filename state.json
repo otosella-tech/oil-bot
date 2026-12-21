@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "fe6de220089b543d",
-  "oilpriceforecastbrentsurges6inaweekbuteiasees77in2027",
-  "07b124d4c1daab03",
-  "alaskacrudeoilproductionpoisedforlargestgainsindecadesnation",
   "8dd81b7e19985993",
   "oilpricessurge4asiranescalatesattacksonmiddleeasttankers",
   "2bd77dfe9a0bbc2c",
@@ -603,7 +599,11 @@
   "620493ac771b02eb",
   "poweraffordabilityandstateprotectionismforrenewableportfolio",
   "ac6f4637babce929",
-  "saudicrudeoilexportsbouncebacksharplyinoctober"
+  "saudicrudeoilexportsbouncebacksharplyinoctober",
+  "d314c35e66cbb709",
+  "goldtumblesamidadvancingcrudeoilpriceshawkishfedoutlook",
+  "d7749434b3e452b4",
+  "unileverplcannouncescancellationoftreasuryshares"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T20:50:22.878352+02:00",
+ "last_run": "2026-12-21T20:55:17.666431+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
