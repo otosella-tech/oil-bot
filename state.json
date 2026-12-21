@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "72169938e5c24061",
-  "oilprices181226",
   "320213eb165b5aed",
   "commentarychinascrudeoilstoragesurgedinnovemberbutmayease",
   "282066ed286cc2b0",
@@ -603,7 +601,9 @@
   "bfc6f2238200fb0a",
   "youhadbaajaquestionsexpertsdidntagreeontheanswers",
   "619ffca6d2a1afc7",
-  "russiancrudeoutputfallstolowestsince2003afterukrainestrikesr"
+  "russiancrudeoutputfallstolowestsince2003afterukrainestrikesr",
+  "96547cc6d0528c07",
+  "australiasgasearningstotopgoldexportsaslngpricessoar"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T17:25:34.887476+02:00",
+ "last_run": "2026-12-21T17:30:31.438050+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1268,6 +1268,10 @@
   {
    "d": "2026-12-21",
    "t": "Russian crude output falls to lowest since 2003 after Ukraine strikes refineries - www.thenationalnews.com"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar"
   }
  ]
 }
