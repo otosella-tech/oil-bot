@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "5a28e69710c99c99",
-  "crudeoilholdsabove80astankerattacksfeedarecoverytalkmarkets",
-  "2a60259729b02925",
-  "marathonagreestopaymorethan7millionpenaltyforpipelinerupture",
   "0ef04030e1b12460",
   "thequestionmansuncomfortabletruthsaboutthefutureofenergy",
   "fdd9152216f6498e",
@@ -603,7 +599,11 @@
   "1d6a1de20dfadd44",
   "opinionnewhampshirecantcontroloilpricesitcancontrolhowmuchth",
   "40d834a9dfc2c1e2",
-  "iransmilitaryhasseizedthecountrysoilwealthtofundawarmachine"
+  "iransmilitaryhasseizedthecountrysoilwealthtofundawarmachine",
+  "29113d293729f78a",
+  "oilproducersinvenezuelafacemammoth2027taskofrepairinginfrast",
+  "6a6f89ede07c33a8",
+  "oilpricesclimbasrenewedmiddleeastattacksreignitesupplyconcer"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T13:15:24.523801+02:00",
+ "last_run": "2026-12-21T13:20:21.616674+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1192,6 +1192,10 @@
   {
    "d": "2026-12-21",
    "t": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine - The New York Times"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output - Reuters"
   }
  ]
 }
