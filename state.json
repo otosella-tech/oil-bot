@@ -4,14 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "073442ec80818a7a",
-  "currentpriceofoilasofdec12026",
-  "c0fd0c07b73d3d97",
-  "yoursaturdaydec19guidefivethingstodointheoilcity",
-  "3b70a4fb0d908ee9",
-  "kuwaitsrefiningstrategyfacesthestraitofhormuztest",
-  "4062820dee622c5e",
-  "computedesksbahougpucapacityisheadedforcrudeoilpricingandthe",
   "72169938e5c24061",
   "oilprices181226",
   "320213eb165b5aed",
@@ -603,7 +595,15 @@
   "d0ad53bce49c5df4",
   "uktoclosethirdcountryrussianoilloopholeandextendlngrestricti",
   "96d828909ec1a39e",
-  "ukrainehitscrimeabridgeasrussiapoundspowergridaheadofholiday"
+  "ukrainehitscrimeabridgeasrussiapoundspowergridaheadofholiday",
+  "7d04174236ab0020",
+  "saudicrudeoilexportshiteightmonthhighinoctoberdatashows",
+  "5b99916b11538120",
+  "hormuzoilflowspartlyrecoveredwhatshouldgoldinvestorswatch",
+  "bfc6f2238200fb0a",
+  "youhadbaajaquestionsexpertsdidntagreeontheanswers",
+  "619ffca6d2a1afc7",
+  "russiancrudeoutputfallstolowestsince2003afterukrainestrikesr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T17:15:23.899931+02:00",
+ "last_run": "2026-12-21T17:20:23.078934+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1256,6 +1256,18 @@
   {
    "d": "2026-12-21",
    "t": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Hormuz Oil Flows Partly Recovered. What Should Gold Investors Watch? - GoldSilver"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Russian crude output falls to lowest since 2003 after Ukraine strikes refineries - www.thenationalnews.com"
   }
  ]
 }
