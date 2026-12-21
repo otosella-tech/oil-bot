@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "1bae2635fad2ba85",
-  "ukrainesaysithitoilrefineryinsouthernrussiawhilethreeinjured",
-  "e2427e9b0663d477",
-  "iranlaunchesoperationtobreaktheblockade",
   "d0933534f8bce4b2",
   "crudeoil",
   "1ce51c4ce488aace",
@@ -603,7 +599,11 @@
   "baeac6f9d8caad7c",
   "brentlastdayfinancialfutures",
   "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea"
+  "oilmarketreportdecember2026iea",
+  "e68cdd0bbe904a93",
+  "venezuelasoilrevivalraisesquestionsoverwhoreallybenefits",
+  "28e1024514459559",
+  "whatrisingindiaoildemandmeansfortheglobaloilbalance"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T21:55:19.837668+02:00",
+ "last_run": "2026-12-21T22:00:34.240273+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1308,6 +1308,10 @@
   {
    "d": "2026-12-21",
    "t": "Saudi Arabia Pumps More Crude Than in January but Exports Less"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits"
   }
  ]
 }
