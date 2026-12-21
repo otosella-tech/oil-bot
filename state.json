@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026",
   "35663f29fd3e193c",
   "dieselpricesrespondtofallingcrudeoilvalues",
   "7c5d32f6e305b33e",
@@ -603,7 +601,9 @@
   "e8c268a9233fa693",
   "russiaslngoutputremainsflatat329milliontonsaseubanlooms",
   "831de6a39f7044bb",
-  "dojturnstoancientbodyoflawtocaptureiranianoiltankerswedhavet"
+  "dojturnstoancientbodyoflawtocaptureiranianoiltankerswedhavet",
+  "3b4e02d886f982ec",
+  "eveningupdateforcrudeoil21122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T18:35:38.152056+02:00",
+ "last_run": "2026-12-21T18:40:36.785340+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
