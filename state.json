@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "4f57a2c1e7bffa34",
-  "oilsteadynear4monthlowsonforecastsofoilsurplus",
   "b5bee6a8b25109db",
   "iranhitsatleasteightoiltankersinadaysourcessay",
   "61071f0e61e896be",
@@ -603,7 +601,9 @@
   "6f949133682f3b7d",
   "currentpriceofoilasofdecember212026",
   "861674340ed746d1",
-  "turninghighyieldfeedstockcropsintodomesticoilfactories"
+  "turninghighyieldfeedstockcropsintodomesticoilfactories",
+  "a7e51bfc566fe78c",
+  "3fundswithoilandgasexposureasmiddleeastattacksliftoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T14:35:19.650297+02:00",
+ "last_run": "2026-12-21T14:40:22.895735+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1212,6 +1212,10 @@
   {
    "d": "2026-12-21",
    "t": "WTI Oil holds gains above $80 as Hormuz attacks revive supply fears - FXStreet"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "3 Funds With Oil And Gas Exposure As Middle East Attacks Lift Oil - Yahoo Finance"
   }
  ]
 }
