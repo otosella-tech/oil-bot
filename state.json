@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "93ba448c859fc46c",
-  "crudeoilslipsasinvestorsweighstrengtheningusdollaragainstsup",
-  "d23bbfe23b553700",
-  "oilextendsgainsonsupplyconcerns",
   "7a7eeb74e2ecbd4e",
   "currentpriceofoilasofdecember42026",
   "35663f29fd3e193c",
@@ -603,7 +599,11 @@
   "dae663aa7d7dcda0",
   "the500billionus",
   "2d04c50ebda29f45",
-  "federalreservebankofdallasoutlookforoilandgasexplorationandp"
+  "federalreservebankofdallasoutlookforoilandgasexplorationandp",
+  "e8c268a9233fa693",
+  "russiaslngoutputremainsflatat329milliontonsaseubanlooms",
+  "831de6a39f7044bb",
+  "dojturnstoancientbodyoflawtocaptureiranianoiltankerswedhavet"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T18:25:28.136139+02:00",
+ "last_run": "2026-12-21T18:30:27.904893+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1288,6 +1288,14 @@
   {
    "d": "2026-12-21",
    "t": "English court confirms UK sanctions can target overseas traders in Russian oil - ICLG"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "DOJ turns to ancient body of law to capture Iranian oil tankers — 'we’d have to conduct a séance' - Fortune"
   }
  ]
 }
