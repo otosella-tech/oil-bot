@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "6fa1bf62a575f1d2",
-  "oilnewsriskpremiumreturnsaswtiandbrenteyeweeklygains",
   "3d6b0f3b9546cd55",
   "indiasreliancepartnerswithovlrepsoltoboostoutputatvenezuelao",
   "3e12665dc9632fd2",
@@ -603,7 +601,9 @@
   "98fec580a798a1e0",
   "ugandasfirstcrudeoilconsignmentshipsfromtanzaniasindianocean",
   "80a578231f1c6b2d",
-  "brentrises06ondec21asiranstepsuptankerattacks"
+  "brentrises06ondec21asiranstepsuptankerattacks",
+  "ac515d89ebf4deb1",
+  "oilrisesamidconcernsoversupplydisruptionsinmiddleeast"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 18
  },
- "last_run": "2026-12-21T03:20:21.852914+02:00",
+ "last_run": "2026-12-21T03:25:19.852206+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
