@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "952b0d77a9aea9fa",
-  "the39kmnarrowstretchthatpunchedaboveitsweightinindiasoilstor",
   "9c60d4e0588bdf13",
   "crudeoilholdsabove80astankerattacksfeedarecovery",
   "a4ce7a177b4d55d2",
@@ -603,7 +601,9 @@
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "36489c2764230b41",
-  "onthisdaycarlosthejackalkills3takeshostagesatopecmeeting"
+  "onthisdaycarlosthejackalkills3takeshostagesatopecmeeting",
+  "92d44ba3a710c7cf",
+  "crudeoilpricesholdnear90astankerattacksescalateinstraitofhor"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T11:20:23.204019+02:00",
+ "last_run": "2026-12-21T11:25:37.416399+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-21",
    "t": "Two Tankers Struck in Iraqi Waters - Rigzone"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media"
   }
  ]
 }
