@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3dd8f59505327d17",
-  "brentcrudeoilpriceondec212026at500pmestcommoditiesprediction",
   "5b50f11361e02cae",
   "uschinaoiltalkscouldreshapeglobalcrudetradeflows",
   "2017ed9ea604df76",
@@ -603,7 +601,9 @@
   "99b4878fac68c3a6",
   "cctvscript181226",
   "c235494b931f7378",
-  "canadiandollarextendsrecoveryasoilclimbsandusdsoftens"
+  "canadiandollarextendsrecoveryasoilclimbsandusdsoftens",
+  "a61d6f4613c831f5",
+  "rupeelikelytoweakenonreturnofoilriskstradingactivitysettothi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 24
  },
- "last_run": "2026-12-21T04:15:23.995891+02:00",
+ "last_run": "2026-12-21T04:20:43.426721+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
