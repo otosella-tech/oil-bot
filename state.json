@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "9d14cc05e943a0ac",
-  "withlittleprogressbreakingusblockadeiranescalatesattacks",
   "bb8d6e19db4cb577",
   "oilpricesslideasmarketsbetonamiddleeastsupplyrecovery",
   "d388a6abc3e24d24",
@@ -603,7 +601,9 @@
   "0935e18acb18cff3",
   "dieselpricesrespondtofallingcrudeoilvalues",
   "efd6e88526432e57",
-  "whycolombiacannotbombitswayoutofthecocainecrisis"
+  "whycolombiacannotbombitswayoutofthecocainecrisis",
+  "7c35190a3a5a2482",
+  "runninghardusrefineriesarerunningalloutidledrefineriesbeingb"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T20:00:33.475087+02:00",
+ "last_run": "2026-12-21T20:05:21.289341+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
