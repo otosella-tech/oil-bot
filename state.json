@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "96c6d5052485c373",
-  "analystslookatoilgaspricedivergence",
   "ca9772bf3d5f6bcd",
   "forecastupdateforcrudeoil18122026",
   "dbbe98052224426e",
@@ -603,7 +601,9 @@
   "eb157266a66fa3e4",
   "rupeetradessteadyasflowspurreddollarsellingbluntsoilworries",
   "fc913da6daa81aa1",
-  "canadiancrudetoindiafalls48"
+  "canadiancrudetoindiafalls48",
+  "f62e911d9690cadd",
+  "irenextolaunchcrudeoildepositcertificatesallocate5ofoilprodu"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 47
  },
- "last_run": "2026-12-21T08:00:31.740888+02:00",
+ "last_run": "2026-12-21T08:05:19.089138+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
