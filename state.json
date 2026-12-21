@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "ca9772bf3d5f6bcd",
-  "forecastupdateforcrudeoil18122026",
-  "dbbe98052224426e",
-  "oilpricesonpacefor5percentweeklygainasiranescalateshormuzatt",
   "ea705c36f4f7ebc5",
   "eiareportsadeclineinuscrudeoilstocks",
   "9c41ff7b0e8a0776",
@@ -603,7 +599,11 @@
   "fc913da6daa81aa1",
   "canadiancrudetoindiafalls48",
   "f62e911d9690cadd",
-  "irenextolaunchcrudeoildepositcertificatesallocate5ofoilprodu"
+  "irenextolaunchcrudeoildepositcertificatesallocate5ofoilprodu",
+  "8e59191179e8e575",
+  "weekaheadindianrupeemaystumbleonupbeatdollarbondsseenfalling",
+  "8f656d99885d5301",
+  "iraqicrudeimportsbackat43kbpd"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 47
+  "count": 49
  },
- "last_run": "2026-12-21T08:15:41.531333+02:00",
+ "last_run": "2026-12-21T08:20:24.124747+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1120,6 +1120,10 @@
   {
    "d": "2026-12-21",
    "t": "Oil Prices Rise as Houthis Target Saudi Refineries Again"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge - Reuters"
   }
  ]
 }
