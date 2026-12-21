@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "7c5d32f6e305b33e",
-  "highestcrudeoilpricewtihistoricalchartnominalinflationadjust",
-  "f3c6495c89135039",
-  "oilpipelinebreachdiscoveredinbaghdad",
   "862e23deb4464d81",
   "isvenezuelastillshippingoiltochinatankersdivert13mbarrelsaft",
   "2a6bfe0a43d629f7",
@@ -603,7 +599,11 @@
   "3b4e02d886f982ec",
   "eveningupdateforcrudeoil21122026",
   "5d098c569861cde0",
-  "energybriefsassassinationiniranmoredroneattacksontankers"
+  "energybriefsassassinationiniranmoredroneattacksontankers",
+  "e717b26824193900",
+  "theusmicroreactorraceheatsupwith465millioninfreshfunding",
+  "63e7c6ec4dc3933a",
+  "crudeoilholdsitsgainsasthesprfallstoanotherrecordlow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T18:55:17.626910+02:00",
+ "last_run": "2026-12-21T19:00:38.351868+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
