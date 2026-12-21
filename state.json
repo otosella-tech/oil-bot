@@ -4,12 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "0419a86f3962b679",
-  "doublingoilexportscouldadd837000jobsandboostcanadasgdpby73",
-  "01a522bab296a173",
-  "ukrainesdronestrikeskeeprussiasoilrefiningatlowestlevelsince",
-  "b4abc578ef29fe2a",
-  "russiasfuelsubsidiesheadforyearlyrecordhighmayforcegovernmen",
   "6fc120ef64a55e86",
   "theworldcannolongerrelyontheoldeconomicsofoil",
   "657d339c065cb1d3",
@@ -603,7 +597,13 @@
   "1c89fca91d7ba734",
   "currentpriceofoilasofdecember142026",
   "f6d2de73af6de70f",
-  "crudeoilcontinuestorallyasattacksontankersraisesupplydisrupt"
+  "crudeoilcontinuestorallyasattacksontankersraisesupplydisrupt",
+  "6dee72641bb0713f",
+  "runninghotusrefineryrunssurgedtomultiyearhighsin2026onstrong",
+  "712af2e2204db755",
+  "currentpriceofoilasofdecember72026",
+  "8088872fe8f1b396",
+  "commoditycornercrudeoilrisesgoldsteadiesaheadofkeyusinflatio"
  ],
  "releases_done": {},
  "last_digest": "2026-12-20",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-21",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-12-21T04:00:31.120780+02:00",
+ "last_run": "2026-12-21T04:05:36.449727+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1080,6 +1080,10 @@
   {
    "d": "2026-12-21",
    "t": "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Running Hot – U.S. Refinery Runs Surged to Multi-Year Highs in 2026 on Strong Product Exports - RBN Energy"
   }
  ]
 }
