@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "9c1a0aa20060f837",
-  "currentpriceofoilasofdecember162026",
   "331291f93deffa80",
   "iranattacksmosttankersinsingledaysincestartofwar",
   "993b1e72b633d5fb",
@@ -603,7 +601,9 @@
   "e48f11e2b529d1e3",
   "attacksonmiddleeastshippingunderpincrudeoilprices",
   "89dc43b9432c686f",
-  "updateonthescoetfascrudeoilfallsnysearcasco"
+  "updateonthescoetfascrudeoilfallsnysearcasco",
+  "7c7d95fce923ae1f",
+  "exxonmobilwinsbrazilsfirstbacalhaucargosinceshutdown"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T20:25:21.218031+02:00",
+ "last_run": "2026-12-21T20:30:28.083973+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
