@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "e8fcf7d35b603c76",
-  "theaiboomisfuelinganewcopperrushinlatinamerica",
   "38e01e9386706bb4",
   "theoildramalandmanisreturningforathirdseasonwhatweknowaboutt",
   "6ee2b12f75edfc09",
@@ -603,7 +601,9 @@
   "1ad8ed5fce2005c6",
   "currentpriceofoilasofdecember82026",
   "e09e7b904fef467b",
-  "caspersbridgerpipelinepauses645milecrudeoillinefrommontanato"
+  "caspersbridgerpipelinepauses645milecrudeoillinefrommontanato",
+  "b025d837a6b6614b",
+  "bigoilresistsspendingspreedespiterecord2026windfall"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T22:55:18.715219+02:00",
+ "last_run": "2026-12-21T23:00:44.564332+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
@@ -1312,6 +1312,10 @@
   {
    "d": "2026-12-21",
    "t": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Big Oil Resists Spending Spree Despite Record 2026 Windfall"
   }
  ]
 }
