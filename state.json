@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "798b10cdac094ff3",
-  "oilfieldmicrobesmakemethanewithachemicalfingerprintoncethoug",
-  "6cf91ae2115b5171",
-  "weeklygraphicoilpricefluctuations",
   "ba36f9e59f81dae8",
   "oilpricesreboundmorethan5thisweekasmiddleeasttankerattacksre",
   "e6f48d2f613a0ca2",
@@ -603,7 +599,11 @@
   "eae8108fb56a1aef",
   "goldmansaysitisuncertainwhetheroilmarketisinsurplus",
   "7ecfd9127dbf656f",
-  "brentcrudeholdsnear90asmiddleeastshippingrisksoffsetexpectat"
+  "brentcrudeholdsnear90asmiddleeastshippingrisksoffsetexpectat",
+  "c6e565530faf36bf",
+  "currentpriceofoilasofdec212026",
+  "bcaed5ee5934ff9f",
+  "stockmarketsdeclineamidelevatedcrudeoilpricessellinginpsuban"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-21",
   "count": 60
  },
- "last_run": "2026-12-21T14:00:35.847838+02:00",
+ "last_run": "2026-12-21T14:05:21.807589+02:00",
  "sent_stories": [
   {
    "d": "2026-12-18",
