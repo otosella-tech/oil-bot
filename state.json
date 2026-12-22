@@ -4,10 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "f0ba8e0432dcbd96",
-  "oilpricesadvanceasmiddleeastattacksoutweighsupplyexpectation",
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "d0ad53bce49c5df4",
   "uktoclosethirdcountryrussianoilloopholeandextendlngrestricti",
   "96d828909ec1a39e",
@@ -603,7 +599,11 @@
   "8619664eacce1907",
   "onedisruptionawayoilisplentifulbuttherefinedmarketcouldtight",
   "97585b14ee2080b0",
-  "privatesurveyofoilinventoriesshowsaheadlinecrudeoilbuildvssm"
+  "privatesurveyofoilinventoriesshowsaheadlinecrudeoilbuildvssm",
+  "9e57fa7ab3fb8e88",
+  "supertankermarketenters2027amidelevatedfreightrates",
+  "2606f9dd2e541aa6",
+  "videoscallionoilfish"
  ],
  "releases_done": {
   "2026-12-22|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-23T00:40:22.250089+02:00",
+ "last_run": "2026-12-23T00:45:24.061357+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
