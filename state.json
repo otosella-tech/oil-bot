@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "3e12665dc9632fd2",
-  "wtiandbrentpushupwardextendingyeartodategains",
   "7632d3e51bfdc81d",
   "crudeoilpricesriseabove90onsupplyworriesstokedbymiddleeastat",
   "688e7464d346d161",
@@ -603,7 +601,9 @@
   "eb5fd1b2fe29a55c",
   "usedmotoroilisnotanidealfuelbutitworks",
   "93af8ff98e018004",
-  "expertswarnoilpricecapsystemispoison"
+  "expertswarnoilpricecapsystemispoison",
+  "2f5057652b7b8c86",
+  "pdosolicitsinteresttoreplace148kmcrudeoilpipelineinsoutherno"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 27
  },
- "last_run": "2026-12-22T09:10:23.850046+02:00",
+ "last_run": "2026-12-22T09:15:23.419665+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
