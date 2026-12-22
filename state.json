@@ -4,16 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "36489c2764230b41",
-  "onthisdaycarlosthejackalkills3takeshostagesatopecmeeting",
-  "92d44ba3a710c7cf",
-  "crudeoilpricesholdnear90astankerattacksescalateinstraitofhor",
-  "45529ca8e1e94b6f",
-  "canadasaysnewoilpipelineiscriticaltonationalsecurity",
-  "5edbaa230d2e9f48",
-  "iranwarleavesopecweakerasoutputfallstorecordlowin2026",
-  "9daa51b003c24f58",
-  "cfiextendsaroundtheclocktradingtousindicesoilsilverandspacex",
   "0fe621810b750c46",
   "therippleeffectbuildingandrunningcanadasoilandgasinfrastruct",
   "0f45d6ee908b47cc",
@@ -603,7 +593,17 @@
   "f8d74c91c3a4b7c2",
   "franceurgesfuelretailerstomaintaindiscountsuntilendoffebruar",
   "e32c4b22e1668bda",
-  "oilpriceforecastbrentandwtihitnearlythreeweekhighs"
+  "oilpriceforecastbrentandwtihitnearlythreeweekhighs",
+  "e3450ffc5a99adc9",
+  "brentsurgesto94inpre",
+  "4e1ca288ac858665",
+  "escalationoftankerattacksinthepersiangulfsupportscrudeoilpri",
+  "f482effb70612f35",
+  "blmannouncesmarch2027saleofoilandgasleasesinwyoming",
+  "31fb9beb210b6a73",
+  "norwayscrudeoiloutputfell87yearonyearinnovember",
+  "8b65fe2130767162",
+  "circlescrcl300mvariationaldealtargetsboomingperpetualfutures"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-22T18:35:20.315036+02:00",
+ "last_run": "2026-12-22T18:40:29.580410+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1188,6 +1188,14 @@
   {
    "d": "2026-12-22",
    "t": "IRGC Reports Four Tanker Explosions in Areas to East, West of Hormuz Strait - Tasnim"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Brent Surges to $94 in Pre-Christmas Rally"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices - Barchart.com"
   }
  ]
 }
