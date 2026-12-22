@@ -4,10 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "b002dcd1f38c88fb",
-  "brentclimbsabove90ashormuzriskskeepoilmarketstight",
-  "cfc492dbca979afa",
-  "straitofhormuzshipattacksreachnewweeklyrecord",
   "3e4501ca848087b6",
   "whatshotwhatsnotinthemarkets",
   "737390ff758af05c",
@@ -603,7 +599,11 @@
   "7b1baf7f44d3dc96",
   "crudeoilpricessoarastankerattacksescalateinthemiddleeast",
   "890f4c81b6d50185",
-  "plainsallamericanaleanermachinewithafat7yieldnasdaqpaa"
+  "plainsallamericanaleanermachinewithafat7yieldnasdaqpaa",
+  "a9a695f6f0e03b75",
+  "opeclosesitsgriponoilmarketsafteriranwar",
+  "19e130db6ef383e8",
+  "baajaandtheoilandgasindustrypermitstreamliningandpermitappro"
  ],
  "releases_done": {
   "2026-12-22|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-22T22:55:18.344337+02:00",
+ "last_run": "2026-12-22T23:00:34.476705+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1246,6 +1246,10 @@
   {
    "d": "2026-12-22",
    "t": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Barchart.com"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "OPEC Loses Its Grip on Oil Markets After Iran War"
   }
  ]
 }
