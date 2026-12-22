@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "d2e41c4ebb137fed",
-  "crudeoilpoisedforanewupwardwaveanalysis21122026",
   "fce4aee8a7355ac8",
   "koreanrefinersseekendtooilpricecapassupplyoutlookdims",
   "32a9ca0524f887fb",
@@ -603,7 +601,9 @@
   "09673da85825ee40",
   "oilpricesfallassaudiexportsrise165",
   "3d56d18373dca495",
-  "inoilspikedsoilcombinedamendmentwasassociatedwithhigherearly"
+  "inoilspikedsoilcombinedamendmentwasassociatedwithhigherearly",
+  "5553ba909934cc24",
+  "oiltankerhitbyunidentifiedprojectileatiraqsbasraport"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-22",
-  "count": 29
+  "count": 31
  },
- "last_run": "2026-12-22T11:00:34.724853+02:00",
+ "last_run": "2026-12-22T11:05:40.312401+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1112,6 +1112,10 @@
   {
    "d": "2026-12-22",
    "t": "Oil Prices Steady as Hormuz Attack Fears Offset Rising Saudi Exports - Jordan News"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Oil tanker hit by unidentified projectile at Iraq’s Basra port - Anadolu Ajansı"
   }
  ]
 }
