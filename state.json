@@ -4,8 +4,6 @@
   "Brent": 89.55
  },
  "seen": [
-  "f62e911d9690cadd",
-  "irenextolaunchcrudeoildepositcertificatesallocate5ofoilprodu",
   "8e59191179e8e575",
   "weekaheadindianrupeemaystumbleonupbeatdollarbondsseenfalling",
   "8f656d99885d5301",
@@ -603,7 +601,9 @@
   "d5ede6e811ee7c5d",
   "oilpricesriseasmiddleeastshippingrisksdentsupplyoptimism",
   "fa05fb17699c5a51",
-  "oilpricesriseashouthistargetsaudirefineriesagain"
+  "oilpricesriseashouthistargetsaudirefineriesagain",
+  "50aa10252e52e3c8",
+  "currentpriceofoilasofdec222026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 41
  },
- "last_run": "2026-12-22T14:45:24.777283+02:00",
+ "last_run": "2026-12-22T14:50:22.028246+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
