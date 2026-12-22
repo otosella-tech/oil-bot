@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "9cd0bdaa7f9719a3",
-  "chinassaudicrudeimportsjump60innovemberto1204milliontonnescu",
   "4e0e7872e1a749bc",
   "power502026inreviewwheretheregionsupstreamleadersarenow",
   "2caab872ebeae231",
@@ -603,7 +601,9 @@
   "6ec06308713ad26f",
   "mappingeveryshiptocrossthestraitofhormuzsincetheiranwarbegan",
   "40847c837b976c8c",
-  "oilpricesriseasmiddleeastshippingrisksdentsupplyoptimismeuro"
+  "oilpricesriseasmiddleeastshippingrisksdentsupplyoptimismeuro",
+  "4351422bc5c24c03",
+  "usintelligencelinksrussiatodeadlyblastsatmajoreuropeantntpla"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-22",
-  "count": 51
+  "count": 53
  },
- "last_run": "2026-12-22T16:55:19.790187+02:00",
+ "last_run": "2026-12-22T17:00:37.733481+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1156,6 +1156,10 @@
   {
    "d": "2026-12-22",
    "t": "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant"
   }
  ]
 }
