@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "095a14e62ea6b42b",
-  "goldoutlookxauusdstaysunderpressureasthedollarextendsitswinn",
   "1b60feb33a459d5b",
   "indiasnovembercrudeoilimportsfalltolowestsinceaugust",
   "2208f901ab74d5b0",
@@ -603,7 +601,9 @@
   "4c2525455e6d7fad",
   "upstreamoilandgasjobsintexassurgeto18monthhigh",
   "5edb6eabb6d051cd",
-  "cmewticrudeoilfuturesposted4thgainin5sessions"
+  "cmewticrudeoilfuturesposted4thgainin5sessions",
+  "cf4225f127b12f17",
+  "crudeoilpricesclimbonreportsofhouthiattacksonsaudiinfrastruc"
  ],
  "releases_done": {
   "2026-12-22|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-22T23:20:22.037479+02:00",
+ "last_run": "2026-12-22T23:25:36.276983+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1254,6 +1254,10 @@
   {
    "d": "2026-12-22",
    "t": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia - gCaptain"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Crude Oil Prices Climb on Reports of Houthi Attacks on Saudi Infrastructure - marketscreener.com"
   }
  ]
 }
