@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "e4ca8f6b61bbe0e2",
-  "noroomattheinnvenezuelasfivestarhotelsteemwithforeignguests",
   "8fb0239eb73fb3a3",
   "goldmansachsseesupsideriskforoilafter30pricecrash",
   "d0851c8a98ac3308",
@@ -603,7 +601,9 @@
   "00065edcba59126c",
   "sensexfalls446pointsascrudeoilpricesapproach90",
   "9ccb4acceb4f970e",
-  "confitandsousvidepreservebeneficialoliveoilcompoundsinlabstu"
+  "confitandsousvidepreservebeneficialoliveoilcompoundsinlabstu",
+  "72e9db92f9620e2c",
+  "crudeoilfutures"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-22T19:00:37.746157+02:00",
+ "last_run": "2026-12-22T19:05:18.601960+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
