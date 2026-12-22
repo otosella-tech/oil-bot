@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "8ee166830f9e68e6",
-  "acommuteinugandacanbecostly",
   "d8bd3dd04c72fd6e",
   "oilcontaminationlikelymeanslosttaxrevenuefornorthdakota",
   "e8ff0e6de25308e5",
@@ -603,7 +601,9 @@
   "aa97636a0dfafec6",
   "highoilpricespersistwillbpsenergybusinessgain",
   "bdcb6887d0de2cb1",
-  "shellditchesmorerenewableenergyassets"
+  "shellditchesmorerenewableenergyassets",
+  "5f9599ca1b1f7157",
+  "crudeoilsurges3cullinantherapeuticssharesplunge"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-22T19:35:19.987366+02:00",
+ "last_run": "2026-12-22T19:40:21.587831+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1204,6 +1204,10 @@
   {
    "d": "2026-12-22",
    "t": "Brent Surges to $94 in Pre-Christmas Rally - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Crude Oil Surges 3%; Cullinan Therapeutics Shares Plunge - Benzinga"
   }
  ]
 }
