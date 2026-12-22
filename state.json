@@ -4,8 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "8d55311afc82d9fb",
-  "gaspriceshavefallen20sinceoctoberhistorysayshereswhatthatcou",
   "c358cbf5a8f4a2b3",
   "currentpriceofoilasofdec32026",
   "e9693630f764d819",
@@ -603,7 +601,9 @@
   "0757230dad53fba0",
   "oildislodgedfrom1953shipwreckpromptsbigrescueeffortofseabird",
   "4bd3d162226cd951",
-  "bakkencrudecontaminationcoulddelaymillionsinnorthdakotaoilta"
+  "bakkencrudecontaminationcoulddelaymillionsinnorthdakotaoilta",
+  "42c58fac8e54e734",
+  "crudeoilweeklyoutlookwtiandbrenttestshorttermresistance"
  ],
  "releases_done": {},
  "last_digest": "2026-12-21",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 6
  },
- "last_run": "2026-12-22T03:00:32.688728+02:00",
+ "last_run": "2026-12-22T03:05:20.149344+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
