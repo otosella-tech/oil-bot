@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "62e00778fe907241",
-  "hr702toadapttochangingcrudeoilmarketconditions",
-  "126b5c28909cd102",
-  "iranintensifiesattacksonmiddleeastshippingoilpricesrise",
   "1acb0c6a32f18900",
   "usiranwarliveupdatestehransnavysaysoiltankerstrucknavalminei",
   "775c9f578151ccfd",
@@ -603,7 +599,11 @@
   "8fac5a7346d7e2ff",
   "wtifallsbelow8150astradersweighrisingsaudiexportsmiddleeasts",
   "58cb2c6001da98f5",
-  "usaimstoboostrefining40000barrelsperdayamidcrunch"
+  "usaimstoboostrefining40000barrelsperdayamidcrunch",
+  "b1abde0b191cf8f3",
+  "oilextendsadvanceasiranstepsuptankerattacksinmideast",
+  "426f458b3ed0a1ac",
+  "ukwillnotrenewlicensesforimportsoffuelrefinedfromrussianoil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-22",
-  "count": 21
+  "count": 23
  },
- "last_run": "2026-12-22T08:10:32.310441+02:00",
+ "last_run": "2026-12-22T08:15:22.555099+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
@@ -1096,6 +1096,10 @@
   {
    "d": "2026-12-22",
    "t": "WTI falls below $81.50 as traders weigh rising Saudi exports, Middle East shipping attacks - FXStreet"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com"
   }
  ]
 }
