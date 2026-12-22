@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "8fb0239eb73fb3a3",
-  "goldmansachsseesupsideriskforoilafter30pricecrash",
   "d0851c8a98ac3308",
   "oilpricesremainbroadlystableasinvestorsassessmiddleeastsuppl",
   "02fc9c00e1f2e2dd",
@@ -603,7 +601,9 @@
   "9ccb4acceb4f970e",
   "confitandsousvidepreservebeneficialoliveoilcompoundsinlabstu",
   "72e9db92f9620e2c",
-  "crudeoilfutures"
+  "crudeoilfutures",
+  "b15a68ad1cb77d93",
+  "eveningupdateforcrudeoil22122026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 60
  },
- "last_run": "2026-12-22T19:05:18.601960+02:00",
+ "last_run": "2026-12-22T19:10:42.337415+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
