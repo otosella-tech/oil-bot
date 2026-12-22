@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "59e2dfebda55f81f",
-  "sunflowerpricesfirminblackseaandeu21dec2026",
   "42d03ff22dbe91ca",
   "crudeoilsteadiesonmiddleeasttankerriskpremium",
   "9f059336a9a51cc7",
@@ -603,7 +601,9 @@
   "4d403f8e9b4a73d6",
   "oilpricesjump3onescalatingmiddleeastattacks",
   "54df58471b8685ee",
-  "iransrevolutionaryguardreportsexplosionson4oiltankersnearstr"
+  "iransrevolutionaryguardreportsexplosionson4oiltankersnearstr",
+  "bfa20508990f012a",
+  "uscrudeoilinventoriesdropdespiteexpectedbuild"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 55
  },
- "last_run": "2026-12-22T17:15:22.848828+02:00",
+ "last_run": "2026-12-22T17:20:33.911719+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
