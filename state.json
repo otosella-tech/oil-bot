@@ -4,10 +4,6 @@
   "Brent": 87.79
  },
  "seen": [
-  "f6d2de73af6de70f",
-  "crudeoilcontinuestorallyasattacksontankersraisesupplydisrupt",
-  "6dee72641bb0713f",
-  "runninghotusrefineryrunssurgedtomultiyearhighsin2026onstrong",
   "712af2e2204db755",
   "currentpriceofoilasofdecember72026",
   "8088872fe8f1b396",
@@ -603,7 +599,11 @@
   "a083cbafb0a6724f",
   "oilpricessteadyashormuzattackfearsoffsetrisingsaudiexports",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "1c89fca91d7ba734",
+  "currentpriceofoilasofdecember142026",
+  "09d4e41da6050cb3",
+  "expertswarnoilpricecapsystemispoisonurgequickwithdrawal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-22",
@@ -615,7 +615,7 @@
   "date": "2026-12-22",
   "count": 29
  },
- "last_run": "2026-12-22T09:45:23.147714+02:00",
+ "last_run": "2026-12-22T09:50:22.299321+02:00",
  "sent_stories": [
   {
    "d": "2026-12-19",
