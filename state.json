@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "1d47ddc1b1137473",
-  "cmewticrudeoilfuturesclimbed823frommiddecemberlow",
   "fb7af1c34245e7ad",
   "aidatacentersturnusoilfieldswasteintoassets",
   "9d55acd074e24e76",
@@ -603,7 +601,9 @@
   "0c91cd8b0ebff677",
   "brentcrudeoilpriceondec242026at500pmest",
   "aa85ccfc77e3301c",
-  "russiastickstoforecastofoiloutputat17yearlowdespiteriseindec"
+  "russiastickstoforecastofoiloutputat17yearlowdespiteriseindec",
+  "3d76d28614ec46ce",
+  "saudiarabiaovertakesrussiaaschinastopoilsupplierinnovember"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-23T12:50:40.777285+02:00",
+ "last_run": "2026-12-23T12:54:04.395166+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1292,6 +1292,10 @@
   {
    "d": "2026-12-23",
    "t": "Attacks on Middle East Shipping Underpin Crude Oil Prices - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Saudi Arabia Overtakes Russia as China's Top Oil Supplier in November - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
