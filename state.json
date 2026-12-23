@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "c73f58855558a28c",
-  "confitorfryingwhichishealthierwhencookingwitholiveoil",
-  "bfc2fa7181c93395",
-  "novemberexportssteadybutoilrevenuedrops",
   "3c9fe6a3650c7ca0",
   "oilsupplieswillstaydownin2027willco2emissions",
   "719648944de1ecd9",
@@ -603,7 +599,11 @@
   "0654f970e81d548a",
   "iranreportsanotheroiltankerablazenearthestraitofhormuz",
   "81a7bd5fa9891bae",
-  "indiascrudeoilimportsslump16tothreemonthlow"
+  "indiascrudeoilimportsslump16tothreemonthlow",
+  "317bc71109fd92d6",
+  "energys2026surprisesoilturmoilaibacklashandclimatediscord",
+  "ee04ece8a811a116",
+  "attacksonmiddleeastshippingunderpincrudeoilprices"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-23T12:20:24.834251+02:00",
+ "last_run": "2026-12-23T12:25:19.499879+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1288,6 +1288,10 @@
   {
    "d": "2026-12-23",
    "t": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Attacks on Middle East Shipping Underpin Crude Oil Prices - Yahoo Finance"
   }
  ]
 }
