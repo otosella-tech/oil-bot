@@ -4,12 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "b025d837a6b6614b",
-  "bigoilresistsspendingspreedespiterecord2026windfall",
-  "e31c9a23c7c830fa",
-  "cannabepsoilexpansionhelprevivevenezuela",
-  "d506bb6ea107e483",
-  "lospadresforestwatchsuesblmamidselloffofpubliclandsforoiland",
   "97683c11a5c9f3da",
   "crudeoilsettleshigherat8167buyersmaintainthetechnicaladvanta",
   "c9895efe06590b2d",
@@ -603,7 +597,13 @@
   "8d2b33f49aac497d",
   "europeanstocksriseforafifthdaywithboostfromloweroil",
   "6f37848fef173362",
-  "oilpricesfallaftertrumprulesoutnewiranattack"
+  "oilpricesfallaftertrumprulesoutnewiranattack",
+  "0fcb1d82478c422e",
+  "ieachiefwarnsiranwarwillreshapeglobalenergyfor25years",
+  "e09e7b904fef467b",
+  "caspersbridgerpipelinepauses645milecrudeoillinefrommontanato",
+  "1ad8ed5fce2005c6",
+  "currentpriceofoilasofdecember82026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 45
+  "count": 47
  },
- "last_run": "2026-12-23T10:35:19.324680+02:00",
+ "last_run": "2026-12-23T10:40:25.442804+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1268,6 +1268,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil Prices Fall After Trump Rules Out New Iran Attack... - www.jordannews.jo"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years"
   }
  ]
 }
