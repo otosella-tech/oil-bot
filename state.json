@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "1ad8ed5fce2005c6",
-  "currentpriceofoilasofdecember82026",
-  "e09e7b904fef467b",
-  "caspersbridgerpipelinepauses645milecrudeoillinefrommontanato",
   "b025d837a6b6614b",
   "bigoilresistsspendingspreedespiterecord2026windfall",
   "e31c9a23c7c830fa",
@@ -603,7 +599,11 @@
   "9bac3fb6a69d0f16",
   "oilfuturescrudeoffhighsastrumprulesimmediatestrikesoniran",
   "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea"
+  "oilmarketreportdecember2026iea",
+  "8d2b33f49aac497d",
+  "europeanstocksriseforafifthdaywithboostfromloweroil",
+  "6f37848fef173362",
+  "oilpricesfallaftertrumprulesoutnewiranattack"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 43
+  "count": 45
  },
- "last_run": "2026-12-23T10:30:27.739852+02:00",
+ "last_run": "2026-12-23T10:35:19.324680+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1264,6 +1264,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil futures: Crude off highs as Trump rules immediate strikes on Iran - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil Prices Fall After Trump Rules Out New Iran Attack... - www.jordannews.jo"
   }
  ]
 }
