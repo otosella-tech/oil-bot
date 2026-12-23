@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "baeac6f9d8caad7c",
-  "brentlastdayfinancialfutures",
   "0e142fbb188a62d8",
   "oilmarketreportdecember2026iea",
   "e68cdd0bbe904a93",
@@ -603,7 +601,9 @@
   "2cfbbbecf25d92df",
   "oilchartofthedaywticrudegetsachristmasliftbutcanbuyersmakeit",
   "cb1b10dffe57f5ee",
-  "saudiarabiareaffirmsroleinsafeguardingglobalenergysupplystab"
+  "saudiarabiareaffirmsroleinsafeguardingglobalenergysupplystab",
+  "0c6e62d341e7d436",
+  "oilpriceswtivsbrentdriversandstockimpact"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -615,7 +615,7 @@
   "date": "2026-12-23",
   "count": 41
  },
- "last_run": "2026-12-23T10:15:24.264742+02:00",
+ "last_run": "2026-12-23T10:20:24.062788+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
