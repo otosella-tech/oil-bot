@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "50aa10252e52e3c8",
-  "currentpriceofoilasofdec222026",
   "72525c8006ba12c3",
   "wherecouldoilpricegowithoutopec",
   "44112fa43c655bae",
@@ -603,7 +601,9 @@
   "c85ecb67ffa7452b",
   "lngglutpushedbackasqatarsexportdisruptionsdraginto2027",
   "9f2a61b6748af586",
-  "oilpricessettle3loweraftertrumprulesoutimmediatemilitaryacti"
+  "oilpricessettle3loweraftertrumprulesoutimmediatemilitaryacti",
+  "282f435273c5c7f8",
+  "usoilpricesdown4ascrudestocksrisetrumpsaysnoiranattackplan"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T23:15:24.139523+02:00",
+ "last_run": "2026-12-23T23:20:22.068262+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1439,6 +1439,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "U.S. oil prices down 4% as crude stocks rise, Trump says no Iran attack plan - CNBC"
   }
  ]
 }
