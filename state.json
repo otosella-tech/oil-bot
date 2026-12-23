@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "7c4fd2f92601b746",
-  "stockmarketsfallfor2nddayamidrisingcrudeoilpricessensexdrops",
   "8862ab2f354f14a5",
   "wheredoesyourgasmoneygo",
   "bbda49ebb697c79b",
@@ -603,7 +601,9 @@
   "2bd77dfe9a0bbc2c",
   "oilpricessettleup4asmiddleeasttankerattacksfansupplyconcerns",
   "1df1a1195bd4fefe",
-  "palmoilpricesfallinmalaysia23dec2026"
+  "palmoilpricesfallinmalaysia23dec2026",
+  "6c580002f8e8602b",
+  "goldsp500futurescrudeoil122026"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T21:45:22.736273+02:00",
+ "last_run": "2026-12-23T21:50:23.068899+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
