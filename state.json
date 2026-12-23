@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "1c89fca91d7ba734",
-  "currentpriceofoilasofdecember142026",
   "09d4e41da6050cb3",
   "expertswarnoilpricecapsystemispoisonurgequickwithdrawal",
   "bbd427f598719929",
@@ -603,7 +601,9 @@
   "fb87054a95941b6e",
   "eiashowsuspetroleuminventoriesresumetheirclimb",
   "8d807b75e6b55792",
-  "crudeoildownover3medicinovasharesplunge"
+  "crudeoildownover3medicinovasharesplunge",
+  "e9c854405741750b",
+  "crudeoilpricesexpectedtoeasein2027"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T19:20:35.879536+02:00",
+ "last_run": "2026-12-23T19:25:18.322689+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
