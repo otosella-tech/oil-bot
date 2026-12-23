@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "1377fb83f0ef455c",
-  "a205yearoldpalmoilgiantisbettingitsplantationlandonamoreprof",
-  "4718eae77d93926f",
-  "asianpaintsindigofallupto24ascrudeoilholdsabove90painttyrean",
   "269d308eba66d712",
   "evscloseinon25ofeuropesnewcarmarket",
   "d8a70e30bc836969",
@@ -603,7 +599,11 @@
   "0a6d20823aaa6c44",
   "oilslipsto8210wtiaftertrumpsaysnoimmediateiranstrikeplan",
   "50e83e410e6a8ceb",
-  "oilpricesdropabout3aftertrumprulesoutimmediatemilitaryaction"
+  "oilpricesdropabout3aftertrumprulesoutimmediatemilitaryaction",
+  "bb7e87f847e3b562",
+  "oilfallsaftertrumprulesoutimmediatemilitaryactionagainstiran",
+  "c3680fe2c9a73576",
+  "eveningupdateforcrudeoil23122026"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T19:45:22.321121+02:00",
+ "last_run": "2026-12-23T19:50:23.720927+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1383,6 +1383,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ"
   }
  ]
 }
