@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "6855fd0212c7315c",
-  "hundredsofoilcoveredbirdsrecoveredalongcaliforniascoastlinef",
   "7796f82445c4da12",
   "crudeoilpricesriseontightneartermsupply22dec2026",
   "57fd951b011cfa04",
@@ -603,7 +601,9 @@
   "969add32954b0f5a",
   "eiauscrudeoilinventoriesup800000bbl",
   "680512d5aaa69cbb",
-  "matadorresourcestheoilstockidownin2027holdsajointventure"
+  "matadorresourcestheoilstockidownin2027holdsajointventure",
+  "f047540fb2030c4e",
+  "oilpriceforecastcouldbrentcrudeoilfallanother15in2027"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T20:45:35.048693+02:00",
+ "last_run": "2026-12-23T20:50:23.928187+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
