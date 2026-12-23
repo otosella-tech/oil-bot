@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "ad2c17de94c9d527",
-  "opecoutputseenfallingto21ofoilmarketaswarreshapesquotas",
   "320213eb165b5aed",
   "commentarychinascrudeoilstoragesurgedinnovemberbutmayease",
   "a9576939d5727a53",
@@ -603,7 +601,9 @@
   "22e49e37b67134a5",
   "investingliveamericasfxnewswrap22decitsawrapaistocksslideasb",
   "672f668306ef902b",
-  "goldholdsthreedaydropashigheroilfansinflationrisks"
+  "goldholdsthreedaydropashigheroilfansinflationrisks",
+  "301a9b0c88f26dcf",
+  "globaloilsurplusexpectedfor2027asusgaspricesfalltolowestsinc"
  ],
  "releases_done": {
   "2026-12-22|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-23T02:10:24.148311+02:00",
+ "last_run": "2026-12-23T02:15:21.833395+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1203,6 +1203,10 @@
   {
    "d": "2026-12-23",
    "t": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Global oil surplus expected for 2027 — as US gas prices fall to lowest since Iran War began - New York Post"
   }
  ]
 }
