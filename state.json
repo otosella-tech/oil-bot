@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "ad63f1a642b37869",
-  "istheglobalcrudeoilpricinglogicchanginggoldmansachsquestions",
-  "9f65d7eb2563ef44",
-  "oilfuturesmixedasmarketsfaceescalatinggeopoliticalrisks",
   "65ea48351b1d4acd",
   "oilpricestodaybrentcrudesteadynear91followingmiddleeastshipa",
   "f18115fd15ff35ed",
@@ -603,7 +599,11 @@
   "a38238523148e73d",
   "abudhabisirhglobaltradingtoinvest125billioninenergyunitofind",
   "703a30097288d2de",
-  "forecastupdateforcrudeoil23122026"
+  "forecastupdateforcrudeoil23122026",
+  "dc8c73b04f5d05e0",
+  "iransoilblockadecouldreignitethewardbswarns",
+  "24c49a3e4c4a3176",
+  "goldholdssteadyasoilpricessnapfivedayrally"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -615,7 +615,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T15:55:20.688957+02:00",
+ "last_run": "2026-12-23T16:00:34.314794+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1320,6 +1320,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Iran's Oil Blockade Could Reignite the War, DBS Warns"
   }
  ]
 }
