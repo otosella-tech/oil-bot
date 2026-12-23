@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "f18115fd15ff35ed",
-  "thecondymancansuperlightcrudeoilproductiononasugarhighinohio",
   "b86313324fbd8909",
   "rupeeweigheddownbyfadinginflowsoilpressuresandwaningmomentum",
   "119d720006374fa0",
@@ -603,7 +601,9 @@
   "24c49a3e4c4a3176",
   "goldholdssteadyasoilpricessnapfivedayrally",
   "a25f1b30ac55a8a7",
-  "yourwednesdaydec23guidefivethingstodointheoilcity"
+  "yourwednesdaydec23guidefivethingstodointheoilcity",
+  "4c54bdfdd08f4f2d",
+  "oilpricefallsaftertrumpsaysnoimmediateplansforstrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -615,7 +615,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T16:20:23.689001+02:00",
+ "last_run": "2026-12-23T16:25:29.816679+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1324,6 +1324,10 @@
   {
    "d": "2026-12-23",
    "t": "Iran's Oil Blockade Could Reignite the War, DBS Warns"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian"
   }
  ]
 }
