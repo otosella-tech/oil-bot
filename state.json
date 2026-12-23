@@ -4,10 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "620493ac771b02eb",
-  "poweraffordabilityandstateprotectionismforrenewableportfolio",
-  "ac6f4637babce929",
-  "saudicrudeoilexportsbouncebacksharplyinoctober",
   "d314c35e66cbb709",
   "goldtumblesamidadvancingcrudeoilpriceshawkishfedoutlook",
   "d7749434b3e452b4",
@@ -603,7 +599,11 @@
   "2a15020143daec11",
   "crudeoilfuturesfallamidmuteddemand",
   "0d6dda1054e1c01d",
-  "brentdeclinesaftertrumpsaysnoimmediateplantoattackiransaudic"
+  "brentdeclinesaftertrumpsaysnoimmediateplantoattackiransaudic",
+  "ae1b11e21510e66e",
+  "usoilandgasproducerseyehigherspendingin2027dallasfedsurveyfi",
+  "ffd7f6705c5b6380",
+  "wtiholdslossesnear8400astradersassessrisingsaudiexportsescal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-23T08:20:22.682579+02:00",
+ "last_run": "2026-12-23T08:25:20.703369+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1252,6 +1252,10 @@
   {
    "d": "2026-12-23",
    "t": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026 - Stocktwits"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "WTI holds losses near $84.00 as traders assess rising Saudi exports, escalating Middle East attacks - Mitrade"
   }
  ]
 }
