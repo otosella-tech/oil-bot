@@ -4,12 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "0dfd81e78d46a9a1",
-  "oilextendsgainsassupplyrisksmount",
-  "69da152809352948",
-  "europeangaspricesnearfour",
-  "2bd77dfe9a0bbc2c",
-  "oilpricessettleup4asmiddleeasttankerattacksfansupplyconcerns",
   "bb10d42e9231d476",
   "turkishfinancechiefsaysdisinflationhingesonoilprices",
   "be3caaa5be7e9ced",
@@ -603,7 +597,13 @@
   "ad482d560a58a413",
   "iranclaimstwomoreoiltankershitnavalminesinhormuz",
   "2b941c4466b91969",
-  "russiaexpectsoilandgasrevenuestodrop50by2042"
+  "russiaexpectsoilandgasrevenuestodrop50by2042",
+  "0d1ea4017026b2ca",
+  "goldedgeshigheramidusinflationdatatrumpsofteningstanceoniran",
+  "d679a392692ab8cf",
+  "canaihelpsavetheclimateorwillitkeeptheoilflowing",
+  "45c99863a0b2a44f",
+  "theustakeoverofvenezuelabackroomdealsanddemocracydeferred"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T21:10:22.987300+02:00",
+ "last_run": "2026-12-23T21:15:21.422102+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1415,6 +1415,10 @@
   {
    "d": "2026-12-23",
    "t": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times"
   }
  ]
 }
