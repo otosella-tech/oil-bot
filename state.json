@@ -4,8 +4,6 @@
   "Brent": 91.42
  },
  "seen": [
-  "ff95089a348963a4",
-  "vistatrafiguraapprovalsswellrigioilportfoliobyus6bn",
   "fd416ed061703561",
   "saudiarabiapumpsmorecrudethaninjanuarybutexportsless",
   "bc55612c5b709261",
@@ -603,7 +601,9 @@
   "2810516c6904860e",
   "stagflationjustashockaway",
   "1f70ca5164cc346e",
-  "rupeelikelytoweakentowards9320asstrongdollarcrudeoilaboveusd"
+  "rupeelikelytoweakentowards9320asstrongdollarcrudeoilaboveusd",
+  "2894987e76df7064",
+  "canadiandollarslipsasoilpricesdeclineonsaudisupplyrebound"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -615,7 +615,7 @@
   "date": "2026-12-23",
   "count": 41
  },
- "last_run": "2026-12-23T09:20:23.559021+02:00",
+ "last_run": "2026-12-23T09:25:17.919134+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
