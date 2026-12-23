@@ -4,12 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "81a7bd5fa9891bae",
-  "indiascrudeoilimportsslump16tothreemonthlow",
-  "ccc4cb264c3df13a",
-  "crudeoilreboundsasescalatingmiddleeastattacksrevivesupplycon",
-  "a873ce64a660b5ea",
-  "dieselpricesrespondtofallingcrudeoilvaluesmanitobaco",
   "7dec5908c8178428",
   "houstonshipchannelrecordshighexportscontainervolumesinnovemb",
   "3b2a9872e11ecf87",
@@ -603,7 +597,13 @@
   "c9895efe06590b2d",
   "currentpriceofoilasofdecember112026",
   "1e37744a9a7d8406",
-  "oilpricesfallastrumpplaysdownprospectofimminentmilitaryactio"
+  "oilpricesfallastrumpplaysdownprospectofimminentmilitaryactio",
+  "83125221e7fc87e9",
+  "oilsettleshigherasmiddleeastattacksoutweighconcernsaboutover",
+  "406f3870a2b8ddf4",
+  "asiafueloilfacesdownsideriskinearly2027assuppliesimprove",
+  "c3fa9a42286a8dc7",
+  "crudeoilpricesriseamidfreshattacksonmiddleeastshipping"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-23T10:55:19.151694+02:00",
+ "last_run": "2026-12-23T11:00:32.158021+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1276,6 +1276,10 @@
   {
    "d": "2026-12-23",
    "t": "Big Oil Resists Spending Spree Despite Record 2026 Windfall - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters"
   }
  ]
 }
