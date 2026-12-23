@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "fb7af1c34245e7ad",
-  "aidatacentersturnusoilfieldswasteintoassets",
   "9d55acd074e24e76",
   "oilsteadieswithvesselattacksandtrumpmeetinginfocus",
   "5f16474939b76593",
@@ -603,7 +601,9 @@
   "aa85ccfc77e3301c",
   "russiastickstoforecastofoiloutputat17yearlowdespiteriseindec",
   "3d76d28614ec46ce",
-  "saudiarabiaovertakesrussiaaschinastopoilsupplierinnovember"
+  "saudiarabiaovertakesrussiaaschinastopoilsupplierinnovember",
+  "96a0bd933e3dcda8",
+  "oilpricesslideastrumpsignalsnoimmediateiranstrike"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 59
+  "count": 60
  },
- "last_run": "2026-12-23T13:00:33.614339+02:00",
+ "last_run": "2026-12-23T13:05:21.404912+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1296,6 +1296,10 @@
   {
    "d": "2026-12-23",
    "t": "Saudi Arabia Overtakes Russia as China's Top Oil Supplier in November - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil Prices Slide As Trump Signals No Immediate Iran Strike - MarketForces Africa"
   }
  ]
 }
