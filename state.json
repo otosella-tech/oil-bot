@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "d8a70e30bc836969",
-  "francereopensconsulateinoilrichnorthafricannation42yearsafte",
-  "09673da85825ee40",
-  "oilpricesfallassaudiexportsrise165",
   "3d56d18373dca495",
   "inoilspikedsoilcombinedamendmentwasassociatedwithhigherearly",
   "5553ba909934cc24",
@@ -603,7 +599,11 @@
   "c3680fe2c9a73576",
   "eveningupdateforcrudeoil23122026",
   "f18115fd15ff35ed",
-  "thecondymancansuperlightcrudeoilproductiononasugarhighinohio"
+  "thecondymancansuperlightcrudeoilproductiononasugarhighinohio",
+  "0544eedaf8aa546f",
+  "oillikelytosliponsupplygainsdespitehormuzrisksetfsinfocus",
+  "cafe5f45931a7e8b",
+  "europeanstocksrallyaheadofchristmascrudeoilgivesbackyesterda"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T20:00:34.266990+02:00",
+ "last_run": "2026-12-23T20:05:19.794795+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1387,6 +1387,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus - Nasdaq"
   }
  ]
 }
