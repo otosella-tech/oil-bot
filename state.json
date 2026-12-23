@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea",
-  "e68cdd0bbe904a93",
-  "venezuelasoilrevivalraisesquestionsoverwhoreallybenefits",
   "28e1024514459559",
   "whatrisingindiaoildemandmeansfortheglobaloilbalance",
   "1ad8ed5fce2005c6",
@@ -603,7 +599,11 @@
   "cb1b10dffe57f5ee",
   "saudiarabiareaffirmsroleinsafeguardingglobalenergysupplystab",
   "0c6e62d341e7d436",
-  "oilpriceswtivsbrentdriversandstockimpact"
+  "oilpriceswtivsbrentdriversandstockimpact",
+  "baeac6f9d8caad7c",
+  "brentlastdayfinancialfutures",
+  "9bac3fb6a69d0f16",
+  "oilfuturescrudeoffhighsastrumprulesimmediatestrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 41
+  "count": 43
  },
- "last_run": "2026-12-23T10:20:24.062788+02:00",
+ "last_run": "2026-12-23T10:25:19.727941+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1260,6 +1260,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil prices fall after Trump says no immediate plan on Iran - Reuters"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil futures: Crude off highs as Trump rules immediate strikes on Iran - Quantum Commodity Intelligence"
   }
  ]
 }
