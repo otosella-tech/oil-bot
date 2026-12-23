@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "2605f8d63f6df486",
-  "currentpriceofoilasofdecember152026",
-  "549bfb84b4651ecc",
-  "indianshareseyepositivestartbutcautionpersistswithcrudeat90",
   "4211ca0648f19c24",
   "iransmilitaryhasseizedcontrolofthecountrysfinancesoverthepas",
   "231fba3328912343",
@@ -603,7 +599,11 @@
   "c74b0863a88c7e04",
   "login",
   "9f2f0eb35de5754d",
-  "abudhabisirhtoinvest125billioninessarenergybusiness"
+  "abudhabisirhtoinvest125billioninessarenergybusiness",
+  "f1bf9261bbda3c6e",
+  "suspectedrussiandroneattackputsserbiastieswithmoscowatrisk",
+  "1d990d195cdcb088",
+  "yearaheadareenergymarketscrudeoilpricedfor2027risksschwabnet"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T16:55:19.814755+02:00",
+ "last_run": "2026-12-23T17:00:55.776363+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1334,6 +1334,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk"
   }
  ]
 }
