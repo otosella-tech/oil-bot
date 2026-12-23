@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "fa05fb17699c5a51",
-  "oilpricesriseashouthistargetsaudirefineriesagain",
   "50aa10252e52e3c8",
   "currentpriceofoilasofdec222026",
   "72525c8006ba12c3",
@@ -603,7 +601,9 @@
   "a5a3d8831f990da3",
   "thegasolinetrapwhy",
   "c85ecb67ffa7452b",
-  "lngglutpushedbackasqatarsexportdisruptionsdraginto2027"
+  "lngglutpushedbackasqatarsexportdisruptionsdraginto2027",
+  "9f2a61b6748af586",
+  "oilpricessettle3loweraftertrumprulesoutimmediatemilitaryacti"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T23:05:19.211943+02:00",
+ "last_run": "2026-12-23T23:10:22.235736+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1435,6 +1435,10 @@
   {
    "d": "2026-12-23",
    "t": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq - globaloilshock.com"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
   }
  ]
 }
