@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "c7b86e227abdcc89",
-  "confitandsousvidecookingbestpreserveoliveoilantioxidantsnews",
   "5f4ab4659111f3e5",
   "crudeoiledgeshighercautiouslyanalysis22122026",
   "66f0fa44d8d4bae7",
@@ -603,7 +601,9 @@
   "878956f00188d036",
   "energystocksslipasoilpricesfall",
   "f841722c89d1cea7",
-  "palmoilpricesinmalaysiafallamiddecliningcrudeoilprices"
+  "palmoilpricesinmalaysiafallamiddecliningcrudeoilprices",
+  "bdcb903cc0b36c60",
+  "oilpricesfallaftertrumprulesoutimmediatemilitaryactionagains"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -615,7 +615,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T16:40:21.989467+02:00",
+ "last_run": "2026-12-23T16:45:25.387218+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1328,6 +1328,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters"
   }
  ]
 }
