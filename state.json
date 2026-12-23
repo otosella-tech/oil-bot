@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "57fd951b011cfa04",
-  "oilpricessliponsaudiexportboostexcesssupplyexpectation",
-  "d679a392692ab8cf",
-  "canaihelpsavetheclimateorwillitkeeptheoilflowing",
   "6cdbf5801343c32f",
   "oilpricesriseasshippingrisksoffsetsrisingsupplyinmiddleeast",
   "a4c780878d1a27dd",
@@ -603,7 +599,11 @@
   "f047540fb2030c4e",
   "oilpriceforecastcouldbrentcrudeoilfallanother15in2027",
   "2c55522445f4abb2",
-  "usoilrigcountcontinuestocreepup"
+  "usoilrigcountcontinuestocreepup",
+  "3f70b533267ca1e6",
+  "chinamakesnewinroadsintocentralasiasenergyandminingsectors",
+  "3e2fade52c732e15",
+  "russiasoilrevenueheadsforsix"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T20:55:37.745356+02:00",
+ "last_run": "2026-12-23T21:00:34.017036+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1403,6 +1403,10 @@
   {
    "d": "2026-12-23",
    "t": "EXCLUSIVE: Venezuelan shipping tycoon Ruperti says his detention followed bid to recoup $610 million from PDVSA - Reuters"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge"
   }
  ]
 }
