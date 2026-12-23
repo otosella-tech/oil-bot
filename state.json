@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "cae0995f96fbf57d",
-  "chineseoilcompanyexpandsinperudespitetrumpsoutreach",
   "ab827b64cfa7bacc",
   "oilstocksinusstrategicpetroleumreservefalltolowestlevelonrec",
   "c73f58855558a28c",
@@ -603,7 +601,9 @@
   "f733629c4fd08de4",
   "santasusenergysnaughtylistfiveindividualswhocouldreceivealum",
   "c0d45e404513fb31",
-  "omanseconomygrows51inq3asoilsectorexpands"
+  "omanseconomygrows51inq3asoilsectorexpands",
+  "0654f970e81d548a",
+  "iranreportsanotheroiltankerablazenearthestraitofhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-23",
-  "count": 53
+  "count": 55
  },
- "last_run": "2026-12-23T11:55:19.350881+02:00",
+ "last_run": "2026-12-23T12:00:31.806685+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1284,6 +1284,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil Declines After Trump Says No Immediate Plan to Strike Iran - Energy Connects"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz"
   }
  ]
 }
