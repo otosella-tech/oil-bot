@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "44306a651ef22388",
-  "christmasweekrallyfacesinflationandliquidityrisks",
   "2fa336f163566c6c",
   "venezuelasoilrecoveryhingesonrebuildingaginginfrastructurein",
   "9fd69c7ec5d90039",
@@ -603,7 +601,9 @@
   "4bd5e9dc089ab8aa",
   "oilpricesfallmorethan2astrumpeasesiranattackconcernsanduscru",
   "f59971a101548d79",
-  "goldmanmiddleeastoilexportsholdupdespitehormuzslowdown"
+  "goldmanmiddleeastoilexportsholdupdespitehormuzslowdown",
+  "88b289c6276f2907",
+  "oilgascosruevolatilityuncertainty"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -615,7 +615,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T15:10:21.022680+02:00",
+ "last_run": "2026-12-23T15:15:22.136146+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
