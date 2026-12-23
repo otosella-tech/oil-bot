@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "09d4e41da6050cb3",
-  "expertswarnoilpricecapsystemispoisonurgequickwithdrawal",
-  "bbd427f598719929",
-  "3billionvmosoilpipelineprojectinargentinareaches90com",
   "d47f352ec31a302f",
   "usstrategicoilreservesfalltolowestlevelin44years",
   "78c399dd98d136a0",
@@ -603,7 +599,11 @@
   "8d807b75e6b55792",
   "crudeoildownover3medicinovasharesplunge",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "b3a0621dd9ac5cb9",
+  "germanyschemicalindustrybracesforatougher2027",
+  "ab52cf830d44ba15",
+  "oilreturnsgainsastrumpsaysnoimminentplanstoattackiran"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-23",
   "count": 60
  },
- "last_run": "2026-12-23T19:25:18.322689+02:00",
+ "last_run": "2026-12-23T19:30:29.231818+02:00",
  "sent_stories": [
   {
    "d": "2026-12-20",
@@ -1371,6 +1371,10 @@
   {
    "d": "2026-12-23",
    "t": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran - WSJ"
   }
  ]
 }
