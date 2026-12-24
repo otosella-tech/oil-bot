@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "abef0e03469e774d",
-  "goldnewsoildriveninflationfearskeepspotgoldunderpressureahea",
   "a082182059eadd73",
   "oilpricesmixedsupplysurpluslikelytolimitgainsin2027",
   "01e2dec2f69788d9",
@@ -603,7 +601,9 @@
   "6ab8252a93d22064",
   "futurescrudeoilwtichartdaily",
   "aa3f046878315dd1",
-  "oilpricesaftertrumpsiranremarkswhatcomesnextforcrude"
+  "oilpricesaftertrumpsiranremarkswhatcomesnextforcrude",
+  "6b5857b8db3e4c5b",
+  "industrysurveyspointtohigheroilforlonger"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 60
  },
- "last_run": "2026-12-24T18:20:41.007490+02:00",
+ "last_run": "2026-12-24T18:25:21.239648+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
