@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "301a9b0c88f26dcf",
-  "globaloilsurplusexpectedfor2027asusgaspricesfalltolowestsinc",
   "23ce589c705d8084",
   "wticrudejumps314to8451astreasuryyieldsholdsteady",
   "7ab3ca0b648337f5",
@@ -603,7 +601,9 @@
   "78b006f89d255e25",
   "iranianoilstillmovedthroughiraqinnovemberdespiteusblockadefg",
   "ce4128e35c75d21f",
-  "dollarfallsonstockstrengthandcrudeoilweakness"
+  "dollarfallsonstockstrengthandcrudeoilweakness",
+  "567846cbff1f500a",
+  "oilextendslossesasresilienthormuzflowsoffsetshippingrisks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-24T17:40:20.656092+02:00",
+ "last_run": "2026-12-24T17:45:25.371340+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1476,6 +1476,10 @@
   {
    "d": "2026-12-24",
    "t": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Oil extends losses as resilient Hormuz flows offset shipping risks - Investing.com"
   }
  ]
 }
