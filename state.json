@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "52272f5953f98b05",
-  "stockspressuredaschipmakersretreatonusexportrestrictions",
-  "17d0b3e285690d5d",
-  "mostgulfmarketsdropastensionsescalate",
   "db556544c8075f89",
   "americannucleargianteyes680mwpowerplantinuzbekistan",
   "f3bbc2f1ae9ca053",
@@ -603,7 +599,11 @@
   "7e734c9e815ce9ab",
   "iransays4moreoiltankerscaughtfireafterstrikingseaminesnearst",
   "bfa20508990f012a",
-  "uscrudeoilinventoriesdropdespiteexpectedbuild"
+  "uscrudeoilinventoriesdropdespiteexpectedbuild",
+  "d9b85a3e81e5fd39",
+  "oilfallsastrumprulesoutimmediateiranaction",
+  "8e7b095ceac65807",
+  "shafaqnewsoilslidesaftertrumprulesoutiranaction"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 33
+  "count": 35
  },
- "last_run": "2026-12-24T11:25:30.687188+02:00",
+ "last_run": "2026-12-24T11:28:21.332441+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1428,6 +1428,10 @@
   {
    "d": "2026-12-24",
    "t": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Oil falls as Trump rules out immediate Iran action - Reuters"
   }
  ]
 }
