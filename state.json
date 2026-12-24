@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "22e49e37b67134a5",
-  "investingliveamericasfxnewswrap22decitsawrapaistocksslideasb",
   "672f668306ef902b",
   "goldholdsthreedaydropashigheroilfansinflationrisks",
   "301a9b0c88f26dcf",
@@ -603,7 +601,9 @@
   "9208092735ac6c1c",
   "oilgivesbackwarpremiumaftertankerattackssparkrally",
   "48a6db08dae9f4b8",
-  "32exportcuttulacokerrestorationtheweekinoilgas"
+  "32exportcuttulacokerrestorationtheweekinoilgas",
+  "78b006f89d255e25",
+  "iranianoilstillmovedthroughiraqinnovemberdespiteusblockadefg"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-24T17:15:24.006409+02:00",
+ "last_run": "2026-12-24T17:20:22.685507+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1472,6 +1472,10 @@
   {
    "d": "2026-12-24",
    "t": "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
