@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "f1b8b39fa04ce729",
-  "oilpricesjumpover3asmiddleeastattacksescalate",
   "831de6a39f7044bb",
   "dojturnstoancientbodyoflawtocaptureiranianoiltankerswedhavet",
   "5fc0f05e317738dc",
@@ -603,7 +601,9 @@
   "baf768d81f367936",
   "oilfallsonhigherusinventoriesriskseasinginthemiddleeast",
   "0a2d9577f66d7b5b",
-  "crudeoiledgeslowerxplrinfrastructuresharesjump"
+  "crudeoiledgeslowerxplrinfrastructuresharesjump",
+  "58a96a9596209051",
+  "uscrudeoilinventoriesriseagainstmarketexpectations"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 60
  },
- "last_run": "2026-12-24T20:15:21.704244+02:00",
+ "last_run": "2026-12-24T20:20:21.715097+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
