@@ -4,8 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "e32c4b22e1668bda",
-  "oilpriceforecastbrentandwtihitnearlythreeweekhighs",
   "e3450ffc5a99adc9",
   "brentsurgesto94inpre",
   "4e1ca288ac858665",
@@ -603,7 +601,9 @@
   "ca351a316149c167",
   "yourthursdaydec24guide10thingstodointheoilcityonchristmaseve",
   "bd2bf8fd02777ecb",
-  "oilmixedasussignalsnoimmediateactiononiran"
+  "oilmixedasussignalsnoimmediateactiononiran",
+  "661ae1f3f06f1398",
+  "reportusblockadebringsiransoilexportstoanearstandstill"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-24",
   "count": 17
  },
- "last_run": "2026-12-24T05:45:23.269220+02:00",
+ "last_run": "2026-12-24T05:50:23.326155+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
