@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "af92ac0dc0e9112d",
-  "usiranwartriggersprofoundshiftinenergymarketsieachieftellsft",
   "cfb479622b5a23b2",
   "oilpricesfallastrumpsignalsnoimmediatestrikesoniran",
   "e2693514f394b382",
@@ -603,7 +601,9 @@
   "8c429130a9dfec4c",
   "oilmarketsenter2027amplysuppliedbuthighlyuncertain",
   "675d92c717c67b4b",
-  "brentcrudeprice9080closeastankerishitoffoman"
+  "brentcrudeprice9080closeastankerishitoffoman",
+  "190fd2dd895e8a19",
+  "oilpriceforecastwtiandbrentslideastrumpeasesiranfears"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 60
  },
- "last_run": "2026-12-24T22:15:21.218506+02:00",
+ "last_run": "2026-12-24T22:20:22.336880+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
