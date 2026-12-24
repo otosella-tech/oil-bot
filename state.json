@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "2a15020143daec11",
-  "crudeoilfuturesfallamidmuteddemand",
   "0d6dda1054e1c01d",
   "brentdeclinesaftertrumpsaysnoimmediateplantoattackiransaudic",
   "ae1b11e21510e66e",
@@ -603,7 +601,9 @@
   "f88d7604b3dd415b",
   "oilpricesfallastrumpsignalsnoimmediatestrikesoniran",
   "7607618ed6b7bd2a",
-  "allthanetbeachesreopenafteroilpollution"
+  "allthanetbeachesreopenafteroilpollution",
+  "fd5c82e77e810dd3",
+  "tradersrebuildsomeriskpremiuminoilprices"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 60
  },
- "last_run": "2026-12-24T23:25:25.244079+02:00",
+ "last_run": "2026-12-24T23:30:42.491858+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
