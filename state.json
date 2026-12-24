@@ -4,10 +4,6 @@
   "Brent": 89.58
  },
  "seen": [
-  "a292ba164157efc9",
-  "treasuryyieldsholdsteadyasoilrisesandstocksfall",
-  "0fe06b29ac559155",
-  "fouroiltankersablazeinstraitofhormuzforillegalcrudeoiltransf",
   "ba513100722f440a",
   "canadiandollarhits11dayhighasmiddleeastattacksboostoilprices",
   "59051bfe77793e83",
@@ -603,7 +599,11 @@
   "e4d850833ac8fa54",
   "oilpricetodaydecember24brentcrudedipsto90astrumpslatestcomme",
   "ab94d3034cdb2d92",
-  "newwindintrumpallyburgumsoilrichhomestatedespitefederalroadb"
+  "newwindintrumpallyburgumsoilrichhomestatedespitefederalroadb",
+  "3cb47daba6446f9b",
+  "nyharborulsdfutures",
+  "888a91d9910fd7a0",
+  "norwaysoilproductionplungesnearly9aseuropeheadsintopeakwinte"
  ],
  "releases_done": {
   "2026-12-23|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 11
+  "count": 13
  },
- "last_run": "2026-12-24T04:50:41.528408+02:00",
+ "last_run": "2026-12-24T04:55:17.595526+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1391,6 +1391,10 @@
   {
    "d": "2026-12-24",
    "t": "Oil retreats on easing Iran fears, but tanker attacks keep supply risks alive - Newswav"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Norway's Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
