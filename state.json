@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "ffd7f6705c5b6380",
-  "wtiholdslossesnear8400astradersassessrisingsaudiexportsescal",
-  "312f36592287d3e6",
-  "oilpricesfallaftertrumpsaysnoimmediateplanoniran",
   "b4f2604d9dc21a45",
   "asianstockssettofallasuschipcurbsweighmarketswrap",
   "11600252d59c37ce",
@@ -603,7 +599,11 @@
   "af92ac0dc0e9112d",
   "usiranwartriggersprofoundshiftinenergymarketsieachieftellsft",
   "926a97b07274a650",
-  "theoilcrisisisenteringadangerousnewphase"
+  "theoilcrisisisenteringadangerousnewphase",
+  "dfcbf32997b77440",
+  "journeyfinancialownerexplainstheebbsandflowsofcrudeoilprices",
+  "1181e059927d4d2b",
+  "wtipriceforecastfailedbreakoutraisesdownsiderisk"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 60
  },
- "last_run": "2026-12-25T00:00:30.109856+02:00",
+ "last_run": "2026-12-25T00:05:19.849673+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
