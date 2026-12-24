@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b09e9e0ad12e4662",
-  "oilholdssurgeaspickupinvesselattacksendangerssupplies",
   "fcc4fb9a41f65f88",
   "iranianoilstillmovedthroughiraqinnovemberdespiteusblockadefg",
   "22e49e37b67134a5",
@@ -603,7 +601,9 @@
   "bc2d301d00f9f366",
   "namorningkickstartstocksriseandtheusdslipsastradersheadintoc",
   "a7bcd4d962f175fa",
-  "crudeoilpricesextendlossesforseconddayaftertrumprulesoutimme"
+  "crudeoilpricesextendlossesforseconddayaftertrumprulesoutimme",
+  "9208092735ac6c1c",
+  "oilgivesbackwarpremiumaftertankerattackssparkrally"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 53
+  "count": 55
  },
- "last_run": "2026-12-24T17:05:19.092190+02:00",
+ "last_run": "2026-12-24T17:10:25.189562+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1468,6 +1468,10 @@
   {
    "d": "2026-12-24",
    "t": "Crude Oil Prices Extend Losses For Second Day After Trump Rules Out Immediate Plans to Attack Iran - marketscreener.com"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
   }
  ]
 }
