@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "890f4c81b6d50185",
-  "plainsallamericanaleanermachinewithafat7yieldnasdaqpaa",
   "a9a695f6f0e03b75",
   "opeclosesitsgriponoilmarketsafteriranwar",
   "19e130db6ef383e8",
@@ -603,7 +601,9 @@
   "d8faf1280abf57f8",
   "goldholdsgainasinflationdataofferscluestofedratepath",
   "07f92427b444e96e",
-  "cashrichoilmajorstomaintaincapitaldisciplinein2027"
+  "cashrichoilmajorstomaintaincapitaldisciplinein2027",
+  "7b1baf7f44d3dc96",
+  "crudeoilpricessoarastankerattacksescalateinthemiddleeast"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 45
+  "count": 47
  },
- "last_run": "2026-12-24T14:30:27.344672+02:00",
+ "last_run": "2026-12-24T14:35:18.877881+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1452,6 +1452,10 @@
   {
    "d": "2026-12-24",
    "t": "FILE PHOTO: A drone view shows oil tankers loading crude oil at the Basra Oil Terminal in Iraqi territorial waters, off the coast of Basra - The Daily News | Texas' Oldest Newspaper"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Barchart.com"
   }
  ]
 }
