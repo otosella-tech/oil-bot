@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "1f70ca5164cc346e",
-  "rupeelikelytoweakentowards9320asstrongdollarcrudeoilaboveusd",
-  "2894987e76df7064",
-  "canadiandollarslipsasoilpricesdeclineonsaudisupplyrebound",
   "363b3aef605c5b20",
   "woodsideshipsfirstlngfrom125billionscarboroughproject",
   "46a0cfe153c0f858",
@@ -603,7 +599,11 @@
   "838aa716b7f9d362",
   "forecastersseeoilglutin2027",
   "6e56c9fa984d6df9",
-  "iranswarisraisingthecostofkeepingthelightsonacrossthemiddlee"
+  "iranswarisraisingthecostofkeepingthelightsonacrossthemiddlee",
+  "975345dbabfee69c",
+  "bessentmocksiransnewoilministerovercrudesalesblackouts",
+  "2b7e9fd487d7f3b7",
+  "iraqsaystankerattackshavecausedmorethan700millionindamage"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-25T01:30:27.980018+02:00",
+ "last_run": "2026-12-25T01:35:18.650818+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
@@ -1212,6 +1212,10 @@
   {
    "d": "2026-12-25",
    "t": "Iran’s War Is Raising the Cost of Keeping the Lights On across the Middle East - Middle East Forum"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Iraq says tanker attacks have caused more than $700 million in damage - Arab News"
   }
  ]
 }
