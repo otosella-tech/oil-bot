@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "5edb6eabb6d051cd",
-  "cmewticrudeoilfuturesposted4thgainin5sessions",
-  "cf4225f127b12f17",
-  "crudeoilpricesclimbonreportsofhouthiattacksonsaudiinfrastruc",
-  "72a43ec7e065efda",
-  "howvenezuelaseconomywentfromyankeegohometoyankeepleasecome",
   "bed5a1073ba387a7",
   "baajaputsutilitiesprofitmachineunderpressure",
   "ca9464c544400212",
@@ -603,7 +597,13 @@
   "e924a3e3717e6db1",
   "decliningoilpricesandareboundintechstockshaveboostedriskappe",
   "0b8154cf99a44d80",
-  "aus264bnlngmegaprojectandastringofhurdlestoshapelatinamerica"
+  "aus264bnlngmegaprojectandastringofhurdlestoshapelatinamerica",
+  "ce40efd69420b428",
+  "oilsteadiesastrumpeasesiranfearsamidtankerattacksfortworthst",
+  "9072a129aa37f77e",
+  "goldrisesasdollarpausesrally",
+  "b58aa2db8a577137",
+  "oilpricesstabilizeinchristmasevetradingaftersharpselloffasmi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 49
+  "count": 51
  },
- "last_run": "2026-12-24T14:50:21.267332+02:00",
+ "last_run": "2026-12-24T14:55:18.603460+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1460,6 +1460,10 @@
   {
    "d": "2026-12-24",
    "t": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Oil steadies as Trump eases Iran fears amid tanker attacks - Fort Worth Star-Telegram"
   }
  ]
 }
