@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "122818618f2bacdf",
-  "oilpricesjump3asescalatingmiddleeastattacksrenewsupplyconcer",
   "29113d293729f78a",
   "oilproducersinvenezuelafacemammoth2027taskofrepairinginfrast",
   "7d5c9778571555df",
@@ -603,7 +601,9 @@
   "15d74e5044502d57",
   "uscrudeoilinventoriesup02inweekendingdec18",
   "47f538dd051e84ea",
-  "indianrupeeclingstorecentlossesduetohigheroilprices"
+  "indianrupeeclingstorecentlossesduetohigheroilprices",
+  "1163942e39d10353",
+  "eiareportsabuildinuscrudeoilstocks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 31
  },
- "last_run": "2026-12-24T10:25:20.238657+02:00",
+ "last_run": "2026-12-24T10:30:47.441225+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
