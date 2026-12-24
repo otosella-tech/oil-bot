@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "6a93292bca49642b",
-  "escalationoftankerattacksinthemiddleeastsupportscrudeoilpric",
   "a79a0c9e572c33f5",
   "ukmaritimeagencyconfirmsreportoftankerattackneariraqsbasraoi",
   "7d04174236ab0020",
@@ -603,7 +601,9 @@
   "49ab47cb71b9b9bc",
   "crudeoilpricestodaywhatsdrivingwtiandwhatinvestorsshouldwatc",
   "128c6c33c0099ed3",
-  "russianoilproductionisatitslowestsince2003butitishavinglittl"
+  "russianoilproductionisatitslowestsince2003butitishavinglittl",
+  "707dc2b205c749b2",
+  "middleeastsupplyconcernsunderpincrudeoilprices"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 51
  },
- "last_run": "2026-12-24T16:45:23.225027+02:00",
+ "last_run": "2026-12-24T16:50:23.280140+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
