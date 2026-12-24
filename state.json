@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "5fc0f05e317738dc",
-  "sensexniftyseenopeningflatcrudeoilat94dentssentiment",
   "63e7c6ec4dc3933a",
   "crudeoilholdsitsgainsasthesprfallstoanotherrecordlow",
   "a98d03d8795b8a4f",
@@ -603,7 +601,9 @@
   "58a96a9596209051",
   "uscrudeoilinventoriesriseagainstmarketexpectations",
   "429c5abf649c857b",
-  "ankarabaghdadagreetochanneloilrevenuethroughturkeyfor17billi"
+  "ankarabaghdadagreetochanneloilrevenuethroughturkeyfor17billi",
+  "440221fa43de2489",
+  "usoilinventoryrisefalters"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 60
  },
- "last_run": "2026-12-24T21:05:19.415985+02:00",
+ "last_run": "2026-12-24T21:10:24.725492+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
