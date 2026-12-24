@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "216fb4f8c05d587b",
-  "fourunprecedentedgapsinoilmarkets",
-  "8af09305ba5190df",
-  "attacksonsaudienergysitesliftcrudeoilforafifthday",
   "4a5bf58ddc80c9d4",
   "goldhitsmorethanthreeweeklowasoildriveninflationfearsliftyie",
   "45978be72cb7ec64",
@@ -603,7 +599,11 @@
   "1ef378aed8852143",
   "transportfuelstoboostindianinfluenceoverglobaloildemand",
   "c189c34669f1252f",
-  "oilfallsontrumpcommentsrulingoutimmediateiranaction"
+  "oilfallsontrumpcommentsrulingoutimmediateiranaction",
+  "e53b3f4a2f15abf2",
+  "iraqfeelsthesqueezeasamericanpressureoniranbuilds",
+  "046ab75df0592abc",
+  "houthisclaimhitsontwosaudioilrefineriesbutbrentbarelymoves"
  ],
  "releases_done": {},
  "last_digest": "2026-12-23",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-24",
-  "count": 21
+  "count": 23
  },
- "last_run": "2026-12-24T07:00:34.975028+02:00",
+ "last_run": "2026-12-24T07:05:20.166577+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
@@ -1412,6 +1412,10 @@
   {
    "d": "2026-12-24",
    "t": "Oil falls on Trump comments ruling out immediate Iran action - Reuters"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Iraq Feels the Squeeze as American Pressure on Iran Builds - WSJ"
   }
  ]
 }
