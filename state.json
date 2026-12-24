@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "5d51a30bdaa16c55",
-  "analystsseeweeklydeclineinuscrudeoilinventories",
   "8f0542da7e7d784b",
   "goldmansachssendsstrongsignaltotheoilmarketaheadof2027",
   "a7d170cd589e47aa",
@@ -603,7 +601,9 @@
   "f8dec4ce94e19d56",
   "oilpriceforecastforchristmasevewtisellerspushharderbutgainju",
   "1ec692e3f4a36f19",
-  "pakistanproposesimportoftestcrudeoilcargofrombrunei"
+  "pakistanproposesimportoftestcrudeoilcargofrombrunei",
+  "933d4b5465b6cdcf",
+  "oilextendslossesasmiddleeastsupplyconcernsease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-24",
   "count": 31
  },
- "last_run": "2026-12-24T09:45:24.278158+02:00",
+ "last_run": "2026-12-24T09:50:21.821828+02:00",
  "sent_stories": [
   {
    "d": "2026-12-21",
