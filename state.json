@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "aa85ccfc77e3301c",
-  "russiastickstoforecastofoiloutputat17yearlowdespiteriseindec",
   "3d76d28614ec46ce",
   "saudiarabiaovertakesrussiaaschinastopoilsupplierinnovember",
   "96a0bd933e3dcda8",
@@ -603,7 +601,9 @@
   "7af8d7ed0476e606",
   "theordermarkedthethirdtimepresidentmarcossuspendedtheexciset",
   "d6a0292c3298c25d",
-  "iranreportsanotheroiltankerablazenearthestraitofhormuz"
+  "iranreportsanotheroiltankerablazenearthestraitofhormuz",
+  "2d3a6ba5f7e77a00",
+  "currentpriceofoilasofdecember92026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -615,7 +615,7 @@
   "date": "2026-12-25",
   "count": 27
  },
- "last_run": "2026-12-25T08:00:31.556490+02:00",
+ "last_run": "2026-12-25T08:05:19.823685+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
