@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "406f3870a2b8ddf4",
-  "asiafueloilfacesdownsideriskinearly2027assuppliesimprove",
-  "c3fa9a42286a8dc7",
-  "crudeoilpricesriseamidfreshattacksonmiddleeastshipping",
   "0e84ff5e7f186f4f",
   "oildeclinesaftertrumpsaysnoimmediateplantostrikeiran",
   "f733629c4fd08de4",
@@ -603,7 +599,11 @@
   "8751c096304a6145",
   "oilpriceforecast2027howfarcouldbrentcrudefall",
   "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf"
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
+  "83125221e7fc87e9",
+  "oilsettleshigherasmiddleeastattacksoutweighconcernsaboutover",
+  "c9895efe06590b2d",
+  "currentpriceofoilasofdecember112026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 15
+  "count": 17
  },
- "last_run": "2026-12-25T07:15:24.286312+02:00",
+ "last_run": "2026-12-25T07:20:22.915410+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
@@ -1236,6 +1236,10 @@
   {
    "d": "2026-12-25",
    "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters"
   }
  ]
 }
