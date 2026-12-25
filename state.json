@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "2605f8d63f6df486",
-  "currentpriceofoilasofdecember152026",
-  "7a44dd7962905533",
-  "twooiltankersattackedoffbasraportamidiraqtensions",
   "053bb9ea67f41917",
   "texasisrunningoutofplacestoputoilfieldwastewaterhereswhatsne",
   "1c97bcd6b87c38a7",
@@ -603,7 +599,11 @@
   "7e4d1c23e549432c",
   "russiangovernmentsaysnewequipmentatoilplantswillboostfuelsup",
   "c5c6aa6d5afaa9c2",
-  "crudeoilpricesmixedasiranfearsease"
+  "crudeoilpricesmixedasiranfearsease",
+  "abb47b5b42780503",
+  "oilpricessteadyat90asbrenteyes48annualgain",
+  "c3666ddc60c0aa81",
+  "syrialinesupgulfandusenergydealsasittargetsabout250000barrel"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -615,7 +615,7 @@
   "date": "2026-12-25",
   "count": 47
  },
- "last_run": "2026-12-25T16:40:22.281377+02:00",
+ "last_run": "2026-12-25T16:45:20.637995+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
