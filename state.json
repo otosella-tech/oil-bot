@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "58774cc65260e32c",
-  "uscrudeoilsuppliespostweeklyincrease",
   "566c34630966abab",
   "useiacrudeoilstockschangedec180828mvsexp03mprev2074m",
   "6f41c6f98623873b",
@@ -603,7 +601,9 @@
   "2468de24c99ef378",
   "cannigeriabecomeanoilpowerhouseandacleanenergyleader",
   "7bdf8ab2e0da4587",
-  "thisoiletfcrushednvidiaandbitcoinin2026whatcouldgowrongin202"
+  "thisoiletfcrushednvidiaandbitcoinin2026whatcouldgowrongin202",
+  "02dc2c7fe610e0d9",
+  "worldslargestwindfarmbeginsoperationsinnorthsea"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-25",
   "count": 53
  },
- "last_run": "2026-12-25T23:55:17.580302+02:00",
+ "last_run": "2026-12-26T00:00:31.790849+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
