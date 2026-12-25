@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c9895efe06590b2d",
-  "currentpriceofoilasofdecember112026",
-  "1e37744a9a7d8406",
-  "oilpricesfallastrumpplaysdownprospectofimminentmilitaryactio",
-  "83125221e7fc87e9",
-  "oilsettleshigherasmiddleeastattacksoutweighconcernsaboutover",
   "406f3870a2b8ddf4",
   "asiafueloilfacesdownsideriskinearly2027assuppliesimprove",
   "c3fa9a42286a8dc7",
@@ -603,7 +597,13 @@
   "1ad8ed5fce2005c6",
   "currentpriceofoilasofdecember82026",
   "30fb9de2f7ae4e56",
-  "oilsteadyasiranfearseasecrudesetfor40annualgainbyreuters"
+  "oilsteadyasiranfearseasecrudesetfor40annualgainbyreuters",
+  "9c10b8d8919c6512",
+  "wticrudeoilfuturesholdsupportassaudiaramcocutsprices",
+  "8751c096304a6145",
+  "oilpriceforecast2027howfarcouldbrentcrudefall",
+  "58796cf9e8edfe15",
+  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 13
+  "count": 15
  },
- "last_run": "2026-12-25T07:10:37.965173+02:00",
+ "last_run": "2026-12-25T07:15:24.286312+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
@@ -1232,6 +1232,10 @@
   {
    "d": "2026-12-25",
    "t": "Oil steady as Iran fears ease; crude set for 40% annual gain By Reuters - Investing.com"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
   }
  ]
 }
