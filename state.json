@@ -606,16 +606,16 @@
   "iranreportsanotheroiltankerablazenearthestraitofhormuz"
  ],
  "releases_done": {},
- "last_digest": "2026-12-24",
+ "last_digest": "2026-12-25",
  "digest_prices": {
-  "WTI": 80.72,
-  "Brent": 87.64
+  "WTI": 80.93,
+  "Brent": 88.22
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 21
+  "count": 27
  },
- "last_run": "2026-12-25T07:55:20.552633+02:00",
+ "last_run": "2026-12-25T08:00:31.556490+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
