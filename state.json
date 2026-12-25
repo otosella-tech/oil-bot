@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "a988e72fcedf1caa",
-  "oilpricestofallin2027asmiddleeastexportsreturnforecastwallst",
   "5f443bfdc6ed1ae1",
   "oilpricestofallin2027asmiddleeastexportsreturnwallstreetbank",
   "d3f9efddd421a541",
@@ -603,7 +601,9 @@
   "35f9e191c8862ef4",
   "iransuspectedofusingtankerattackstostopiraqspushagainstmilit",
   "3ca5bb9f0e359ad3",
-  "oilsettlesflatfortheweekevenasiranescalatesshipattacks"
+  "oilsettlesflatfortheweekevenasiranescalatesshipattacks",
+  "d356ba999b3b19b8",
+  "iraqestimatesdamagefromrecenttankerattacksatmorethan700milli"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 33
+  "count": 35
  },
- "last_run": "2026-12-25T10:55:17.307385+02:00",
+ "last_run": "2026-12-25T11:00:32.121508+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
@@ -1264,6 +1264,10 @@
   {
    "d": "2026-12-25",
    "t": "Oil settles flat for the week even as Iran escalates ship attacks - www.thenationalnews.com"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Iraq estimates damage from recent tanker attacks at more than $700 million - The Arab Weekly"
   }
  ]
 }
