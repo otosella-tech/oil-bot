@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "1ad8ed5fce2005c6",
-  "currentpriceofoilasofdecember82026",
   "7f19bde4157089cd",
   "bigoilresistsspendingspreedespiterecord2026windfall",
   "9babc73822a5a423",
@@ -603,7 +601,9 @@
   "aef25061d0eb39a3",
   "oilwaversashormuzflowsholdsteady",
   "0a7c497ec4e76caf",
-  "essarsetfor125bnaed459bn"
+  "essarsetfor125bnaed459bn",
+  "7a7eeb74e2ecbd4e",
+  "currentpriceofoilasofdecember42026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-24",
@@ -615,7 +615,7 @@
   "date": "2026-12-25",
   "count": 11
  },
- "last_run": "2026-12-25T06:45:24.314632+02:00",
+ "last_run": "2026-12-25T06:50:22.717653+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
