@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b99e2456e655401f",
-  "uscrudeoilinventoriesunexpectedlyedgemodestlyhigher",
   "f3f0211952a6e8be",
   "oilpricesretreatasiranescalationfearsease",
   "f64e718bddb81682",
@@ -603,7 +601,9 @@
   "84930be8d5bbbb4a",
   "the10mosthypedcryptoprojectsof2026",
   "9d72cc13c493185f",
-  "howtheusblockadehascrushediransoilexports"
+  "howtheusblockadehascrushediransoilexports",
+  "1ea9b21d6e4aa7cc",
+  "shelljoinsbpinthepushtodevelopvenezuelasoffshoregaswealth"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 51
+  "count": 53
  },
- "last_run": "2026-12-25T20:10:21.356018+02:00",
+ "last_run": "2026-12-25T20:15:23.120960+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
@@ -1303,6 +1303,10 @@
   {
    "d": "2026-12-25",
    "t": "Iran's Christmas message to America: threats, conspiracy theories and psychological warfare - Ynetnews"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth"
   }
  ]
 }
