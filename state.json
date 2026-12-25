@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "1d990d195cdcb088",
-  "yearaheadareenergymarketscrudeoilpricedfor2027risksschwabnet",
   "2605f8d63f6df486",
   "currentpriceofoilasofdecember152026",
   "7a44dd7962905533",
@@ -603,7 +601,9 @@
   "32f7ed953d2931bb",
   "iraqiscallforprotestatiransembassyinbaghdadoveroiltankeratta",
   "7e4d1c23e549432c",
-  "russiangovernmentsaysnewequipmentatoilplantswillboostfuelsup"
+  "russiangovernmentsaysnewequipmentatoilplantswillboostfuelsup",
+  "c5c6aa6d5afaa9c2",
+  "crudeoilpricesmixedasiranfearsease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -615,7 +615,7 @@
   "date": "2026-12-25",
   "count": 47
  },
- "last_run": "2026-12-25T15:50:29.737433+02:00",
+ "last_run": "2026-12-25T15:55:19.968515+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
