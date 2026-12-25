@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "db063a36b7fdf3d7",
-  "dieselpricesfallagainbutriseinshippingattacksaddstouncertain",
   "a38238523148e73d",
   "abudhabisirhglobaltradingtoinvest125billioninenergyunitofind",
   "703a30097288d2de",
@@ -603,7 +601,9 @@
   "0037e077c8149f58",
   "trumpwecontroliranoilhormuzwarnearstremendousvictoryhowiranu",
   "965ee1fa28f166af",
-  "mainesheatingcostsarealreadyacrisisbutthesolutionsareslowgoi"
+  "mainesheatingcostsarealreadyacrisisbutthesolutionsareslowgoi",
+  "aa973244e7e3fbe8",
+  "oilpricesfallaftertrumpsaysnonearplantostrikeiran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-25",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-25T13:10:22.034943+02:00",
+ "last_run": "2026-12-25T13:15:22.629964+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
@@ -1272,6 +1272,10 @@
   {
    "d": "2026-12-25",
    "t": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics"
   }
  ]
 }
