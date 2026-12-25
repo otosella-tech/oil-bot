@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "a514888ef017abe1",
-  "currentpriceofoilasofdec232026",
   "6c8f3591a419a1c0",
   "oilfuturescruderetreatsastrumprulesoutimmediatestrikesoniran",
   "4bd5e9dc089ab8aa",
@@ -603,7 +601,9 @@
   "462d7dff836f8d14",
   "willwticrudeoilavoiddeeperlossesamidmixedtechnicalsignals",
   "5f443bfdc6ed1ae1",
-  "oilpricestofallin2027asmiddleeastexportsreturnwallstreetbank"
+  "oilpricestofallin2027asmiddleeastexportsreturnwallstreetbank",
+  "b97497586f2f5a93",
+  "texasupstreamoiljobscountholdssteady"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -615,7 +615,7 @@
   "date": "2026-12-25",
   "count": 35
  },
- "last_run": "2026-12-25T11:45:23.960769+02:00",
+ "last_run": "2026-12-25T11:50:24.399831+02:00",
  "sent_stories": [
   {
    "d": "2026-12-22",
