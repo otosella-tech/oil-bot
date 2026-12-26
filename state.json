@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "fb87054a95941b6e",
-  "eiashowsuspetroleuminventoriesresumetheirclimb",
   "8d807b75e6b55792",
   "crudeoildownover3medicinovasharesplunge",
   "e9c854405741750b",
@@ -603,7 +601,9 @@
   "6332f82c4efd0a9f",
   "coastguardinvestigatingcauseofoiltankercollisionoffsouthwest",
   "510a9d29f08c5f9f",
-  "hormuztensionspersistasirgcclaimsfouroiltankershitminesandca"
+  "hormuztensionspersistasirgcclaimsfouroiltankershitminesandca",
+  "e6971ba1a468a6d5",
+  "currentpriceofoilasofdecember102026"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-26",
   "count": 5
  },
- "last_run": "2026-12-26T06:00:32.033395+02:00",
+ "last_run": "2026-12-26T06:05:19.510701+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
