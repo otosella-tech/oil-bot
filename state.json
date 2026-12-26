@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "1e6319484779c8cc",
-  "prosharesk1freecrudeoiletfdeclaresmonthlydistributionof44333",
   "0a6d20823aaa6c44",
   "oilslipsto8210wtiaftertrumpsaysnoimmediateiranstrikeplan",
   "50e83e410e6a8ceb",
@@ -603,14 +601,11 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "b3a0621dd9ac5cb9",
-  "germanyschemicalindustrybracesforatougher2027"
+  "germanyschemicalindustrybracesforatougher2027",
+  "450e080c4dd76b40",
+  "crudeoils40rallysetforbiggestgainsince2021thankstoiranwarwha"
  ],
- "releases_done": {
-  "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
-  "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|post": 1,
-  "2026-12-25|דוח פוזיציות ספקולנטים (CFTC COT)|pre": 1,
-  "2026-12-25|דוח פוזיציות ספקולנטים (CFTC COT)|post": 1
- },
+ "releases_done": {},
  "last_digest": "2026-12-25",
  "digest_prices": {
   "WTI": 80.93,
@@ -618,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 5
+  "count": 7
  },
- "last_run": "2026-12-26T06:55:18.550526+02:00",
+ "last_run": "2026-12-26T07:00:33.730041+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1121,6 +1116,10 @@
   {
    "d": "2026-12-26",
    "t": "Hormuz tensions persist as IRGC claims four oil tankers hit mines and caught fire on Friday - The Times of India"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? - The Economic Times"
   }
  ]
 }
