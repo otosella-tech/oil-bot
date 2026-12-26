@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "dc0ad02303ed0215",
-  "energysubstantiationwticrudeoilpricewticpricetodaylivechartu",
   "1c89fca91d7ba734",
   "currentpriceofoilasofdecember142026",
   "f65cf1b0986dd58a",
@@ -603,7 +601,9 @@
   "ef166b9af52af871",
   "thehiddencostoftheworldsnuclearrevival",
   "5929d975b52699cf",
-  "californiaslongdormantoilpatchisshowingsignsoflife"
+  "californiaslongdormantoilpatchisshowingsignsoflife",
+  "2e5f9a04dd2223bc",
+  "libyareopenshamadazawiyaoilpipelineafterlosingmorethan568mno"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 41
+  "count": 43
  },
- "last_run": "2026-12-26T22:30:27.988004+02:00",
+ "last_run": "2026-12-26T22:35:19.619194+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1192,6 +1192,10 @@
   {
    "d": "2026-12-26",
    "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Libya reopens Hamada–Zawiya oil pipeline after losing more than $56.8mn of output - IntelliNews"
   }
  ]
 }
