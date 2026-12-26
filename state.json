@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "8d807b75e6b55792",
-  "crudeoildownover3medicinovasharesplunge",
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "b3a0621dd9ac5cb9",
@@ -603,7 +601,9 @@
   "510a9d29f08c5f9f",
   "hormuztensionspersistasirgcclaimsfouroiltankershitminesandca",
   "e6971ba1a468a6d5",
-  "currentpriceofoilasofdecember102026"
+  "currentpriceofoilasofdecember102026",
+  "fb87054a95941b6e",
+  "eiashowsuspetroleuminventoriesresumetheirclimb"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-26",
   "count": 5
  },
- "last_run": "2026-12-26T06:05:19.510701+02:00",
+ "last_run": "2026-12-26T06:10:21.791147+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
