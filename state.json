@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "a5ec1804117fc0b5",
-  "brentcrudeprice9065closeastankersarehitoffiraq",
   "cc040c0c2c03c661",
   "uscrudeoilgasolineanddistillateinventoriesriseeiareports",
   "a5a3d8831f990da3",
@@ -603,7 +601,9 @@
   "c5d4071095e4795b",
   "easingmiddleeasttensionshammercrudeoilprices",
   "a3912c4bc0766ed8",
-  "crudeoilsoarsasgulfsupplydisruptionconcernsincrease"
+  "crudeoilsoarsasgulfsupplydisruptionconcernsincrease",
+  "702b30bd96752a17",
+  "2027glutofoilbadforenvironment"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -615,7 +615,7 @@
   "date": "2026-12-26",
   "count": 33
  },
- "last_run": "2026-12-26T15:55:18.027790+02:00",
+ "last_run": "2026-12-26T16:00:31.648342+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
