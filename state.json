@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "680512d5aaa69cbb",
-  "matadorresourcestheoilstockidownin2027holdsajointventure",
   "f047540fb2030c4e",
   "oilpriceforecastcouldbrentcrudeoilfallanother15in2027",
   "2c55522445f4abb2",
@@ -603,7 +601,9 @@
   "4ec5908abc526cce",
   "iransays4violatingoiltankersexplodeafterhittingminesinhormuz",
   "46455fa1e93d75de",
-  "brentcrudeprice9080lastclosetankerhitoffjubail"
+  "brentcrudeprice9080lastclosetankerhitoffjubail",
+  "b23a3236b31446f0",
+  "iraqreportsover700millioninlossesfromoiltankerattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 19
+  "count": 21
  },
- "last_run": "2026-12-26T11:40:20.553045+02:00",
+ "last_run": "2026-12-26T11:45:24.168708+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1132,6 +1132,10 @@
   {
    "d": "2026-12-26",
    "t": "Iran says 4 ‘violating’ oil tankers explode after hitting mines in Hormuz Strait - chinadailyhk"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Iraq reports over $700 million in losses from oil tanker attacks - IraqiNews"
   }
  ]
 }
