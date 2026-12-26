@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "969add32954b0f5a",
-  "eiauscrudeoilinventoriesup800000bbl",
   "680512d5aaa69cbb",
   "matadorresourcestheoilstockidownin2027holdsajointventure",
   "f047540fb2030c4e",
@@ -603,7 +601,9 @@
   "de61b89f93eb332d",
   "highlightsofglobalenergysectorin2026",
   "4ec5908abc526cce",
-  "iransays4violatingoiltankersexplodeafterhittingminesinhormuz"
+  "iransays4violatingoiltankersexplodeafterhittingminesinhormuz",
+  "46455fa1e93d75de",
+  "brentcrudeprice9080lastclosetankerhitoffjubail"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -615,7 +615,7 @@
   "date": "2026-12-26",
   "count": 19
  },
- "last_run": "2026-12-26T10:40:21.665115+02:00",
+ "last_run": "2026-12-26T10:45:24.366746+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
