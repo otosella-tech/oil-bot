@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "2cd19a940c1f8ed7",
-  "pjmwatchdogwantsdatacenterhookupsstoppedimmediately",
   "62e00778fe907241",
   "hr702toadapttochangingcrudeoilmarketconditions",
   "151b7cbb44c7cfeb",
@@ -603,7 +601,9 @@
   "715c8329214521fd",
   "straitofhormuzblockadehandsoiltradersrecordpayday",
   "0673bdbd8b96083b",
-  "eiauscrudeoilinventoriesup24millionbbl"
+  "eiauscrudeoilinventoriesup24millionbbl",
+  "b5466d0dc29cd658",
+  "nationwidegasolineanddieselpricesfallfor32consecutiveweeks"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-26",
   "count": 1
  },
- "last_run": "2026-12-26T03:15:23.615987+02:00",
+ "last_run": "2026-12-26T03:20:21.455767+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
