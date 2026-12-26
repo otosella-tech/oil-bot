@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "4c2f937976730eda",
-  "acenturyofoildrillingceasesasjuristacgainsprotection",
-  "72525c8006ba12c3",
-  "wherecouldoilpricegowithoutopec",
-  "43d59cc8266fcd3b",
-  "iraqweighsfreezingopecmembershipaftersaudisnub",
   "087441dc07c4fa98",
   "mideastcrisisoilflowsimprovebutremainbelowprewarlevels",
   "7cfcb15c76f7c3e8",
@@ -603,7 +597,13 @@
   "4a66eec13ec69e78",
   "unitedstatesontrackforrecordcrudeoilproductionin2026",
   "c358cbf5a8f4a2b3",
-  "currentpriceofoilasofdec32026"
+  "currentpriceofoilasofdec32026",
+  "6ad9d2d842a6139e",
+  "320billionlnginvestmentboomrevivesoversupplyfears",
+  "2ca014ba173e2c85",
+  "currentpriceofoilasofdecember182026",
+  "4afede75a348203c",
+  "libyareopenscrudeoilpipelineafter53dayshutdown"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 37
+  "count": 39
  },
- "last_run": "2026-12-26T18:20:23.330922+02:00",
+ "last_run": "2026-12-26T18:25:24.567160+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1172,6 +1172,10 @@
   {
    "d": "2026-12-26",
    "t": "Petroecuador Halts Output at Key Refinery After El Niño Floods - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Libya reopens crude oil pipeline after 53-day shutdown - Anadolu Ajansı"
   }
  ]
 }
