@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "ec9b1b1b4d54222a",
-  "energysubstantiationwticrudeoilanalyticspricedynamicsquarter",
   "e4d850833ac8fa54",
   "oilpricetodaydecember24brentcrudedipsto90astrumpslatestcomme",
   "ab94d3034cdb2d92",
@@ -603,7 +601,9 @@
   "bbfa63480ec09403",
   "crudeoilcloseslowerasrigcounttrendsaboveaverage",
   "01266b9dcc1fde83",
-  "middleeastlngshippingrecoversto50ofprecrisislevel"
+  "middleeastlngshippingrecoversto50ofprecrisislevel",
+  "0f4785297129fcea",
+  "editorialoilandgaskeytocanadasprosperity"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -615,7 +615,7 @@
   "date": "2026-12-26",
   "count": 43
  },
- "last_run": "2026-12-27T00:40:23.471894+02:00",
+ "last_run": "2026-12-27T00:45:22.555010+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
