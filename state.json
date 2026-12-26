@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "73404725e8ccd4e0",
-  "usoilpricesdown3ascrudestocksrisetrumpsaysnoiranattackplan",
   "f51d5f6ce9d3117a",
   "iraqideputyoilministerforgassaysiraqexported38mlnbpdofcrudeo",
   "5e5c8cdb9c07a503",
@@ -603,7 +601,9 @@
   "7c5d32f6e305b33e",
   "highestcrudeoilpricewtihistoricalchartnominalinflationadjust",
   "a9ccf276b3cbc798",
-  "howtheiranwarreshapedgulfeconomiesin2026al"
+  "howtheiranwarreshapedgulfeconomiesin2026al",
+  "0e40b363e83d8fa4",
+  "assaudiarabiairaqgaininchinasoilmarketcantheyoutlastiranal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 15
+  "count": 17
  },
- "last_run": "2026-12-26T09:30:26.408118+02:00",
+ "last_run": "2026-12-26T09:35:29.979406+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1124,6 +1124,10 @@
   {
    "d": "2026-12-26",
    "t": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran? - Al-Monitor"
   }
  ]
 }
