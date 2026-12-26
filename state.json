@@ -4,18 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "fe365720e9eb7391",
-  "firstoilusoiloutputgrowthbrings2026toacloseonahighernote",
-  "5929d975b52699cf",
-  "californiaslongdormantoilpatchisshowingsignsoflife",
-  "a28a6ff9d56f044d",
-  "thecrudeoilassayforaastahansteenhasbeenupdated",
-  "b347a2de2d7a7c6c",
-  "crudeoildropsmetalsmixedlmeandshfealuminumcastaluminumandalu",
-  "69a53903dad8c01a",
-  "oilfallsover3ondec23asfearsofstrikesoniranease",
-  "4affd11939e306c9",
-  "oilpricestodaybrentholdsabove90despitetrumpsirandeescalation",
   "5b70e4dd36141441",
   "oilretreatsoneasingiranfearsbuttankerattackskeepsupplyrisksa",
   "8afdbf645e9a5d7f",
@@ -603,7 +591,19 @@
   "fb7ec855439b065b",
   "achileanrefineryran79000gallonsofusedrestaurantcookingoilthr",
   "612965afb2993bd9",
-  "bestof2026thehiddencommoditywinneroftheoilcrisis"
+  "bestof2026thehiddencommoditywinneroftheoilcrisis",
+  "72525c8006ba12c3",
+  "wherecouldoilpricegowithoutopec",
+  "10221fbb181cb8d9",
+  "oilpricesfallonsurplusconcernsevenassaudiarabiacutsoutput",
+  "43d59cc8266fcd3b",
+  "iraqweighsfreezingopecmembershipaftersaudisnub",
+  "06d0dd0585aaf2ed",
+  "droneattackstargetthreeoiltankersnearbasrairaqhaltsoilexport",
+  "ac3de79cbb8f5f8a",
+  "enbridgevsoccidentalpetroleumwhichenergystockisabetterbuyfor",
+  "4f6fa03ee92a5cb4",
+  "petroleumhalloffameinducteesannouncedmidlandreporter"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 39
+  "count": 41
  },
- "last_run": "2026-12-26T20:10:25.127616+02:00",
+ "last_run": "2026-12-26T20:15:41.602055+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1176,6 +1176,22 @@
   {
    "d": "2026-12-26",
    "t": "Libya reopens crude oil pipeline after 53-day shutdown - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Where Could Oil Price Go Without OPEC+? - Rigzone"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - CNBC"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Iraq Weighs Freezing OPEC Membership After Saudi Snub - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera"
   }
  ]
 }
