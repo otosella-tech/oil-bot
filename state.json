@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "087441dc07c4fa98",
-  "mideastcrisisoilflowsimprovebutremainbelowprewarlevels",
   "7cfcb15c76f7c3e8",
   "uscrudestocksgasolineanddistillateinventoriesrisetheeiasays",
   "22bd561d90a74d0b",
@@ -603,7 +601,9 @@
   "2ca014ba173e2c85",
   "currentpriceofoilasofdecember182026",
   "4afede75a348203c",
-  "libyareopenscrudeoilpipelineafter53dayshutdown"
+  "libyareopenscrudeoilpipelineafter53dayshutdown",
+  "e167ebdff1a9fb79",
+  "kenyajoinsaburgeoningclubofafricanoilproducers"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -615,7 +615,7 @@
   "date": "2026-12-26",
   "count": 39
  },
- "last_run": "2026-12-26T18:55:19.855809+02:00",
+ "last_run": "2026-12-26T19:00:34.593893+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
