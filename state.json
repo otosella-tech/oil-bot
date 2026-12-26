@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b8cf44032034f75d",
-  "crudeoilpricesretreatasmiddleeasttensionsease",
   "de09576856209fe8",
   "eogresourcesvsdiamondbackwhichoilstockhastheedge",
   "2e808cf8030972bf",
@@ -603,7 +601,9 @@
   "62e00778fe907241",
   "hr702toadapttochangingcrudeoilmarketconditions",
   "29adc6adeb50cd72",
-  "crudeoilpricesslipwtislidesbelow81brentweakenstoo"
+  "crudeoilpricesslipwtislidesbelow81brentweakenstoo",
+  "163b949a9a3167d0",
+  "energysubstantiationwticrudeoilwticpricepredictionforecastfo"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-26",
   "count": 1
  },
- "last_run": "2026-12-26T04:30:36.835881+02:00",
+ "last_run": "2026-12-26T04:35:17.554031+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
