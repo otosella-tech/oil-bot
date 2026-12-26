@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "de09576856209fe8",
-  "eogresourcesvsdiamondbackwhichoilstockhastheedge",
-  "2e808cf8030972bf",
-  "uscrudeoilinventoriesriseby0828millionbarrelsdefyingforecast",
   "3450313c8e5106d5",
   "energyutilitiesroundupmarkettalk",
   "07d72efb8c498a1b",
@@ -603,7 +599,11 @@
   "29adc6adeb50cd72",
   "crudeoilpricesslipwtislidesbelow81brentweakenstoo",
   "163b949a9a3167d0",
-  "energysubstantiationwticrudeoilwticpricepredictionforecastfo"
+  "energysubstantiationwticrudeoilwticpricepredictionforecastfo",
+  "a4ab701576a4d107",
+  "nationalgasolineanddieselpricesfallfor32consecutiveweeks",
+  "1b60feb33a459d5b",
+  "indiasnovembercrudeoilimportsfalltolowestsinceaugust"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-26",
   "count": 1
  },
- "last_run": "2026-12-26T04:45:27.635435+02:00",
+ "last_run": "2026-12-26T04:50:24.307007+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
