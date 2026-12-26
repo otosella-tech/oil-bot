@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "cc90aa9d856ec142",
-  "straitofhormuzbythenumbersoilshippingandmilitaryrisk",
   "2cd19a940c1f8ed7",
   "pjmwatchdogwantsdatacenterhookupsstoppedimmediately",
   "62e00778fe907241",
@@ -603,7 +601,9 @@
   "58774cc65260e32c",
   "uscrudeoilsuppliespostweeklyincrease",
   "715c8329214521fd",
-  "straitofhormuzblockadehandsoiltradersrecordpayday"
+  "straitofhormuzblockadehandsoiltradersrecordpayday",
+  "0673bdbd8b96083b",
+  "eiauscrudeoilinventoriesup24millionbbl"
  ],
  "releases_done": {
   "2026-12-25|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2026-12-26",
   "count": 1
  },
- "last_run": "2026-12-26T03:00:32.854730+02:00",
+ "last_run": "2026-12-26T03:05:18.617961+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
