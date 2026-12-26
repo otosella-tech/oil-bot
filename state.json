@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c5d4071095e4795b",
-  "easingmiddleeasttensionshammercrudeoilprices",
-  "942099884bc05caa",
-  "cookingoilfireinfonddulactemporarilydisplacesapartmentreside",
   "f6d45af1992f1947",
   "northdakotasupremecourtrulesagainstmineralownerscontestingoi",
   "757fb0f9f850f675",
@@ -603,7 +599,11 @@
   "9b1af86db2a00b14",
   "crudeoilpricesandrefinerymarginsgenerallyincreasedthroughout",
   "8b33d9404a75f056",
-  "currentpriceofoilasofdecember32026"
+  "currentpriceofoilasofdecember32026",
+  "1bdfb58d4d988769",
+  "chinaeyesrareearthexportbanasuschipwarescalates",
+  "3c635c958c7bcdc1",
+  "howsoybeanoilpricescametofollowcrudeinsteadofgrain"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 31
+  "count": 33
  },
- "last_run": "2026-12-26T15:05:20.761368+02:00",
+ "last_run": "2026-12-26T15:10:33.591006+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-26",
    "t": "Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption - Goldman Sachs"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates"
   }
  ]
 }
