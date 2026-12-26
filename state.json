@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "0a6d20823aaa6c44",
-  "oilslipsto8210wtiaftertrumpsaysnoimmediateiranstrikeplan",
   "50e83e410e6a8ceb",
   "oilpricesdropabout3aftertrumprulesoutimmediatemilitaryaction",
   "bb7e87f847e3b562",
@@ -603,7 +601,9 @@
   "b3a0621dd9ac5cb9",
   "germanyschemicalindustrybracesforatougher2027",
   "450e080c4dd76b40",
-  "crudeoils40rallysetforbiggestgainsince2021thankstoiranwarwha"
+  "crudeoils40rallysetforbiggestgainsince2021thankstoiranwarwha",
+  "9bff201b65f2ca74",
+  "oilexportsthroughhormuzhavereboundedatacost"
  ],
  "releases_done": {},
  "last_digest": "2026-12-25",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 7
+  "count": 9
  },
- "last_run": "2026-12-26T07:35:22.871743+02:00",
+ "last_run": "2026-12-26T07:40:22.308242+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1120,6 +1120,10 @@
   {
    "d": "2026-12-26",
    "t": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? - The Economic Times"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
