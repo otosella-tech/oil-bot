@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b4f5831131dc859c",
-  "historicaldataforenergysubstantiationwticrudeoilinusd",
   "dc0ad02303ed0215",
   "energysubstantiationwticrudeoilpricewticpricetodaylivechartu",
   "1c89fca91d7ba734",
@@ -603,7 +601,9 @@
   "9720f5f15de583af",
   "chevronvsenbridgewhichenergystockisabetterbuyfor2027",
   "ef166b9af52af871",
-  "thehiddencostoftheworldsnuclearrevival"
+  "thehiddencostoftheworldsnuclearrevival",
+  "5929d975b52699cf",
+  "californiaslongdormantoilpatchisshowingsignsoflife"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -615,7 +615,7 @@
   "date": "2026-12-26",
   "count": 41
  },
- "last_run": "2026-12-26T22:05:23.597493+02:00",
+ "last_run": "2026-12-26T22:10:22.222557+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
