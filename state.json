@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "677b9f8fc71193be",
-  "usstocksmovenotablyhigheramidsharppullbackbyoilprices",
   "fa8037bea1a7549c",
   "libyareopenscrudeoilpipelineafter53dayshutdown",
   "6ad9d2d842a6139e",
@@ -603,7 +601,9 @@
   "a3978aca8b15380d",
   "7commoditiesthatcouldchokethecleanenergyboom",
   "7f63f1cb1e79908c",
-  "crudeoilsettlesdown362sellersregaintheupperhandbelowthe100ho"
+  "crudeoilsettlesdown362sellersregaintheupperhandbelowthe100ho",
+  "7801700c3a8a63cb",
+  "petroecuadorhaltsoutputatkeyrefineryafterelniofloods"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 35
+  "count": 37
  },
- "last_run": "2026-12-26T18:05:18.273572+02:00",
+ "last_run": "2026-12-26T18:10:37.674508+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1168,6 +1168,10 @@
   {
    "d": "2026-12-26",
    "t": "Strait of Hormuz Oil Spills: Everyone Is Poisoning the Gulf - www.ahmedshihabeldin.com"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Petroecuador Halts Output at Key Refinery After El Niño Floods - Bloomberg.com"
   }
  ]
 }
