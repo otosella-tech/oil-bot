@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "da663cfe4f1f3f18",
-  "cmewticrudeoilfuturesfall38snapping5dayrally",
   "969add32954b0f5a",
   "eiauscrudeoilinventoriesup800000bbl",
   "680512d5aaa69cbb",
@@ -603,7 +601,9 @@
   "cf08cea99b0b6936",
   "shafaqnewsbasrahcrudelosesnearly3overweek",
   "de61b89f93eb332d",
-  "highlightsofglobalenergysectorin2026"
+  "highlightsofglobalenergysectorin2026",
+  "4ec5908abc526cce",
+  "iransays4violatingoiltankersexplodeafterhittingminesinhormuz"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-26",
-  "count": 17
+  "count": 19
  },
- "last_run": "2026-12-26T10:30:26.615669+02:00",
+ "last_run": "2026-12-26T10:35:20.357482+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
@@ -1128,6 +1128,10 @@
   {
    "d": "2026-12-26",
    "t": "As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran? - Al-Monitor"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Iran says 4 ‘violating’ oil tankers explode after hitting mines in Hormuz Strait - chinadailyhk"
   }
  ]
 }
