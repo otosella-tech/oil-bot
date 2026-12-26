@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "50aa10252e52e3c8",
-  "currentpriceofoilasofdec222026",
   "a3546aaab9aa7983",
   "oildropsastrumpturnssofteroniran",
   "f0962f713760c29e",
@@ -603,7 +601,9 @@
   "89e266c4d6236c06",
   "oilhasdominated2026andbphashadrecipeforsuccess",
   "bb8d6e19db4cb577",
-  "oilpricesslideasmarketsbetonamiddleeastsupplyrecovery"
+  "oilpricesslideasmarketsbetonamiddleeastsupplyrecovery",
+  "bb62e44da248ddea",
+  "uscrudeoilinventoriesincreaseby08millionbarrels"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -615,7 +615,7 @@
   "date": "2026-12-26",
   "count": 35
  },
- "last_run": "2026-12-26T17:25:19.168687+02:00",
+ "last_run": "2026-12-26T17:30:26.758456+02:00",
  "sent_stories": [
   {
    "d": "2026-12-23",
