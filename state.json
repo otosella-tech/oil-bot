@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "8e7b095ceac65807",
-  "shafaqnewsoilslidesaftertrumprulesoutiranaction",
   "38b6d68cc8dc83d4",
   "wtislipstonear8050asusrestraintsiranstrikesrisingcrudestocks",
   "37f5159a1c8a58fd",
@@ -603,7 +601,9 @@
   "16b4328ee0b0552d",
   "russiainstallsnewrefiningunitstoboostdomesticfuelsupply",
   "54770dca49464bf1",
-  "gulfoilwantstogrowthreetimesfasterthantheindustrycanitbeatth"
+  "gulfoilwantstogrowthreetimesfasterthantheindustrycanitbeatth",
+  "f6c6f3977ed68a6b",
+  "ustankerfreightetfbwetsoars3631amidmiddleeastconflict"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-27",
-  "count": 24
+  "count": 26
  },
- "last_run": "2026-12-27T10:20:22.231879+02:00",
+ "last_run": "2026-12-27T10:25:19.226194+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
@@ -976,6 +976,10 @@
   {
    "d": "2026-12-27",
    "t": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "U.S. Tanker-Freight ETF BWET Soars 3,631% Amid Middle East Conflict - 매일경제"
   }
  ]
 }
