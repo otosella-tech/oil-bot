@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "2b7e9fd487d7f3b7",
-  "iraqsaystankerattackshavecausedmorethan700millionindamage",
   "b98d4b7cd47b21c8",
   "oilpricesextendlossesastrumpremarkseasesupplyconcerns",
   "f7a1cb0338a34f7b",
@@ -603,7 +601,9 @@
   "1d678fe9581a58ce",
   "oilisafiniteresourcetheculturalandarchaeologicalwealthofturk",
   "bb8f240e84eceb9d",
-  "trumpdriventankeretfturns10millionwoninto370million"
+  "trumpdriventankeretfturns10millionwoninto370million",
+  "61e31d7b0291f91d",
+  "brazilextendsits12crudeoilexporttaxforanother60days"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -615,7 +615,7 @@
   "date": "2026-12-27",
   "count": 50
  },
- "last_run": "2026-12-27T23:25:20.999121+02:00",
+ "last_run": "2026-12-27T23:30:38.738573+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
