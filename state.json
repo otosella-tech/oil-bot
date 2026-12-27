@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "8c429130a9dfec4c",
-  "oilmarketsenter2027amplysuppliedbuthighlyuncertain",
   "675d92c717c67b4b",
   "brentcrudeprice9080closeastankerishitoffoman",
   "190fd2dd895e8a19",
@@ -603,7 +601,9 @@
   "6f318d0f1277cbde",
   "crudeoildipsamideasingsupplyconcernsusinventoryincrease",
   "784505c7613b2b5a",
-  "japansnuclearcomebackisrunningoutoftime"
+  "japansnuclearcomebackisrunningoutoftime",
+  "2d31685e34bf987a",
+  "indiasoilandgassectoreyes2027strategicresilience"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -615,7 +615,7 @@
   "date": "2026-12-27",
   "count": 48
  },
- "last_run": "2026-12-27T19:45:22.311059+02:00",
+ "last_run": "2026-12-27T19:50:23.030809+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
