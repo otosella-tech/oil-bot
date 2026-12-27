@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "e4d850833ac8fa54",
-  "oilpricetodaydecember24brentcrudedipsto90astrumpslatestcomme",
   "ab94d3034cdb2d92",
   "newwindintrumpallyburgumsoilrichhomestatedespitefederalroadb",
   "3cb47daba6446f9b",
@@ -603,7 +601,9 @@
   "01266b9dcc1fde83",
   "middleeastlngshippingrecoversto50ofprecrisislevel",
   "0f4785297129fcea",
-  "editorialoilandgaskeytocanadasprosperity"
+  "editorialoilandgaskeytocanadasprosperity",
+  "a81c153be6e04109",
+  "insidetheusoilplayunlockingiraqs12millionbpdmegafieldreset"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -612,267 +612,11 @@
   "Brent": 88.22
  },
  "llm": {
-  "date": "2026-12-26",
-  "count": 43
+  "date": "2026-12-27",
+  "count": 2
  },
- "last_run": "2026-12-27T01:55:18.109821+02:00",
+ "last_run": "2026-12-27T02:00:33.413528+02:00",
  "sent_stories": [
-  {
-   "d": "2026-12-23",
-   "t": "Escalation of Tanker Attacks in the Middle East Supports Crude Oil Prices - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "UK maritime agency confirms report of tanker attack near Iraq’s Basra Oil Terminal - Anadolu Ajansı"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies - Bloomberg.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Global oil surplus expected for 2027 — as US gas prices fall to lowest since Iran War began - New York Post"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount - Nation Thailand"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Global oil surplus expected for 2027 as US gas prices hit record lows since start of Iran war - New York Post"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows - investingLive"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Indian shares seen opening flat; oil surge dents sentiment - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil surge poised to test bullish bets on Indian rupee - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "DOJ turns to ancient body of law to capture Iranian oil tankers — 'we’d have to conduct a séance' - Fortune"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims - WSJ"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Crude oil prices dip as Trump rules out immediate attack on Iran - BusinessLine"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Brent Declines After Trump Says ‘No Immediate Plan’ To Attack Iran, Saudi Crude Exports Hit Eight-Month High, Oil Stocks Rally In 2026 - Stocktwits"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "WTI holds losses near $84.00 as traders assess rising Saudi exports, escalating Middle East attacks - Mitrade"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices fall after Trump says no immediate plan on Iran - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil futures: Crude off highs as Trump rules immediate strikes on Iran - Quantum Commodity Intelligence"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Prices Fall After Trump Rules Out New Iran Attack... - www.jordannews.jo"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Big Oil Resists Spending Spree Despite Record 2026 Windfall - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Declines After Trump Says No Immediate Plan to Strike Iran - Energy Connects"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Attacks on Middle East Shipping Underpin Crude Oil Prices - Yahoo Finance"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Saudi Arabia Overtakes Russia as China's Top Oil Supplier in November - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Prices Slide As Trump Signals No Immediate Iran Strike - MarketForces Africa"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran - Quantum Commodity Intelligence"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Iran's Oil Blockade Could Reignite the War, DBS Warns"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Two oil tankers attacked off Basra port amid Iraq tensions - The Arab Weekly"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Why Is Oil Down Today? WTI Falls 4.2% to $80.83 as Trump Rules Out an Immediate Iran Attack - Around Prague"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Iran's new oil minister wins record backing as war, blockade squeeze revenues - Amwaj.media"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Energy briefs–oil falls over Trump statement while the U.S. issues new warnings to Iran - Oklahoma Energy Today"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran - WSJ"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Slips to $82.10 WTI After Trump Says No Immediate Iran Strike Plan - Energy News Beat"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus - Nasdaq"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "U.S. oil prices down 3% as crude stocks rise, Trump says no Iran attack plan - CNBC"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Iran says 2 more oil tankers hit mines in Strait of Hormuz - Anadolu Ajansı"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "EXCLUSIVE: Venezuelan shipping tycoon Ruperti says his detention followed bid to recoup $610 million from PDVSA - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq - globaloilshock.com"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "U.S. oil prices down 4% as crude stocks rise, Trump says no Iran attack plan - CNBC"
-  },
   {
    "d": "2026-12-24",
    "t": "Libya reopens crude oil pipeline after 53-day shutdown - Anadolu Ajansı"
@@ -1196,6 +940,10 @@
   {
    "d": "2026-12-26",
    "t": "Libya reopens Hamada–Zawiya oil pipeline after losing more than $56.8mn of output - IntelliNews"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset"
   }
  ]
 }
