@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c02efde2d10ffc32",
-  "iransirgcsays2tankersengagedinstsoiltransferexplodedinhormuz",
   "ca351a316149c167",
   "yourthursdaydec24guide10thingstodointheoilcityonchristmaseve",
   "bd2bf8fd02777ecb",
@@ -603,7 +601,9 @@
   "aca781480a1db6ab",
   "libyaloses568millioninoilrevenuecanthestateprotectitswealtha",
   "826e48e8ebf7abc6",
-  "oilpricefallstolowestsinceaugustonusiranwarpeacehopes"
+  "oilpricefallstolowestsinceaugustonusiranwarpeacehopes",
+  "69f5b8ce98fabac9",
+  "oilpricesdroptolowestlevelsinceaugustamidhopesofdeescalation"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-27",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-27T03:20:25.299926+02:00",
+ "last_run": "2026-12-27T03:25:20.372177+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
@@ -948,6 +948,10 @@
   {
    "d": "2026-12-27",
    "t": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian"
   }
  ]
 }
