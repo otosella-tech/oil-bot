@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "803260f3d8f8f54e",
-  "iraqioilexportstochinarise51innovemberasindependentrefinerss",
   "0987af9f859c7972",
   "oilfuturescrudeloweraftertrumpcommentserodesweeklygains",
   "932a84ea7afd3045",
@@ -603,7 +601,9 @@
   "fbbd976a2689438f",
   "wticrudeoilfutureshit2monthlowsasgeopoliticaltensionsease",
   "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026"
+  "currentpriceofoilasofnovember302026",
+  "dadaef71236798c5",
+  "crudeoilpricetodaybrentfuturesfallaftertrumpannouncesrussiau"
  ],
  "releases_done": {},
  "last_digest": "2026-12-26",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-27",
-  "count": 6
+  "count": 8
  },
- "last_run": "2026-12-27T05:30:27.410353+02:00",
+ "last_run": "2026-12-27T05:35:17.747311+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
@@ -952,6 +952,10 @@
   {
    "d": "2026-12-27",
    "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine"
   }
  ]
 }
