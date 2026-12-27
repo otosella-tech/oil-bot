@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "22f76ae995a5ecc9",
-  "thesezombieenergyprojectsarerisingfromthedead",
   "baf768d81f367936",
   "oilfallsonhigherusinventoriesriskseasinginthemiddleeast",
   "0a2d9577f66d7b5b",
@@ -603,7 +601,9 @@
   "8f505dc80596a65d",
   "crudeoilpricespressuredassuppliesflowthroughthemiddleeast",
   "b191f80e7439e6d8",
-  "irgcsaystwotankershitnavalminesinstraitofhormuz"
+  "irgcsaystwotankershitnavalminesinstraitofhormuz",
+  "f53005882860bc01",
+  "chinasoilgasoutputsetsrecordunderpinningenergysecurity"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -615,7 +615,7 @@
   "date": "2026-12-27",
   "count": 48
  },
- "last_run": "2026-12-27T17:45:22.756936+02:00",
+ "last_run": "2026-12-27T17:50:22.959401+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
