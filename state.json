@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "dfcbf32997b77440",
-  "journeyfinancialownerexplainstheebbsandflowsofcrudeoilprices",
-  "1181e059927d4d2b",
-  "wtipriceforecastfailedbreakoutraisesdownsiderisk",
-  "1b3168059a073db4",
-  "yearinreviewpartioilcitynewsstop10storiesfor2026",
   "838aa716b7f9d362",
   "forecastersseeoilglutin2027",
   "6e56c9fa984d6df9",
@@ -603,7 +597,13 @@
   "fc950ded6598c02e",
   "iraqadoptsnewmarketingpolicytoexportcrudeoilfananews",
   "b20949f4e32ab33f",
-  "wticrudeoilholdsnear80asholidayliquidityfades"
+  "wticrudeoilholdsnear80asholidayliquidityfades",
+  "524627bef6c468d6",
+  "whyisntthepriceofoilevenhigher",
+  "a6e2a2db16fdeaae",
+  "crudeoilcutslossesastraderseyeg7fuelrelease",
+  "15669c775ab0ce87",
+  "currentpriceofoilasofnovember252026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -615,7 +615,7 @@
   "date": "2026-12-27",
   "count": 50
  },
- "last_run": "2026-12-27T22:10:21.750553+02:00",
+ "last_run": "2026-12-27T22:15:23.856042+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
