@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b98d4b7cd47b21c8",
-  "oilpricesextendlossesastrumpremarkseasesupplyconcerns",
   "f7a1cb0338a34f7b",
   "tcenergyeyeslongtermgrowthwithc583bpipelineinvestments",
   "0a07d421d9894c26",
@@ -603,7 +601,9 @@
   "bb8f240e84eceb9d",
   "trumpdriventankeretfturns10millionwoninto370million",
   "61e31d7b0291f91d",
-  "brazilextendsits12crudeoilexporttaxforanother60days"
+  "brazilextendsits12crudeoilexporttaxforanother60days",
+  "4a6fc01e2dfd316d",
+  "oilreachesbeachesin9brazilianmunicipalities"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -615,7 +615,7 @@
   "date": "2026-12-27",
   "count": 50
  },
- "last_run": "2026-12-27T23:50:22.507972+02:00",
+ "last_run": "2026-12-27T23:55:35.962557+02:00",
  "sent_stories": [
   {
    "d": "2026-12-24",
