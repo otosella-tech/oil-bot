@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "9b1af86db2a00b14",
-  "crudeoilpricesandrefinerymarginsgenerallyincreasedthroughout",
-  "8b33d9404a75f056",
-  "currentpriceofoilasofdecember32026",
   "1bdfb58d4d988769",
   "chinaeyesrareearthexportbanasuschipwarescalates",
   "3c635c958c7bcdc1",
@@ -603,7 +599,11 @@
   "11c47343b8591ec5",
   "kazakhstansoilexportstotrkiyerise56to231billion",
   "5edec72d199a2e2f",
-  "2violatingoiltankersexplodedinnorthkhasabwesthormuz"
+  "2violatingoiltankersexplodedinnorthkhasabwesthormuz",
+  "811ded77ecfa24cf",
+  "oilfuturesstabilizeafterspikefollowingusstrikeoncuba",
+  "224db828a8b1449e",
+  "whyuzbekistanwantsa20milliontonoilpipelinefromrussia"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-12-28T13:20:23.522589+02:00",
+ "last_run": "2026-12-28T13:25:20.476435+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -996,6 +996,10 @@
   {
    "d": "2026-12-28",
    "t": "2 violating oil tankers exploded in north Khasab, west Hormuz - Mehr News Agency"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Oil futures stabilize after spike following U.S. strike on Cuba - CNBC"
   }
  ]
 }
