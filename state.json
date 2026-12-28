@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "bfa20508990f012a",
-  "uscrudeoilinventoriesdropdespiteexpectedbuild",
   "d218ff45121de9ff",
   "arabiangulfoilcompanyresumesoperationsatalhamadafield",
   "a8badc9be2ec0f25",
@@ -603,7 +601,9 @@
   "9efdf44148ca5e12",
   "trumpadministrationcitesthreatstolouisianacommerceincubastri",
   "b50c57b2cffe3707",
-  "malaysiapalmoilgainsgroundasexportmomentumandfuturesrallyboo"
+  "malaysiapalmoilgainsgroundasexportmomentumandfuturesrallyboo",
+  "72276addb01d1104",
+  "nigeriaandalgeriaadvance13billiontrans"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T18:25:19.477409+02:00",
+ "last_run": "2026-12-28T18:30:29.281517+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -1072,6 +1072,10 @@
   {
    "d": "2026-12-28",
    "t": "Tankers Catch Fire in Strait of Hormuz: IRGC Navy - Tasnim"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline"
   }
  ]
 }
