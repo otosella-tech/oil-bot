@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "db063a36b7fdf3d7",
-  "dieselpricesfallagainbutriseinshippingattacksaddstouncertain",
   "29d15fdd2c62a61c",
   "uscrudeoilinventoriesriseby800000barrelsdespiteexpecteddecli",
   "397f80a57af7a2df",
@@ -603,7 +601,9 @@
   "7359bfc0d4bc13ef",
   "crudeoilpricefindssupportatitssimplemovingaverageanalysis281",
   "d7a51684492d26dd",
-  "stockmarkettodaysensexopensflatniftybelow25300yesbankjumps4"
+  "stockmarkettodaysensexopensflatniftybelow25300yesbankjumps4",
+  "d040d61f60b378f3",
+  "oilpriceseasenaturalgasplungesnearly6"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 20
  },
- "last_run": "2026-12-28T06:00:32.478294+02:00",
+ "last_run": "2026-12-28T06:05:18.783952+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
