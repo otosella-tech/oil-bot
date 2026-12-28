@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "050338434ba698cd",
-  "iransoilministertousclaimsoilisnotsoldonsocialmedia",
   "5cb605a09599c274",
   "goldheadstoward4360asoilpricesslideforecastsshaping2027",
   "c03e63fb1c4304ee",
@@ -603,7 +601,9 @@
   "ffebf890cef6b268",
   "whatcubahasthatvenezueladoesntastrumplaunchesstrikes",
   "00ef0ad5f22fbff3",
-  "oilpricessettlelowershakingoffusstrikeoncuba"
+  "oilpricessettlelowershakingoffusstrikeoncuba",
+  "3244f90c4e501b38",
+  "crudeoilpricesriseonhormuzriskingulf28dec2026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 4
+  "count": 6
  },
- "last_run": "2026-12-29T00:25:34.872332+02:00",
+ "last_run": "2026-12-29T00:30:29.358067+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1020,6 +1020,10 @@
   {
    "d": "2026-12-29",
    "t": "What Cuba Has That Venezuela Doesn’t as Trump Launches Strikes - Newsweek"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Crude Oil Prices Rise on Hormuz Risk in Gulf, 28 Dec 2026 - CMB News"
   }
  ]
 }
