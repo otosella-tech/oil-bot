@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "16b4328ee0b0552d",
-  "russiainstallsnewrefiningunitstoboostdomesticfuelsupply",
-  "54770dca49464bf1",
-  "gulfoilwantstogrowthreetimesfasterthantheindustrycanitbeatth",
   "f6c6f3977ed68a6b",
   "ustankerfreightetfbwetsoars3631amidmiddleeastconflict",
   "4b71588550a06603",
@@ -603,7 +599,11 @@
   "60596615983016e1",
   "usoilreservesinksto2557millionbarrelslowestsince1982",
   "2148decf7876cf04",
-  "crudeoilgoldpricesfallinearlyustradeamidgeopoliticaltensions"
+  "crudeoilgoldpricesfallinearlyustradeamidgeopoliticaltensions",
+  "920c18d2876f135b",
+  "strategicpetroleumreservehitslowestlevelinrecordedhistory",
+  "7997a5a79f154099",
+  "oilturnslowerafterusstrikeoncubabrentwtifallmorethan1abarrel"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T17:35:21.425348+02:00",
+ "last_run": "2026-12-28T17:40:23.920154+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
