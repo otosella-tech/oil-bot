@@ -4,14 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b97497586f2f5a93",
-  "texasupstreamoiljobscountholdssteady",
-  "75091683194ed313",
-  "currentpriceofoilasofdec232026",
-  "59df743f6799e19b",
-  "theglobaloilshockthatwasnt",
-  "5f998859819a53a5",
-  "btcpricenewsbitcoinzoomsabove50000inchristmasrally",
   "92eb6168c316e11c",
   "motoristsmayfacehigherfuelcostsnextweekwithoilcompaniesexpec",
   "413d32cf2fe320c6",
@@ -603,7 +595,15 @@
   "f3535b2829b4b8d7",
   "oilfallsasuspushfordirecttalkswithiranreducesmiddleeasttensi",
   "ed99161ba89b7261",
-  "brentcrudefallsbelow90despitestraitofhormuztensionsiransaysn"
+  "brentcrudefallsbelow90despitestraitofhormuztensionsiransaysn",
+  "cb5f15a5bf27370f",
+  "malaysianpalmoilfallsasrivaloilsandcrudeweaken",
+  "277a8e350fed43a3",
+  "wticlimbstonear8100amidstraitofhormuzattacksportblockade",
+  "1ad8ed5fce2005c6",
+  "currentpriceofoilasofdecember82026",
+  "6eb03ce8ec79e20e",
+  "oilfalls6aspoliticalshiftsintheusandisraelraisehopesofiranwa"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 18
+  "count": 20
  },
- "last_run": "2026-12-28T04:50:27.734378+02:00",
+ "last_run": "2026-12-28T04:55:16.466989+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -932,6 +932,14 @@
   {
    "d": "2026-12-28",
    "t": "Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says \"No Negotiations,\" Supply Glut Fears Weigh - BigGo Finance"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade - FXStreet"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
   }
  ]
 }
