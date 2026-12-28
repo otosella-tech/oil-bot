@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "7571b60ab38fe74e",
-  "iransays4oiltankershitnavalminesnearstraitofhormuz",
   "2741ceea4b9442b3",
   "gasdemandafter2027dependsonwhetherwillaipayforitself",
   "7da3968f8df93d93",
@@ -603,7 +601,9 @@
   "8dfe3599183dd878",
   "usstrategicpetroleumreserveinventoriesfalltorecordlow",
   "8cb8d871ab87fca3",
-  "chadparliamentapprovesoildealswithcancocoenergyandpetrochad"
+  "chadparliamentapprovesoildealswithcancocoenergyandpetrochad",
+  "82b4c76623f63820",
+  "currentpriceofoilasofdecember242026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T20:40:23.456921+02:00",
+ "last_run": "2026-12-28T20:45:23.986478+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
