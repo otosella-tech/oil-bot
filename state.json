@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "e6971ba1a468a6d5",
-  "currentpriceofoilasofdecember102026",
   "fb87054a95941b6e",
   "eiashowsuspetroleuminventoriesresumetheirclimb",
   "24003e7c51217630",
@@ -603,7 +601,9 @@
   "70754ba94d2d003d",
   "oilpriceadjustmentseffectivetuesdaydecember292026oilcompanie",
   "bdaa60a2c5b80987",
-  "abusennangpctofracgpo1xwell"
+  "abusennangpctofracgpo1xwell",
+  "d18dfba5e953d1ba",
+  "wvugraduatesinhighdemandamongoilandgascompanies"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 34
  },
- "last_run": "2026-12-28T10:25:18.901105+02:00",
+ "last_run": "2026-12-28T10:30:29.577629+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
