@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "656976a21f2efafa",
-  "twotankerscatchfireinstraitofhormuz",
   "bae9e4f75b4de01d",
   "oilcompaniesmovedtodeepgulfwaterstherustingwellsonlouisianas",
   "f04c5dc7e6423d26",
@@ -603,7 +601,9 @@
   "fc184429aeaf1c0c",
   "gridconstraintsthreatenuktruckandbuselectrificationgoals",
   "fad6685c3bfd8bdb",
-  "oilpricesedgelowershakingoffusstrikeoncuba"
+  "oilpricesedgelowershakingoffusstrikeoncuba",
+  "226c569c56cbdefb",
+  "oilpricessteadyshakingoffusstrikeoncubabyreuters"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T19:50:25.203882+02:00",
+ "last_run": "2026-12-28T19:55:20.142293+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -1088,6 +1088,10 @@
   {
    "d": "2026-12-28",
    "t": "Oil prices edge lower, shaking off US strike on Cuba - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Oil prices steady, shaking off US strike on Cuba By Reuters - Investing.com"
   }
  ]
 }
