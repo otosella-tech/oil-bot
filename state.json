@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "42b7e1e5ca566a0f",
-  "brentcrudeoilpriceondec242026at500pmest",
   "b99e2456e655401f",
   "uscrudeoilinventoriesunexpectedlyedgemodestlyhigher",
   "2df6cb0af7b60425",
@@ -603,7 +601,9 @@
   "3804d171ae408b86",
   "deleksbigspringrefinerycutsrunaftermalfunction",
   "a7f9d27ad26f0d78",
-  "tankerstruckinstraitofhormuzinlatestroundofattacks"
+  "tankerstruckinstraitofhormuzinlatestroundofattacks",
+  "e1b15c1f8856b813",
+  "sesamepricessteadyinindia28dec2026eur162kgfob"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 34
  },
- "last_run": "2026-12-28T08:50:22.725869+02:00",
+ "last_run": "2026-12-28T08:55:36.918155+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
