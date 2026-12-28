@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "62e00778fe907241",
-  "hr702toadapttochangingcrudeoilmarketconditions",
   "29adc6adeb50cd72",
   "crudeoilpricesslipwtislidesbelow81brentweakenstoo",
   "163b949a9a3167d0",
@@ -603,7 +601,9 @@
   "0673bdbd8b96083b",
   "eiauscrudeoilinventoriesup24millionbbl",
   "21856dae7bf0b913",
-  "crudeoilpricestodaybrentnear91wtiaround81amidusirantensionsw"
+  "crudeoilpricestodaybrentnear91wtiaround81amidusirantensionsw",
+  "12dc4e00b4d92664",
+  "crudeoilfuturesriseonpositiveglobaltrends"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 34
  },
- "last_run": "2026-12-28T09:40:33.361588+02:00",
+ "last_run": "2026-12-28T09:45:25.640080+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
