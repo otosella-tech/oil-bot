@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "4890de3b7550c8dd",
-  "hormuzattackscausecatastrophicoilspills",
   "8504eb476f9d8d22",
   "crudeoilpricessurgeonconcernsoverglobalsupplydisruptions",
   "ad6f6ff0d9bd50ca",
@@ -603,7 +601,9 @@
   "96979ca1dd51c5cf",
   "guyanaclosesinonvenezuelasoiloutputaswashingtontakeschargeof",
   "7e50c4e3f0bc5bce",
-  "tankerscatchfireinstraitofhormuzirgcnavy"
+  "tankerscatchfireinstraitofhormuzirgcnavy",
+  "577cdc79999bb142",
+  "recordlowusemergencyoilreserveshitrecordlowasglobalsupplycon"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T17:15:22.776608+02:00",
+ "last_run": "2026-12-28T17:20:23.826141+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
