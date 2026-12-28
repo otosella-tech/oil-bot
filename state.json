@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "2c55522445f4abb2",
-  "usoilrigcountcontinuestocreepup",
-  "f6c9641e24424117",
-  "crudeoilpricesretreatasmiddleeasttensionsease",
   "3f70b533267ca1e6",
   "chinamakesnewinroadsintocentralasiasenergyandminingsectors",
   "3e2fade52c732e15",
@@ -603,7 +599,11 @@
   "f4615d72687d1ecb",
   "theoilandgassituationtherigsjustkeeponcoming",
   "ad1e7ce19688a432",
-  "usstrikescubahowcrudeoilgoldsensexrupeebitcoinreactedtofresh"
+  "usstrikescubahowcrudeoilgoldsensexrupeebitcoinreactedtofresh",
+  "37a6630eadd8efbd",
+  "80oilcouldbethenewnormalin2027",
+  "2fe856f88047451b",
+  "oilholdssteadyamidongoingtankerattacksinmiddleeast"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 38
+  "count": 40
  },
- "last_run": "2026-12-28T11:55:38.134235+02:00",
+ "last_run": "2026-12-28T12:00:32.605556+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -976,6 +976,10 @@
   {
    "d": "2026-12-28",
    "t": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows - Reuters"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Oil Holds Steady Amid Ongoing Tanker Attacks In Middle East - Nasdaq"
   }
  ]
 }
