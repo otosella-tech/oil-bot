@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "450e080c4dd76b40",
-  "crudeoils40rallysetforbiggestgainsince2021thankstoiranwarwha",
   "9bff201b65f2ca74",
   "oilexportsthroughhormuzhavereboundedatacost",
   "f3bbc2f1ae9ca053",
@@ -603,7 +601,9 @@
   "e6971ba1a468a6d5",
   "currentpriceofoilasofdecember102026",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "8ad2e5cf25c43d40",
+  "petroecuadorrestartscrudeexportsafterfloodingdisruption"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 34
  },
- "last_run": "2026-12-28T10:40:23.259052+02:00",
+ "last_run": "2026-12-28T10:45:21.814239+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
