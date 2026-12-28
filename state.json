@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "5f443bfdc6ed1ae1",
-  "oilpricestofallin2027asmiddleeastexportsreturnwallstreetbank",
   "b97497586f2f5a93",
   "texasupstreamoiljobscountholdssteady",
   "75091683194ed313",
@@ -603,7 +601,9 @@
   "f56e613303429f1c",
   "10monthsofmiddleeastconflicthowmuchbrentcrudewticosttoday",
   "f3535b2829b4b8d7",
-  "oilfallsasuspushfordirecttalkswithiranreducesmiddleeasttensi"
+  "oilfallsasuspushfordirecttalkswithiranreducesmiddleeasttensi",
+  "ed99161ba89b7261",
+  "brentcrudefallsbelow90despitestraitofhormuztensionsiransaysn"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-28T04:45:21.755034+02:00",
+ "last_run": "2026-12-28T04:50:27.734378+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -928,6 +928,10 @@
   {
    "d": "2026-12-28",
    "t": "Oil falls as US push for direct talks with Iran reduces Middle East tensions By Reuters - Investing.com"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says \"No Negotiations,\" Supply Glut Fears Weigh - BigGo Finance"
   }
  ]
 }
