@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c93502e788a7b232",
-  "dollarslipsasstocksrallyandcrudepricesfall",
-  "6eb03ce8ec79e20e",
-  "oilfalls6aspoliticalshiftsintheusandisraelraisehopesofiranwa",
   "ece1cb4be220507b",
   "usingwasteheattoturnfishbyproductsintovaluablemarineoil",
   "35f9e191c8862ef4",
@@ -603,7 +599,11 @@
   "20501d5b30f53ccd",
   "irgcsaystwooiltankershitminesandcatchfirenearstraitofhormuz",
   "740bba33d4cc9a21",
-  "the5mostreadoilpricestoriesof2026andthepoliticsbehindthem"
+  "the5mostreadoilpricestoriesof2026andthepoliticsbehindthem",
+  "52df29f5d6dd85f8",
+  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
+  "8688eebbf81cf61e",
+  "brentslipsbelow90oilfallsastrumpfocusesoneconomicpressureoni"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 12
+  "count": 14
  },
- "last_run": "2026-12-28T04:15:22.791541+02:00",
+ "last_run": "2026-12-28T04:20:21.284128+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -920,6 +920,10 @@
   {
    "d": "2026-12-28",
    "t": "IRGC says two oil tankers hit mines and catch fire near Strait of Hormuz - Iran International"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran - CNBC TV18"
   }
  ]
 }
