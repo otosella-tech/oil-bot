@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "1ce51c4ce488aace",
-  "currentpriceofoilasofnovember302026",
   "dadaef71236798c5",
   "crudeoilpricetodaybrentfuturesfallaftertrumpannouncesrussiau",
   "8d7de6921059370f",
@@ -603,7 +601,9 @@
   "de41e61fc26dae30",
   "aegoncompleteseur350millionsharebuyback",
   "71c26f0b9d93178c",
-  "asianrefinersseek2027safeguards"
+  "asianrefinersseek2027safeguards",
+  "9f1d383279c43080",
+  "asianrefinersseekstrongersafeguardsin2027middleeastcrudecont"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T16:20:23.643868+02:00",
+ "last_run": "2026-12-28T16:25:18.945739+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
