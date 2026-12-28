@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "0576c5c32269f1ae",
-  "fromdatacenterstovenezuelanoildeals10houstonenergycompaniest",
   "12219c758c578c17",
   "refinerskeepfuelpricesunchangedfor15thweek",
   "971bb47c444b31e0",
@@ -603,7 +601,9 @@
   "7be9abf967ac672d",
   "onegasincexpectstosettleforwardsaleagreementsandreceivenetpr",
   "6ed139a9dd2c3e56",
-  "dieselfallsbelow5agallonforfirsttimeinfivemonths"
+  "dieselfallsbelow5agallonforfirsttimeinfivemonths",
+  "67610abe0f71f9d5",
+  "europesrussianlngbanarriveswithgasstorageatfive"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -612,107 +612,11 @@
   "Brent": 88.27
  },
  "llm": {
-  "date": "2026-12-28",
-  "count": 60
+  "date": "2026-12-29",
+  "count": 2
  },
- "last_run": "2026-12-28T23:55:18.795168+02:00",
+ "last_run": "2026-12-29T00:00:33.358544+02:00",
  "sent_stories": [
-  {
-   "d": "2026-12-25",
-   "t": "Iran’s War Is Raising the Cost of Keeping the Lights On across the Middle East - Middle East Forum"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iraq says tanker attacks have caused more than $700 million in damage - Arab News"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Trading Heavyweights Help Keep Oil Flowing Through Hormuz - Energy Intelligence"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil News: WTI and Brent Slip as War Premium Eases Despite Fresh Tanker Attack - FXEmpire"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil Wavers as Hormuz Flows Hold Steady - Rigzone"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil steady as Iran fears ease; crude set for 40% annual gain By Reuters - Investing.com"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Crude Oil: Prices Stabilize as Iranian Attacks Have Limited Impact on Crude Shipments Through the Strait of Hormuz - 富途牛牛"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iran suspected of using tanker attacks to stop Iraq's push against militias - Iran International"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil settles flat for the week even as Iran escalates ship attacks - www.thenationalnews.com"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iraq estimates damage from recent tanker attacks at more than $700 million - The Arab Weekly"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks - Iran International"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Russian government says new equipment at oil plants will boost fuel supply - Yahoo Finance UK"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Iran's Christmas message to America: threats, conspiracy theories and psychological warfare - Ynetnews"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth"
-  },
   {
    "d": "2026-12-26",
    "t": "Coast Guard investigating cause of oil tanker collision off southwestern coast - Yonhap News Agency"
@@ -1108,6 +1012,10 @@
   {
    "d": "2026-12-28",
    "t": "Iraq transfers oil shipping risks to buyers amid Hormuz disruptions - Oil & Gas 360"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
   }
  ]
 }
