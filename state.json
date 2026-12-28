@@ -4,14 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "d314c35e66cbb709",
-  "goldtumblesamidadvancingcrudeoilpriceshawkishfedoutlook",
-  "93c5db2fdee18705",
-  "russiasoilrefiningcapacityisrunningout2027couldbethefinalstr",
-  "2605f8d63f6df486",
-  "currentpriceofoilasofdecember152026",
-  "a9950c5acc3ee5d5",
-  "irhtoinvest125binessarenergybusiness",
   "712af2e2204db755",
   "currentpriceofoilasofdecember72026",
   "ef7924a4e321b1db",
@@ -603,19 +595,27 @@
   "c2fc8a9a0c161e48",
   "fujairahfueloilstocksriseindecembernewsandstatistics",
   "a28a6ff9d56f044d",
-  "thecrudeoilassayforaastahansteenhasbeenupdated"
+  "thecrudeoilassayforaastahansteenhasbeenupdated",
+  "7f509eb18d3f6a04",
+  "oilpricesholdsteadyasuspushesfordirecttalkswithiran",
+  "4913ebdbe5b4eeb2",
+  "naturalgasandoilforecastbrentholds8751onkplerblockadecallgas",
+  "788be713109d0f12",
+  "oilfallsonushousevotetocurbiranwarnetanyahudeparture",
+  "f127d20f0795b772",
+  "crudeoilpricespressuredbydollarstrengthandriskoffsentiment"
  ],
  "releases_done": {},
- "last_digest": "2026-12-27",
+ "last_digest": "2026-12-28",
  "digest_prices": {
-  "WTI": 80.63,
-  "Brent": 87.94
+  "WTI": 81.07,
+  "Brent": 88.27
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 22
+  "count": 30
  },
- "last_run": "2026-12-28T07:55:26.365884+02:00",
+ "last_run": "2026-12-28T08:00:33.480579+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -944,6 +944,14 @@
   {
    "d": "2026-12-28",
    "t": "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters"
   }
  ]
 }
