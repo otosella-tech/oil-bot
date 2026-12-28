@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "231ce3483a336ebd",
-  "oilpriceforecastbrentgains48in2026butcouldfallto77nextyear",
   "9b7759fdf6b5ad58",
   "oilpricesfallasrisingusinventoriesoffsetmiddleeastsupplyfear",
   "4821ad37a064b805",
@@ -603,7 +601,9 @@
   "ffc6fa1f65e1359f",
   "thecrudeimperativethepetrocentricstateofusforeignpolicyinthe",
   "2605f8d63f6df486",
-  "currentpriceofoilasofdecember152026"
+  "currentpriceofoilasofdecember152026",
+  "712af2e2204db755",
+  "currentpriceofoilasofdecember72026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 30
  },
- "last_run": "2026-12-28T08:05:22.046815+02:00",
+ "last_run": "2026-12-28T08:10:24.302298+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
