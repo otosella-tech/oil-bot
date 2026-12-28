@@ -4,18 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c30fd8c24de9d521",
-  "chinascrudeoilimportsfellinthesecondquarter",
-  "8430cb043135975a",
-  "whyasiaandeuropeareturningtouscrudeoilopenmarkets",
-  "328f73ac7b84e560",
-  "uscrudeoildeclinesto85abarrelonrecoveringmiddleeastexports",
-  "5450cebe1ab4aa9e",
-  "oilsteadyasiranfearseasecrudesetfor40annualgain",
-  "534f6ce9ac5f7015",
-  "elniorainskill100plusinecuadortriggeroilspill",
-  "fc950ded6598c02e",
-  "iraqadoptsnewmarketingpolicytoexportcrudeoilfananews",
   "b20949f4e32ab33f",
   "wticrudeoilholdsnear80asholidayliquidityfades",
   "524627bef6c468d6",
@@ -603,7 +591,19 @@
   "bd9845d2bc4fe250",
   "whydidtrumporderstrikesoncubawhatweknowabouttheconflicttheoi",
   "7d00a8e03aa77642",
-  "trumpstrikescubaoilpricesfallfornow"
+  "trumpstrikescubaoilpricesfallfornow",
+  "709248dbd04f70ae",
+  "crudeoilpricesriseasiraqshiftshormuzrisk28dec2026",
+  "c99836a16b8352b2",
+  "fibrobiologicsincentersintosecuritiespurchaseagreementsforpr",
+  "66779a7d1ef115af",
+  "canadianoiloutputrisesinoctober",
+  "a53b37e209cae715",
+  "oilsteadieswithusirandeadlockandattacksonshipsinfocus",
+  "0925ec3076b70e77",
+  "exxonsimperialdeferscapexcutsamidoilsandssetbacks",
+  "fd55fd5f98ca75a3",
+  "twotankersstrucknearomaninstraitofhormuztestingoilmarketscal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 8
+  "count": 10
  },
- "last_run": "2026-12-29T01:20:24.043289+02:00",
+ "last_run": "2026-12-29T01:25:19.189344+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1028,6 +1028,18 @@
   {
    "d": "2026-12-29",
    "t": "Why Iraq Won't Leave OPEC in 2027"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026 - CMB News"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm - investingLive"
   }
  ]
 }
