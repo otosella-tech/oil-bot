@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "325f78c4bca8918b",
-  "currentpriceofoilasofnovember192026",
   "f3d9c678b89efe61",
   "dollarfallsonstockstrengthandcrudeoilweakness",
   "e48f11e2b529d1e3",
@@ -603,7 +601,9 @@
   "5d6b4813974e0c5d",
   "yearinreviewcvrenergybuysrefineriesfrommarathonpetroleumfor4",
   "5c10d4728e3fb910",
-  "libyatargets2millionbarrelsofdailyoiloutputastripoliprepares"
+  "libyatargets2millionbarrelsofdailyoiloutputastripoliprepares",
+  "bac2979133f064ea",
+  "crudeoilpricespullbacksharplyafterovernightsurge"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-28",
   "count": 60
  },
- "last_run": "2026-12-28T21:50:21.212316+02:00",
+ "last_run": "2026-12-28T21:55:22.466426+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
