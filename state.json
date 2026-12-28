@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026",
   "1ad8ed5fce2005c6",
   "currentpriceofoilasofdecember82026",
   "30fb9de2f7ae4e56",
@@ -603,7 +601,9 @@
   "f8492a7c9d991288",
   "oilholdssteadyaswarriskeases",
   "ec8b9a6cafa38710",
-  "crewsinvestigate1700gallonoilspillatstoningtonpublicschoolbu"
+  "crewsinvestigate1700gallonoilspillatstoningtonpublicschoolbu",
+  "1ab09c58cba23a0b",
+  "livetrumpwarnsiranovernuclearprogramusofferofdirecttalksstil"
  ],
  "releases_done": {},
  "last_digest": "2026-12-27",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-28",
-  "count": 2
+  "count": 4
  },
- "last_run": "2026-12-28T02:30:29.005512+02:00",
+ "last_run": "2026-12-28T02:35:18.374215+02:00",
  "sent_stories": [
   {
    "d": "2026-12-25",
@@ -892,6 +892,10 @@
   {
    "d": "2026-12-28",
    "t": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered - Iran International"
   }
  ]
 }
