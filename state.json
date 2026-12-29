@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "72e9db92f9620e2c",
-  "crudeoilfutures",
   "4a2d6ccfff374525",
   "apyxmedicalcorporationannouncescommerciallaunchofapyxonecons",
   "a818ab3912392fa5",
@@ -603,7 +601,9 @@
   "9049e8b08b9abfcc",
   "oilfutureslittlechangedasmarketweighsirancubaevents",
   "6d168d3268d122d2",
-  "morethan500oilcoveredbirdshavebeenrescuedincaliforniaa1953sh"
+  "morethan500oilcoveredbirdshavebeenrescuedincaliforniaa1953sh",
+  "9a966f5425ea47fd",
+  "strategicpetroleumreservefallsto2557millionbarrelsitslowests"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T16:45:24.774983+02:00",
+ "last_run": "2026-12-29T16:50:25.158456+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
