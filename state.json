@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "22b9d2e9112cb44e",
-  "russiastrugglestofindnewoilbuyersaschinaandindiatake80ofitss",
-  "d148a5d6be229feb",
-  "nomuraholdingsinctoannouncethirdquarteroperatingresultsonfeb",
-  "e167ebdff1a9fb79",
-  "kenyajoinsaburgeoningclubofafricanoilproducers",
   "9f199b076b05d783",
   "forecastupdateforcrudeoil28122026",
   "c6f9ae3a991b7210",
@@ -603,7 +597,13 @@
   "613d048392f6eae2",
   "oilfuturescrudeflatasmarketassessesgeopoliticaluncertainty",
   "3fb187e3a769a9ee",
-  "treasuriesfallstockswaverascrudeoilrisesmarketswrap"
+  "treasuriesfallstockswaverascrudeoilrisesmarketswrap",
+  "347e98d5f74a1289",
+  "goldmansachsexpectshormuzbypasspipelinestocover80ofprewargul",
+  "6ad69abce9930ce2",
+  "specialreportinsidethetrumpcirclesscrambleforthespoilsofvene",
+  "e91a14290bad0fce",
+  "goldmansachsforecasts25billionpipelineexpansionasenergyinves"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T14:40:22.836932+02:00",
+ "last_run": "2026-12-29T14:45:23.547436+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1212,6 +1212,14 @@
   {
    "d": "2026-12-29",
    "t": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Goldman Sachs Expects Hormuz Bypass Pipelines to Cover 80% of Pre-War Gulf Oil Exports by 2028 - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Goldman Sachs Forecasts $25 Billion Pipeline Expansion as Energy Investment Shifts Towards Hormuz Alternatives - Yahoo Finance UK"
   }
  ]
 }
