@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "61e31d7b0291f91d",
-  "brazilextendsits12crudeoilexporttaxforanother60days",
-  "4a6fc01e2dfd316d",
-  "oilreachesbeachesin9brazilianmunicipalities",
   "8e74a4b821d1225f",
   "brentcrudeprice9080lastclosenewgulftankerhit",
   "28bacd96fa5e8533",
@@ -603,7 +599,11 @@
   "bc79d267ed217b3f",
   "oilpricesfallafterusstrikeonhavanasparksbriefrally",
   "5e7a373bc8982ba5",
-  "usairstrikeoncubahaslimitedimpactonglobalfinancialmarkets"
+  "usairstrikeoncubahaslimitedimpactonglobalfinancialmarkets",
+  "b9c9f954fddc5884",
+  "maisonsolutionsincadoptscorporategovernancereformspursuantto",
+  "64fbc01cca73ab21",
+  "europesrussianlngbanarriveswithgasstorageatfiveyearlow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-29T02:50:38.671320+02:00",
+ "last_run": "2026-12-29T02:55:19.877331+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1040,6 +1040,10 @@
   {
    "d": "2026-12-29",
    "t": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm - investingLive"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Europe's Russian LNG Ban Arrives With Gas Storage at Five-Year Low - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
