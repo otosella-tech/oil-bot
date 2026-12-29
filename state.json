@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "377b40f6e8deb15f",
-  "royalbankofcanadaamendsagencyagreementforus20000000000global",
   "5b679838e24e4fbd",
   "geneluxcorporationentersintonoteandwarrantpurchaseagreementf",
   "f4cdb07b169e6a09",
@@ -603,7 +601,9 @@
   "cd46c1295c413edb",
   "italyseizes88000litersofoilinolivesectorinspections",
   "bedd46afb56f495d",
-  "oilpricessettlelowershakingoffusstrikeoncuba"
+  "oilpricessettlelowershakingoffusstrikeoncuba",
+  "7c1e4a820bcc90bc",
+  "trumpweighsreturntomajorirancombatbutoilslipsbelow90"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-30",
   "count": 4
  },
- "last_run": "2026-12-30T00:05:18.947397+02:00",
+ "last_run": "2026-12-30T00:10:25.086982+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
