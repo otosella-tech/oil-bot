@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "58774cc65260e32c",
-  "uscrudeoilsuppliespostweeklyincrease",
   "0673bdbd8b96083b",
   "eiauscrudeoilinventoriesup24millionbbl",
   "21856dae7bf0b913",
@@ -603,7 +601,9 @@
   "7d2dd76bf26fe7af",
   "goldapproachesamakeorbreakpointasdownsiderisksintensify",
   "117aedf187acb51d",
-  "oilpricesriseashormuztankerattacksrevivesupplyconcerns"
+  "oilpricesriseashormuztankerattacksrevivesupplyconcerns",
+  "d346cf712f8d53cb",
+  "brentcrudeat9056onattacks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T10:05:30.937673+02:00",
+ "last_run": "2026-12-29T10:10:24.314249+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
