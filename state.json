@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "488cd1742c0e56ef",
-  "ecuadorcommitteebackstwoawardsinintracamposiiioilround",
-  "c9ddadaa2fd63c7d",
-  "ifyouowndevonstockwatchoilnotgas",
   "54201970fb7f06cd",
   "crudeoilrevenuesetatzeroin1406budgetbill",
   "22b9d2e9112cb44e",
@@ -603,7 +599,11 @@
   "1ae26fd3d0726439",
   "nglenergypartnerssellsitsgrandmesapipelineandexitscrudeoillo",
   "50aad73ae792adf7",
-  "sensexfalls337pointsasrisingcrudeoilpricesrattlemarkets"
+  "sensexfalls337pointsasrisingcrudeoilpricesrattlemarkets",
+  "c33a71623183b828",
+  "iraqtruckscrudetosyriaashormuzattacksmount",
+  "613d048392f6eae2",
+  "oilfuturescrudeflatasmarketassessesgeopoliticaluncertainty"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T14:25:21.720107+02:00",
+ "last_run": "2026-12-29T14:30:31.433164+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1208,6 +1208,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount"
   }
  ]
 }
