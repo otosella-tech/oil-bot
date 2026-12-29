@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c64c4dff120cc68a",
-  "stockmarkettodaygiftniftysignalscautiousstartglobalcuescrude",
-  "d0cf8c64fc3721e2",
-  "caribbeannationsoffertomediateastensionsbetweenuscubaescalat",
   "7359bfc0d4bc13ef",
   "crudeoilpricefindssupportatitssimplemovingaverageanalysis281",
   "d7a51684492d26dd",
@@ -603,7 +599,11 @@
   "1ad8ed5fce2005c6",
   "currentpriceofoilasofdecember82026",
   "5c018c611b13f76b",
-  "crudeoildropsasinvestorsassessprospectsofausirandiplomaticbr"
+  "crudeoildropsasinvestorsassessprospectsofausirandiplomaticbr",
+  "12947a9b7c704343",
+  "oilpriceforecastcrudereboundsashormuzattacksfuelsupplyfears",
+  "8545850619513ef4",
+  "indiansharesholdsteadyasoilpricesrise"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-12-29T06:40:36.913473+02:00",
+ "last_run": "2026-12-29T06:45:22.126574+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1108,6 +1108,10 @@
   {
    "d": "2026-12-29",
    "t": "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears - FXEmpire"
   }
  ]
 }
