@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "60596615983016e1",
-  "usoilreservesinksto2557millionbarrelslowestsince1982",
   "2148decf7876cf04",
   "crudeoilgoldpricesfallinearlyustradeamidgeopoliticaltensions",
   "920c18d2876f135b",
@@ -603,7 +601,9 @@
   "64f7e9ccf64a832c",
   "canadasnewstratusplotsvenezuelacomebac",
   "a00362875a662e7d",
-  "argentinasetforfirstcrudeimportsince2018amidrecordexports"
+  "argentinasetforfirstcrudeimportsince2018amidrecordexports",
+  "969add32954b0f5a",
+  "eiauscrudeoilinventoriesup800000bbl"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T17:55:21.034189+02:00",
+ "last_run": "2026-12-29T18:00:34.083439+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
