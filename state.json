@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "dc2df2200bbacdb4",
-  "eveningupdateforcrudeoil28122026",
   "00bc0f1157be253f",
   "warandsanctionsaredrivingiranintothearmsofthetaliban",
   "04ea1bae1f3c990b",
@@ -603,7 +601,9 @@
   "3e80400804039987",
   "crudeoilpricesdiponusiranpeacehopes",
   "c12a9e938f5a511b",
-  "largestoilproducersinafricanigerialeadsat17mnbd"
+  "largestoilproducersinafricanigerialeadsat17mnbd",
+  "08f3e8065eedf2e8",
+  "oilfuturesfallasmarketshrugsoffusstrikeoncuba"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T19:05:36.060237+02:00",
+ "last_run": "2026-12-29T19:10:24.174959+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1276,6 +1276,10 @@
   {
    "d": "2026-12-29",
    "t": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ"
   }
  ]
 }
