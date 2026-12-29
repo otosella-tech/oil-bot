@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "fb8b359ebb0abb02",
-  "crudeoilpricesdeclineonusiranpeacehopesanddollarstrength",
-  "5091b74b4a9c6dfc",
-  "oilpricessteadyshakingoffusstrikeoncubaeuronextmarketsreal",
   "86dea1f47efeb170",
   "oldelvalsduplicarnortegetsriginodamidsignalsoffurthermidstre",
   "4b0af9c4f26d9f3e",
@@ -603,7 +599,11 @@
   "a8dbb29009831478",
   "usgoodstradedeficithitsrecordasgulfcoastcrudeexportsslump",
   "71482893d1d93801",
-  "warscostenergyimporters680billioninextrafuelcosts"
+  "warscostenergyimporters680billioninextrafuelcosts",
+  "2e2107e0a4d185ee",
+  "uaeseeshydrocarbongdpexpandingbynearlyafifthin2027",
+  "bac2979133f064ea",
+  "crudeoilpricespullbacksharplyafterovernightsurge"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T23:00:37.619732+02:00",
+ "last_run": "2026-12-29T23:05:18.813440+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
