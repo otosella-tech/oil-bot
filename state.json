@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "acd4a7c51d83caf2",
-  "guyanacrudeexportseuropeandemandanddiscountsin2027newsandsta",
-  "d5c2a80bb998ca9c",
-  "irancrudeexportsnearlyhaltunderusblockadenewsandstatistics",
   "5596c36fd70fbae8",
   "oilpricesriseaftertrumpsaysuslaunchedstrikeoncuba",
   "2fafe0d5c4e88e2a",
@@ -603,7 +599,11 @@
   "fdc2cb425e4f974d",
   "renewenergyglobalplcannouncesproceedsfromsolarprojectssale",
   "0aab394d47483803",
-  "intercontinentalhotelsgroupplcreportsdirectorpdmrshareholdin"
+  "intercontinentalhotelsgroupplcreportsdirectorpdmrshareholdin",
+  "ddc4092772c00517",
+  "oilpricessteadyastradersweighattacksontankersinstraitofhormu",
+  "22b9d2e9112cb44e",
+  "russiastrugglestofindnewoilbuyersaschinaandindiatake80ofitss"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T15:05:20.290957+02:00",
+ "last_run": "2026-12-29T15:10:24.749192+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1220,6 +1220,10 @@
   {
    "d": "2026-12-29",
    "t": "Goldman Sachs Forecasts $25 Billion Pipeline Expansion as Energy Investment Shifts Towards Hormuz Alternatives - Yahoo Finance UK"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz - Yahoo Finance Singapore"
   }
  ]
 }
