@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "88def6946a8d3f2d",
-  "brentcrudeoilpriceondec292026at500pmest",
-  "cff919e0462dac62",
-  "trumpattackscubaafternearlyayearofoilblockade",
   "ef7d6ebcf2a594ef",
   "crudeoilpricesmayslidein2027assupplyexceedsdemanddineshsoman",
   "5a66e76d9034e440",
@@ -603,7 +599,11 @@
   "95e79170935cac68",
   "oilpricesriseupto15astankerattacksinstraitofhormuzfuelglobal",
   "5811d79ecd0b5e86",
-  "rupeeslidesto9360againstusdollaramidoilpricehike"
+  "rupeeslidesto9360againstusdollaramidoilpricehike",
+  "1c71d4b459856e31",
+  "oiledgeshigherasfreshtankerattacksstokesupplyconcerns",
+  "62a1b32d3595d922",
+  "goldedgeshigherondipbuyingfedminutesinfocus"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T12:35:39.225373+02:00",
+ "last_run": "2026-12-29T12:40:22.900440+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1184,6 +1184,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil prices rise up to 1.5% as tanker attacks in Strait of Hormuz fuel global supply concerns | Hindustan Times - Hindustan Times"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Edges Higher As Fresh Tanker Attacks Stoke Supply Concerns - Nasdaq"
   }
  ]
 }
