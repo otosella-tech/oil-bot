@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "04989311bc4291d0",
-  "the10biggestenergystoriesof2026",
-  "061360e6a617babe",
-  "indiachinapurchase80ofrussianoilreport",
-  "96979ca1dd51c5cf",
-  "guyanaclosesinonvenezuelasoiloutputaswashingtontakeschargeof",
   "7e50c4e3f0bc5bce",
   "tankerscatchfireinstraitofhormuzirgcnavy",
   "577cdc79999bb142",
@@ -603,7 +597,13 @@
   "3d81bbfdadedce65",
   "oilsslidepushessomerussiancrudepricesbelow50abarrel",
   "4bd0a6828c361009",
-  "insidetrumpsinnercircletheraceforinfluenceandoilinpostmaduro"
+  "insidetrumpsinnercircletheraceforinfluenceandoilinpostmaduro",
+  "4d80b306588e7189",
+  "uaeseconomytosurge94in2027asoiloutputjumps",
+  "52d473ec8a2d97a0",
+  "alphabetincreportscybersecurityincidentinvolvingsubsidiarygo",
+  "e9ee8b2ffa9babba",
+  "iraqtargets200000bbldateastbaghdadoilfieldby2030"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T17:25:21.370996+02:00",
+ "last_run": "2026-12-29T17:30:27.725920+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1256,6 +1256,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps"
   }
  ]
 }
