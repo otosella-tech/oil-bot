@@ -4,16 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "5596c36fd70fbae8",
-  "oilpricesriseaftertrumpsaysuslaunchedstrikeoncuba",
-  "2fafe0d5c4e88e2a",
-  "oilstocksinusstrategicpetroleumreservefalltolowestlevelonrec",
-  "e2c1e1288fe57ede",
-  "shellplcdirectorpdmrshareholding",
-  "b85c9f2e2d4b26ba",
-  "drreddyslaboratorieslimitedreceivedgstauthorityorder",
-  "ef166b9af52af871",
-  "thehiddencostoftheworldsnuclearrevival",
   "1bff79a22ae5ce44",
   "egypttargets82oiland13gaswellfracturingoperationsinh12027",
   "5901698584426e0b",
@@ -603,7 +593,17 @@
   "ddc4092772c00517",
   "oilpricessteadyastradersweighattacksontankersinstraitofhormu",
   "22b9d2e9112cb44e",
-  "russiastrugglestofindnewoilbuyersaschinaandindiatake80ofitss"
+  "russiastrugglestofindnewoilbuyersaschinaandindiatake80ofitss",
+  "9f559ceb7fcf8a08",
+  "oilmarkethesitatesascushingcrudeinventoriesrebound",
+  "453edef77031c507",
+  "insidethetrumpcirclesscrambleforthespoilsofvenezuela",
+  "8b29f1c58a347754",
+  "eiainstaterefineriessupplymostofthetransportationfuelsconsum",
+  "be45e3dd1ad19255",
+  "delixyholdingslimitedreportsunauditedfinancialresultsforthef",
+  "2fcf8b32509f4054",
+  "crudeoiltankerstockswithlowperatiosworthwatchingnow"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T15:20:34.724885+02:00",
+ "last_run": "2026-12-29T15:25:38.611842+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1224,6 +1224,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz - Yahoo Finance Singapore"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Inside the Trump circle’s scramble for the spoils of Venezuela - Reuters"
   }
  ]
 }
