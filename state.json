@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "29adc6adeb50cd72",
-  "crudeoilpricesslipwtislidesbelow81brentweakenstoo",
-  "4f277111682f6db9",
-  "oilfallsasuspushfordirecttalkswithiranreduceswestasiatension",
   "70754ba94d2d003d",
   "oilpriceadjustmentseffectivetuesdaydecember292026oilcompanie",
   "bdaa60a2c5b80987",
@@ -603,7 +599,11 @@
   "fbe2f139033f3600",
   "crudeoilfuturesrisetrackingpositiveglobaltrends",
   "79ce4e0a224fcd82",
-  "argentinasettoresumeoilimportsdespiterecordproduction"
+  "argentinasettoresumeoilimportsdespiterecordproduction",
+  "cd5fa3fb604cc8e2",
+  "crudeoilpricesslipinfuturesmarket29dec2026",
+  "62e00778fe907241",
+  "hr702toadapttochangingcrudeoilmarketconditions"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T10:30:28.560394+02:00",
+ "last_run": "2026-12-29T10:35:20.000900+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
