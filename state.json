@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "02432ba1be5e75b0",
-  "oilfuturescrudepricessteadymixedsignalsonmideastturmoil",
-  "5c002af95dac2208",
-  "petroecuadorresumescrudeexportsthroughbalaoafterfloods",
-  "2468de24c99ef378",
-  "cannigeriabecomeanoilpowerhouseandacleanenergyleader",
   "81c55e42a542bdd1",
   "indiaslpgimportscouldsurge30by2030",
   "b17678e233a164dd",
@@ -603,7 +597,13 @@
   "a72d6ff40992a85a",
   "commentarywhichkeytrendswilldefineenergymarketsin2027",
   "b99e2456e655401f",
-  "uscrudeoilinventoriesunexpectedlyedgemodestlyhigher"
+  "uscrudeoilinventoriesunexpectedlyedgemodestlyhigher",
+  "04a7fc0a91811d62",
+  "anotherqatarilngcarrierhitinthestraitofhormuz",
+  "877e1740ca069cf8",
+  "rupeehitsoveronemonthlowasoilfirmscorporatesstepupdollarbuyi",
+  "1684bcb16458c6c2",
+  "will2027reshapeglobalenergymarketssixtrendstowatch"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T09:25:29.011825+02:00",
+ "last_run": "2026-12-29T09:30:29.338954+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1148,6 +1148,10 @@
   {
    "d": "2026-12-29",
    "t": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Another Qatari LNG Carrier Hit in the Strait of Hormuz"
   }
  ]
 }
