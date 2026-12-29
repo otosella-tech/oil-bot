@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c2fc8a9a0c161e48",
-  "fujairahfueloilstocksriseindecembernewsandstatistics",
-  "a28a6ff9d56f044d",
-  "thecrudeoilassayforaastahansteenhasbeenupdated",
   "7f509eb18d3f6a04",
   "oilpricesholdsteadyasuspushesfordirecttalkswithiran",
   "4913ebdbe5b4eeb2",
@@ -603,7 +599,11 @@
   "69efcedcd597326c",
   "oilpricesedgehigherashormuzattacksraisesupplyfears",
   "d8531d085c97e3c8",
-  "naturalgasandoilforecastusreservehitsrecordlowcanwtihold8023"
+  "naturalgasandoilforecastusreservehitsrecordlowcanwtihold8023",
+  "128788417e4fee57",
+  "oilpricesriseasfreshtankerattacksrockthestraitofhormuz",
+  "56483b69f792dc2d",
+  "oilpricesriseashormuztankerattacksrevivesupplyconcern"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 50
+  "count": 52
  },
- "last_run": "2026-12-29T08:25:19.763002+02:00",
+ "last_run": "2026-12-29T08:30:29.741569+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1124,6 +1124,14 @@
   {
    "d": "2026-12-29",
    "t": "Oil Prices Edge Higher as Hormuz Attacks Raise Supply Fears - Global Banking & Finance Review"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil prices rise as Hormuz tanker attacks revive supply concern - Charlotte Observer"
   }
  ]
 }
