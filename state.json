@@ -4,16 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "fce7b0fd1ae40cda",
-  "rareearthstocksclimbastrumpletschinachipbillpass",
-  "905a5738922bf75a",
-  "wixcomltdhelditsannualgeneralmeetingofshareholders",
-  "9efdf44148ca5e12",
-  "trumpadministrationcitesthreatstolouisianacommerceincubastri",
-  "b50c57b2cffe3707",
-  "malaysiapalmoilgainsgroundasexportmomentumandfuturesrallyboo",
-  "72276addb01d1104",
-  "nigeriaandalgeriaadvance13billiontrans",
   "3e80400804039987",
   "crudeoilpricesdiponusiranpeacehopes",
   "81e48a2c39fbf03d",
@@ -603,7 +593,17 @@
   "cca7d1eec02bac5e",
   "dangoterefineryincreasinglyreliesondomesticnigeriancrude",
   "3f3546d5684ea12e",
-  "eveningupdateforcrudeoil29122026"
+  "eveningupdateforcrudeoil29122026",
+  "9ae6f8ba482376cb",
+  "dollarstrengthandrobustmiddleeastcrudesuppliesweighonoilpric",
+  "e4b2f36c33528cc8",
+  "uaeseeshydrocarbongdprise19onhigheroutputnextyear",
+  "056e25ac08f33671",
+  "russianoilpricesfallbelow50perbarrelforfirsttimeinsixmonthsm",
+  "0593434524741219",
+  "analystsseeweeklydeclineinuscrudeoilstockpiles",
+  "cbc20d0f69aa937f",
+  "russiamullscutstotrillionsofrublesinrefinerypayouts"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T18:40:24.768843+02:00",
+ "last_run": "2026-12-29T18:45:27.554438+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1272,6 +1272,10 @@
   {
    "d": "2026-12-29",
    "t": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts - Bloomberg.com"
   }
  ]
 }
