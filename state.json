@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "f8492a7c9d991288",
-  "oilholdssteadyaswarriskeases",
   "ec8b9a6cafa38710",
   "crewsinvestigate1700gallonoilspillatstoningtonpublicschoolbu",
   "1ab09c58cba23a0b",
@@ -603,7 +601,9 @@
   "a2a28d5474822f2b",
   "oiledgesupashormuzattacksstokesupplyconcernkelo",
   "feb1c0c460f40c44",
-  "oiledgesuponhormuzattacksasusemergencycrudefallstolowestonre"
+  "oiledgesuponhormuzattacksasusemergencycrudefallstolowestonre",
+  "0e142fbb188a62d8",
+  "oilmarketreportdecember2026iea"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 18
  },
- "last_run": "2026-12-29T04:10:26.094178+02:00",
+ "last_run": "2026-12-29T04:15:23.681545+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
