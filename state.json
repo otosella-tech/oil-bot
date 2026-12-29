@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "920c18d2876f135b",
-  "strategicpetroleumreservehitslowestlevelinrecordedhistory",
-  "7997a5a79f154099",
-  "oilturnslowerafterusstrikeoncubabrentwtifallmorethan1abarrel",
   "ecf76dc2b755f388",
   "hightrendinternationalgroupannouncestickersymbolchangetohti",
   "a29a95701576a6df",
@@ -603,7 +599,11 @@
   "969add32954b0f5a",
   "eiauscrudeoilinventoriesup800000bbl",
   "309be19e0f7fe5a7",
-  "usoilreservesinksto2557millionbarrelslowestsince1982"
+  "usoilreservesinksto2557millionbarrelslowestsince1982",
+  "4b7bbab6e0292f3b",
+  "oilpricesontrackforbiggestannualgainsince2021",
+  "500de18ebe69ff17",
+  "oilpricesremainhighwillexxonmobilsupstreambusinessgain"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T18:15:36.122376+02:00",
+ "last_run": "2026-12-29T18:20:23.660261+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
