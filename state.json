@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "6d06cae3eab2a9e3",
-  "evaluationofoliveoilasasaferalternativetoxyleneinhistopathol",
-  "11037fab3afd5db2",
-  "bancfirstcorporationincreasessharerepurchaseprogramcapacity",
-  "7be9abf967ac672d",
-  "onegasincexpectstosettleforwardsaleagreementsandreceivenetpr",
   "6ed139a9dd2c3e56",
   "dieselfallsbelow5agallonforfirsttimeinfivemonths",
   "67610abe0f71f9d5",
@@ -603,7 +597,13 @@
   "b93eed05cc10a546",
   "1700gallonsofheatingoilspillatsouthingtonschoolofficeprompti",
   "5f830df9c4229603",
-  "nglenergypartnerslpannouncessaleofgrandmesapipeline"
+  "nglenergypartnerslpannouncessaleofgrandmesapipeline",
+  "1de4888c5c22c85e",
+  "645mileoilpipelinetowyomingisntdeaddespitepausecaspercompany",
+  "95375e3b14ace23b",
+  "crudeoilinventoriessurgeexceedingforecastsandpreviouslevels",
+  "01ef6ad53fe5264b",
+  "canadianfinancialcloselooniepressuredbygreenbackcrudeoil"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T23:45:30.514181+02:00",
+ "last_run": "2026-12-29T23:50:24.622437+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
