@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "6eb03ce8ec79e20e",
-  "oilfalls6aspoliticalshiftsintheusandisraelraisehopesofiranwa",
-  "bdc724d01613dd87",
-  "oilpricetodaydecember28brentbelow90astrumpfocusesoneconomicp",
   "c64c4dff120cc68a",
   "stockmarkettodaygiftniftysignalscautiousstartglobalcuescrude",
   "d0cf8c64fc3721e2",
@@ -603,7 +599,11 @@
   "8751c096304a6145",
   "oilpriceforecast2027howfarcouldbrentcrudefall",
   "3ab26d679f5c4d48",
-  "newsbycnbctv18ontradingview20261229cnbctv78ea061c3094b0"
+  "newsbycnbctv18ontradingview20261229cnbctv78ea061c3094b0",
+  "1ad8ed5fce2005c6",
+  "currentpriceofoilasofdecember82026",
+  "5c018c611b13f76b",
+  "crudeoildropsasinvestorsassessprospectsofausirandiplomaticbr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 34
+  "count": 36
  },
- "last_run": "2026-12-29T06:35:31.278224+02:00",
+ "last_run": "2026-12-29T06:40:36.913473+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1104,6 +1104,10 @@
   {
    "d": "2026-12-29",
    "t": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency - Reuters"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Crude Oil Drops As Investors Assess Prospects Of A US-Iran Diplomatic Breakthrough By Kedia Advisory - Investing.com India"
   }
  ]
 }
