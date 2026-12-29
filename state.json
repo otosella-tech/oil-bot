@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "d2866654d0064256",
-  "howmonthsofoilblockadesrhetoricprecededtheusstrikesoncuba",
-  "66e8925133496b07",
-  "russiafailstofindnewoilbuyersbeyondchinaandindiathisyear",
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "4a2d6ccfff374525",
@@ -603,7 +599,11 @@
   "2cc4d19131484bab",
   "currentpriceofoilasofdecember292026",
   "b1264a54fd43bd1c",
-  "energyaspectswarnsofcrudeoilvolatilityin2027"
+  "energyaspectswarnsofcrudeoilvolatilityin2027",
+  "9049e8b08b9abfcc",
+  "oilfutureslittlechangedasmarketweighsirancubaevents",
+  "6d168d3268d122d2",
+  "morethan500oilcoveredbirdshavebeenrescuedincaliforniaa1953sh"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T16:40:24.193748+02:00",
+ "last_run": "2026-12-29T16:45:24.774983+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1248,6 +1248,10 @@
   {
    "d": "2026-12-29",
    "t": "Iraq announces SOMO port-delivery crude oil policy amid Hormuz closure - AL Circle"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Futures Little Changed As Market Weighs Iran, Cuba Events - WSJ"
   }
  ]
 }
