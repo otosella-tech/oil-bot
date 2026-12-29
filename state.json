@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "e6971ba1a468a6d5",
-  "currentpriceofoilasofdecember102026",
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "8ad2e5cf25c43d40",
@@ -603,7 +601,9 @@
   "9c4659b025dbe937",
   "araghchipledgesembassysupportforiranoilexports",
   "836b40e2b40cbc11",
-  "iranplanstopostoilexpertsatembassiestoexpandoilexportsfmsays"
+  "iranplanstopostoilexpertsatembassiestoexpandoilexportsfmsays",
+  "8905b8346ff0eee7",
+  "newsbycnbctv18ontradingview20261229cnbctvf7e8c905a094b0"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T11:00:32.947254+02:00",
+ "last_run": "2026-12-29T11:05:36.620175+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
