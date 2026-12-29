@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "e3359b54adecc6c1",
-  "oilpricestodaybrentcrudefallsbelow90buttankerattackskeepmidd",
   "7a7eeb74e2ecbd4e",
   "currentpriceofoilasofdecember42026",
   "bf7d9f4b84bc7841",
@@ -603,7 +601,9 @@
   "468c2dfcd1cf5524",
   "oilpricesedgehigherashormuzshippingattacksstokesupplyconcern",
   "1b835337d97a7941",
-  "oiladvanceswithusirandeadlockandattacksonshipsinfocus"
+  "oiladvanceswithusirandeadlockandattacksonshipsinfocus",
+  "32ae4ec335c92881",
+  "indiansharesfaceamutedopenasoilpricesrise"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 22
  },
- "last_run": "2026-12-29T04:25:24.257603+02:00",
+ "last_run": "2026-12-29T04:30:28.331165+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
