@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "ae984a2fc0bdd620",
-  "iraqshiftstherisksofhormuzoilshipmentstobuyers",
-  "785ebdd983b41a96",
-  "oilbitcoinandgoldmarketsreactastrumpstrikescuba",
   "d6a67f15788c1e60",
   "crudeoilfuturesrisetrackingglobaltrends",
   "f3bbc2f1ae9ca053",
@@ -603,7 +599,11 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "e6971ba1a468a6d5",
-  "currentpriceofoilasofdecember102026"
+  "currentpriceofoilasofdecember102026",
+  "3939285ce3ddc431",
+  "multiplefactorswilldefineenergymarketsin2027",
+  "28cc8c66cf3c715d",
+  "oilpricesriseashormuztankerattacksrevivesupplyconcernsbyreut"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T11:30:29.823762+02:00",
+ "last_run": "2026-12-29T11:35:19.878642+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1164,6 +1164,10 @@
   {
    "d": "2026-12-29",
    "t": "WTI OIl steadies around $80 with Hormuz attacks limiting losses - FXStreet"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil prices rise as Hormuz tanker attacks revive supply concerns By Reuters - Investing.com"
   }
  ]
 }
