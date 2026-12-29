@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "95d809cdf8653416",
-  "dowjonestopenergyheadlinesat12ametoilfuturesendmixedaheadofh",
-  "d1c2115ffe42a234",
-  "brentfallsto9025astradersweighprospectofusirantalks",
   "c2fc8a9a0c161e48",
   "fujairahfueloilstocksriseindecembernewsandstatistics",
   "a28a6ff9d56f044d",
@@ -603,7 +599,11 @@
   "c6f254fecd2ef9df",
   "oilpricesriseamidcubaattacksstrategicpetroleumreserveshithis",
   "07c3c495db0200fc",
-  "dollarstrengthandweakstocksweighoncrudeoilprices"
+  "dollarstrengthandweakstocksweighoncrudeoilprices",
+  "69efcedcd597326c",
+  "oilpricesedgehigherashormuzattacksraisesupplyfears",
+  "d8531d085c97e3c8",
+  "naturalgasandoilforecastusreservehitsrecordlowcanwtihold8023"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-12-29T08:10:24.968140+02:00",
+ "last_run": "2026-12-29T08:20:38.114799+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1120,6 +1120,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil Prices Edge Higher as Hormuz Attacks Raise Supply Fears - Global Banking & Finance Review"
   }
  ]
 }
