@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "ecf76dc2b755f388",
-  "hightrendinternationalgroupannouncestickersymbolchangetohti",
-  "a29a95701576a6df",
-  "photronicsincannouncesadditionalsharerepurchaseauthorization",
   "a4a4f54fa0a242bb",
   "usstrategicpetroleumreservefallstorecordlow",
   "214146c77294f038",
@@ -603,7 +599,11 @@
   "4b7bbab6e0292f3b",
   "oilpricesontrackforbiggestannualgainsince2021",
   "500de18ebe69ff17",
-  "oilpricesremainhighwillexxonmobilsupstreambusinessgain"
+  "oilpricesremainhighwillexxonmobilsupstreambusinessgain",
+  "43cb3e913d6591ce",
+  "hormuztensionskeepbrentabove90intoyear",
+  "17d0079dd2dabc44",
+  "hormuztensionskeepbrentabove90intoyearend"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T18:20:23.660261+02:00",
+ "last_run": "2026-12-29T18:25:22.625695+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1260,6 +1260,14 @@
   {
    "d": "2026-12-29",
    "t": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Hormuz Tensions Keep Brent Above $90 Into Year-End"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Hormuz Tensions Keep Brent Above $90 Into Year-End - Crude Oil Prices Today | OilPrice.com"
   }
  ]
 }
