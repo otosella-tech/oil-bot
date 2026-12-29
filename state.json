@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "226c569c56cbdefb",
-  "oilpricessteadyshakingoffusstrikeoncubabyreuters",
-  "b76fd2a7fb2b169c",
-  "trumpslngplaytopulliraqoutofiransorbit",
   "6904397f40f2fac9",
   "energyanalystsareskepticalofwhitehouseclaimsthatcubaposedris",
   "c5c77fba1ff4b43b",
@@ -603,7 +599,11 @@
   "8c8cba5167c310de",
   "stockschurnbondsfallinrunuptofedminutesmarketswrap",
   "0ad64654bdba800b",
-  "whyisnglenergystocktradinghighertodaynglenergypartnersnyseng"
+  "whyisnglenergystocktradinghighertodaynglenergypartnersnyseng",
+  "94349d35609ee2ff",
+  "theiranwardidntbreakglobaloilmarkets",
+  "24367053d802a775",
+  "texasoiltycoonwarnspeoplemaybeseverelyunderestimatingthecuba"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T20:45:25.126096+02:00",
+ "last_run": "2026-12-29T20:50:21.667531+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1288,6 +1288,10 @@
   {
    "d": "2026-12-29",
    "t": "Cuba Strike Raises Risk to Shipping Lanes for U.S. Oil and Gas Exports - The New York Times"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "The Iran War Didn’t Break Global Oil Markets - The Dispatch"
   }
  ]
 }
