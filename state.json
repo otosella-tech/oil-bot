@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "02dc2c7fe610e0d9",
-  "worldslargestwindfarmbeginsoperationsinnorthsea",
   "58774cc65260e32c",
   "uscrudeoilsuppliespostweeklyincrease",
   "0673bdbd8b96083b",
@@ -603,7 +601,9 @@
   "1ebc9782bd39d0a9",
   "asiansharesmostlyadvancedespitelossesinustechnologystocksaft",
   "7d2dd76bf26fe7af",
-  "goldapproachesamakeorbreakpointasdownsiderisksintensify"
+  "goldapproachesamakeorbreakpointasdownsiderisksintensify",
+  "117aedf187acb51d",
+  "oilpricesriseashormuztankerattacksrevivesupplyconcerns"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T09:45:24.938955+02:00",
+ "last_run": "2026-12-29T09:50:23.352822+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1152,6 +1152,10 @@
   {
    "d": "2026-12-29",
    "t": "Another Qatari LNG Carrier Hit in the Strait of Hormuz"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters"
   }
  ]
 }
