@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "7f509eb18d3f6a04",
-  "oilpricesholdsteadyasuspushesfordirecttalkswithiran",
   "4913ebdbe5b4eeb2",
   "naturalgasandoilforecastbrentholds8751onkplerblockadecallgas",
   "788be713109d0f12",
@@ -603,7 +601,9 @@
   "128788417e4fee57",
   "oilpricesriseasfreshtankerattacksrockthestraitofhormuz",
   "56483b69f792dc2d",
-  "oilpricesriseashormuztankerattacksrevivesupplyconcern"
+  "oilpricesriseashormuztankerattacksrevivesupplyconcern",
+  "423ee666f5695237",
+  "oilpricesriseashormuztankerattacksrevivesupplyconcernbyreute"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 52
+  "count": 54
  },
- "last_run": "2026-12-29T08:35:20.639927+02:00",
+ "last_run": "2026-12-29T08:40:24.707315+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1132,6 +1132,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil prices rise as Hormuz tanker attacks revive supply concern - Charlotte Observer"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil prices rise as Hormuz tanker attacks revive supply concern By Reuters - Investing.com"
   }
  ]
 }
