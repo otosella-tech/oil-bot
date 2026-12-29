@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "37fb830bc90a43d4",
-  "power502026inreviewwheretheregionsepcandserviceleadersarenow",
-  "2bd77dfe9a0bbc2c",
-  "oilpricessettleup4asmiddleeasttankerattacksfansupplyconcerns",
-  "11c47343b8591ec5",
-  "kazakhstansoilexportstotrkiyerise56to231billion",
   "5edec72d199a2e2f",
   "2violatingoiltankersexplodedinnorthkhasabwesthormuz",
   "811ded77ecfa24cf",
@@ -603,7 +597,13 @@
   "d76585b6977e05a3",
   "3oilstocksretailinvestorsarewatchingasstraitofhormuzrisklift",
   "8a6f449e4bedda2a",
-  "usrootcauseofthreatstoworldpeacearaqchi"
+  "usrootcauseofthreatstoworldpeacearaqchi",
+  "a533c4e391663333",
+  "tankergiantsrakein27billionashormuzcrisissendsratessoaring",
+  "986c9fadfcb05531",
+  "youcantblockadethesun",
+  "c62840dd1ab9ea81",
+  "egypttargets95hydraulicfracturingoperationsinh12027"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T12:55:18.676681+02:00",
+ "last_run": "2026-12-29T13:00:34.319348+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1196,6 +1196,10 @@
   {
    "d": "2026-12-29",
    "t": "3 Oil Stocks Retail Investors Are Watching As Strait Of Hormuz Risk Lifts Crude - Yahoo Finance"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring"
   }
  ]
 }
