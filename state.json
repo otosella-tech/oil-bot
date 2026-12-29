@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "00bc0f1157be253f",
-  "warandsanctionsaredrivingiranintothearmsofthetaliban",
-  "04ea1bae1f3c990b",
-  "willgaspricesriseafterusstrikescubawhattoknow",
   "fb77e1ac1e7751f6",
   "a90000tonnavyshipdrawnupfromanoiltankersdesignisbackatseaaft",
   "6f949133682f3b7d",
@@ -603,7 +599,11 @@
   "c12a9e938f5a511b",
   "largestoilproducersinafricanigerialeadsat17mnbd",
   "08f3e8065eedf2e8",
-  "oilfuturesfallasmarketshrugsoffusstrikeoncuba"
+  "oilfuturesfallasmarketshrugsoffusstrikeoncuba",
+  "6f27b80d723676a5",
+  "brentnear90russianoilbelow50asdiscountshitrecords",
+  "a8dc140c7570f3a3",
+  "pemexreducesoilsalestocuba"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T19:25:19.352155+02:00",
+ "last_run": "2026-12-29T19:30:44.087700+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1280,6 +1280,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records"
   }
  ]
 }
