@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "2fe856f88047451b",
-  "oilholdssteadyamidongoingtankerattacksinmiddleeast",
-  "00079ff7255b55ba",
-  "iranstepsupattacksonshipsinthemiddleeast",
   "88def6946a8d3f2d",
   "brentcrudeoilpriceondec292026at500pmest",
   "cff919e0462dac62",
@@ -603,7 +599,11 @@
   "43a2582beeb6d76f",
   "chinatoslashjangasolineexportsinbroadersupplypullback",
   "c817ca5b3c21a960",
-  "rupeehitsoveronemonthlowrecoverstoendlittlechanged"
+  "rupeehitsoveronemonthlowrecoverstoendlittlechanged",
+  "95e79170935cac68",
+  "oilpricesriseupto15astankerattacksinstraitofhormuzfuelglobal",
+  "5811d79ecd0b5e86",
+  "rupeeslidesto9360againstusdollaramidoilpricehike"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T12:30:29.570646+02:00",
+ "last_run": "2026-12-29T12:35:39.225373+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1180,6 +1180,10 @@
   {
    "d": "2026-12-29",
    "t": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] - FXStreet"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil prices rise up to 1.5% as tanker attacks in Strait of Hormuz fuel global supply concerns | Hindustan Times - Hindustan Times"
   }
  ]
 }
