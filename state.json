@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "1806e3b25a5f7137",
-  "iraqadoptsnewmarketingpolicytoexportcrudeoil",
   "1d678fe9581a58ce",
   "oilisafiniteresourcetheculturalandarchaeologicalwealthofturk",
   "bb8f240e84eceb9d",
@@ -603,7 +601,9 @@
   "ed5829553d611faf",
   "isgreeceeuropeslastgreatgasexplorationfrontier",
   "ff81b119b44ae289",
-  "goldpricesslumpamidincreaseinvalueofusdollar"
+  "goldpricesslumpamidincreaseinvalueofusdollar",
+  "52d6ec3386cd0c32",
+  "oilpricestodaybrentholdsnear90asmiddleeastsupplyriskskeeptra"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 10
  },
- "last_run": "2026-12-29T02:20:26.798150+02:00",
+ "last_run": "2026-12-29T02:25:20.772054+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
