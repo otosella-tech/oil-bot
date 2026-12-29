@@ -4,12 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "6ed139a9dd2c3e56",
-  "dieselfallsbelow5agallonforfirsttimeinfivemonths",
-  "67610abe0f71f9d5",
-  "europesrussianlngbanarriveswithgasstorageatfive",
-  "835b5bddf21f8485",
-  "trumpscubastrikesexposeriskstousoilandgasexports",
   "ffebf890cef6b268",
   "whatcubahasthatvenezueladoesntastrumplaunchesstrikes",
   "00ef0ad5f22fbff3",
@@ -603,7 +597,13 @@
   "95375e3b14ace23b",
   "crudeoilinventoriessurgeexceedingforecastsandpreviouslevels",
   "01ef6ad53fe5264b",
-  "canadianfinancialcloselooniepressuredbygreenbackcrudeoil"
+  "canadianfinancialcloselooniepressuredbygreenbackcrudeoil",
+  "dd32623737bef669",
+  "oilsettleslowerasoilflowscontinuetooffsetmiddleeasttensions",
+  "438a71816eb50eb6",
+  "mysticrivertakesinpartiallytreatedwastewaterafterheatingoils",
+  "9111c47c9baf19b8",
+  "projectileexplodesnearoiltankeroffsoutherniraqicoast"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T23:50:24.622437+02:00",
+ "last_run": "2026-12-29T23:55:22.187762+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1327,6 +1327,10 @@
   {
    "d": "2026-12-29",
    "t": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Projectile explodes near oil tanker off southern Iraqi coast - upi"
   }
  ]
 }
