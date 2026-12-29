@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "50a65ee6e9ea29a2",
-  "oiledgeslowerwithhormuzflowsandtankerattacksinfocus",
-  "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea",
   "f8492a7c9d991288",
   "oilholdssteadyaswarriskeases",
   "ec8b9a6cafa38710",
@@ -603,7 +599,11 @@
   "7260c88b9854f2a7",
   "oiledgesupashormuzattacksstokesupplyconcern",
   "c086086bcb87e031",
-  "ukmtounknownprojectilesstriketwotankersnearoman"
+  "ukmtounknownprojectilesstriketwotankersnearoman",
+  "a2a28d5474822f2b",
+  "oiledgesupashormuzattacksstokesupplyconcernkelo",
+  "feb1c0c460f40c44",
+  "oiledgesuponhormuzattacksasusemergencycrudefallstolowestonre"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-29T04:05:19.545001+02:00",
+ "last_run": "2026-12-29T04:10:26.094178+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1056,6 +1056,14 @@
   {
    "d": "2026-12-29",
    "t": "UKMTO: Unknown projectiles strike two tankers near Oman - FXStreet"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil edges up as Hormuz attacks stoke supply concern - KELO-AM"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record - investingLive"
   }
  ]
 }
