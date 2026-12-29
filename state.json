@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "5ea13bb5797ab3a4",
-  "cubahascobaltandoiltobeexploredbutsanctionsandlackoffuelares",
   "fa99b34a58c58edf",
   "thepriceofoilandgassawwildfluctuationsin2026",
   "a8438f13da09d967",
@@ -603,7 +601,9 @@
   "1b0c2da416b6ee1a",
   "oilfallsforthefourthdayasaconfoundingyearwindsdown",
   "9f90d3b273796df7",
-  "oilpricesdipdespitegulftankerattacks"
+  "oilpricesdipdespitegulftankerattacks",
+  "574e494f8d056264",
+  "crudeoilpricesdeclineondollarstrengthandamplesupplies"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T22:20:33.041500+02:00",
+ "last_run": "2026-12-29T22:25:20.116890+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
