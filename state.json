@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "356d1ea2b7329e45",
-  "4middleeastconflictsshowhowoilpriceshavereactedtowar",
-  "d13b15d1f275083c",
-  "hormuzshapesoilpricesastheusseekstalkswithiran",
   "04989311bc4291d0",
   "the10biggestenergystoriesof2026",
   "061360e6a617babe",
@@ -603,7 +599,11 @@
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "1325a577f8ab9fa8",
-  "whytrumpistakingaimatcubasdronearsenal"
+  "whytrumpistakingaimatcubasdronearsenal",
+  "3d81bbfdadedce65",
+  "oilsslidepushessomerussiancrudepricesbelow50abarrel",
+  "4bd0a6828c361009",
+  "insidetrumpsinnercircletheraceforinfluenceandoilinpostmaduro"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T17:15:26.018818+02:00",
+ "last_run": "2026-12-29T17:20:23.545299+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1252,6 +1252,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil Futures Little Changed As Market Weighs Iran, Cuba Events - WSJ"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel - Bloomberg.com"
   }
  ]
 }
