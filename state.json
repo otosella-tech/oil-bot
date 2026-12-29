@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "83125221e7fc87e9",
   "oilsettleshigherasmiddleeastattacksoutweighconcernsaboutover",
   "7d04174236ab0020",
@@ -603,7 +601,9 @@
   "30679c5290c6ec25",
   "riskoffsentimentinassetmarketspressurescrudeoilprices",
   "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026"
+  "currentpriceofoilasofdecember42026",
+  "1815b154a0b1bc19",
+  "wticlimbstonear8050onstraitofhormuzstrikesstalledusirantalks"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 26
+  "count": 28
  },
- "last_run": "2026-12-29T04:45:34.217477+02:00",
+ "last_run": "2026-12-29T04:50:24.482451+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1080,6 +1080,10 @@
   {
    "d": "2026-12-29",
    "t": "Indian shares likely to see muted start as Hormuz attacks lift oil prices - Livemint"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "WTI climbs to near $80.50 on Strait of Hormuz strikes, stalled US-Iran talks - FXStreet"
   }
  ]
 }
