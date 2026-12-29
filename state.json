@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "7a7eeb74e2ecbd4e",
-  "currentpriceofoilasofdecember42026",
   "bf7d9f4b84bc7841",
   "opecseesoildemandreboundingto1082millionbarrelsadayin2027but",
   "26e5bd18c70f87ef",
@@ -603,7 +601,9 @@
   "1b835337d97a7941",
   "oiladvanceswithusirandeadlockandattacksonshipsinfocus",
   "32ae4ec335c92881",
-  "indiansharesfaceamutedopenasoilpricesrise"
+  "indiansharesfaceamutedopenasoilpricesrise",
+  "df4f35ac0fce8d0d",
+  "firstthestraitofhormuznowstraitsoffloridacubastrikehighlight"
  ],
  "releases_done": {},
  "last_digest": "2026-12-28",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-29",
-  "count": 22
+  "count": 24
  },
- "last_run": "2026-12-29T04:30:28.331165+02:00",
+ "last_run": "2026-12-29T04:35:18.912009+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1072,6 +1072,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil Advances With US-Iran Deadlock and Attacks on Ships in Focus - Bloomberg"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "First the Strait of Hormuz, now Straits of Florida: Cuba strike highlights another energy chokepoint - Fortune"
   }
  ]
 }
