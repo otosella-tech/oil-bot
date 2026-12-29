@@ -4,10 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "bdaa60a2c5b80987",
-  "abusennangpctofracgpo1xwell",
-  "d18dfba5e953d1ba",
-  "wvugraduatesinhighdemandamongoilandgascompanies",
   "0a0c7e8abd532755",
   "stockmarketoutlookfor2027willcrudeoilat70triggerabroaderrall",
   "d479319b7aa12271",
@@ -603,7 +599,11 @@
   "62e00778fe907241",
   "hr702toadapttochangingcrudeoilmarketconditions",
   "2084d84a8b5f929f",
-  "howtheuaeisusingoiltoturnpersiangulfstatesagainstiran"
+  "howtheuaeisusingoiltoturnpersiangulfstatesagainstiran",
+  "13e7c4c1153bf67d",
+  "sasolthesharesalreadyassume75oil",
+  "dc1454006f2aacce",
+  "wtioilsteadiesaround80withhormuzattackslimitinglosses"
  ],
  "releases_done": {},
  "last_digest": "2026-12-29",
@@ -615,7 +615,7 @@
   "date": "2026-12-29",
   "count": 60
  },
- "last_run": "2026-12-29T10:45:41.921420+02:00",
+ "last_run": "2026-12-29T10:50:21.950993+02:00",
  "sent_stories": [
   {
    "d": "2026-12-26",
@@ -1160,6 +1160,10 @@
   {
    "d": "2026-12-29",
    "t": "Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "WTI OIl steadies around $80 with Hormuz attacks limiting losses - FXStreet"
   }
  ]
 }
