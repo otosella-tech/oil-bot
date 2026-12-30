@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "58796cf9e8edfe15",
-  "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "20e8c4af795a63ba",
   "thecrudeimperativethepetrocentricstateofusforeignpolicyinthe",
   "cdb7a97ac36e0ef5",
@@ -603,7 +601,9 @@
   "0bf08f6d30bae884",
   "weatherriskssupportvegetableoilpricesbutcheapercrudeoillimit",
   "ea7c60117163673f",
-  "licenseslawsuitsandlaggingccsdenmarksturbulentyearinoilgasan"
+  "licenseslawsuitsandlaggingccsdenmarksturbulentyearinoilgasan",
+  "3c2938af15bdaa5c",
+  "europesjetfuelcrackspreadisbacktoprewarlevels"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 44
+  "count": 46
  },
- "last_run": "2026-12-30T14:25:18.569534+02:00",
+ "last_run": "2026-12-30T14:30:29.805024+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
@@ -1312,6 +1312,10 @@
   {
    "d": "2026-12-30",
    "t": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria - gCaptain"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Europe’s Jet Fuel Crack Spread Is Back to Pre-War Levels - Bloomberg.com"
   }
  ]
 }
