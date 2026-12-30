@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "b9c9f954fddc5884",
-  "maisonsolutionsincadoptscorporategovernancereformspursuantto",
   "64fbc01cca73ab21",
   "europesrussianlngbanarriveswithgasstorageatfiveyearlow",
   "164ee0f56398a3b3",
@@ -603,7 +601,9 @@
   "d39e301063a66c0d",
   "nglenergypartnersunloadsgrandmesapipelineexitscrudeoillogist",
   "8c7e7bee41c4ac5c",
-  "nglenergypartnerstosellcrudeoillogisticssegmentindealstotali"
+  "nglenergypartnerstosellcrudeoillogisticssegmentindealstotali",
+  "bb80ed7ac6f056b6",
+  "roichinacouldrescueoilagainin2027opecmaynotwantittorussell"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 11
+  "count": 12
  },
- "last_run": "2026-12-30T03:00:34.002406+02:00",
+ "last_run": "2026-12-30T03:05:28.314492+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
