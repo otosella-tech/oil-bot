@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "8f544bde8498b76c",
-  "petroecuadorresumescrudeoilexportsfromesmeraldasrefineryafte",
   "cf3c6d685b8e668d",
   "usconfrontationwithcubaglobalconflicttracker",
   "5279be6926f244d7",
@@ -603,7 +601,9 @@
   "c3f17f3266c1e9d5",
   "oilfuturescrudedriftslowerasgulfsuppliesseenholdingup",
   "d4d0de4d6e6cb96f",
-  "oilpricesfallover1asuscrudeinventoriesrise"
+  "oilpricesfallover1asuscrudeinventoriesrise",
+  "6588d7d07786c645",
+  "crudeoilfuturesfallamidmuteddemand"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 28
  },
- "last_run": "2026-12-30T10:05:20.199285+02:00",
+ "last_run": "2026-12-30T10:10:26.625700+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
