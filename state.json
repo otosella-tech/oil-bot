@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "c9895efe06590b2d",
-  "currentpriceofoilasofdecember112026",
   "38de90d3cf83c3fc",
   "12predictionsforglobalenergymarketsin2027",
   "6d6e4c43a9cf3714",
@@ -603,7 +601,9 @@
   "123d5a091fefa186",
   "oilmarketsshiftfocustosupplydisruptions",
   "22e9a2332b2db0f5",
-  "oilpricesslipasmassiveuscrudebuildovershadowshouthiattacks"
+  "oilpricesslipasmassiveuscrudebuildovershadowshouthiattacks",
+  "c8ccc7b5a28a181f",
+  "oilfallsmorethan1asusstockpilesrisebyreuters"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 26
  },
- "last_run": "2026-12-30T08:15:25.849072+02:00",
+ "last_run": "2026-12-30T08:20:23.020659+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
