@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "64fbc01cca73ab21",
-  "europesrussianlngbanarriveswithgasstorageatfiveyearlow",
   "164ee0f56398a3b3",
   "chinabuffereffectcushioningaworldinturmoil",
   "c03e63fb1c4304ee",
@@ -603,7 +601,9 @@
   "8c7e7bee41c4ac5c",
   "nglenergypartnerstosellcrudeoillogisticssegmentindealstotali",
   "bb80ed7ac6f056b6",
-  "roichinacouldrescueoilagainin2027opecmaynotwantittorussell"
+  "roichinacouldrescueoilagainin2027opecmaynotwantittorussell",
+  "ba792af8302b3e48",
+  "commentarychinacouldrescueoilagainin2027opecmaynotwantitto"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 12
+  "count": 14
  },
- "last_run": "2026-12-30T03:15:25.997140+02:00",
+ "last_run": "2026-12-30T03:20:23.005316+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
@@ -1263,6 +1263,10 @@
   {
    "d": "2026-12-30",
    "t": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks - Nation Thailand"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters"
   }
  ]
 }
