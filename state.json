@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "3ab26d679f5c4d48",
-  "newsbycnbctv18ontradingview20261229cnbctv78ea061c3094b0",
   "1ad8ed5fce2005c6",
   "currentpriceofoilasofdecember82026",
   "5c018c611b13f76b",
@@ -603,7 +601,9 @@
   "f978fca012debc7c",
   "nigerianoilproductionstabilizes",
   "88902f0a9c1608eb",
-  "q12027goldsilvercrudeoilandbitcoinforecast"
+  "q12027goldsilvercrudeoilandbitcoinforecast",
+  "6abeeff73e0665b0",
+  "oilpricesfalldespitefreshhouthistrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 30
+  "count": 31
  },
- "last_run": "2026-12-30T10:20:24.241440+02:00",
+ "last_run": "2026-12-30T10:25:30.237646+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
