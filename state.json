@@ -4,8 +4,6 @@
   "Brent": 87.71
  },
  "seen": [
-  "22a34ffabbe79036",
-  "chadoilcontractsbackedbydeputies1461",
   "9681083e0ddf6571",
   "indianshareslikelytoseemutedstartashormuzattacksliftoilprice",
   "30679c5290c6ec25",
@@ -603,7 +601,9 @@
   "4e4c129bda455a85",
   "johndrockefellertoldapriesttobuystandardoilwhenthesupremecou",
   "759fbd4d87609377",
-  "oilpricesedgelowershakingoffusstrikeoncuba"
+  "oilpricesedgelowershakingoffusstrikeoncuba",
+  "5d190619ab9abb43",
+  "oilpricesstabilizeafterafourdaydeclinehowmuchdoesblackgoldco"
  ],
  "releases_done": {
   "2026-12-29|דוח מלאים של מכון הנפט האמריקאי (API)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-30",
   "count": 18
  },
- "last_run": "2026-12-30T06:20:32.776869+02:00",
+ "last_run": "2026-12-30T06:25:21.198210+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
