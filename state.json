@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "353c8950a4698403",
-  "brentcrudeoilreceivesapositiveboostanalysis29122026",
   "e51df5e8f741a64e",
   "higherusyieldsoildragindiabondsinmutedtrade",
   "d9bb5840c4ddb116",
@@ -603,7 +601,9 @@
   "db5ab6d7f9e88909",
   "crudeoilpricesfallinglobalmarket30dec2026",
   "1348f44e4ffae5ec",
-  "caribbeangeopoliticalriskscouldreshape2027oilmarketoutlook"
+  "caribbeangeopoliticalriskscouldreshape2027oilmarketoutlook",
+  "aa54d368f326e41c",
+  "russiapreparestolaunchmassproductionoflngcarriercontainments"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 35
  },
- "last_run": "2026-12-30T11:20:26.821242+02:00",
+ "last_run": "2026-12-30T11:25:19.681425+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
