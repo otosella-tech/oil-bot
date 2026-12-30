@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "a990004cd2ef8932",
-  "oilpricesriseasattacksinstraitofhormuzfuelsupplyconcerns",
   "1363088f537127d6",
   "whitehousesaysiranhasusedcubaasplatformforhostileactivityaga",
   "4f0c4424b3f70ac9",
@@ -603,7 +601,9 @@
   "61d65407937cf179",
   "iransaystwomoreoiltankersexplodenearthestraitofhormuz",
   "5ce33b1b49a01843",
-  "willuscrudeoilreservesfalltobyjanuary29"
+  "willuscrudeoilreservesfalltobyjanuary29",
+  "0673bdbd8b96083b",
+  "eiauscrudeoilinventoriesup24millionbbl"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 37
  },
- "last_run": "2026-12-30T11:35:32.632267+02:00",
+ "last_run": "2026-12-30T11:40:23.342254+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
