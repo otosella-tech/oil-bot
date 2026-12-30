@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "2d3a6ba5f7e77a00",
-  "currentpriceofoilasofdecember92026",
   "62b1e36fd8ab6e2d",
   "canadiandollarincheslowerdespitehigheroilprices",
   "61185221d7b5eec8",
@@ -603,7 +601,9 @@
   "0bb0749c98d2afaa",
   "naturalgasandoilforecastmexicotakesrecordusgascanwtihold7718",
   "0a6e914f18193ca3",
-  "indiasoilrefinerscouldderailtherupeesrecovery"
+  "indiasoilrefinerscouldderailtherupeesrecovery",
+  "c9895efe06590b2d",
+  "currentpriceofoilasofdecember112026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 28
  },
- "last_run": "2026-12-30T09:30:28.895275+02:00",
+ "last_run": "2026-12-30T09:35:22.339382+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
