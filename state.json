@@ -4,10 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "986c9fadfcb05531",
-  "youcantblockadethesun",
-  "c62840dd1ab9ea81",
-  "egypttargets95hydraulicfracturingoperationsinh12027",
   "fb54227a623a257f",
   "bacalhaufpsoresumesoilproductionoffbrazilaftershutdown",
   "8d5a073676a923a8",
@@ -603,7 +599,11 @@
   "69c2d88855867471",
   "saudiscontinuetofocusonoiltargetsinhouthiports",
   "e3380da2e67ce4f9",
-  "howtrumpiswieldingvenezuelasoiltopushforregimechangeincuba"
+  "howtrumpiswieldingvenezuelasoiltopushforregimechangeincuba",
+  "edc5f453debeffe5",
+  "recruitmentgiantwarnsaiisdevouringbritishjobs",
+  "6f31c97423741316",
+  "japansouthkoreacrudeimportsdivergeinnovember"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-30",
   "count": 60
  },
- "last_run": "2026-12-30T18:55:19.310810+02:00",
+ "last_run": "2026-12-30T19:00:37.394333+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
@@ -1355,6 +1355,10 @@
   {
    "d": "2026-12-30",
    "t": "Germany Faces Daily Attacks on Its Grids"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs"
   }
  ]
 }
