@@ -1,11 +1,9 @@
 {
  "price_base": {
   "WTI": 78.73,
-  "Brent": 87.71
+  "Brent": 85.95
  },
  "seen": [
-  "6d6e4c43a9cf3714",
-  "westofsuezwtipricesfalldespitetrumpstrikesoncuba",
   "5a787574887e1648",
   "kazakhstanscrudeoilexportstofrancerise235injanuaryoctober",
   "f599a69c2505f88a",
@@ -603,7 +601,9 @@
   "c8ccc7b5a28a181f",
   "oilfallsmorethan1asusstockpilesrisebyreuters",
   "edc42d2c4b1188f5",
-  "wtideclinesbelow7800asuscrudestockpilessurgedespitesaudiatta"
+  "wtideclinesbelow7800asuscrudestockpilessurgedespitesaudiatta",
+  "4a21b9ed374f861c",
+  "oilsteadiesafterfourday6dropasmiddleeasttensionscollidewithr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 28
  },
- "last_run": "2026-12-30T08:25:18.594071+02:00",
+ "last_run": "2026-12-30T08:30:30.469838+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
