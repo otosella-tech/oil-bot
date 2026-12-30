@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "1363088f537127d6",
-  "whitehousesaysiranhasusedcubaasplatformforhostileactivityaga",
   "4f0c4424b3f70ac9",
   "senioryemenimilitarycommanderkilledinfightingagainstiranback",
   "fb15ec17dfc016fa",
@@ -603,7 +601,9 @@
   "5ce33b1b49a01843",
   "willuscrudeoilreservesfalltobyjanuary29",
   "0673bdbd8b96083b",
-  "eiauscrudeoilinventoriesup24millionbbl"
+  "eiauscrudeoilinventoriesup24millionbbl",
+  "4aa778f5f0371e99",
+  "whatoilfuturesspreadssayaboutsupply"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 37
  },
- "last_run": "2026-12-30T11:40:23.342254+02:00",
+ "last_run": "2026-12-30T11:45:25.963614+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
