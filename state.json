@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "5b9a7e51d1fe2653",
-  "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "58796cf9e8edfe15",
   "oilsettles2perbarrellowerasmarketweighsmountingsupplyandgulf",
   "20e8c4af795a63ba",
@@ -603,7 +601,9 @@
   "8f893a5dc5e43fed",
   "californiaresourceshasalreadysoldmuchoftheoilrallynysecrc",
   "0bf08f6d30bae884",
-  "weatherriskssupportvegetableoilpricesbutcheapercrudeoillimit"
+  "weatherriskssupportvegetableoilpricesbutcheapercrudeoillimit",
+  "ea7c60117163673f",
+  "licenseslawsuitsandlaggingccsdenmarksturbulentyearinoilgasan"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 44
  },
- "last_run": "2026-12-30T14:10:24.186175+02:00",
+ "last_run": "2026-12-30T14:15:22.683949+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
