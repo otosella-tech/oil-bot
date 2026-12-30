@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "523aa2bfb6a411e3",
-  "iraqshiftstherisksofhormuzoilshipmentstobuyers",
   "efb9e3abc1226267",
   "uaeforecasts94growthin2027asoiloutputreboundscbuae",
   "522cdf05a8f9e4be",
@@ -603,10 +601,13 @@
   "bc0930f3d8dffe62",
   "gasolinepricesend2026at10monthlow",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "81fde2285e3d3f94",
+  "nigeriaboostsoilproductionasittargets2millionbpdnextyear"
  ],
  "releases_done": {
-  "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1
+  "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
+  "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|post": 1
  },
  "last_digest": "2026-12-30",
  "digest_prices": {
@@ -617,7 +618,7 @@
   "date": "2026-12-30",
   "count": 56
  },
- "last_run": "2026-12-30T17:25:20.434405+02:00",
+ "last_run": "2026-12-30T17:30:29.234019+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
