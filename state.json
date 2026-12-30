@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "b00b6224906cc0b2",
-  "oilpricesretreatasdemandsignalsweighonmarkets",
   "2c6d12ab52c4de31",
   "brentcrudeclimbsto9129asglobaloilpricesrise",
   "a72d6ff40992a85a",
@@ -603,7 +601,9 @@
   "95bb5bad1a268540",
   "oilpricesfallover1asuscrudestocksrise85millionbarrelstraders",
   "658c5fe3cf7fe4ab",
-  "malaysianpalmoilpricesrisedespiteadropincrudeoilprices"
+  "malaysianpalmoilpricesrisedespiteadropincrudeoilprices",
+  "4821ad37a064b805",
+  "crudeoilfacesabearish2027assupplyoutpacesdemand"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 46
  },
- "last_run": "2026-12-30T14:50:22.551214+02:00",
+ "last_run": "2026-12-30T14:55:19.095374+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
