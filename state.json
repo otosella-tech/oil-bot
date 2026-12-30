@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "712af2e2204db755",
-  "currentpriceofoilasofdecember72026",
   "5b9a7e51d1fe2653",
   "uscrudeoilpostsbiggestmonthlylosssincemarch2020",
   "58796cf9e8edfe15",
@@ -603,7 +601,9 @@
   "296d8037b5192a8c",
   "brentcrudeoilpriceondec312026at500pmest",
   "8f893a5dc5e43fed",
-  "californiaresourceshasalreadysoldmuchoftheoilrallynysecrc"
+  "californiaresourceshasalreadysoldmuchoftheoilrallynysecrc",
+  "0bf08f6d30bae884",
+  "weatherriskssupportvegetableoilpricesbutcheapercrudeoillimit"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-30",
   "count": 44
  },
- "last_run": "2026-12-30T14:05:20.293744+02:00",
+ "last_run": "2026-12-30T14:10:24.186175+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
