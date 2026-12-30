@@ -4,10 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "efb9e3abc1226267",
-  "uaeforecasts94growthin2027asoiloutputreboundscbuae",
-  "522cdf05a8f9e4be",
-  "expertsquestiontrumpsclaimthatcubathreatenedusoilrefineries",
   "9c689d8732936488",
   "barrelsbeatbulletscrudeoilpricesmaycrash30to63in2027plcapita",
   "9c213176f2e30336",
@@ -603,7 +599,11 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "81fde2285e3d3f94",
-  "nigeriaboostsoilproductionasittargets2millionbpdnextyear"
+  "nigeriaboostsoilproductionasittargets2millionbpdnextyear",
+  "b2fecd51c678bc65",
+  "cubaoilcutspricecapstheweekinoilgas",
+  "c59cbff441a2538f",
+  "crudeoilinventoriessurgeexceedingexpectations"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 56
+  "count": 57
  },
- "last_run": "2026-12-30T17:30:29.234019+02:00",
+ "last_run": "2026-12-30T17:35:22.392229+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
