@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "8b29f1c58a347754",
-  "eiainstaterefineriessupplymostofthetransportationfuelsconsum",
   "be45e3dd1ad19255",
   "delixyholdingslimitedreportsunauditedfinancialresultsforthef",
   "2fcf8b32509f4054",
@@ -603,7 +601,9 @@
   "191f7b61a0159fa5",
   "stocksinchhigherinthinholidaytrade",
   "b516bb9388ef2641",
-  "crudepricesslumpasweeklyeiainventoriesbuild"
+  "crudepricesslumpasweeklyeiainventoriesbuild",
+  "f0ffc920a1805214",
+  "these3energystockskeepraisingtheirdividendsandonedidittwicei"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-30",
   "count": 60
  },
- "last_run": "2026-12-30T22:30:28.380540+02:00",
+ "last_run": "2026-12-30T22:35:20.188330+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
