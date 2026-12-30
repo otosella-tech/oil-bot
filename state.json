@@ -4,10 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "c4ea9a4d7fa5086a",
-  "usstrategicpetroleumreservefallstolowestlevelin44years",
-  "da210f4b2fa6fe13",
-  "evolvingenergysecurityequationresilienceoptionalityandafford",
   "4bb69dddb369b378",
   "oilpricesreboundasstraitofhormuztankerattacksrenewglobalsupp",
   "ca6ec8696a9f5ef3",
@@ -603,7 +599,11 @@
   "a819fab72c5cd00f",
   "nigeriacentralbankseesfastergrowthlowerinflationin2027kelo",
   "4f54eabfa27f662c",
-  "dowdipsover300pointsuscrudeoilinventoriesrise"
+  "dowdipsover300pointsuscrudeoilinventoriesrise",
+  "80d5bfc2f76e3077",
+  "eveningupdateforcrudeoil30122026",
+  "d9a31bf70028e7e3",
+  "rankedtheworldsoilreservesbycountry"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-30",
   "count": 60
  },
- "last_run": "2026-12-30T19:20:24.912228+02:00",
+ "last_run": "2026-12-30T19:25:19.014426+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
