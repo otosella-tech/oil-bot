@@ -4,12 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "1cce787513149d1c",
-  "russianoilexportsbeyondchinaindiaremainlimitedin2026despiten",
-  "6e6b961b9458fb21",
-  "brentcrudeoilpriceconsolidatesnearsessionhighsasbuyersupport",
-  "880f8b51181799da",
-  "whyoilpricesarerisingdespiteforecastsofcheapercrudein2027",
   "ba3894a9f64c401f",
   "saudiarabiaisdiscountingoilata20yearextremewhatdoesitsignalf",
   "216485ae1655c57e",
@@ -603,7 +597,13 @@
   "e6235a79281f0a11",
   "crudeoilinventoriessurgeexceedingexpectationsbyinvestingcom",
   "f0ef3f73484d2739",
-  "useiacrudeoilinventories50mlnbarrelsinlatestweekfromprevious"
+  "useiacrudeoilinventories50mlnbarrelsinlatestweekfromprevious",
+  "bdda0486acfcdf4a",
+  "thenavephotoncrudeoiltankercarryingashipmentofvenezuelanoili",
+  "7a3e09b682ed3490",
+  "ustotalcrudeoilstocksincreaseinweekendeddec25",
+  "c7e76cf8f1b573ca",
+  "trumpalliesvieforvenezuelanoilamidsecretivedeals"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 59
+  "count": 60
  },
- "last_run": "2026-12-30T17:45:25.426380+02:00",
+ "last_run": "2026-12-30T17:50:22.613785+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
@@ -1343,6 +1343,10 @@
   {
    "d": "2026-12-30",
    "t": "Crude Oil Inventories Surge, Exceeding Expectations By Investing.com - Investing.com Canada"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "The Nave Photon crude oil tanker, carrying a shipment of Venezuelan oil, is docked in Freeport, Texas, on January 16, 2026. - The Lufkin Daily News"
   }
  ]
 }
