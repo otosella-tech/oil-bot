@@ -4,10 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "9c689d8732936488",
-  "barrelsbeatbulletscrudeoilpricesmaycrash30to63in2027plcapita",
-  "9c213176f2e30336",
-  "uaesetfor94growthin2027asoiloutputreboundscbuae",
   "28753ad41f4b5ccb",
   "atmosphericriverstooiltankershow2026testednorthwestwashingto",
   "1cce787513149d1c",
@@ -603,7 +599,11 @@
   "b2fecd51c678bc65",
   "cubaoilcutspricecapstheweekinoilgas",
   "c59cbff441a2538f",
-  "crudeoilinventoriessurgeexceedingexpectations"
+  "crudeoilinventoriessurgeexceedingexpectations",
+  "3a09f4e768c9657a",
+  "blmannouncesreplacementsaleofoilandgasleasesinarizona",
+  "e6235a79281f0a11",
+  "crudeoilinventoriessurgeexceedingexpectationsbyinvestingcom"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-30",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-30T17:35:22.392229+02:00",
+ "last_run": "2026-12-30T17:40:24.799277+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
@@ -1339,6 +1339,10 @@
   {
    "d": "2026-12-30",
    "t": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Crude Oil Inventories Surge, Exceeding Expectations By Investing.com - Investing.com Canada"
   }
  ]
 }
