@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "4b6e0aa9636eb2e4",
-  "cubatensionshigheroilpricesandfedratebetswhatsmovingmarkets",
   "090b7964d5ba2eb8",
   "oilisupbuttransoceansrevenuebarelymoved",
   "cc1ee01a5a95ae86",
@@ -603,7 +601,9 @@
   "685f69fdcb5cf32d",
   "oilpriceslidesafterapireportsan85millionbarreluscrudebuildas",
   "31f01ef6305ac1b6",
-  "oildownmorethan2asusinventoriesrisepricesstillupsharplyforye"
+  "oildownmorethan2asusinventoriesrisepricesstillupsharplyforye",
+  "21853bf75beae0a8",
+  "russiasbiggestarcticlngplantslowsbeforeeuban"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-30",
   "count": 60
  },
- "last_run": "2026-12-30T19:55:27.487776+02:00",
+ "last_run": "2026-12-30T20:00:33.647298+02:00",
  "sent_stories": [
   {
    "d": "2026-12-27",
@@ -1359,6 +1359,10 @@
   {
    "d": "2026-12-30",
    "t": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban"
   }
  ]
 }
