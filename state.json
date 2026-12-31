@@ -4,12 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "88594865c4fadd3c",
-  "houthisclaimattacksonsaudienergyfacilitiesastankerishit",
-  "a55335a4a3620035",
-  "opiniontheoilshockthatdidntshocktheeconomy",
-  "6cf35b8c430642b7",
-  "fleetnotedecember29athirdoftheoilrunwenthomeearly",
   "853476dc68433a25",
   "iraqtestshormuzbypasswithsecondoilcargothroughsyria",
   "fa1cb061d860854f",
@@ -603,7 +597,13 @@
   "c3264560584f8466",
   "investingliveeuropeansessionwrapoilsurgesasmiddleeasttension",
   "6f3879e6597d3427",
-  "oilpricesupover5afterreportthatusisweighingnewiranstrikes"
+  "oilpricesupover5afterreportthatusisweighingnewiranstrikes",
+  "8aa39c35f8387787",
+  "oilfuturescrudesurgesover5asusconsidersstrikesoniran",
+  "ba09817bbf8a5730",
+  "icecanadamorningcommentstrongupswingincrudeoilpushesupcanola",
+  "067deba30654ca66",
+  "oiljumpsabout6asreportsaystrumpisweighingnewstrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T16:40:24.173985+02:00",
+ "last_run": "2026-12-31T16:45:21.348846+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1496,6 +1496,14 @@
   {
    "d": "2026-12-31",
    "t": "Oil prices up over 5% after report that US is weighing new Iran strikes - Reuters"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil futures: Crude surges over 5% as US considers strikes on Iran - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil Jumps About 6% as Report Says Trump Is Weighing New Strikes on Iran - Energy News Beat"
   }
  ]
 }
