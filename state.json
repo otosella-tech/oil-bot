@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "652f3232b23ca10c",
-  "oilpricesfallasamplesupplyoutweighsshippingriskshouthistrike",
-  "18eaaa530db1c7e0",
-  "oilpricesfallmorethan2asuscrudeinventoriessurgedespite44bren",
   "e9b50b26a73878f1",
   "pipelinesbypassingstraitofhormuzprovidecriticaloutletsformid",
   "c097b40b7dfad53c",
@@ -603,7 +599,11 @@
   "9283b2301d93d3a6",
   "dollarjumpswithcrudepricesandtnoteyields",
   "80d059139470c27e",
-  "trumpshocksmarketswithcoppertariffsweighingonlasttradingdayo"
+  "trumpshocksmarketswithcoppertariffsweighingonlasttradingdayo",
+  "b5092f3bc950767b",
+  "currentpriceofoilasofdecember302026",
+  "8233e655c76f8b7d",
+  "crudeoilsurgesover6usnaturalgasinventoriesdecline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T19:35:18.309935+02:00",
+ "last_run": "2026-12-31T19:40:18.650393+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
