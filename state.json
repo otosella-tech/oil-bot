@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "69a5e3dd06179a60",
-  "germanyfacesdailyattacksonitsgrids",
-  "3a180f87728b3c13",
-  "syriastraderoutesarebackinbusinesscantheyrivalimec",
   "94d4f9c9cf913a16",
   "usoilreservesinksto40yearlowwhatcouldhappenin2027",
   "69c2d88855867471",
@@ -603,7 +599,11 @@
   "c44feacbe8baaa34",
   "oilendswildyearonhighnoteaswardrumsresume",
   "cb7b2d514fd8a5cd",
-  "oilpricesreboundastrumpweighsrenewediranstrikes"
+  "oilpricesreboundastrumpweighsrenewediranstrikes",
+  "37fcd8254079eef0",
+  "stocksfallasoiltreasuryyieldsjumponprospectofattackoniran",
+  "84fbbe32fc473161",
+  "evacuationordersliftedroadsreopenafterkurtenoilfacilityfire"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T22:15:24.479449+02:00",
+ "last_run": "2026-12-31T22:20:18.550892+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1568,6 +1568,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
   }
  ]
 }
