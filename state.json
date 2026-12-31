@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "d1e49433b677a22d",
-  "ngls500massetsalecanitswaterbusinessfuelfuturegrowth",
   "c1b41e7e51eaeb8d",
   "cansuncorslowerbreakevenstrengthenitsearningsresilience",
   "c5d9e272afeab838",
@@ -603,7 +601,9 @@
   "4781bf0a3f579756",
   "oilfuturesend2026up47inlondonwhatsinstorefor2027",
   "e1b6bdbb2b933b45",
-  "soybeanspostingnewyearsevegainswithbeanoilstrength"
+  "soybeanspostingnewyearsevegainswithbeanoilstrength",
+  "91b811b5ba9d33e0",
+  "uscrudeoilstockpilespostlargeweeklyincrease"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T21:55:30.758730+02:00",
+ "last_run": "2026-12-31T22:00:31.164951+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
