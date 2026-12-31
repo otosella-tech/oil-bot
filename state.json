@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "9d1c34a9fa75aca1",
-  "saudiarabialiftsjazanalertukmtosaystankerhitatrefinery",
   "91e878169994a69e",
   "oilpricesfallasstockpilehelpscountermideasttensions",
   "f6c3301607c1043a",
@@ -603,7 +601,9 @@
   "f4ee49df8c3258d2",
   "europesgaspricessinktotheirlowestlevelsinceaugust",
   "da4894628383f44c",
-  "icecanolamiddaycrudeoilunderpinningincreasesmanitobaco"
+  "icecanolamiddaycrudeoilunderpinningincreasesmanitobaco",
+  "52f278db302b2410",
+  "oilpricesup6afterreportthatusisweighingnewiranstrikeseuronex"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T18:59:58.544314+02:00",
+ "last_run": "2026-12-31T19:00:47.241761+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1520,6 +1520,10 @@
   {
    "d": "2026-12-31",
    "t": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says - CNBC"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices up 6% after report that US is weighing new Iran strikes - Euronext Markets: Real-time Stock Market Data | live"
   }
  ]
 }
