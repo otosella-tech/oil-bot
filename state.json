@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "3307f360c93c1188",
-  "indiansharessetforsteadyopenasoilpricessliponsurpriseinvento",
-  "beeeca8c64b1c9a6",
-  "palmoilholdssteadyascompetingforcesbalanceout",
   "a2db17d2aac46a60",
   "mercuriasettobring1stoilimportstoargentinasince2018",
   "553a418f9c72132c",
@@ -603,7 +599,11 @@
   "79c5830ecb40b685",
   "rutobasksinkenyaoilgloryassifunabideshistime",
   "1a953c2df8e8e34d",
-  "thefragilejengatowerkeepingoilpricesbelow100abarrel"
+  "thefragilejengatowerkeepingoilpricesbelow100abarrel",
+  "9cf95be93ee8a812",
+  "europesnewrussiasanctionsrevealadeepersecurityfear",
+  "9e31ecb6f32e0abb",
+  "analysisofcrudeoilandrelatedcommoditiesfollowingpricedecline"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T12:30:42.852414+02:00",
+ "last_run": "2026-12-31T12:35:31.616727+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1424,6 +1424,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil futures: Crude surges 5% on report US considering strikes on Iran - Quantum Commodity Intelligence"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear"
   }
  ]
 }
