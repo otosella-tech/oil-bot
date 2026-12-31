@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "d5cacf3394248764",
-  "brazilspre",
   "685f69fdcb5cf32d",
   "oilpriceslidesafterapireportsan85millionbarreluscrudebuildas",
   "31f01ef6305ac1b6",
@@ -603,7 +601,9 @@
   "50a949ef8b9e6c36",
   "stockssettlelowerascrudeoilsurgesoniranwarfears",
   "2cb64655417d6365",
-  "canadianfinancialcloselooniecaughtbetweengreenbackandcrudeoi"
+  "canadianfinancialcloselooniecaughtbetweengreenbackandcrudeoi",
+  "30bdc6eb6a910142",
+  "spstockindexendsyearonfourmonthlosingstreakforfirsttimesince"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T23:40:18.788051+02:00",
+ "last_run": "2026-12-31T23:45:22.404300+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
