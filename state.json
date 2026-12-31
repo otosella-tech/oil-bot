@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "b2fecd51c678bc65",
-  "cubaoilcutspricecapstheweekinoilgas",
-  "c59cbff441a2538f",
-  "crudeoilinventoriessurgeexceedingexpectations",
   "3a09f4e768c9657a",
   "blmannouncesreplacementsaleofoilandgasleasesinarizona",
   "e6235a79281f0a11",
@@ -603,7 +599,11 @@
   "d90ca51ed41a39f8",
   "oilsurges7astrumpweighsresumingiranstrikes",
   "96da79f586016cf3",
-  "brazoscountyfireupdatemandatoryevacuationsliftedaftermassive"
+  "brazoscountyfireupdatemandatoryevacuationsliftedaftermassive",
+  "81fde2285e3d3f94",
+  "nigeriaboostsoilproductionasittargets2millionbpdnextyear",
+  "5331d43e817ca181",
+  "oiltreasuryyieldsjumponprospectofattackoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T20:45:18.653625+02:00",
+ "last_run": "2026-12-31T20:50:23.046257+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1556,6 +1556,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ"
   }
  ]
 }
