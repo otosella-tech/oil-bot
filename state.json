@@ -4,12 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "a00a2237ab680ec7",
-  "yourwednesdaydec30guidefivethingstodointheoilcity",
-  "c130db9b7db25604",
-  "ifsaudiarabiacanproduce10millionbarrelsperdaywithlesserpopul",
-  "fe389ee3a2000eb9",
-  "usfuturessteadyaftertwodaysoflossesspurreddeathcross",
   "58774cc65260e32c",
   "uscrudeoilsuppliespostweeklyincrease",
   "ab5872f6bff39fae",
@@ -603,7 +597,13 @@
   "f26c9f0d5fec2b35",
   "stocksretreatascrudepricesandbondyieldsjump",
   "56861c74fcd9a581",
-  "usstocksfallforafourthdayasoilclimbs"
+  "usstocksfallforafourthdayasoilclimbs",
+  "9a06d5188ba7f54f",
+  "oildominatedcommodityetfsin2026astradersbetagainstit",
+  "d122bcfc1e6201e9",
+  "oilpricesrise6hitting89abarrelastrumpweighsmorestrikesiniran",
+  "dbcac9a80224320c",
+  "stockmarketretreatstoend2026cybersecuritysurgesongooglegemin"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T19:10:23.197594+02:00",
+ "last_run": "2026-12-31T19:15:23.895284+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1528,6 +1528,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran - The Guardian"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran - Yahoo Finance"
   }
  ]
 }
