@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "849bb3229b1b77f1",
-  "usstrikesoncubaposelimitedrisktooilandgasprices",
   "199a2cd5418ab13f",
   "brentendsbelowus90ondec29despitegulftankerattacks",
   "d39e301063a66c0d",
@@ -603,7 +601,9 @@
   "8f3147d94386fa29",
   "southbowacquiresinterestincrudeoilpipeline",
   "383e926fe20135e6",
-  "bondtradersturnintocrudeoiltraderstrumpmullsrenewedstrikeson"
+  "bondtradersturnintocrudeoiltraderstrumpmullsrenewedstrikeson",
+  "42a991a12fc50880",
+  "whatthecrudeoildescendingchannelmeansforbrentandwti"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 55
  },
- "last_run": "2026-12-31T11:10:22.703963+02:00",
+ "last_run": "2026-12-31T11:15:22.394077+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
