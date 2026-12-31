@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "8c7e7bee41c4ac5c",
-  "nglenergypartnerstosellcrudeoillogisticssegmentindealstotali",
   "bb80ed7ac6f056b6",
   "roichinacouldrescueoilagainin2027opecmaynotwantittorussell",
   "ba792af8302b3e48",
@@ -603,7 +601,9 @@
   "8bf4d64c0edc102c",
   "oilpricesjump4ascrudeheadsforbiggestgaininfiveyears",
   "1926c818d7683534",
-  "oilrisesastrumpconsidersnewstrikesoniran"
+  "oilrisesastrumpconsidersnewstrikesoniran",
+  "4cc53e15707ff999",
+  "oilpricessurgeasiranwarnsagainstfreshusmilitarystrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 57
+  "count": 59
  },
- "last_run": "2026-12-31T11:20:21.081769+02:00",
+ "last_run": "2026-12-31T11:25:26.670131+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1400,6 +1400,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil rises as Trump considers new strikes on Iran - Financial Times"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices surge as Iran warns against fresh US military strikes - investingLive"
   }
  ]
 }
