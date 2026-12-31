@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "9111c47c9baf19b8",
-  "projectileexplodesnearoiltankeroffsoutherniraqicoast",
-  "5ef7f72e8a933a9b",
-  "analystsquestioncubasthreattousoilandlngexports",
   "5f3788d78f134fde",
   "wtipriceforecasttrendlinefailureputsbullsondefense",
   "ffb7bdde7826e283",
@@ -603,7 +599,11 @@
   "e7dac895ae044229",
   "kurtenoilfacilityfiremostlycontainedsomeresidentsclearedtore",
   "f4a27765a2be9418",
-  "oilpricesjump45astrumpweighsnewiranstrikes"
+  "oilpricesjump45astrumpweighsnewiranstrikes",
+  "e32e6ec57f963437",
+  "usrigcountholdsat614infinalbakerhughesreportof2026",
+  "b4312d221abaca9b",
+  "uscrudeoilinventoriesup12inweekendingdec25"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 42
  },
- "last_run": "2026-12-31T09:50:23.269782+02:00",
+ "last_run": "2026-12-31T09:55:20.796966+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
