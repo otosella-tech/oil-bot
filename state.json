@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "80d5bfc2f76e3077",
-  "eveningupdateforcrudeoil30122026",
-  "d9a31bf70028e7e3",
-  "rankedtheworldsoilreservesbycountry",
   "d5cacf3394248764",
   "brazilspre",
   "685f69fdcb5cf32d",
@@ -603,7 +599,11 @@
   "782a89011e652039",
   "tenyearyieldspikestotwomonthhighascrudeoilpricessoar",
   "7ac096f06f14dc6f",
-  "thesp500gained6in2026hereshowstocksthedollaroilbitcoinandtre"
+  "thesp500gained6in2026hereshowstocksthedollaroilbitcoinandtre",
+  "50a949ef8b9e6c36",
+  "stockssettlelowerascrudeoilsurgesoniranwarfears",
+  "2cb64655417d6365",
+  "canadianfinancialcloselooniecaughtbetweengreenbackandcrudeoi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T23:35:16.340259+02:00",
+ "last_run": "2026-12-31T23:40:18.788051+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1596,6 +1596,10 @@
   {
    "d": "2026-12-31",
    "t": "Ten-Year Yield Spikes To Two-Month High As Crude Oil Prices Soar - Nasdaq"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Barchart.com"
   }
  ]
 }
