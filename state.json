@@ -4,18 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "55d9c8c46585626e",
-  "whatsaheadfortheenergymarketin2027",
-  "3e80400804039987",
-  "crudeoilpricesdiponusiranpeacehopes",
-  "c12a9e938f5a511b",
-  "largestoilproducersinafricanigerialeadsat17mnbd",
-  "08f3e8065eedf2e8",
-  "oilfuturesfallasmarketshrugsoffusstrikeoncuba",
-  "6f27b80d723676a5",
-  "brentnear90russianoilbelow50asdiscountshitrecords",
-  "a8dc140c7570f3a3",
-  "pemexreducesoilsalestocuba",
   "e23520026963ff91",
   "cubastrikeraisesrisktoshippinglanesforusoilandgasexports",
   "49761f651a8988a1",
@@ -603,7 +591,19 @@
   "caa792eeddebd0e3",
   "rankedtheworldsoilreservesbycountryseehowtheusranks",
   "d4a82a19a856e051",
-  "massivefirecontinuesburningatcrudeoilfacilityinbrazoscounty"
+  "massivefirecontinuesburningatcrudeoilfacilityinbrazoscounty",
+  "e1192253dc7b8242",
+  "crudeoiltankerexplosionsforceemergencyevacuationsinruraltexa",
+  "e4d42e2dd3955ee7",
+  "asianstocksfalloilgainsastrumpweighsiranstrikes",
+  "83e45d613ee6a58b",
+  "evacuationorderinbrazoscountyunderwayafterfirebreaksout",
+  "a2fa8b1bac29a62e",
+  "explosionsparksmassiveoiltankfireevacuationsinbrazoscounty",
+  "79d194beba057708",
+  "wheatbacktomixedmiddaytrade",
+  "7ea6b1edfbe77ed2",
+  "crudeoilattemptstoshakeoffoversoldconditionsanalysis31122026"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 8
+  "count": 10
  },
- "last_run": "2026-12-31T06:15:23.509995+02:00",
+ "last_run": "2026-12-31T06:20:24.731093+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1295,6 +1295,14 @@
   {
    "d": "2026-12-31",
    "t": "China could rescue oil again in 2027. OPEC+ may not want it to - The Globe and Mail"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Crude oil tanker explosions force emergency evacuations in rural Texas, officials say - WLTX"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes - WSJ"
   }
  ]
 }
