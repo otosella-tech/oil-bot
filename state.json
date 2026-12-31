@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "0c40b2d792c04d1b",
-  "cmewticrudeoilfuturesfall4sessionsdespitehormuzunrest",
   "7956fc9ef1b63f4c",
   "crudeoilpricessurgeonrenewedglobalsupplyconcerns",
   "a8dbb29009831478",
@@ -603,7 +601,9 @@
   "199d40f2cc8f7b0d",
   "californiasoilcomebackisareminderthatgavinnewsomsenergyagend",
   "0cc6aa0a5e06160e",
-  "naturalgasandoilforecastdistillatesrisefor8thweekcanwtibreak"
+  "naturalgasandoilforecastdistillatesrisefor8thweekcanwtibreak",
+  "3c2b96523b3c709a",
+  "opinionwhythestraitofhormuznevercrashedtheglobaleconomy"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 28
+  "count": 30
  },
- "last_run": "2026-12-31T08:00:32.847804+02:00",
+ "last_run": "2026-12-31T08:05:19.000942+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1332,6 +1332,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil prices dip despite Gulf tanker attacks - Reuters"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Opinion | Why the Strait of Hormuz Never Crashed the Global Economy - The New York Times"
   }
  ]
 }
