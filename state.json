@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "3243b66055702f6a",
-  "mapshowswheregastaxeswillautomaticallysurgeonnewyearsday",
-  "1409bd08770856b1",
-  "whyindiajustjoinedtrumpssecretive100",
   "358f91bddd9ece18",
   "whyindiajustjoinedtrumpssecretive100yearvenezuelaoilpowerpla",
   "7c7bf10d846f1ab3",
@@ -603,7 +599,11 @@
   "74d0a384cad30c7f",
   "10africannationsrankedbyoilwealthattheendof2026withreservesr",
   "8479329b721e7125",
-  "apiseesuscrudeinventoriessurging"
+  "apiseesuscrudeinventoriessurging",
+  "22ce09dc3ecff9e4",
+  "oilpricesjumponreporttrumpisweighingmajornewstrikesoniranhea",
+  "730512e21272cd6f",
+  "oilpricesspikeafterreportstrumpconsideringnewstrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 48
+  "count": 50
  },
- "last_run": "2026-12-31T10:45:25.382902+02:00",
+ "last_run": "2026-12-31T10:50:22.510393+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1376,6 +1376,14 @@
   {
    "d": "2026-12-31",
    "t": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz - investingLive"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years - CNBC"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices spike after reports Trump considering new strikes on Iran - Al Jazeera"
   }
  ]
 }
