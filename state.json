@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "edc5f453debeffe5",
-  "recruitmentgiantwarnsaiisdevouringbritishjobs",
-  "6f31c97423741316",
-  "japansouthkoreacrudeimportsdivergeinnovember",
   "ad16e34e3cec89a7",
   "nigeriacentralbankseesfastergrowthlowerinflationin2027tri",
   "e63c0368046bf6df",
@@ -603,7 +599,11 @@
   "57defe2142ffc696",
   "iceclosingreviewcanolariseswithvegoilscrudeoil",
   "3dc162ab41f5ec4e",
-  "soybeanfuturesriseascrudeoiljumpsdailygrainhighlights"
+  "soybeanfuturesriseascrudeoiljumpsdailygrainhighlights",
+  "a6427c20069a7c83",
+  "dollarralliesoncrudeoilstrengthandsoaringtnoteyields",
+  "0695cc4360fe6a01",
+  "oilpricessurge6astrumpweighsrenewedstrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T22:25:15.240727+02:00",
+ "last_run": "2026-12-31T22:30:42.267682+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1576,6 +1576,10 @@
   {
    "d": "2026-12-31",
    "t": "Germany Faces Daily Attacks on Its Grids"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices surge 6% as Trump weighs renewed strikes on Iran - upi"
   }
  ]
 }
