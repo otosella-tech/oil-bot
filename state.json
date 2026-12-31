@@ -4,12 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "bdb49fb9f930769b",
-  "strategicpetroleumreservehitsrecordlow",
-  "fa99b34a58c58edf",
-  "thepriceofoilandgassawwildfluctuationsin2026",
-  "341096bdaebab6cd",
-  "houthissaudiairstrikekillsatleast35inredseaportcity",
   "0c40b2d792c04d1b",
   "cmewticrudeoilfuturesfall4sessionsdespitehormuzunrest",
   "7956fc9ef1b63f4c",
@@ -603,19 +597,25 @@
   "6c57e8f52017d82d",
   "brazoscountyfirecontinuesresidentsofsomeareasallowedtoreturn",
   "574e494f8d056264",
-  "crudeoilpricesdeclineondollarstrengthandamplesupplies"
+  "crudeoilpricesdeclineondollarstrengthandamplesupplies",
+  "d713c3022290622a",
+  "explosionsatoilfacilityinjure3forceevacuationofkurtentexas",
+  "199d40f2cc8f7b0d",
+  "californiasoilcomebackisareminderthatgavinnewsomsenergyagend",
+  "0cc6aa0a5e06160e",
+  "naturalgasandoilforecastdistillatesrisefor8thweekcanwtibreak"
  ],
  "releases_done": {},
- "last_digest": "2026-12-30",
+ "last_digest": "2026-12-31",
  "digest_prices": {
-  "WTI": 78.16,
-  "Brent": 86.31
+  "WTI": 79.19,
+  "Brent": 87.27
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 22
+  "count": 28
  },
- "last_run": "2026-12-31T07:55:20.077576+02:00",
+ "last_run": "2026-12-31T08:00:32.847804+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
