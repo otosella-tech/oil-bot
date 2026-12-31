@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "43cb3e913d6591ce",
-  "hormuztensionskeepbrentabove90intoyear",
   "17d0079dd2dabc44",
   "hormuztensionskeepbrentabove90intoyearend",
   "cca7d1eec02bac5e",
@@ -603,7 +601,9 @@
   "249f13a4f0d1be10",
   "crudeoilplungesasdatashowssignificantincreaseinuscrudeoilinv",
   "5aedfcac79e20f9c",
-  "oilpricestodaybrentclimbsabove85in2026sfinaltradingsessionas"
+  "oilpricestodaybrentclimbsabove85in2026sfinaltradingsessionas",
+  "58b9659af44c3ea3",
+  "yourthursdaydec31guidefivethingstodointheoilcity"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2026-12-31",
   "count": 4
  },
- "last_run": "2026-12-31T04:05:31.475378+02:00",
+ "last_run": "2026-12-31T04:10:34.270190+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
