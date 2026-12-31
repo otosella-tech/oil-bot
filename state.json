@@ -4,12 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "8769e5a979a4f0a4",
-  "risingcaribbeansecurityriskscoulddriveuplngshippingcostsmari",
-  "b0b568e90bb61248",
-  "oilfallsmorethan1asinvestorsshrugoffrecentattacks",
-  "75b31f3a5fca04de",
-  "bestof2026thepermianisrunningoutofroadandthemarketisntpricin",
   "db5ab6d7f9e88909",
   "crudeoilpricesfallinglobalmarket30dec2026",
   "1348f44e4ffae5ec",
@@ -603,7 +597,13 @@
   "2cf5130ac24d65ac",
   "uscrudestocksrise5mbarrelsagainstdrawexpectations",
   "fbbffb77da597a47",
-  "opecholdshostofenergydialoguesindecember"
+  "opecholdshostofenergydialoguesindecember",
+  "ec873037c9d7b6e2",
+  "cheaperoilisagifttoairlineshereshowmuchunitedairlinesstandst",
+  "f98b2db424493de6",
+  "oilpricesextendgainstoover5asiranreports7tankerfiresinstrait",
+  "b74dedfdf0327236",
+  "oilbenchmarkspostmixedweeklyperformanceamidmideasttensionsri"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T15:45:22.941088+02:00",
+ "last_run": "2026-12-31T15:50:22.233182+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1484,6 +1484,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil Prices Surge More Than 6% as Potential U.S. Strikes on Iran Fuel Supply Fears on Final Trading Day of 2026 - EnergyNow.com"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı"
   }
  ]
 }
