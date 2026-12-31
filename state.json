@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "c9895efe06590b2d",
-  "currentpriceofoilasofdecember112026",
   "35db5d5b7fa98166",
   "jazandangeralertendsbutthreatstosaudioilandportsremain",
   "574e8ff2d7220c75",
@@ -603,7 +601,9 @@
   "9e45fd80a1bfeba9",
   "oilpricesrisemorethan6astrumpweighsiranstrikes",
   "7fe07c6e50953557",
-  "treasuriesdropasoiljumpsonreportusmaystrikeiran"
+  "treasuriesdropasoiljumpsonreportusmaystrikeiran",
+  "5cb1d20b95707296",
+  "oilpricesjumpaftertrumpreportedlyconsidersnewwaveofstrikeson"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T14:45:22.414136+02:00",
+ "last_run": "2026-12-31T14:50:23.201334+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1468,6 +1468,10 @@
   {
    "d": "2026-12-31",
    "t": "Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg.com"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years - Yahoo Finance"
   }
  ]
 }
