@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "82b4c76623f63820",
-  "currentpriceofoilasofdecember242026",
   "fe0eb1f034d10124",
   "oilpriceslowerdespitegulftankerattacks",
   "1b0c2da416b6ee1a",
@@ -603,7 +601,9 @@
   "04ff05edec9cb738",
   "evacuationordersinselectareasliftedaftercrudeoilstoragetankf",
   "862b419f4e2683d7",
-  "nglenergypartnerstosellcrudeoilassetsin500milliondeals"
+  "nglenergypartnerstosellcrudeoilassetsin500milliondeals",
+  "16994efe5e80517b",
+  "middleeastdieselexportslikelyhitmultiyearlowin2026datashows"
  ],
  "releases_done": {},
  "last_digest": "2026-12-30",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 18
  },
- "last_run": "2026-12-31T07:20:23.091203+02:00",
+ "last_run": "2026-12-31T07:25:21.233185+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
