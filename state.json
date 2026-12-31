@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "0bb0749c98d2afaa",
-  "naturalgasandoilforecastmexicotakesrecordusgascanwtihold7718",
   "0a6e914f18193ca3",
   "indiasoilrefinerscouldderailtherupeesrecovery",
   "c9895efe06590b2d",
@@ -603,7 +601,9 @@
   "e66d5a9f7c33d3c5",
   "oilpricesslipasmassiveuscrudebuildovershadowshouthiattacks",
   "476b3be857b0d0fc",
-  "ugandatostartcrudeoilproductiononjanuary22firstshipmentinapr"
+  "ugandatostartcrudeoilproductiononjanuary22firstshipmentinapr",
+  "9e45fd80a1bfeba9",
+  "oilpricesrisemorethan6astrumpweighsiranstrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T14:05:19.208038+02:00",
+ "last_run": "2026-12-31T14:10:22.735283+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1460,6 +1460,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks - Crude Oil Prices Today | OilPrice.com"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes - WSJ"
   }
  ]
 }
