@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "f0ef3f73484d2739",
-  "useiacrudeoilinventories50mlnbarrelsinlatestweekfromprevious",
   "bdda0486acfcdf4a",
   "thenavephotoncrudeoiltankercarryingashipmentofvenezuelanoili",
   "7a3e09b682ed3490",
@@ -603,7 +601,9 @@
   "5695b566aca77766",
   "endingtheyearonahighweekaverageofcrudeoilfieldproductionhits",
   "4332c5cc57eee965",
-  "oilandcopperjumpastrumpimposestariffsusstockspullback"
+  "oilandcopperjumpastrumpimposestariffsusstockspullback",
+  "1956cd91936c19ce",
+  "oilmajorsshareperformancesurgesin2026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T21:10:21.305790+02:00",
+ "last_run": "2026-12-31T21:15:19.798118+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
