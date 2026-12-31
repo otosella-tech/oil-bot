@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "ba792af8302b3e48",
-  "commentarychinacouldrescueoilagainin2027opecmaynotwantitto",
   "1076192173684cbb",
   "totoppleiransregimeamericaandisraelmustputbootsontheground",
   "3e06add0456da5a3",
@@ -603,7 +601,9 @@
   "4cc53e15707ff999",
   "oilpricessurgeasiranwarnsagainstfreshusmilitarystrikes",
   "2f40c99568dc44c7",
-  "oilpricesjump57astrumpweighsnewiranstrikes"
+  "oilpricesjump57astrumpweighsnewiranstrikes",
+  "58b038a8b056649a",
+  "oilpricesup5afterreportthatusisweighingnewiranstrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T11:30:29.509259+02:00",
+ "last_run": "2026-12-31T11:35:17.609997+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1408,6 +1408,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters"
   }
  ]
 }
