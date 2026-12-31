@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "421f0a55bb463763",
-  "mn8energyswingsto71millionprofitassolarrevenueclimbs",
-  "4880c3ca913cb18b",
-  "oilfallsasmiddleeastcrudeflowshold",
   "4e4c129bda455a85",
   "johndrockefellertoldapriesttobuystandardoilwhenthesupremecou",
   "759fbd4d87609377",
@@ -603,7 +599,11 @@
   "14756ab87dc12e76",
   "crudeoilpricerisesover5onlasttradingdayof2026astrumpweighsfr",
   "02f04b6a03a68920",
-  "crudeoiltanksexplodeinkurtendestroying4structures"
+  "crudeoiltanksexplodeinkurtendestroying4structures",
+  "e20817e5708e488b",
+  "oilpricesup6afterreportthatusisweighingnewiranstrikes",
+  "a7e069c8d5728426",
+  "emergingstockssetforfourthyearofgainsasoilheraldsrisk"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T13:00:34.258506+02:00",
+ "last_run": "2026-12-31T13:05:20.571189+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1432,6 +1432,10 @@
   {
    "d": "2026-12-31",
    "t": "Crude Oil Price Rises Over 5% on Last Trading Day of 2026 as Trump Weighs Fresh Military Strikes on Iran - Kotak Neo"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil prices up 6% after report that US is weighing new Iran strikes - Reuters"
   }
  ]
 }
