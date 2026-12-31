@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "24dcd13f2eab21d1",
-  "oilsteadieswithmideastshipattacksandstockpilesinfocus",
-  "3a75e893e2e7f7d3",
-  "cansaudiarabiasecureahouthitrucein2027",
   "849bb3229b1b77f1",
   "usstrikesoncubaposelimitedrisktooilandgasprices",
   "199a2cd5418ab13f",
@@ -603,7 +599,11 @@
   "7076ed707a92b715",
   "10yeartreasuryyieldjumpsabove51asoilralliesoniranreport",
   "71d761397680debc",
-  "oilpricesupover4afterreportthatusisweighingnewiranstrikes"
+  "oilpricesupover4afterreportthatusisweighingnewiranstrikes",
+  "8f3147d94386fa29",
+  "southbowacquiresinterestincrudeoilpipeline",
+  "383e926fe20135e6",
+  "bondtradersturnintocrudeoiltraderstrumpmullsrenewedstrikeson"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 53
+  "count": 55
  },
- "last_run": "2026-12-31T11:05:23.735209+02:00",
+ "last_run": "2026-12-31T11:10:22.703963+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1392,6 +1392,10 @@
   {
    "d": "2026-12-31",
    "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report - CNBC"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Bond traders turn into \"crude oil traders\"! Trump mulls renewed strikes on Iran, sending oil prices soaring and U.S. Treasury yields toward 5.2%. - Moomoo"
   }
  ]
 }
