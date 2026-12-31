@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "a8dbb29009831478",
-  "usgoodstradedeficithitsrecordasgulfcoastcrudeexportsslump",
   "71482893d1d93801",
   "warscostenergyimporters680billioninextrafuelcosts",
   "2e2107e0a4d185ee",
@@ -603,7 +601,9 @@
   "3c2b96523b3c709a",
   "opinionwhythestraitofhormuznevercrashedtheglobaleconomy",
   "df03464a891138de",
-  "fromhormuztohuangtheglobaleconomyin2026"
+  "fromhormuztohuangtheglobaleconomyin2026",
+  "b0628088cf5c8a3e",
+  "omantodoublecapacityofrasmarkazcrudeoilstorageterminal"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 32
  },
- "last_run": "2026-12-31T08:10:24.066636+02:00",
+ "last_run": "2026-12-31T08:15:23.156045+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
