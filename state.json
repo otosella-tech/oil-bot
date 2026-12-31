@@ -4,12 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "e01ebf5bc5b443c8",
-  "ussanctionsfailedtostopsingaporebusinessmanfromaidingiransoi",
-  "e0034c046aa7bdc7",
-  "fortworthoilproducerwins50millionverdictagainstdevonenergy",
-  "8b742df14c3b9985",
-  "iraqsendsanotheroilcargoviasyria",
   "7e22d09dfd982102",
   "mercuriasettobringfirstoilimportstoargentinasince2018",
   "db2e0a1bea2a5fa1",
@@ -603,12 +597,15 @@
   "cfe354eea5f66cc9",
   "oiltopgaineramongcommoditiesin2026preciousmetalstakeabeating",
   "5dd4b8f4c02f2792",
-  "chinaexpectsrecordsforoilgasandelectricityin2026"
+  "chinaexpectsrecordsforoilgasandelectricityin2026",
+  "2939fb9501a9fe89",
+  "oilpriceforecasthouthiattacksliftpricesdespiteuscrudebuild",
+  "a5a8c722a4a65158",
+  "networkofgulfoiltransfersshiftstoevadeiranattacks",
+  "64e760a36abf55e1",
+  "cubastrikethreatenskeyusoilandgasshippingroute"
  ],
- "releases_done": {
-  "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
-  "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|post": 1
- },
+ "releases_done": {},
  "last_digest": "2026-12-30",
  "digest_prices": {
   "WTI": 78.16,
@@ -616,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 16
+  "count": 18
  },
- "last_run": "2026-12-31T06:55:30.125677+02:00",
+ "last_run": "2026-12-31T07:00:43.880395+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1315,6 +1312,14 @@
   {
    "d": "2026-12-31",
    "t": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Network of Gulf oil transfers shifts to evade Iran attacks - Transport Topics"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route - The New York Times"
   }
  ]
 }
