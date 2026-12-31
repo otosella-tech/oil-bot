@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "6300971f4aa0ad67",
-  "oilfallsmorethan2onrisingusinventories",
   "9b2bdf89d7def5a3",
   "europeanstocksedgehigherasoilpricesease",
   "296d8037b5192a8c",
@@ -603,7 +601,9 @@
   "c7990109b464b5f4",
   "nocracksjustspreadsusrefinersshinein2026",
   "d60f890ca247cc9d",
-  "anendtotheiranwarcouldsetupatexasoilandgasbustin2027"
+  "anendtotheiranwarcouldsetupatexasoilandgasbustin2027",
+  "a4bf9b9b646c230f",
+  "trumpdrivesmarketswithoilandcopperjump"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T17:45:25.452226+02:00",
+ "last_run": "2026-12-31T17:50:31.390884+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
