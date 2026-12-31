@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "4aa778f5f0371e99",
-  "whatoilfuturesspreadssayaboutsupply",
   "70d0f40582a44e03",
   "russiasjanuaryoilexportsfromwesternportsseendown10sourcessay",
   "d45b1c9606cb0a97",
@@ -603,7 +601,9 @@
   "6bed3371823c6888",
   "oilandcoppersurgeaswallstreetfacesyearendpressure",
   "c19c09946e15e21a",
-  "trumpshocksmarketswithnewcoppertariffscausingpricestosurge"
+  "trumpshocksmarketswithnewcoppertariffscausingpricestosurge",
+  "785c5e7a1e92e21f",
+  "currentpriceofoilasofdec312026"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T16:10:20.782943+02:00",
+ "last_run": "2026-12-31T16:15:19.726598+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
