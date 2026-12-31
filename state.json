@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "aa978869207abce9",
-  "useiacrudeoilimportschangedec250335mprev1276m",
   "69a5e3dd06179a60",
   "germanyfacesdailyattacksonitsgrids",
   "3a180f87728b3c13",
@@ -603,7 +601,9 @@
   "fd76e7f6758b714d",
   "februarywticrudeoilcontractsettlesup451or59at8087perbarrelma",
   "c44feacbe8baaa34",
-  "oilendswildyearonhighnoteaswardrumsresume"
+  "oilendswildyearonhighnoteaswardrumsresume",
+  "cb7b2d514fd8a5cd",
+  "oilpricesreboundastrumpweighsrenewediranstrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T22:10:19.711008+02:00",
+ "last_run": "2026-12-31T22:15:24.479449+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1564,6 +1564,10 @@
   {
    "d": "2026-12-31",
    "t": "Red Sea maritime security concerns intensify following Saudi-led coalition warning - Oil & Gas 360"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ"
   }
  ]
 }
