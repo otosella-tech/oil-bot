@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "160082aead89f6da",
-  "indigosharesrisenearly3ascrudeoilpricesfallairlineannouncesi",
   "9426158b954a574b",
   "oilpricesdown291226",
   "123d5a091fefa186",
@@ -603,7 +601,9 @@
   "a2d5d471bd8dc58a",
   "oilpricesseeneasingin2027assupplysettogrowreuterspoll",
   "8f49c46f8f0ce73e",
-  "chicagosoybeansrisewithcrudeoiltocapannualgain"
+  "chicagosoybeansrisewithcrudeoiltocapannualgain",
+  "1389914e7999d567",
+  "wallstreetfuturesslipasoilpricesrise"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T13:35:19.393428+02:00",
+ "last_run": "2026-12-31T13:40:35.416980+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
