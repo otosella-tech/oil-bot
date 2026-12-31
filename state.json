@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "4d3b830dcc39cfbc",
-  "oilpricesfallasusinventorybuildoutweighsmiddleeastrisks",
   "38372315efd3b337",
   "oilshocksaijittersandacryptocrash2026incharts",
   "974aad196e4e06fb",
@@ -603,7 +601,9 @@
   "21853bf75beae0a8",
   "russiasbiggestarcticlngplantslowsbeforeeuban",
   "e7ca3b5b158665d8",
-  "crudepricesfinishsharplyhigheroniranrisks"
+  "crudepricesfinishsharplyhigheroniranrisks",
+  "3bf575b30d479367",
+  "prosharesultrabloombergcrudeoilbreaksabove200daymovingaverag"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 1
  },
- "last_run": "2027-01-01T00:15:19.501881+02:00",
+ "last_run": "2027-01-01T00:20:18.582053+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
