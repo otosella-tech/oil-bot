@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "3a09f4e768c9657a",
-  "blmannouncesreplacementsaleofoilandgasleasesinarizona",
   "e6235a79281f0a11",
   "crudeoilinventoriessurgeexceedingexpectationsbyinvestingcom",
   "f0ef3f73484d2739",
@@ -603,7 +601,9 @@
   "81fde2285e3d3f94",
   "nigeriaboostsoilproductionasittargets2millionbpdnextyear",
   "5331d43e817ca181",
-  "oiltreasuryyieldsjumponprospectofattackoniran"
+  "oiltreasuryyieldsjumponprospectofattackoniran",
+  "5695b566aca77766",
+  "endingtheyearonahighweekaverageofcrudeoilfieldproductionhits"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T20:55:15.844224+02:00",
+ "last_run": "2026-12-31T21:00:29.427456+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
