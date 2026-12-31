@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "c5d9e272afeab838",
-  "useiacrudeoilstockschangedec254960mvsexp05mprev0828m",
   "aa978869207abce9",
   "useiacrudeoilimportschangedec250335mprev1276m",
   "69a5e3dd06179a60",
@@ -603,7 +601,9 @@
   "91b811b5ba9d33e0",
   "uscrudeoilstockpilespostlargeweeklyincrease",
   "fd76e7f6758b714d",
-  "februarywticrudeoilcontractsettlesup451or59at8087perbarrelma"
+  "februarywticrudeoilcontractsettlesup451or59at8087perbarrelma",
+  "c44feacbe8baaa34",
+  "oilendswildyearonhighnoteaswardrumsresume"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T22:05:19.326247+02:00",
+ "last_run": "2026-12-31T22:10:19.711008+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
