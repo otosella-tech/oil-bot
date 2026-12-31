@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "db5ab6d7f9e88909",
-  "crudeoilpricesfallinglobalmarket30dec2026",
-  "1348f44e4ffae5ec",
-  "caribbeangeopoliticalriskscouldreshape2027oilmarketoutlook",
   "aa54d368f326e41c",
   "russiapreparestolaunchmassproductionoflngcarriercontainments",
   "61d65407937cf179",
@@ -603,7 +599,11 @@
   "f98b2db424493de6",
   "oilpricesextendgainstoover5asiranreports7tankerfiresinstrait",
   "b74dedfdf0327236",
-  "oilbenchmarkspostmixedweeklyperformanceamidmideasttensionsri"
+  "oilbenchmarkspostmixedweeklyperformanceamidmideasttensionsri",
+  "b439c3cacd46b23f",
+  "fireatgulfmexenergyservicefacilityhousingcrudeoiltanksexting",
+  "289a9a237ddbf688",
+  "trumpconsidersanotherlargescalestrikeoniranwillglobaloilpric"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T15:55:14.830842+02:00",
+ "last_run": "2026-12-31T16:00:31.106369+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1488,6 +1488,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz - Anadolu Ajansı"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Trump Considers Another Large-Scale Strike on Iran, Will Global Oil Prices See a New Rally? - NewsBreak: Local News & Alerts"
   }
  ]
 }
