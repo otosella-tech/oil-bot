@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "87b99be570557ef9",
-  "oilpricesriseasfreshtankerattacksrockthestraitofhormuz",
   "859566506400cb30",
   "opiniontrumpsdisgracefulvenezuelaoilgrab",
   "d30833524b2cb05f",
@@ -603,7 +601,9 @@
   "a47ad12531001fc4",
   "rigzoneliststop102026articles",
   "05c784b3aeabe2ce",
-  "oilmarketbracesforsurplusasyearendswithfreshiranrisk"
+  "oilmarketbracesforsurplusasyearendswithfreshiranrisk",
+  "af8150954397db46",
+  "shafaqnewsinssarrests10suspectsinoilsmugglingacrossfiveprovi"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T17:00:52.599459+02:00",
+ "last_run": "2026-12-31T17:05:16.257631+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
