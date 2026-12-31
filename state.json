@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "e4b2f36c33528cc8",
-  "uaeseeshydrocarbongdprise19onhigheroutputnextyear",
   "056e25ac08f33671",
   "russianoilpricesfallbelow50perbarrelforfirsttimeinsixmonthsm",
   "0593434524741219",
@@ -603,7 +601,9 @@
   "7720ccbf59c8c69a",
   "crudeoilrises3to87oncourseforbiggestgainin5yearsafterfreshat",
   "50c9b8c224a9de5e",
-  "alookatthecrudeoilfireinbrazoscounty"
+  "alookatthecrudeoilfireinbrazoscounty",
+  "c640948f9387c5d4",
+  "chinacouldrescueoilagainin2027opecmaynotwantitto"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 6
+  "count": 8
  },
- "last_run": "2026-12-31T04:50:26.165326+02:00",
+ "last_run": "2026-12-31T04:55:18.268937+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1291,6 +1291,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes - WSJ"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "China could rescue oil again in 2027. OPEC+ may not want it to - The Globe and Mail"
   }
  ]
 }
