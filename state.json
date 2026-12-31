@@ -4,8 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "49761f651a8988a1",
-  "thetrillion",
   "6f949133682f3b7d",
   "currentpriceofoilasofdecember212026",
   "8c8cba5167c310de",
@@ -603,7 +601,9 @@
   "7ea6b1edfbe77ed2",
   "crudeoilattemptstoshakeoffoversoldconditionsanalysis31122026",
   "3e80400804039987",
-  "crudeoilpricesdiponusiranpeacehopes"
+  "crudeoilpricesdiponusiranpeacehopes",
+  "5c77402fb2663d0c",
+  "asianstocksdeclinebrentralliesoniranreportmarketswrap"
  ],
  "releases_done": {
   "2026-12-30|דוח מלאים רשמי של ממשל האנרגיה (EIA) — הפרסום הכי מזיז בשבוע|pre": 1,
@@ -616,9 +616,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 10
+  "count": 12
  },
- "last_run": "2026-12-31T06:25:30.250453+02:00",
+ "last_run": "2026-12-31T06:30:25.189830+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1303,6 +1303,10 @@
   {
    "d": "2026-12-31",
    "t": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes - WSJ"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com"
   }
  ]
 }
