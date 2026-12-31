@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e9b50b26a73878f1",
-  "pipelinesbypassingstraitofhormuzprovidecriticaloutletsformid",
   "c097b40b7dfad53c",
   "energystocksslipasoilpricesfall",
   "5dad266b8193472c",
@@ -603,7 +601,9 @@
   "b5092f3bc950767b",
   "currentpriceofoilasofdecember302026",
   "8233e655c76f8b7d",
-  "crudeoilsurgesover6usnaturalgasinventoriesdecline"
+  "crudeoilsurgesover6usnaturalgasinventoriesdecline",
+  "2df97b7e6fe7040f",
+  "endingtheyearonahighweekverageofcrudeoilfieldproductionhitsr"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T19:40:18.650393+02:00",
+ "last_run": "2026-12-31T19:45:21.059405+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
