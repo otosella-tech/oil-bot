@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "ba4e2027142d90cd",
-  "forecastupdateforcrudeoil30122026",
-  "aa994d11fcbf0405",
-  "oilfacesfreshpressureaheadofeiainventoryreport",
   "9d1c34a9fa75aca1",
   "saudiarabialiftsjazanalertukmtosaystankerhitatrefinery",
   "91e878169994a69e",
@@ -603,7 +599,11 @@
   "3921a9c2c24320f1",
   "canadiandollarstrugglestocapitalizeonoilgainsamidhawkishfedo",
   "35bcdf6a7498d727",
-  "wticrudeoilfuturesdropbelow77oninventorybuild"
+  "wticrudeoilfuturesdropbelow77oninventorybuild",
+  "f4ee49df8c3258d2",
+  "europesgaspricessinktotheirlowestlevelsinceaugust",
+  "da4894628383f44c",
+  "icecanolamiddaycrudeoilunderpinningincreasesmanitobaco"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T18:55:14.848417+02:00",
+ "last_run": "2026-12-31T18:59:58.544314+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
