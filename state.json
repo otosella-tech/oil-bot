@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "ad16e34e3cec89a7",
-  "nigeriacentralbankseesfastergrowthlowerinflationin2027tri",
   "e63c0368046bf6df",
   "uscrudeoilinventoriesunexpectedlyjumpby50millionbarrels",
   "90ff6e430d2a4fe5",
@@ -603,7 +601,9 @@
   "a6427c20069a7c83",
   "dollarralliesoncrudeoilstrengthandsoaringtnoteyields",
   "0695cc4360fe6a01",
-  "oilpricessurge6astrumpweighsrenewedstrikesoniran"
+  "oilpricessurge6astrumpweighsrenewedstrikesoniran",
+  "edc5f453debeffe5",
+  "recruitmentgiantwarnsaiisdevouringbritishjobs"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T22:30:42.267682+02:00",
+ "last_run": "2026-12-31T22:35:18.184156+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1580,6 +1580,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil prices surge 6% as Trump weighs renewed strikes on Iran - upi"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs"
   }
  ]
 }
