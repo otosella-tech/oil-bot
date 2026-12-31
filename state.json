@@ -4,12 +4,6 @@
   "Brent": 85.95
  },
  "seen": [
-  "b93eed05cc10a546",
-  "1700gallonsofheatingoilspillatsouthingtonschoolofficeprompti",
-  "5f830df9c4229603",
-  "nglenergypartnerslpannouncessaleofgrandmesapipeline",
-  "1de4888c5c22c85e",
-  "645mileoilpipelinetowyomingisntdeaddespitepausecaspercompany",
   "95375e3b14ace23b",
   "crudeoilinventoriessurgeexceedingforecastsandpreviouslevels",
   "01ef6ad53fe5264b",
@@ -603,7 +597,13 @@
   "b4dd43f5830e6650",
   "indianrupeesetforworstmonthsincemarchasdollaroilharden",
   "375a86aa86a43219",
-  "asianstocksmixedinfinalsessionof2026oilralliesoniranconcerns"
+  "asianstocksmixedinfinalsessionof2026oilralliesoniranconcerns",
+  "3de4eb840e093d9e",
+  "chinasoilpurchasescouldsupportcrudepricesin2027complicatingo",
+  "28134ecc9fa38e37",
+  "wtirisesabove7900onfreshhouthistrikesinsaudiarabia",
+  "17ae15b57290e3d5",
+  "stockssettlelowerasaiworriesdampenmarketsentiment"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 36
+  "count": 38
  },
- "last_run": "2026-12-31T09:10:23.128472+02:00",
+ "last_run": "2026-12-31T09:15:22.399991+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1348,6 +1348,14 @@
   {
    "d": "2026-12-31",
    "t": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns - WSJ"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "China’s oil purchases could support crude prices in 2027, complicating OPEC+ strategy - Oil & Gas 360"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "WTI rises above $79.00 on fresh Houthi strikes in Saudi Arabia - FXStreet"
   }
  ]
 }
