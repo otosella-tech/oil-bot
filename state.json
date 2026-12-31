@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "6588d7d07786c645",
-  "crudeoilfuturesfallamidmuteddemand",
   "7052b2064935d36f",
   "lngtankerschangecourseaftertrumpsstrikesoncuba",
   "8f544bde8498b76c",
@@ -603,7 +601,9 @@
   "4a105d06bab424b8",
   "oilpricesforecasttoeasein2027asglobalsupplygrows",
   "ac7dbf448e423204",
-  "cybersecuritywhathappenedandwhatscomingin2027"
+  "cybersecuritywhathappenedandwhatscomingin2027",
+  "86ebe8b8e4a122d1",
+  "oilpricesup5afterreportthatusisweighingnewiranstrikesasharqa"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T15:25:20.106696+02:00",
+ "last_run": "2026-12-31T15:30:28.037918+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1476,6 +1476,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil News: Crude Oil Surges as Traders Price In Risk of New Iran Strikes - FXEmpire"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil Prices up 5% After Report That US Is Weighing New Iran Strikes - ASHARQ AL-AWSAT English"
   }
  ]
 }
