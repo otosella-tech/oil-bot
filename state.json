@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e63c0368046bf6df",
-  "uscrudeoilinventoriesunexpectedlyjumpby50millionbarrels",
-  "90ff6e430d2a4fe5",
-  "nigeriacentralbankseesfastergrowthlowerinflationin2027",
   "b3af006102b4b1d6",
   "nglenergypartnersagreestosell550milegrandmesacrudeoilpipelin",
   "5ac9ccf3ba2a21ad",
@@ -603,7 +599,11 @@
   "0695cc4360fe6a01",
   "oilpricessurge6astrumpweighsrenewedstrikesoniran",
   "edc5f453debeffe5",
-  "recruitmentgiantwarnsaiisdevouringbritishjobs"
+  "recruitmentgiantwarnsaiisdevouringbritishjobs",
+  "37d80c5d4dfc26c5",
+  "usrefinersoutperformin2026asstrongfuelmarginssupportearnings",
+  "8f15e2578eb45033",
+  "weeklygasstorageinventoriesdecreaseby79bcf"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T22:35:18.184156+02:00",
+ "last_run": "2026-12-31T22:40:23.527700+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
