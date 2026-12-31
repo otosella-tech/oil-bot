@@ -4,10 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "ffb7bdde7826e283",
-  "oilpricesstabletuesdaymorningdespiteattacksonoiltankersinthe",
-  "cd46c1295c413edb",
-  "italyseizes88000litersofoilinolivesectorinspections",
   "bedd46afb56f495d",
   "oilpricessettlelowershakingoffusstrikeoncuba",
   "7c1e4a820bcc90bc",
@@ -603,7 +599,11 @@
   "b4312d221abaca9b",
   "uscrudeoilinventoriesup12inweekendingdec25",
   "9d29c281446dc1a2",
-  "analystsquestioncubasthreattousoilandlngexports"
+  "analystsquestioncubasthreattousoilandlngexports",
+  "4905a84610a2016e",
+  "oilpricesjump4amidmountingmiddleeastsupplyconcerns",
+  "d97f6e4e04d54335",
+  "usbondsdropasoiljumpsonreporttrumpmaystrikeiranagain"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 42
+  "count": 44
  },
- "last_run": "2026-12-31T10:00:50.377006+02:00",
+ "last_run": "2026-12-31T10:05:17.994035+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1364,6 +1364,10 @@
   {
    "d": "2026-12-31",
    "t": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg.com"
   }
  ]
 }
