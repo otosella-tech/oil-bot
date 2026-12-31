@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "b5092f3bc950767b",
-  "currentpriceofoilasofdecember302026",
   "652f3232b23ca10c",
   "oilpricesfallasamplesupplyoutweighsshippingriskshouthistrike",
   "18eaaa530db1c7e0",
@@ -603,7 +601,9 @@
   "59697ee9f77e7ffa",
   "sugarpricesreboundascrudeoilsurges",
   "9283b2301d93d3a6",
-  "dollarjumpswithcrudepricesandtnoteyields"
+  "dollarjumpswithcrudepricesandtnoteyields",
+  "80d059139470c27e",
+  "trumpshocksmarketswithcoppertariffsweighingonlasttradingdayo"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T19:30:45.316313+02:00",
+ "last_run": "2026-12-31T19:35:18.309935+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
