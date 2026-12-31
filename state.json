@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027",
   "81fde2285e3d3f94",
   "nigeriaboostsoilproductionasittargets2millionbpdnextyear",
   "b2fecd51c678bc65",
@@ -603,7 +601,9 @@
   "06714c84145eda30",
   "crudeoilfuturessurgenearly4onreportusweighingnewstrikesonira",
   "0f9f587c4299b260",
-  "exxonsaidtopickoilveterantuckertoleadgaspowertrading"
+  "exxonsaidtopickoilveterantuckertoleadgaspowertrading",
+  "d90ca51ed41a39f8",
+  "oilsurges7astrumpweighsresumingiranstrikes"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T20:30:27.263626+02:00",
+ "last_run": "2026-12-31T20:35:14.182026+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1552,6 +1552,10 @@
   {
    "d": "2026-12-31",
    "t": "Crude Oil Futures Surge Nearly 4% on Report U.S. Weighing New Strikes on Iran and Houthi Attacks - finance.biggo.com"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters"
   }
  ]
 }
