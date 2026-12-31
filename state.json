@@ -1,13 +1,9 @@
 {
  "price_base": {
-  "WTI": 78.88,
+  "WTI": 80.64,
   "Brent": 87.86
  },
  "seen": [
-  "199a2cd5418ab13f",
-  "brentendsbelowus90ondec29despitegulftankerattacks",
-  "d39e301063a66c0d",
-  "nglenergypartnersunloadsgrandmesapipelineexitscrudeoillogist",
   "8c7e7bee41c4ac5c",
   "nglenergypartnerstosellcrudeoillogisticssegmentindealstotali",
   "bb80ed7ac6f056b6",
@@ -603,7 +599,11 @@
   "383e926fe20135e6",
   "bondtradersturnintocrudeoiltraderstrumpmullsrenewedstrikeson",
   "42a991a12fc50880",
-  "whatthecrudeoildescendingchannelmeansforbrentandwti"
+  "whatthecrudeoildescendingchannelmeansforbrentandwti",
+  "8bf4d64c0edc102c",
+  "oilpricesjump4ascrudeheadsforbiggestgaininfiveyears",
+  "1926c818d7683534",
+  "oilrisesastrumpconsidersnewstrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2026-12-31",
-  "count": 55
+  "count": 57
  },
- "last_run": "2026-12-31T11:15:22.394077+02:00",
+ "last_run": "2026-12-31T11:20:21.081769+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1396,6 +1396,10 @@
   {
    "d": "2026-12-31",
    "t": "Bond traders turn into \"crude oil traders\"! Trump mulls renewed strikes on Iran, sending oil prices soaring and U.S. Treasury yields toward 5.2%. - Moomoo"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil rises as Trump considers new strikes on Iran - Financial Times"
   }
  ]
 }
