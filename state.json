@@ -4,8 +4,6 @@
   "Brent": 87.86
  },
  "seen": [
-  "f4b931ef4dfa8512",
-  "oilfallsover2onrisingusinventories",
   "87b99be570557ef9",
   "oilpricesriseasfreshtankerattacksrockthestraitofhormuz",
   "859566506400cb30",
@@ -603,7 +601,9 @@
   "88594865c4fadd3c",
   "houthisclaimattacksonsaudienergyfacilitiesastankerishit",
   "a47ad12531001fc4",
-  "rigzoneliststop102026articles"
+  "rigzoneliststop102026articles",
+  "05c784b3aeabe2ce",
+  "oilmarketbracesforsurplusasyearendswithfreshiranrisk"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2026-12-31",
   "count": 60
  },
- "last_run": "2026-12-31T16:55:34.121318+02:00",
+ "last_run": "2026-12-31T17:00:52.599459+02:00",
  "sent_stories": [
   {
    "d": "2026-12-28",
@@ -1508,6 +1508,10 @@
   {
    "d": "2026-12-31",
    "t": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk - Bloomberg"
   }
  ]
 }
