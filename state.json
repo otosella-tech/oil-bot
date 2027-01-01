@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "199d40f2cc8f7b0d",
-  "californiasoilcomebackisareminderthatgavinnewsomsenergyagend",
   "0cc6aa0a5e06160e",
   "naturalgasandoilforecastdistillatesrisefor8thweekcanwtibreak",
   "3c2b96523b3c709a",
@@ -603,7 +601,9 @@
   "c866493177459dff",
   "trumpboastsuswonthewarinvenezuelain48minutessecured65bbarrel",
   "574e494f8d056264",
-  "crudeoilpricesdeclineondollarstrengthandamplesupplies"
+  "crudeoilpricesdeclineondollarstrengthandamplesupplies",
+  "bea1a219a2b90fec",
+  "oilpackedvswaterpacked3chefsagreethisisthebestcannedtunatobu"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2027-01-02",
   "count": 2
  },
- "last_run": "2027-01-02T00:30:22.022112+02:00",
+ "last_run": "2027-01-02T00:35:13.878470+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
