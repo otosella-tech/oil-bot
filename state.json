@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e1192253dc7b8242",
-  "crudeoiltankerexplosionsforceemergencyevacuationsinruraltexa",
   "e4d42e2dd3955ee7",
   "asianstocksfalloilgainsastrumpweighsiranstrikes",
   "83e45d613ee6a58b",
@@ -603,7 +601,9 @@
   "249f13a4f0d1be10",
   "crudeoilplungesasdatashowssignificantincreaseinuscrudeoilinv",
   "94c856611284b628",
-  "bennetnegusedemandmeetingwithsurfacetransportationboardleade"
+  "bennetnegusedemandmeetingwithsurfacetransportationboardleade",
+  "b2fdf2f2ec001df0",
+  "whichfundswithoilandgasexposurebesttrackiranstrikeoilmoves"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-01",
-  "count": 20
+  "count": 22
  },
- "last_run": "2027-01-01T15:25:33.172884+02:00",
+ "last_run": "2027-01-01T15:30:24.099928+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
@@ -1404,6 +1404,10 @@
   {
    "d": "2027-01-01",
    "t": "CLYDE RUSSELL | China could rescue oil again in 2027, but Opec+ may not want it to - Business Day"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Which Funds With Oil And Gas Exposure Best Track Iran Strike Oil Moves? - Yahoo Finance"
   }
  ]
 }
