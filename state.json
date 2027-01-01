@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "55f7ede5277a44b3",
-  "crudeinventoryrisesby5mbarrelsfortheweekendeddecember25eiacl",
   "50f9d83157db8f1e",
   "stocksturnloweramidchipmakerweakness",
   "191f7b61a0159fa5",
@@ -603,7 +601,9 @@
   "8656b843cd14f432",
   "chinasdieselexportssetfor40jumpinjanuary",
   "67de513f5eebecac",
-  "stockmarkettodaydec31jetbluefalls13asoilspikesqueezesairline"
+  "stockmarkettodaydec31jetbluefalls13asoilspikesqueezesairline",
+  "0b81b700c8f1ca8f",
+  "libyasoilrevivalfacesacrisisofconfidence"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-01",
-  "count": 2
+  "count": 4
  },
- "last_run": "2027-01-01T01:55:28.631397+02:00",
+ "last_run": "2027-01-01T02:00:31.669066+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
@@ -1380,6 +1380,10 @@
   {
    "d": "2026-12-31",
    "t": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Barchart.com"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Libya’s Oil Revival Faces a Crisis of Confidence"
   }
  ]
 }
