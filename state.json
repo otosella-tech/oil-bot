@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "2939fb9501a9fe89",
-  "oilpriceforecasthouthiattacksliftpricesdespiteuscrudebuild",
   "a5a8c722a4a65158",
   "networkofgulfoiltransfersshiftstoevadeiranattacks",
   "64e760a36abf55e1",
@@ -603,7 +601,9 @@
   "0078374adfced3a9",
   "usstrategicpetroleumreservehits44yearlowat2557mbarrels",
   "cfe354eea5f66cc9",
-  "oiltopgaineramongcommoditiesin2026preciousmetalstakeabeating"
+  "oiltopgaineramongcommoditiesin2026preciousmetalstakeabeating",
+  "637117d01e1a84a0",
+  "mcxtolaunchcrudeoillitefuturesforsmallerbusinessesonjan18"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2027-01-01",
   "count": 24
  },
- "last_run": "2027-01-01T19:50:17.820267+02:00",
+ "last_run": "2027-01-01T19:55:15.057350+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
