@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "b6c1c5eedb85bc3d",
-  "oilpricesfallasusinventorybuildoutweighsrisksinthemiddleeast",
   "dd2965cd7050906b",
   "ugandacrudeoil",
   "84e5c2e564b6abc6",
@@ -603,7 +601,9 @@
   "e56c424c046fd4c1",
   "yearinreviewbureauoflandmanagementleasesroanplateauforoiland",
   "8e6d5b60e7a524a3",
-  "howtheglobaleconomypoweredrightthroughahistoricoilshock"
+  "howtheglobaleconomypoweredrightthroughahistoricoilshock",
+  "c03e63fb1c4304ee",
+  "easingsupplyconcernsknockcrudeoilpriceslower"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 4
  },
- "last_run": "2027-01-01T05:00:32.075508+02:00",
+ "last_run": "2027-01-01T05:05:14.615575+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
