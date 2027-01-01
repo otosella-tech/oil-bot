@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "dfc1c3247598cda6",
-  "asianstocksettodropafterhawkishfedminutesmarketswrap",
   "249f13a4f0d1be10",
   "crudeoilplungesasdatashowssignificantincreaseinuscrudeoilinv",
   "5aedfcac79e20f9c",
@@ -603,7 +601,9 @@
   "04985168a2d398aa",
   "opinionoilshipmentstoasiaarerisingbutcanadahasyettorealizeit",
   "2a6b27ab7224f0de",
-  "refineryattackspushrussiasoiloutputto23yearlow"
+  "refineryattackspushrussiasoiloutputto23yearlow",
+  "e444bfa99f307e20",
+  "crudeoilbrentpriceonjan42027at500pmest"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 18
  },
- "last_run": "2027-01-01T12:15:18.670176+02:00",
+ "last_run": "2027-01-01T12:20:36.540654+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
