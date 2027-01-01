@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "79d194beba057708",
-  "wheatbacktomixedmiddaytrade",
   "7ea6b1edfbe77ed2",
   "crudeoilattemptstoshakeoffoversoldconditionsanalysis31122026",
   "3e80400804039987",
@@ -603,7 +601,9 @@
   "e9c854405741750b",
   "crudeoilpricesexpectedtoeasein2027",
   "c9895efe06590b2d",
-  "currentpriceofoilasofdecember112026"
+  "currentpriceofoilasofdecember112026",
+  "6a1d00cb398e1379",
+  "oilspikesliftexxonsharesforadaybutbuybacksnowfollowaplannotc"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 22
  },
- "last_run": "2027-01-01T16:05:14.432790+02:00",
+ "last_run": "2027-01-01T16:10:18.118020+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
