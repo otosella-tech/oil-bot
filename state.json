@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "04ff05edec9cb738",
-  "evacuationordersinselectareasliftedaftercrudeoilstoragetankf",
   "862b419f4e2683d7",
   "nglenergypartnerstosellcrudeoilassetsin500milliondeals",
   "16994efe5e80517b",
@@ -603,7 +601,9 @@
   "723984acb21c5736",
   "opinionwhytheiranwaroilshockdidntshocktheeconomy",
   "7c1ff3ec49363c77",
-  "futurescrudeoilbrentchartdaily"
+  "futurescrudeoilbrentchartdaily",
+  "31f721f1bfe5f96b",
+  "howlongittakesaloadedoiltankertostop"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,7 +618,7 @@
   "date": "2027-01-01",
   "count": 24
  },
- "last_run": "2027-01-01T21:15:19.416608+02:00",
+ "last_run": "2027-01-01T21:20:35.149331+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
