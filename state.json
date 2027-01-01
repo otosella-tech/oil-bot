@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "246fbd2ecf460562",
-  "oilpricesupnearly4followingreportthatusisweighingnewiranstri",
   "c58a949eace95254",
   "brazoscountyofficialsdiscussthelatestoncrudeoilfireexplosion",
   "5fe44816e68bf7a0",
@@ -603,7 +601,9 @@
   "13588eb29ce9b3c0",
   "indiacutswindfalltaxondieselexportstozero",
   "3e80400804039987",
-  "crudeoilpricesdiponusiranpeacehopes"
+  "crudeoilpricesdiponusiranpeacehopes",
+  "856683db8683e07e",
+  "sulfaterichseawatershiftedcarbonatewettabilitydifferentlyacr"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 22
  },
- "last_run": "2027-01-01T17:00:30.154999+02:00",
+ "last_run": "2027-01-01T17:05:15.234764+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
