@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "1ef25597ffbd8939",
-  "oilslidesasuscrudestockpilessurge",
-  "41de455851106a96",
-  "dangoterefineryreceived179millionbarrelsofcrudeoilin2026says",
   "d79f10839fbff447",
   "oilmarketbracesfor2027surplusafterayearbesetbycrises",
   "7d489f25561420b9",
@@ -603,7 +599,11 @@
   "8eb7959674bb2272",
   "cnqstockrises37in2026isitworthbettingonrightnow",
   "7ae47b71ed5b2cbc",
-  "indiansharesslipasmiddleeastworriespushoilabove90"
+  "indiansharesslipasmiddleeastworriespushoilabove90",
+  "fb74eea6ddd45043",
+  "thisanalystnailedtheiranwarsimpactonoilhereswhatshethinksisn",
+  "16d9e4e1838a545b",
+  "goldandsilverextendlossesashawkishfedminutessinkwallstreetcr"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-01",
-  "count": 12
+  "count": 14
  },
- "last_run": "2027-01-01T08:00:31.558288+02:00",
+ "last_run": "2027-01-01T08:05:15.485862+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
@@ -1388,6 +1388,10 @@
   {
    "d": "2027-01-01",
    "t": "Oil prices jump as Trump weighs fresh strikes against Iran; Brent soars 7% to $90 per barrel - The Times of India"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ"
   }
  ]
 }
