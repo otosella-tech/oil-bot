@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "ff4c7dd069ca87d8",
-  "oilfalls3ondec30asuscrudestocksriseunexpectedly",
   "7319a0bce028ae2c",
   "tankersarebeinghitinthegulfsowhyisoilfalling",
   "decf6b933aecc694",
@@ -603,7 +601,9 @@
   "944701860c3426b2",
   "3energystocksinvestorsarefindingthroughoilandlngsupplyrisk",
   "72a2e66ae3c85262",
-  "asnewmexicosgovernordebhaalandpromisestoputthestatesoilwealt"
+  "asnewmexicosgovernordebhaalandpromisestoputthestatesoilwealt",
+  "2cc4d19131484bab",
+  "currentpriceofoilasofdecember292026"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 14
  },
- "last_run": "2027-01-01T09:35:15.400998+02:00",
+ "last_run": "2027-01-01T09:40:20.401390+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
