@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "6fe73786b2828a09",
-  "oilpricesbouncebackonworriesaboutfreshusstrikes",
   "8bfb7cf158a1f4f5",
   "brazoscountyevacuationsremainineffectascrewsbattlemassivecru",
   "7720ccbf59c8c69a",
@@ -603,7 +601,9 @@
   "969add32954b0f5a",
   "eiauscrudeoilinventoriesup800000bbl",
   "ead3745ae739d842",
-  "clyderussellchinacouldrescueoilagainin2027butopecmaynotwanti"
+  "clyderussellchinacouldrescueoilagainin2027butopecmaynotwanti",
+  "318ed387b10cfd1c",
+  "26gaspricedropgivesusoilrefinersroomtoexpandmargins"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 20
  },
- "last_run": "2027-01-01T13:00:28.213173+02:00",
+ "last_run": "2027-01-01T13:05:16.655948+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
