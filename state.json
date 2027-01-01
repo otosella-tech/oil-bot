@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "a2fa8b1bac29a62e",
-  "explosionsparksmassiveoiltankfireevacuationsinbrazoscounty",
   "79d194beba057708",
   "wheatbacktomixedmiddaytrade",
   "7ea6b1edfbe77ed2",
@@ -603,7 +601,9 @@
   "72e9db92f9620e2c",
   "crudeoilfutures",
   "e9c854405741750b",
-  "crudeoilpricesexpectedtoeasein2027"
+  "crudeoilpricesexpectedtoeasein2027",
+  "c9895efe06590b2d",
+  "currentpriceofoilasofdecember112026"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 22
  },
- "last_run": "2027-01-01T16:00:30.299503+02:00",
+ "last_run": "2027-01-01T16:05:14.432790+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
