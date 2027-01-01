@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "fd379889c0f96707",
-  "iransoildepositcertificatesofferlimitedreliefasnavalblockade",
   "066e0ffc2fe5f417",
   "wheatandcattlefuturesclimbascornandsoybeansslipinyearendtrad",
   "723984acb21c5736",
@@ -603,7 +601,9 @@
   "07cdb6c70f672c3a",
   "sensexsheds318pointsascrudeoilusyieldsweigh",
   "e24091f1083e0b2c",
-  "nglenergypartnersnglagreescrudeoillogisticsdivestituretofocu"
+  "nglenergypartnersnglagreescrudeoillogisticsdivestituretofocu",
+  "d45b1c9606cb0a97",
+  "oilnewscrudeoilsellerspressafterapireports85millionbarrelbui"
  ],
  "releases_done": {},
  "last_digest": "2026-12-31",
@@ -615,7 +615,7 @@
   "date": "2027-01-01",
   "count": 6
  },
- "last_run": "2027-01-01T07:00:30.642269+02:00",
+ "last_run": "2027-01-01T07:05:15.542495+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
