@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "5dd4b8f4c02f2792",
-  "chinaexpectsrecordsforoilgasandelectricityin2026",
   "2939fb9501a9fe89",
   "oilpriceforecasthouthiattacksliftpricesdespiteuscrudebuild",
   "a5a8c722a4a65158",
@@ -603,7 +601,9 @@
   "0dfbbbec3266dc24",
   "officialsliftmandatoryevacuationsfollowingmassivefireatbrazo",
   "0078374adfced3a9",
-  "usstrategicpetroleumreservehits44yearlowat2557mbarrels"
+  "usstrategicpetroleumreservehits44yearlowat2557mbarrels",
+  "cfe354eea5f66cc9",
+  "oiltopgaineramongcommoditiesin2026preciousmetalstakeabeating"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1
@@ -617,7 +617,7 @@
   "date": "2027-01-01",
   "count": 24
  },
- "last_run": "2027-01-01T19:40:19.370104+02:00",
+ "last_run": "2027-01-01T19:45:18.809168+02:00",
  "sent_stories": [
   {
    "d": "2026-12-29",
