@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "22ce09dc3ecff9e4",
-  "oilpricesjumponreporttrumpisweighingmajornewstrikesoniranhea",
-  "730512e21272cd6f",
-  "oilpricesspikeafterreportstrumpconsideringnewstrikesoniran",
   "eb3e3b705250656e",
   "oilpricesjumpmorethan4ascrudeheadsforbiggestannualgaininfive",
   "ca0153c2ee63a229",
@@ -603,14 +599,13 @@
   "7d0b27e52c15ea4b",
   "usiranwarwhattherenewedconflictmeansforbrentcrudepetrolprice",
   "189a85495a8024a4",
-  "usandisraelresumeairstrikesoniranoilpricesmaytop100"
+  "usandisraelresumeairstrikesoniranoilpricesmaytop100",
+  "81d405d737df8c41",
+  "energysubstantiationwticrudeoilpriceinindonesianrupiahwticid",
+  "973432a04a085119",
+  "energyefficiencyandelectricitysecurityinthemiddleeastthestra"
  ],
- "releases_done": {
-  "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
-  "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|post": 1,
-  "2027-01-01|דוח פוזיציות ספקולנטים (CFTC COT)|pre": 1,
-  "2027-01-01|דוח פוזיציות ספקולנטים (CFTC COT)|post": 1
- },
+ "releases_done": {},
  "last_digest": "2027-01-01",
  "digest_prices": {
   "WTI": 80.64,
@@ -620,7 +615,7 @@
   "date": "2027-01-02",
   "count": 25
  },
- "last_run": "2027-01-02T06:55:14.112023+02:00",
+ "last_run": "2027-01-02T07:00:46.413734+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
