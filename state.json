@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e987bcac26d2faf9",
-  "saudioilimportsriseto30ofjapansnovembertotalimports",
-  "b32b6c6f4b5fe91c",
-  "eiareportsariseinuscrudeoilstocks",
   "74d0a384cad30c7f",
   "10africannationsrankedbyoilwealthattheendof2026withreservesr",
   "8479329b721e7125",
@@ -603,7 +599,11 @@
   "f09edda3cfcf31c0",
   "usrigcountpostsfirstannualgainsince2022",
   "7cd94bccc98243eb",
-  "usandisraelresumeairstrikesoniranoilpricesmayexceed100"
+  "usandisraelresumeairstrikesoniranoilpricesmayexceed100",
+  "7a1133826ac8105a",
+  "renewedattacksoniranputfreshupwardpressureonoilprices",
+  "ad244e9b4a9602e9",
+  "oilontheboilwhatasurgeincrudebeyond100couldmeanforindia"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 19
+  "count": 21
  },
- "last_run": "2027-01-02T06:30:24.489919+02:00",
+ "last_run": "2027-01-02T06:35:14.845239+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1141,6 +1141,10 @@
   {
    "d": "2027-01-02",
    "t": "U.S., Israel launch renewed airstrikes on Iran, potential impacts on the oil market uncertain - KHOU"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters"
   }
  ]
 }
