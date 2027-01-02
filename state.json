@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "2cf5130ac24d65ac",
-  "uscrudestocksrise5mbarrelsagainstdrawexpectations",
   "fbbffb77da597a47",
   "opecholdshostofenergydialoguesindecember",
   "ec873037c9d7b6e2",
@@ -603,7 +601,9 @@
   "8386ffe0be94c0f9",
   "ussuspendshormuztransitsupportasiranconflictreignites",
   "8b9c31977b0d4081",
-  "breakingusisraellaunchnewattacksagainstirancrudeoilperpsrall"
+  "breakingusisraellaunchnewattacksagainstirancrudeoilperpsrall",
+  "9100c22d15d475fb",
+  "oilpricesfacefreshupsideriskafterusisraelstrikesoniran"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 60
  },
- "last_run": "2027-01-02T12:30:22.997157+02:00",
+ "last_run": "2027-01-02T12:35:13.447173+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1284,6 +1284,10 @@
   {
    "d": "2027-01-02",
    "t": "Breaking: US, Israel launch new attacks against Iran, Crude Oil perps rally more than 8% - FXStreet"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Oil prices face fresh upside risk after US-Israel strikes on Iran - Moneycontrol.com"
   }
  ]
 }
