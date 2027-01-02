@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "09f8f2ffd767bd0c",
-  "elniorainskill108inecuadorasoilspillcontaminatesriversandhom",
-  "14756ab87dc12e76",
-  "crudeoilpricerisesover5onlasttradingdayof2026astrumpweighsfr",
   "02f04b6a03a68920",
   "crudeoiltanksexplodeinkurtendestroying4structures",
   "e20817e5708e488b",
@@ -603,7 +599,11 @@
   "1a953c2df8e8e34d",
   "thefragilejengatowerkeepingoilpricesbelow100abarrel",
   "9cf95be93ee8a812",
-  "europesnewrussiasanctionsrevealadeepersecurityfear"
+  "europesnewrussiasanctionsrevealadeepersecurityfear",
+  "d0933534f8bce4b2",
+  "crudeoil",
+  "327fd79d4f375fc1",
+  "escalationupendedoutlookoilsurgesbitcointumblesafterfreshuss"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 51
+  "count": 53
  },
- "last_run": "2027-01-02T08:45:20.450040+02:00",
+ "last_run": "2027-01-02T08:50:17.957174+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1196,6 +1196,10 @@
   {
    "d": "2027-01-02",
    "t": "Iran Moves to Control Tanker Traffic Again; Fears Mount of an Oil Price Crisis in the New Year - 매일경제"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran - South China Morning Post"
   }
  ]
 }
