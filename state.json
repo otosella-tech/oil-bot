@@ -4,10 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e32e6ec57f963437",
-  "usrigcountholdsat614infinalbakerhughesreportof2026",
-  "b4312d221abaca9b",
-  "uscrudeoilinventoriesup12inweekendingdec25",
   "9d29c281446dc1a2",
   "analystsquestioncubasthreattousoilandlngexports",
   "4905a84610a2016e",
@@ -603,7 +599,11 @@
   "862f4471432f4623",
   "willgaspricesgoupafterthenewiranstrikesoiljumped7beforetheyb",
   "ade03cf6eef2ca67",
-  "netherlandsmanufacturingoutputpricesrise79innov"
+  "netherlandsmanufacturingoutputpricesrise79innov",
+  "bb37560c4a0c40b6",
+  "3oilandgasstockswithcashflowleveragetohighercrudeprices",
+  "f07bc446b4d33bb9",
+  "leadskoreareadytomobilizeallresourcesamidfreshusisraelistrik"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 12
+  "count": 14
  },
- "last_run": "2027-01-02T05:25:14.592019+02:00",
+ "last_run": "2027-01-02T05:30:24.034261+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1129,6 +1129,10 @@
   {
    "d": "2027-01-02",
    "t": "Will gas prices go up after the new Iran strikes? Oil jumped 7% before they began, and markets reopen Sunday - Nacionale"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "(LEAD) S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran - Yonhap News Agency"
   }
  ]
 }
