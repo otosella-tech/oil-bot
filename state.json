@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "c19c09946e15e21a",
-  "trumpshocksmarketswithnewcoppertariffscausingpricestosurge",
   "785c5e7a1e92e21f",
   "currentpriceofoilasofdec312026",
   "3f7d195990adc4c3",
@@ -603,7 +601,9 @@
   "93a7b1ea31e7ad3f",
   "canadapushesapacificoilpipelinecoastalcommunitiespushback",
   "8f5c7e3988711ec4",
-  "usiranwardubaistrikesrattleoilmarketswillhighercrudepriceshu"
+  "usiranwardubaistrikesrattleoilmarketswillhighercrudepriceshu",
+  "fbedf59409f9243a",
+  "shafaqnewsuscrudejumpsnearly8inweekendtrading"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 60
  },
- "last_run": "2027-01-02T13:25:15.707420+02:00",
+ "last_run": "2027-01-02T13:30:37.674995+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
