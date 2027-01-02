@@ -4,12 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "8f3147d94386fa29",
-  "southbowacquiresinterestincrudeoilpipeline",
-  "383e926fe20135e6",
-  "bondtradersturnintocrudeoiltraderstrumpmullsrenewedstrikeson",
-  "42a991a12fc50880",
-  "whatthecrudeoildescendingchannelmeansforbrentandwti",
   "8bf4d64c0edc102c",
   "oilpricesjump4ascrudeheadsforbiggestgaininfiveyears",
   "1926c818d7683534",
@@ -603,7 +597,13 @@
   "730512e21272cd6f",
   "oilpricesspikeafterreportstrumpconsideringnewstrikesoniran",
   "1d70581096a70e22",
-  "energymarketsin2026geopoliticalshockssupplydisruptionsandthe"
+  "energymarketsin2026geopoliticalshockssupplydisruptionsandthe",
+  "f08e7965d120ae7e",
+  "industryministryreadytotakemeasurestosecureoilsupplyasmiddle",
+  "f8dfa605cc14e33b",
+  "oilpricesexpectedtosurgefurtherafterlateststrikesoniran",
+  "e7a6ea624f857412",
+  "trumpescalatesusiranwaragainwithfreshstrikeswhatitmeansforin"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 27
+  "count": 29
  },
- "last_run": "2027-01-02T07:20:16.743663+02:00",
+ "last_run": "2027-01-02T07:25:15.958923+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1156,6 +1156,14 @@
   {
    "d": "2027-01-02",
    "t": "Oil prices spike after reports Trump considering new strikes on Iran - Al Jazeera"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Oil prices expected to surge further after latest strikes on Iran - The National"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Trump escalates US-Iran war again with fresh strikes: What it means for India - The Times of India"
   }
  ]
 }
