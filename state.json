@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "0bdaef5110e1ab9e",
-  "forgetaithisetfthattracksoilshippingcostswasthebesttradeof20",
   "6bed3371823c6888",
   "oilandcoppersurgeaswallstreetfacesyearendpressure",
   "c19c09946e15e21a",
@@ -603,7 +601,9 @@
   "4a1c5fe2830f5d4d",
   "opinionthesurprisingreasontheworldescapedaneconomiccrisisthi",
   "b439c3cacd46b23f",
-  "fireatgulfmexenergyservicefacilityhousingcrudeoiltanksexting"
+  "fireatgulfmexenergyservicefacilityhousingcrudeoiltanksexting",
+  "93a7b1ea31e7ad3f",
+  "canadapushesapacificoilpipelinecoastalcommunitiespushback"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 60
  },
- "last_run": "2027-01-02T13:10:18.572421+02:00",
+ "last_run": "2027-01-02T13:15:18.824554+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1300,6 +1300,10 @@
   {
    "d": "2027-01-02",
    "t": "Renewed attacks on Iran push oil prices higher - Crypto Briefing"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back. - The New York Times"
   }
  ]
 }
