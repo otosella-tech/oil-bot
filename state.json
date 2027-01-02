@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "74d0a384cad30c7f",
-  "10africannationsrankedbyoilwealthattheendof2026withreservesr",
   "8479329b721e7125",
   "apiseesuscrudeinventoriessurging",
   "22ce09dc3ecff9e4",
@@ -603,7 +601,9 @@
   "7a1133826ac8105a",
   "renewedattacksoniranputfreshupwardpressureonoilprices",
   "ad244e9b4a9602e9",
-  "oilontheboilwhatasurgeincrudebeyond100couldmeanforindia"
+  "oilontheboilwhatasurgeincrudebeyond100couldmeanforindia",
+  "7d0b27e52c15ea4b",
+  "usiranwarwhattherenewedconflictmeansforbrentcrudepetrolprice"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 21
+  "count": 23
  },
- "last_run": "2027-01-02T06:40:17.814690+02:00",
+ "last_run": "2027-01-02T06:45:18.864057+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1145,6 +1145,10 @@
   {
    "d": "2027-01-02",
    "t": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation - NDTV Profit"
   }
  ]
 }
