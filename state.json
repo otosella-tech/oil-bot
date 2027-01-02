@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "1a953c2df8e8e34d",
-  "thefragilejengatowerkeepingoilpricesbelow100abarrel",
   "9cf95be93ee8a812",
   "europesnewrussiasanctionsrevealadeepersecurityfear",
   "9e31ecb6f32e0abb",
@@ -603,7 +601,9 @@
   "fa6e959e2877438d",
   "iransayswilltargetgulfoilterminalsifshipsdockafter5pm",
   "f2e4823c50555867",
-  "escalationupendedoutlookoilsurgesbitcointumblesafterstrikeso"
+  "escalationupendedoutlookoilsurgesbitcointumblesafterstrikeso",
+  "6426795869d6bd96",
+  "iranmovestocontroltankertrafficagainfearsmountofanoilpricecr"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 48
+  "count": 50
  },
- "last_run": "2027-01-02T08:30:23.660470+02:00",
+ "last_run": "2027-01-02T08:35:15.925377+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1192,6 +1192,10 @@
   {
    "d": "2027-01-02",
    "t": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Iran Moves to Control Tanker Traffic Again; Fears Mount of an Oil Price Crisis in the New Year - 매일경제"
   }
  ]
 }
