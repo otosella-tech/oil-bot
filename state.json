@@ -4,12 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "28134ecc9fa38e37",
-  "wtirisesabove7900onfreshhouthistrikesinsaudiarabia",
-  "17ae15b57290e3d5",
-  "stockssettlelowerasaiworriesdampenmarketsentiment",
-  "4a1c5fe2830f5d4d",
-  "opinionthesurprisingreasontheworldescapedaneconomiccrisisthi",
   "0ad5b85921494b05",
   "oilpricessurgeover4asiranreports7tankerfirestrumpreportedlyw",
   "e7dac895ae044229",
@@ -603,7 +597,13 @@
   "9787435b98200495",
   "usenergystocksdominateaistocksshouldinvestorsaddoilstocksaga",
   "09d300bba00f62fb",
-  "gasolinepricesfallfor33weeksasdieselhits1700wonrange"
+  "gasolinepricesfallfor33weeksasdieselhits1700wonrange",
+  "b71555cdfd8567b6",
+  "oiljumpsinoffshoretradingbitcoinslidesasusandisraellaunchnew",
+  "7e0b191e167e4057",
+  "oilpricessettoriseonrenewediranstrikesanalystssay",
+  "4908ae5f7a9aae96",
+  "3stocksretailinvestorsareusingtohedgeoilpricerisknow"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 8
+  "count": 10
  },
- "last_run": "2027-01-02T04:25:13.855696+02:00",
+ "last_run": "2027-01-02T04:30:22.919962+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1117,6 +1117,14 @@
   {
    "d": "2027-01-02",
    "t": "Trump escalates Iran attacks, sending oil prices higher - Politico"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico"
   }
  ]
 }
