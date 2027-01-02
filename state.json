@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "2f40c99568dc44c7",
-  "oilpricesjump57astrumpweighsnewiranstrikes",
   "58b038a8b056649a",
   "oilpricesup5afterreportthatusisweighingnewiranstrikes",
   "ba792af8302b3e48",
@@ -603,7 +601,9 @@
   "07dd95bdfee99c46",
   "oilpricessoared48in2026is2027anotheryearofrally",
   "7e6ba24e4265de67",
-  "whydoiranstrikesraiseusgaspriceswhentheusmakesitsownoiloilha"
+  "whydoiranstrikesraiseusgaspriceswhentheusmakesitsownoiloilha",
+  "937f92e0b5c7fcc5",
+  "iranhasupendedoilmarketsformonthswithattacksonships"
  ],
  "releases_done": {},
  "last_digest": "2027-01-01",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 30
+  "count": 32
  },
- "last_run": "2027-01-02T07:45:20.399597+02:00",
+ "last_run": "2027-01-02T07:50:18.619980+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1164,6 +1164,10 @@
   {
    "d": "2027-01-02",
    "t": "Trump escalates US-Iran war again with fresh strikes: What it means for India - The Times of India"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Iran has upended oil markets for months with attacks on ships. - The New York Times"
   }
  ]
 }
