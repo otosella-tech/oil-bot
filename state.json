@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "9e31ecb6f32e0abb",
-  "analysisofcrudeoilandrelatedcommoditiesfollowingpricedecline",
   "09f8f2ffd767bd0c",
   "elniorainskill108inecuadorasoilspillcontaminatesriversandhom",
   "14756ab87dc12e76",
@@ -603,7 +601,9 @@
   "6426795869d6bd96",
   "iranmovestocontroltankertrafficagainfearsmountofanoilpricecr",
   "1a953c2df8e8e34d",
-  "thefragilejengatowerkeepingoilpricesbelow100abarrel"
+  "thefragilejengatowerkeepingoilpricesbelow100abarrel",
+  "9cf95be93ee8a812",
+  "europesnewrussiasanctionsrevealadeepersecurityfear"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 50
+  "count": 51
  },
- "last_run": "2027-01-02T08:40:18.076197+02:00",
+ "last_run": "2027-01-02T08:45:20.450040+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
