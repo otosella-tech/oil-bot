@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "15709be3bf1721a1",
-  "oilswarpremiumreturnswithavengeance",
   "b677391b77c573cc",
   "egyptspetroleumexportssurge534to81bnin2026",
   "b453592d6cf19631",
@@ -603,7 +601,9 @@
   "a3abc686939d506e",
   "usisraelifreshstrikesoniranfuelfearsof100oildailysabah",
   "c949a7f164a40ba9",
-  "ifoilmarketsareclosedhowdiduscrudejumpnearly8onsaturdayafter"
+  "ifoilmarketsareclosedhowdiduscrudejumpnearly8onsaturdayafter",
+  "d691b2b6ed42e8ae",
+  "renewedattacksoniranputfreshupwardpressureonoilpricesbyreute"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 55
+  "count": 57
  },
- "last_run": "2027-01-02T09:30:23.421141+02:00",
+ "last_run": "2027-01-02T09:35:14.340473+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1212,6 +1212,10 @@
   {
    "d": "2027-01-02",
    "t": "US-Israeli fresh strikes on Iran fuel fears of $100 oil | Daily Sabah - Daily Sabah"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Renewed attacks on Iran put fresh upward pressure on oil prices By Reuters - Investing.com"
   }
  ]
 }
