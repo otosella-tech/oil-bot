@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "0e142fbb188a62d8",
-  "oilmarketreportdecember2026iea",
   "2cf5130ac24d65ac",
   "uscrudestocksrise5mbarrelsagainstdrawexpectations",
   "fbbffb77da597a47",
@@ -603,7 +601,9 @@
   "e61c00e1ee7dda7e",
   "crewsmonitorbrazoscountyoiltankfiresiteresidentsurgedtostaya",
   "8386ffe0be94c0f9",
-  "ussuspendshormuztransitsupportasiranconflictreignites"
+  "ussuspendshormuztransitsupportasiranconflictreignites",
+  "8b9c31977b0d4081",
+  "breakingusisraellaunchnewattacksagainstirancrudeoilperpsrall"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 60
  },
- "last_run": "2027-01-02T12:15:33.098633+02:00",
+ "last_run": "2027-01-02T12:20:17.653726+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1280,6 +1280,10 @@
   {
    "d": "2027-01-02",
    "t": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg.com"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Breaking: US, Israel launch new attacks against Iran, Crude Oil perps rally more than 8% - FXStreet"
   }
  ]
 }
