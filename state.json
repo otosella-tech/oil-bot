@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "8f49c46f8f0ce73e",
-  "chicagosoybeansrisewithcrudeoiltocapannualgain",
   "1389914e7999d567",
   "wallstreetfuturesslipasoilpricesrise",
   "04938d8eadad89e0",
@@ -603,7 +601,9 @@
   "fc924f455d922279",
   "explainediranuswarbrentcrudeclosed2026above90canindiasrussia",
   "09b4dd796877d2e6",
-  "governmentreviewsreintroducinggasolinepricecapifoilpricessur"
+  "governmentreviewsreintroducinggasolinepricecapifoilpricessur",
+  "dd9ad572b0b5da2e",
+  "2ndldskoreamullsrevivingfuelpricecapschemeamidfreshusisraeli"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 60
  },
- "last_run": "2027-01-02T09:45:18.105973+02:00",
+ "last_run": "2027-01-02T09:50:18.808905+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1224,6 +1224,10 @@
   {
    "d": "2027-01-02",
    "t": "EXPLAINED | Iran-US War: Brent Crude Closed 2026 Above $90. Can India’s Russian Oil Bet Cushion Another Price Shock? - Open Magazine"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "(2nd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran - Yonhap News Agency"
   }
  ]
 }
