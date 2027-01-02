@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "375a86aa86a43219",
-  "asianstocksmixedinfinalsessionof2026oilralliesoniranconcerns",
   "3de4eb840e093d9e",
   "chinasoilpurchasescouldsupportcrudepricesin2027complicatingo",
   "28134ecc9fa38e37",
@@ -603,7 +601,9 @@
   "674f8bce0451648d",
   "trumpescalatesiranattackssendingoilpriceshigher",
   "d4a82a19a856e051",
-  "massivefirecontinuesburningatcrudeoilfacilityinbrazoscounty"
+  "massivefirecontinuesburningatcrudeoilfacilityinbrazoscounty",
+  "9787435b98200495",
+  "usenergystocksdominateaistocksshouldinvestorsaddoilstocksaga"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 7
+  "count": 8
  },
- "last_run": "2027-01-02T03:40:18.540660+02:00",
+ "last_run": "2027-01-02T03:45:19.419875+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
