@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "f09edda3cfcf31c0",
-  "usrigcountpostsfirstannualgainsince2022",
   "ede3db4809cf2cf8",
   "oilpricesriseover4astrumpweighsiranstrikes",
   "1cdc55ead46bc879",
@@ -603,7 +601,9 @@
   "9ba5563269d9361a",
   "koreamonitorsoilsupplyafterusstrikesoniran",
   "935dd0d0762c05e0",
-  "usisraellaunchrenewedairstrikesoniranpotentialimpactsontheoi"
+  "usisraellaunchrenewedairstrikesoniranpotentialimpactsontheoi",
+  "b5339518932ba860",
+  "usblockadechokesoffcashflowiransoilrevenueestimatedtohitzero"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -620,7 +620,7 @@
   "date": "2027-01-02",
   "count": 18
  },
- "last_run": "2027-01-02T06:15:19.136974+02:00",
+ "last_run": "2027-01-02T06:20:17.998912+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
