@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "94dcfaddeed94256",
-  "oilpricesjump6onreporttrumpisweighingmajornewstrikesoniranhe",
   "e66d5a9f7c33d3c5",
   "oilpricesslipasmassiveuscrudebuildovershadowshouthiattacks",
   "476b3be857b0d0fc",
@@ -603,7 +601,9 @@
   "b9367857302cd190",
   "koreamullsrevivingfuelpricecapschemeamidfreshusisraelistrike",
   "a9859c6b58d2563a",
-  "onebattleafteranotherfreshusstrikesputindiasaviationatrisk"
+  "onebattleafteranotherfreshusstrikesputindiasaviationatrisk",
+  "55b12985fc5e0998",
+  "iranbansoiltankersfrompersiangulfportssendingcrudepricessurg"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 60
  },
- "last_run": "2027-01-02T10:35:36.044281+02:00",
+ "last_run": "2027-01-02T10:40:17.599380+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1232,6 +1232,10 @@
   {
    "d": "2027-01-02",
    "t": "Korea mulls reviving fuel price cap scheme amid fresh US-Israeli strikes on Iran - The Korea Times"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Iran Bans Oil Tankers From Persian Gulf Ports, Sending Crude Prices Surging 8% - Nation Thailand"
   }
  ]
 }
