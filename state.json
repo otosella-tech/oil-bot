@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "e7dac895ae044229",
-  "kurtenoilfacilityfiremostlycontainedsomeresidentsclearedtore",
   "f4a27765a2be9418",
   "oilpricesjump45astrumpweighsnewiranstrikes",
   "e32e6ec57f963437",
@@ -603,7 +601,9 @@
   "4908ae5f7a9aae96",
   "3stocksretailinvestorsareusingtohedgeoilpricerisknow",
   "746669dbc9cce113",
-  "howmuchwillhotwarspikeoilprices"
+  "howmuchwillhotwarspikeoilprices",
+  "862f4471432f4623",
+  "willgaspricesgoupafterthenewiranstrikesoiljumped7beforetheyb"
  ],
  "releases_done": {
   "2027-01-01|ספירת אסדות קידוח (Baker Hughes)|pre": 1,
@@ -618,9 +618,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 10
+  "count": 12
  },
- "last_run": "2027-01-02T04:40:17.148930+02:00",
+ "last_run": "2027-01-02T04:45:18.360978+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1125,6 +1125,10 @@
   {
    "d": "2027-01-02",
    "t": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Will gas prices go up after the new Iran strikes? Oil jumped 7% before they began, and markets reopen Sunday - Nacionale"
   }
  ]
 }
