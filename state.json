@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "d9b8f51073afd5de",
-  "stockfuturesandtreasurysweakenasoilpricesclimbonlastdayof202",
   "16db13f45ed9ff11",
   "irantakesnewsteptocounteroilblockade",
   "79c5830ecb40b685",
@@ -603,7 +601,9 @@
   "9043e3bd40e4d6c8",
   "iranbarstankersfromgulfoilterminalswarnsofattackscrudejumps8",
   "c8875b9b3f9007ac",
-  "goldmansachs130oiltailrisksuddenlylooksalittlelesslikeatail"
+  "goldmansachs130oiltailrisksuddenlylooksalittlelesslikeatail",
+  "f77b917fa30830af",
+  "irantobanoiltankersfromdockingatgulfandseaofomanterminalsign"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -613,9 +613,9 @@
  },
  "llm": {
   "date": "2027-01-02",
-  "count": 42
+  "count": 44
  },
- "last_run": "2027-01-02T08:10:18.821392+02:00",
+ "last_run": "2027-01-02T08:15:18.298792+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
@@ -1180,6 +1180,10 @@
   {
    "d": "2027-01-02",
    "t": "Iran Bars Tankers From Gulf Oil Terminals, Warns of Attacks; Crude Jumps 8% - bloomingbit"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Iran to 'ban' oil tankers from docking at Gulf and Sea of Oman terminals, ignite fresh crude tensions - The Economic Times"
   }
  ]
 }
