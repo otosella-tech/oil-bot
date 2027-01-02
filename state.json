@@ -4,8 +4,6 @@
   "Brent": 89.88
  },
  "seen": [
-  "cbb6902cefdab979",
-  "oilfuturescrudesurges5onreportusconsideringstrikesoniran",
   "d9b8f51073afd5de",
   "stockfuturesandtreasurysweakenasoilpricesclimbonlastdayof202",
   "16db13f45ed9ff11",
@@ -603,7 +601,9 @@
   "65509dd717e40bea",
   "oilpricesmayexceed100asusandisraelstrikeiran",
   "9043e3bd40e4d6c8",
-  "iranbarstankersfromgulfoilterminalswarnsofattackscrudejumps8"
+  "iranbarstankersfromgulfoilterminalswarnsofattackscrudejumps8",
+  "c8875b9b3f9007ac",
+  "goldmansachs130oiltailrisksuddenlylooksalittlelesslikeatail"
  ],
  "releases_done": {},
  "last_digest": "2027-01-02",
@@ -615,7 +615,7 @@
   "date": "2027-01-02",
   "count": 42
  },
- "last_run": "2027-01-02T08:05:14.660275+02:00",
+ "last_run": "2027-01-02T08:10:18.821392+02:00",
  "sent_stories": [
   {
    "d": "2026-12-30",
